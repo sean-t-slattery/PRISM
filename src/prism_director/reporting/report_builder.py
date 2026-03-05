@@ -55,7 +55,7 @@ def _latex_escape(s: str) -> str:
 
 def _table_from_rows(headers: List[str], rows: List[List[str]]) -> str:
     # Use longtable for robustness.
-    colspec = " ".join(["l" for _ in headers])
+    colspec = "".join(["l" for _ in headers])
     out = ["\\begin{longtable}{@{}" + colspec + "@{}}", "\\toprule"]
     out.append(" & ".join([_latex_escape(h) for h in headers]) + " \\")
     out.append("\\midrule")
