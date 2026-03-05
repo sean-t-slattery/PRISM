@@ -57,10 +57,10 @@ def _table_from_rows(headers: List[str], rows: List[List[str]]) -> str:
     # Use longtable for robustness.
     colspec = "".join(["l" for _ in headers])
     out = ["\\begin{longtable}{@{}" + colspec + "@{}}", "\\toprule"]
-    out.append(" & ".join([_latex_escape(h) for h in headers]) + " \\")
+    out.append(" & ".join([_latex_escape(h) for h in headers]) + " \\\\")
     out.append("\\midrule")
     for r in rows:
-        out.append(" & ".join([_latex_escape(x) for x in r]) + " \\")
+        out.append(" & ".join([_latex_escape(x) for x in r]) + " \\\\")
     out.append("\\bottomrule")
     out.append("\\end{longtable}")
     return "\n".join(out)
