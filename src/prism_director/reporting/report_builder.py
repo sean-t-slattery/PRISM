@@ -176,9 +176,9 @@ def build_apa_report(*, run_dir: str, template_path: str) -> ReportPaths:
 
     replacements = {
         "<<TIMESTAMP>>": _utc_now_iso(),
-        "<<RUN_ID>>": str(summary.get("run_id", "UNKNOWN")),
-        "<<WORKFLOW_NAME>>": str(summary.get("workflow", "UNKNOWN")),
-        "<<GIT_COMMIT>>": str(summary.get("git_commit", "UNKNOWN")),
+        "<<RUN_ID>>": _latex_escape(str(summary.get("run_id", "UNKNOWN"))),
+        "<<WORKFLOW_NAME>>": _latex_escape(str(summary.get("workflow", "UNKNOWN"))),
+        "<<GIT_COMMIT>>": _latex_escape(str(summary.get("git_commit", "UNKNOWN"))),
         "<<ABSTRACT>>": _latex_escape(abstract),
         "<<INTRO>>": _latex_escape(intro),
         "<<METHODS>>": _latex_escape(methods),
