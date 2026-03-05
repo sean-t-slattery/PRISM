@@ -43,11 +43,12 @@ def send_report_email(*, run_id: str, pdf_path: str, markets_tested: int, events
     if not host or not to:
         raise EmailSendError("Missing SMTP_HOST or SMTP_TO")
 
+    # Support SMTP_PASS as an alias (common env naming).
     cfg = SmtpConfig(
         host=host,
         port=port,
         user=_env("SMTP_USER"),
-        password=_env("SMTP_PASSWORD"),
+        password=_env("SMTP_PASSWORD") or _env("SMTP_PASS"),
         to=to,
     )
 
