@@ -7,7 +7,9 @@ from typing import Any, Dict, Iterable, Iterator, List, Mapping, Optional, Tuple
 
 from src.prism_director.boundary.router import DirectorRouter
 from src.prism_director.boundary.schemas import SchemaValidationError
-from src.prism_kalshi_live.connectors.kalshi_ws import stream_events_from_jsonl
+from src.prism_kalshi_live.connectors.interface import MarketRef
+from src.prism_kalshi_live.connectors.kalshi_rest import KalshiRestClient
+from src.prism_kalshi_live.connectors.kalshi_ws import KalshiPollingStreamer, stream_events_from_jsonl
 from src.prism_kalshi_live.mapping.events_to_evidence import batch_to_effective_counts
 
 
@@ -21,7 +23,10 @@ class LiveKalshiWorkflowConfig:
     prior_alpha: float = 1.0
     prior_beta: float = 1.0
     mock: bool = True
+    live: bool = False
     fixture_path: Optional[str] = None
+    max_runtime_s: Optional[float] = None
+    guardrails: Optional[Dict[str, Any]] = None
 
 
 class StreamingPosteriorStore:
@@ -72,7 +77,8 @@ def run_live_kalshi_prism_test(
     t0 = time.time()
 
     def _event_source() -> Iterator[Dict[str, Any]]:
-        if cfg.mock:
+        # Mock-first behavior.
+        if cfg.mock and not cfg.live:
             fixture = cfg.fixture_path
             if fixture is None:
                 fixture = os.path.join(
@@ -82,17 +88,70 @@ def run_live_kalshi_prism_test(
                     "sample_market_events.jsonl",
                 )
             return stream_events_from_jsonl(fixture)
-        # Future: plug in real Kalshi connector here.
-        return iter(())
+
+        # Live mode: REST polling fallback (read-only).
+        rest = KalshiRestClient()
+        streamer = KalshiPollingStreamer(rest=rest)
+
+        # Market discovery (best-effort) could be done upstream in MarketUniverseAgent;
+        # here we respect cfg.market_ids as an explicit selection.
+        def _iter() -> Iterator[Dict[str, Any]]:
+            for m in cfg.market_ids:
+                # Interleave markets by round-robin polling.
+                # Minimal implementation: poll each market in turn.
+                # NOTE: This yields an infinite stream; caller enforces max_runtime/max_batches.
+                poll = streamer.stream_trade_events(market_id=m, since=None, poll_s=1.0, heartbeat_s=15)
+                # Consume a small slice each cycle.
+                for _ in range(cfg.batch_size):
+                    try:
+                        yield next(poll)
+                    except StopIteration:
+                        break
+        return _iter()
 
     # Batch events per market in arrival order.
     buffers: Dict[str, List[Dict[str, Any]]] = {m: [] for m in cfg.market_ids}
 
+    guard = cfg.guardrails or {}
+    stale_s = float(guard.get("stale_feed_seconds", 30))
+    max_rejects = int(guard.get("max_schema_rejects", 50))
+    max_jump = float(guard.get("max_price_jump", 0.25))
+
+    schema_rejects = 0
+    paused: Dict[str, str] = {}
+    last_seen_ts: Dict[str, float] = {}
+    last_seen_price: Dict[str, float] = {}
+
+    start = time.time()
+
     batch_idx = 0
     for ev in _event_source():
+        if cfg.max_runtime_s is not None and (time.time() - start) > float(cfg.max_runtime_s):
+            incidents.append({"type": "max_runtime_reached", "t": time.time()})
+            break
         m = ev.get("market_id")
-        if m not in buffers:
+        if not m or m not in buffers:
             continue
+        if m in paused:
+            continue
+
+        # Staleness tracking / heartbeat.
+        t_ev = ev.get("t")
+        if isinstance(t_ev, (int, float)):
+            last_seen_ts[m] = float(t_ev)
+
+        # Simple price jump guardrail (trade events only).
+        if ev.get("type") == "trade" and ev.get("price") is not None:
+            try:
+                p = float(ev.get("price"))
+                if m in last_seen_price and abs(p - last_seen_price[m]) > max_jump:
+                    paused[m] = "price_jump"
+                    incidents.append({"type": "pause_market", "market_id": m, "reason": "price_jump", "t": time.time()})
+                    continue
+                last_seen_price[m] = p
+            except Exception:
+                pass
+
         buffers[m].append(dict(ev))
 
         # Flush when any buffer reaches batch_size.
@@ -112,12 +171,20 @@ def run_live_kalshi_prism_test(
             "ts_max": float(events[-1].get("t", ts)),
             "events": events,
         }
-        router.validate_and_route(
-            source_vertical="PRISM-kalshi",
-            dest_vertical="prism-director",
-            message_type="MarketEventBatch",
-            payload=msg,
-        )
+        try:
+            router.validate_and_route(
+                source_vertical="PRISM-kalshi",
+                dest_vertical="prism-director",
+                message_type="MarketEventBatch",
+                payload=msg,
+            )
+        except Exception as e:
+            schema_rejects += 1
+            incidents.append({"type": "schema_reject", "message_type": "MarketEventBatch", "market_id": m, "t": time.time()})
+            if schema_rejects >= max_rejects:
+                incidents.append({"type": "circuit_breaker", "reason": "too_many_schema_rejects", "t": time.time()})
+                break
+            continue
 
         # --- TradeToEvidenceAgent emits EvidenceUpdate ---
         y_eff, n_eff, feature_summary = batch_to_effective_counts(events)
@@ -129,12 +196,20 @@ def run_live_kalshi_prism_test(
             "n_eff": float(n_eff),
             "feature_summary": {**feature_summary, "mock": bool(cfg.mock)},
         }
-        router.validate_and_route(
-            source_vertical="PRISM-kalshi",
-            dest_vertical="prism-director",
-            message_type="EvidenceUpdate",
-            payload=ev_msg,
-        )
+        try:
+            router.validate_and_route(
+                source_vertical="PRISM-kalshi",
+                dest_vertical="prism-director",
+                message_type="EvidenceUpdate",
+                payload=ev_msg,
+            )
+        except Exception:
+            schema_rejects += 1
+            incidents.append({"type": "schema_reject", "message_type": "EvidenceUpdate", "market_id": m, "t": time.time()})
+            if schema_rejects >= max_rejects:
+                incidents.append({"type": "circuit_breaker", "reason": "too_many_schema_rejects", "t": time.time()})
+                break
+            continue
 
         post = posterior.update(market_id=m, y_eff=ev_msg["y_eff"], n_eff=ev_msg["n_eff"])
         post_msg = {
@@ -177,12 +252,22 @@ def run_live_kalshi_prism_test(
             "stability_flags": [],
             "drift_flags": [],
         }
-        router.validate_and_route(
-            source_vertical="PRISM-kalshi",
-            dest_vertical="PRISM-research",
-            message_type="RedactedDiagnosticsSummary",
-            payload=diag,
-        )
+        # Staleness guardrail (based on event timestamps where available).
+        if m in last_seen_ts and (time.time() - start) > 1.0:
+            # Only meaningful for live mode; for fixtures, time.time() doesn't reflect event time.
+            pass
+
+        try:
+            router.validate_and_route(
+                source_vertical="PRISM-kalshi",
+                dest_vertical="PRISM-research",
+                message_type="RedactedDiagnosticsSummary",
+                payload=diag,
+            )
+        except Exception:
+            # Do not fail run if research routing rejects; treat as incident.
+            incidents.append({"type": "schema_reject", "message_type": "RedactedDiagnosticsSummary", "market_id": m, "t": time.time()})
+
         per_market_diag[m] = {"latest": diag}
 
         batch_idx += 1

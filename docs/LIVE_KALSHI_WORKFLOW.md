@@ -11,8 +11,31 @@ This repo includes a **mock-first** live workflow harness that validates PRISMâ€
 From repo root:
 
 ```bash
-python3 scripts/run_live_kalshi_prism_test.py --markets DEMO1,DEMO2 --max-batches 10
+python3 scripts/run_live_kalshi_prism_test.py --markets DEMO1,DEMO2 --mock --batch-size 1 --max-batches 10
 ```
+
+## Run (live, read-only)
+
+Live mode is **read-only** (market discovery + market data streaming only). It is **opt-in**.
+
+Environment variables (no secrets committed):
+
+```bash
+export KALSHI_BASE_URL="https://trading-api.kalshi.com"   # optional
+export KALSHI_KEY_ID="..."                               # optional placeholder
+export KALSHI_KEY_SECRET="..."                           # optional placeholder
+export KALSHI_TIMEOUT_S="10"                             # optional
+```
+
+Then run:
+
+```bash
+python3 scripts/run_live_kalshi_prism_test.py --live --markets <MARKET_ID_1>,<MARKET_ID_2> --max-runtime-s 60
+```
+
+Notes:
+- Current implementation uses a **REST polling fallback** (websocket drop-in later).
+- The workflow still writes the same artifacts and enforces the same schemas.
 
 Artifacts are written to:
 

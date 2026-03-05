@@ -37,14 +37,21 @@ def main() -> None:
     parser.add_argument("--out-root", default="runs")
     parser.add_argument("--max-batches", type=int, default=50)
     parser.add_argument("--batch-size", type=int, default=50)
-    parser.add_argument("--mock", action="store_true", default=True)
-    parser.add_argument("--no-mock", dest="mock", action="store_false")
+    parser.add_argument("--mock", action="store_true", default=True, help="Use fixture stream (default)")
+    parser.add_argument("--live", action="store_true", default=False, help="Enable real read-only connector (requires env vars)")
+    parser.add_argument("--no-mock", dest="mock", action="store_false", help="Alias for --live (use real connector)")
     parser.add_argument(
         "--fixture-path",
         default=None,
         help="JSONL fixture stream (used when --mock). Defaults to sample_market_events.jsonl",
     )
+    parser.add_argument("--max-runtime-s", default=None, type=float, help="Stop after N seconds (live mode safety)")
+    parser.add_argument("--market-filter", default=None, help="Optional future: YAML/JSON filter for list_markets")
     args = parser.parse_args()
+
+    # If user explicitly disables mock, treat as live.
+    if args.mock is False:
+        args.live = True
 
     wf = WORKFLOWS["LIVE_KALSHI_PRISM_TEST"]
     cfg = LiveKalshiWorkflowConfig(
@@ -54,7 +61,10 @@ def main() -> None:
         batch_size=args.batch_size,
         max_batches=args.max_batches,
         mock=bool(args.mock),
+        live=bool(args.live),
         fixture_path=args.fixture_path,
+        max_runtime_s=args.max_runtime_s,
+        guardrails=wf.knobs.get("pause_thresholds", {}),
     )
 
     result = run_live_kalshi_prism_test(router=wf.router, cfg=cfg)

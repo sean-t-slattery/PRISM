@@ -39,6 +39,13 @@ Most relevant for PRISM live workflows:
 - **kalshi-starter-code-python** (API/client examples)
 - **tools-and-analysis** (analysis / workflows)
 
+## How we used these external refs (no vendoring)
+
+We consult the upstream repos under `external/kalshi_org/` to understand API shapes and streaming patterns, but:
+
+- we do **not** vendor or commit their code
+- we do **not** import from `external/kalshi_org/` at runtime
+
 ## Safety / isolation
 
 These clones are **reference-only**. Runtime code must not import from `external/kalshi_org/`.
