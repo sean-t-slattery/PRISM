@@ -1,0 +1,21 @@
+# Default knobs for LIVE_KALSHI_PRISM_TEST (mock-first)
+
+market_filters:
+  series: []
+  tickers: []
+  event_type_allowlist: []
+  min_volume: 0
+  max_bid_ask_spread: null
+
+streaming:
+  batch_size: 50
+  update_cadence_ms: 250
+
+pause_thresholds:
+  stale_feed_seconds: 30
+  max_error_rate: 0.05
+
+artifact_pins:
+  prior_template_artifact_id: null
+  calibration_table_artifact_id: null
+  feature_mapping_artifact_id: null

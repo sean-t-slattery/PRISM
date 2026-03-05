@@ -1,0 +1,4 @@
+# Synthetic fixture stream for LIVE_KALSHI_PRISM_TEST (no real data)
+{"market_id":"DEMO1","t":0.0,"type":"trade","side":"YES","size":1.0}
+{"market_id":"DEMO1","t":1.0,"type":"trade","side":"NO","size":2.0}
+{"market_id":"DEMO2","t":0.0,"type":"trade","side":"YES","size":3.0}

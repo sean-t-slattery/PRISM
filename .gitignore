@@ -22,3 +22,7 @@ results/REALDATA_EXPANDED_VALIDATION/prism_showcase_comparison/
 
 # Final derived rollups
 results/FINAL_EXPERIMENT_SUMMARY.csv
+
+# Local reference clones (do not vendor third-party repos)
+external/kalshi_org/**
+!external/kalshi_org/KALSHI_REFS.lock

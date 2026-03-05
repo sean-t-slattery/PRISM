@@ -1,0 +1,8 @@
+# KALSHI_REFS.lock
+#
+# Tracks the exact commits of locally cloned Kalshi org repositories.
+# The clones themselves live under external/kalshi_org/<repo>/ and are gitignored.
+#
+# Format: one JSON object per line.
+{"repo":"kalshi-starter-code-python","url":"https://github.com/Kalshi/kalshi-starter-code-python.git","sha":"UNCLONED","cloned_at":"2026-03-05T20:09:13Z"}
+{"repo":"tools-and-analysis","url":"https://github.com/Kalshi/tools-and-analysis.git","sha":"UNCLONED","cloned_at":"2026-03-05T20:09:13Z"}

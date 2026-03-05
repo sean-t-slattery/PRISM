@@ -35,7 +35,15 @@ def main() -> None:
     parser.add_argument("--run-id", default=_default_run_id())
     parser.add_argument("--markets", default="DEMO1,DEMO2", help="Comma-separated market ids")
     parser.add_argument("--out-root", default="runs")
-    parser.add_argument("--max-batches", type=int, default=5)
+    parser.add_argument("--max-batches", type=int, default=50)
+    parser.add_argument("--batch-size", type=int, default=50)
+    parser.add_argument("--mock", action="store_true", default=True)
+    parser.add_argument("--no-mock", dest="mock", action="store_false")
+    parser.add_argument(
+        "--fixture-path",
+        default=None,
+        help="JSONL fixture stream (used when --mock). Defaults to sample_market_events.jsonl",
+    )
     args = parser.parse_args()
 
     wf = WORKFLOWS["LIVE_KALSHI_PRISM_TEST"]
@@ -43,7 +51,10 @@ def main() -> None:
         run_id=args.run_id,
         workflow_name=wf.name,
         market_ids=[m.strip() for m in args.markets.split(",") if m.strip()],
+        batch_size=args.batch_size,
         max_batches=args.max_batches,
+        mock=bool(args.mock),
+        fixture_path=args.fixture_path,
     )
 
     result = run_live_kalshi_prism_test(router=wf.router, cfg=cfg)
