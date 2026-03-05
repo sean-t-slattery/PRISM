@@ -54,15 +54,20 @@ def _latex_escape(s: str) -> str:
 
 
 def _table_from_rows(headers: List[str], rows: List[List[str]]) -> str:
-    # Use longtable for robustness.
-    colspec = "".join(["l" for _ in headers])
-    out = ["\\begin{longtable}{@{}" + colspec + "@{}}", "\\toprule"]
+    """Build a simple LaTeX table.
+
+    We intentionally avoid longtable/booktabs complexity for maximum compatibility.
+    """
+
+    colspec = "|" + "|".join(["l" for _ in headers]) + "|"
+    out = ["\\begin{tabular}{" + colspec + "}", "\\hline"]
     out.append(" & ".join([_latex_escape(h) for h in headers]) + " \\\\")
-    out.append("\\midrule")
+    out.append("\\hline")
     for r in rows:
-        out.append(" & ".join([_latex_escape(x) for x in r]) + " \\\\")
-    out.append("\\bottomrule")
-    out.append("\\end{longtable}")
+        rr = list(r)[: len(headers)] + [""] * max(0, len(headers) - len(r))
+        out.append(" & ".join([_latex_escape(x) for x in rr]) + " \\\\")
+    out.append("\\hline")
+    out.append("\\end{tabular}")
     return "\n".join(out)
 
 
