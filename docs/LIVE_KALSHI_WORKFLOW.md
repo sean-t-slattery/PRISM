@@ -1,0 +1,70 @@
+# LIVE_KALSHI_PRISM_TEST (isolated live Kalshi workflow)
+
+This repo includes a **mock-first** live workflow harness that validates PRISM’s *streaming update* plumbing and—critically—enforces **strict isolation** between verticals:
+
+- **PRISM-research**: offline experiments/theory/calibration (must not call Kalshi APIs)
+- **PRISM-kalshi**: live connectors/ingestion/live evaluation
+- **prism-director**: the **only** allowed bridge (router + schema validation + redaction + rate/size limits)
+
+## Run (mock-first)
+
+From repo root:
+
+```bash
+python3 scripts/run_live_kalshi_prism_test.py --markets DEMO1,DEMO2 --max-batches 10
+```
+
+Artifacts are written to:
+
+```
+runs/<run_id>/live_kalshi/
+  summary.json
+  metrics_aggregated.csv
+  incidents.jsonl
+  markets/<market_id>/posterior_timeseries.csv
+  markets/<market_id>/diagnostics.json
+```
+
+## Configuration knobs
+
+The canonical workflow registry is:
+
+- `src/prism_director/workflows/registry.py`
+
+Key knobs under `LIVE_KALSHI_PRISM_TEST.knobs`:
+
+- `market_filters`: series/tickers/event type allow-list, min volume, max spread
+- `streaming`: batch size and update cadence
+- `pause_thresholds`: stale feed seconds, max error rate
+- `artifact_pins`: frozen artifact ids for priors/params/calibration mappings
+
+## Isolation and safety model
+
+Isolation is enforced by the director router in:
+
+- `src/prism_director/boundary/router.py`
+
+Mechanisms:
+
+- explicit allow-list of `(source_vertical, dest_vertical, message_type)`
+- schema validation for each message type (`src/prism_director/boundary/schemas.py`)
+- payload size limits (defense-in-depth)
+- redaction: keys matching `token|api_key|secret|cookie` are replaced with `[REDACTED]`
+
+### Allowed flows
+
+- PRISM-kalshi → prism-director ✅ (storage / dashboards)
+- PRISM-kalshi → prism-director → PRISM-research ✅ **ONLY** redacted summaries (`RedactedDiagnosticsSummary`)
+- PRISM-research → prism-director → PRISM-kalshi ✅ **ONLY** frozen artifact references (`FrozenArtifact`)
+
+### Disallowed
+
+- PRISM-kalshi ↔ PRISM-research direct ❌
+- raw trades/orderbook routed into PRISM-research ❌
+
+## Adding real Kalshi connectivity
+
+Implement `KalshiConnectorAgent` to authenticate and stream events **without committing secrets**.
+
+- Load API keys/tokens from environment variables or a secret store.
+- Emit *append-only* incremental event batches (`MarketEventBatch`), and avoid “reload full market” loops.

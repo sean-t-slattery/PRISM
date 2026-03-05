@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <defs>
+    <style>
+      .title { font: 700 28px 'DejaVu Sans', Arial, sans-serif; fill: #111; }
+      .subtitle { font: 400 16px 'DejaVu Sans', Arial, sans-serif; fill: #333; }
+      .vlabel { font: 700 18px 'DejaVu Sans', Arial, sans-serif; fill: #111; }
+      .box { fill: #ffffff; stroke: #111; stroke-width: 2; rx: 14; }
+      .box-k { fill: #f3f8ff; stroke: #0b3d91; stroke-width: 2; rx: 14; }
+      .box-r { fill: #fff7f0; stroke: #8a3b12; stroke-width: 2; rx: 14; }
+      .box-d { fill: #f5fff5; stroke: #1b5e20; stroke-width: 2; rx: 14; }
+      .text { font: 600 15px 'DejaVu Sans', Arial, sans-serif; fill: #111; }
+      .small { font: 400 13px 'DejaVu Sans', Arial, sans-serif; fill: #333; }
+      .arrow { stroke: #111; stroke-width: 2.2; fill: none; marker-end: url(#mArrow); }
+      .arrow-allow { stroke: #1b5e20; stroke-width: 2.6; fill: none; marker-end: url(#mArrowGreen); }
+      .arrow-block { stroke: #b71c1c; stroke-width: 2.6; fill: none; marker-end: url(#mArrowRed); stroke-dasharray: 7 6; }
+      .note { font: 700 13px 'DejaVu Sans', Arial, sans-serif; fill: #1b5e20; }
+      .note-red { font: 700 13px 'DejaVu Sans', Arial, sans-serif; fill: #b71c1c; }
+    </style>
+    <marker id="mArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111" />
+    </marker>
+    <marker id="mArrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1b5e20" />
+    </marker>
+    <marker id="mArrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b71c1c" />
+    </marker>
+  </defs>
+
+  <text x="60" y="70" class="title">Figure 1: LIVE_KALSHI_PRISM_TEST architecture (strictly isolated verticals)</text>
+  <text x="60" y="105" class="subtitle">Only prism-director may bridge PRISM-kalshi ↔ PRISM-research via validated schemas, allow-lists, size limits, and redaction.</text>
+
+  <!-- Vertical columns -->
+  <rect x="60" y="150" width="420" height="600" class="box-k" />
+  <text x="80" y="185" class="vlabel">PRISM-kalshi (live ingestion)</text>
+
+  <rect x="490" y="150" width="420" height="600" class="box-d" />
+  <text x="510" y="185" class="vlabel">prism-director (router + artifacts)</text>
+
+  <rect x="920" y="150" width="420" height="600" class="box-r" />
+  <text x="940" y="185" class="vlabel">PRISM-research (offline advisory)</text>
+
+  <!-- Kalshi agent boxes -->
+  <rect x="95" y="220" width="350" height="68" class="box" />
+  <text x="115" y="248" class="text">KalshiConnectorAgent</text>
+  <text x="115" y="272" class="small">Auth + market discovery + stream subscribe</text>
+
+  <rect x="95" y="320" width="350" height="68" class="box" />
+  <text x="115" y="348" class="text">MarketUniverseAgent</text>
+  <text x="115" y="372" class="small">Selection rules + active market diffs</text>
+
+  <rect x="95" y="420" width="350" height="68" class="box" />
+  <text x="115" y="448" class="text">TradeToEvidenceAgent</text>
+  <text x="115" y="472" class="small">Events → EvidenceUpdate (bounded, sane)</text>
+
+  <rect x="95" y="520" width="350" height="68" class="box" />
+  <text x="115" y="548" class="text">LivePosteriorAgent</text>
+  <text x="115" y="572" class="small">O(1) streaming sufficient statistics</text>
+
+  <rect x="95" y="620" width="350" height="68" class="box" />
+  <text x="115" y="648" class="text">LiveEvaluatorAgent</text>
+  <text x="115" y="672" class="small">Live metrics + drift/quality diagnostics</text>
+
+  <rect x="120" y="710" width="300" height="40" class="box" />
+  <text x="140" y="736" class="text">OpsGuardrailAgent (subscribes all)</text>
+
+  <!-- Director boxes -->
+  <rect x="525" y="250" width="350" height="92" class="box" />
+  <text x="545" y="282" class="text">DirectorRouter</text>
+  <text x="545" y="306" class="small">allow-list + schema validation</text>
+  <text x="545" y="328" class="small">payload size limits + redaction</text>
+
+  <rect x="525" y="380" width="350" height="92" class="box" />
+  <text x="545" y="412" class="text">RunArtifactWriter</text>
+  <text x="545" y="436" class="small">runs/&lt;run_id&gt;/live_kalshi/... JSON/CSV</text>
+  <text x="545" y="458" class="small">includes git hash + redacted config snapshot</text>
+
+  <rect x="525" y="510" width="350" height="92" class="box" />
+  <text x="545" y="542" class="text">Storage / Dashboard</text>
+  <text x="545" y="566" class="small">consumes director artifacts only</text>
+
+  <!-- Research boxes -->
+  <rect x="955" y="270" width="350" height="84" class="box" />
+  <text x="975" y="302" class="text">ResearchArtifactExporterAgent</text>
+  <text x="975" y="326" class="small">FrozenArtifact (id + checksum only)</text>
+
+  <rect x="955" y="390" width="350" height="84" class="box" />
+  <text x="975" y="422" class="text">ResearchSanityCheckAgent</text>
+  <text x="975" y="446" class="small">RedactedDiagnosticsSummary → ResearchAdvisory</text>
+
+  <!-- Intra-kalshi arrows -->
+  <path class="arrow" d="M 270 288 L 270 320" />
+  <path class="arrow" d="M 270 388 L 270 420" />
+  <path class="arrow" d="M 270 488 L 270 520" />
+  <path class="arrow" d="M 270 588 L 270 620" />
+
+  <!-- Kalshi -> Director (allowed) -->
+  <path class="arrow-allow" d="M 445 254 L 525 296" />
+  <text x="455" y="238" class="note">Allowed: MarketEventBatch, EvidenceUpdate, PosteriorState, LiveMetrics</text>
+
+  <!-- Director -> Storage -->
+  <path class="arrow-allow" d="M 700 472 L 700 510" />
+
+  <!-- Director <-> Research allowed (constrained) -->
+  <path class="arrow-allow" d="M 875 300 L 955 312" />
+  <text x="860" y="276" class="note">Allowed: FrozenArtifact refs only</text>
+
+  <path class="arrow-allow" d="M 955 440 L 875 322" />
+  <text x="860" y="346" class="note">Allowed: RedactedDiagnosticsSummary only</text>
+
+  <!-- Disallowed direct cross-vertical -->
+  <path class="arrow-block" d="M 445 640 C 650 700, 850 700, 955 460" />
+  <text x="520" y="740" class="note-red">Blocked: PRISM-kalshi ↔ PRISM-research direct (no raw trades/orderbook)</text>
+</svg>
