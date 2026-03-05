@@ -81,6 +81,25 @@ def main() -> None:
         out_root=args.out_root,
     )
 
+    # Director-owned reporting + optional email.
+    try:
+        from src.prism_director.reporting.report_builder import ReportBuildError, build_apa_report
+
+        template = os.path.join(REPO_ROOT, "src", "prism_director", "reporting", "apa_template.tex")
+        paths = build_apa_report(run_dir=out_dir, template_path=template)
+
+        try:
+            from src.prism_director.reporting.email_sender import send_report_email
+
+            # events_processed is not explicitly tracked yet; approximate from metrics rows.
+            send_report_email(run_id=cfg.run_id, pdf_path=paths.pdf_path, markets_tested=len(cfg.market_ids), events_processed=len(result["metrics_rows"]))
+        except Exception:
+            pass
+
+    except Exception:
+        # Do not crash the run if report/email fails.
+        pass
+
     print(json.dumps({"status": "ok", "workflow": wf.name, "run_id": cfg.run_id, "out_dir": out_dir}, indent=2))
 
 

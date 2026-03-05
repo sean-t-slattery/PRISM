@@ -18,9 +18,12 @@ from typing import Any, Dict, Iterator, List, Mapping, Optional, Protocol
 @dataclass(frozen=True)
 class MarketRef:
     market_id: str
-    ticker: Optional[str] = None
+    event_ticker: Optional[str] = None
+    yes_bid: Optional[float] = None
+    yes_ask: Optional[float] = None
+    volume: Optional[float] = None
+    expiration_ts: Optional[float] = None
     title: Optional[str] = None
-    close_ts: Optional[float] = None
 
 
 class KalshiConnector(Protocol):

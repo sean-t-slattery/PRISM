@@ -35,26 +35,37 @@ def _base_url() -> str:
     return os.environ.get("KALSHI_BASE_URL", "https://trading-api.kalshi.com")
 
 
-def _auth_headers_from_env() -> Dict[str, str]:
-    """Best-effort auth header mapping.
+def _auth_headers_from_env(*, require: bool = False) -> Dict[str, str]:
+    """Auth header mapping.
 
-    Kalshi auth schemes vary; we keep PRISM-side aliases:
-    - KALSHI_KEY_ID
-    - KALSHI_KEY_SECRET
+    Kalshi’s official auth scheme is not pinned in this repo (depends on upstream
+    starter-code). We implement a conservative approach:
 
-    This function does NOT log secrets.
+    - If KALSHI_KEY_ID + KALSHI_KEY_SECRET are set, pass them as headers.
+    - If KALSHI_BEARER_TOKEN is set, pass Authorization: Bearer ...
+
+    In live mode, set require=True to fail fast when nothing is provided.
+
+    This function never logs secrets.
     """
 
     key_id = os.environ.get("KALSHI_KEY_ID")
     key_secret = os.environ.get("KALSHI_KEY_SECRET")
+    bearer = os.environ.get("KALSHI_BEARER_TOKEN")
 
-    # NOTE: Placeholder: Kalshi's official auth may require signed JWT headers.
-    # We keep a simple header form here and rely on callers to provide a gateway
-    # token if their environment supports it.
     headers: Dict[str, str] = {}
+    if bearer:
+        headers["Authorization"] = f"Bearer {bearer}"
     if key_id and key_secret:
-        headers["X-PRISM-KALSHI-KEY-ID"] = key_id
-        headers["X-PRISM-KALSHI-KEY-SECRET"] = key_secret
+        # Placeholder headers; replace with signed/JWT scheme once upstream is pinned.
+        headers["X-Kalshi-Key-Id"] = key_id
+        headers["X-Kalshi-Key-Secret"] = key_secret
+
+    if require and not headers:
+        raise KalshiRestError(
+            "Missing Kalshi credentials. Set KALSHI_BEARER_TOKEN or (KALSHI_KEY_ID and KALSHI_KEY_SECRET)."
+        )
+
     return headers
 
 
@@ -64,11 +75,15 @@ class KalshiRestClient:
     timeout_s: float = 10.0
     max_retries: int = 4
     backoff_s: float = 0.5
+    require_auth: bool = False
 
     def __post_init__(self) -> None:
         if not self.base_url:
             self.base_url = _base_url().rstrip("/")
         self.timeout_s = _env_float("KALSHI_TIMEOUT_S", self.timeout_s)
+
+    def ensure_auth(self) -> None:
+        _auth_headers_from_env(require=self.require_auth)
 
     def _request_json(self, path: str, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
         url = self.base_url + path
@@ -78,7 +93,7 @@ class KalshiRestClient:
 
         headers = {
             "Accept": "application/json",
-            **_auth_headers_from_env(),
+            **_auth_headers_from_env(require=self.require_auth),
         }
 
         last_err: Optional[Exception] = None
@@ -106,10 +121,62 @@ class KalshiRestClient:
 
     # Read-only endpoints (best-effort names; can be updated when API is pinned)
     def list_markets(self, filters: Mapping[str, Any]) -> Dict[str, Any]:
-        # Common patterns are /v1/markets or /markets; keep this configurable.
-        path = filters.get("path", "/v1/markets")
+        """Raw market list endpoint call (dict).
+
+        This is a thin wrapper around the Kalshi markets endpoint.
+        """
+
+        path = str(filters.get("path", "/v1/markets"))
         params = {k: v for k, v in filters.items() if k not in {"path"}}
         return self._request_json(path, params=params)
+
+    def discover_markets(self, filters: Mapping[str, Any]) -> "list[dict]":
+        """Return normalized market dicts.
+
+        Filters (best-effort, applied client-side if API doesn’t support them):
+        - status="open"
+        - min_liquidity
+        - min_time_to_expiry_s
+        - event_type_allowlist
+        """
+
+        raw = self.list_markets(filters)
+        markets = raw.get("markets") or raw.get("data") or raw.get("results") or []
+
+        status = filters.get("status")
+        min_liq = filters.get("min_liquidity")
+        min_tte = filters.get("min_time_to_expiry_s")
+        allow_types = set(filters.get("event_type_allowlist") or [])
+        now = time.time()
+
+        out = []
+        for m in markets:
+            if not isinstance(m, dict):
+                continue
+            if status and m.get("status") and m.get("status") != status:
+                continue
+
+            # best-effort fields
+            liq = m.get("liquidity") or m.get("liquidity_score")
+            if min_liq is not None and isinstance(liq, (int, float)) and float(liq) < float(min_liq):
+                continue
+
+            exp = m.get("expiration_ts") or m.get("close_ts") or m.get("close_time")
+            try:
+                exp_f = float(exp) if exp is not None else None
+            except Exception:
+                exp_f = None
+            if min_tte is not None and exp_f is not None:
+                if (exp_f - now) < float(min_tte):
+                    continue
+
+            etype = m.get("event_type") or m.get("category")
+            if allow_types and etype is not None and str(etype) not in allow_types:
+                continue
+
+            out.append(m)
+
+        return out
 
     def get_trades(self, *, market_id: str, since: Optional[float] = None, limit: int = 200) -> Dict[str, Any]:
         path = f"/v1/markets/{market_id}/trades"

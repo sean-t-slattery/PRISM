@@ -90,23 +90,34 @@ def run_live_kalshi_prism_test(
             return stream_events_from_jsonl(fixture)
 
         # Live mode: REST polling fallback (read-only).
-        rest = KalshiRestClient()
+        rest = KalshiRestClient(require_auth=True)
+        rest.ensure_auth()  # fail fast if credentials are missing
         streamer = KalshiPollingStreamer(rest=rest)
 
-        # Market discovery (best-effort) could be done upstream in MarketUniverseAgent;
-        # here we respect cfg.market_ids as an explicit selection.
+        # Market discovery (best-effort): if no explicit market_ids were provided,
+        # query the market list endpoint and select a small active set.
+        market_ids = list(cfg.market_ids)
+        if not market_ids:
+            discovered = rest.discover_markets(
+                {
+                    "status": "open",
+                    "min_liquidity": 0,
+                    "min_time_to_expiry_s": 3600,
+                }
+            )
+            for m in discovered[:25]:
+                mid = m.get("market_id") or m.get("id")
+                if mid:
+                    market_ids.append(str(mid))
+
         def _iter() -> Iterator[Dict[str, Any]]:
-            for m in cfg.market_ids:
-                # Interleave markets by round-robin polling.
-                # Minimal implementation: poll each market in turn.
-                # NOTE: This yields an infinite stream; caller enforces max_runtime/max_batches.
-                poll = streamer.stream_trade_events(market_id=m, since=None, poll_s=1.0, heartbeat_s=15)
-                # Consume a small slice each cycle.
-                for _ in range(cfg.batch_size):
-                    try:
+            # Round-robin polling of markets; yields an unbounded stream.
+            pollers = {m: streamer.stream_trade_events(market_id=m, since=None, poll_s=1.0, heartbeat_s=15) for m in market_ids}
+            while True:
+                for m, poll in list(pollers.items()):
+                    for _ in range(cfg.batch_size):
                         yield next(poll)
-                    except StopIteration:
-                        break
+
         return _iter()
 
     # Batch events per market in arrival order.

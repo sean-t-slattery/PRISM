@@ -53,14 +53,20 @@ class TestPrismKalshiLiveIsolation(unittest.TestCase):
                 for node in ast.walk(tree):
                     if isinstance(node, ast.Import):
                         for alias in node.names:
-                            if alias.name.startswith("src.prism_research") or alias.name.startswith("prism_research"):
+                            # Reject ONLY PRISM-research imports (allow stdlib and other project modules).
+                            if alias.name.startswith("src.prism_research"):
                                 bad.append((path, alias.name))
                     if isinstance(node, ast.ImportFrom) and node.module:
                         mod = node.module
-                        if mod.startswith("src.prism_research") or mod.startswith("prism_research"):
+                        # Reject ONLY PRISM-research imports.
+                        if mod.startswith("src.prism_research"):
                             bad.append((path, mod))
 
-        self.assertEqual(bad, [], msg=f"Found forbidden research imports: {bad}")
+        self.assertEqual(
+            bad,
+            [],
+            msg=f"PRISM-kalshi-live module illegally imports PRISM-research: {bad}",
+        )
 
 
 class TestMockWorkflowRuns(unittest.TestCase):

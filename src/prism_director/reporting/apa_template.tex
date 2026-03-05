@@ -1,0 +1,65 @@
+% apa_template.tex
+% Minimal APA-ish (tabular-only) report template for PRISM live Kalshi runs.
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{graphicx}
+
+\title{PRISM Kalshi Live Market Evaluation}
+\author{PRISM Director (automated report)}
+\date{<<TIMESTAMP>>}
+
+\begin{document}
+\maketitle
+
+\section*{Run Metadata}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Run ID: & <<RUN_ID>> \\
+Workflow: & <<WORKFLOW_NAME>> \\
+Git commit: & <<GIT_COMMIT>> \\
+\bottomrule
+\end{tabular}
+
+\section*{Abstract}
+<<ABSTRACT>>
+
+\section{Introduction}
+<<INTRO>>
+
+\section{Methods}
+<<METHODS>>
+
+\section{Results}
+\subsection*{Table 1 --- Market Coverage}
+<<TABLE_MARKET_COVERAGE>>
+
+\subsection*{Table 2 --- Event Processing Summary}
+<<TABLE_EVENT_SUMMARY>>
+
+\subsection*{Table 3 --- Posterior Statistics (last observed state)}
+<<TABLE_POSTERIOR>>
+
+\subsection*{Table 4 --- Evidence Aggregation Metrics}
+<<TABLE_EVIDENCE>>
+
+\subsection*{Table 5 --- Guardrail Incidents}
+<<TABLE_INCIDENTS>>
+
+\section{Discussion}
+<<DISCUSSION>>
+
+\section{Conclusion}
+<<CONCLUSION>>
+
+\section*{References}
+\begin{itemize}
+  \item Kalshi API documentation: \url{https://docs.kalshi.com/}
+  \item PRISM framework: this repository (see manuscript under \texttt{paper/prism/}).
+  \item Market microstructure (background): see PRISM bibliography in \texttt{paper/prism/Refs.bib}.
+\end{itemize}
+
+\end{document}
