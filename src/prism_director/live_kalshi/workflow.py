@@ -175,6 +175,29 @@ def run_live_kalshi_prism_test(
         ts = float(events[-1].get("t", batch_idx))
 
         # --- PRISM-kalshi emits MarketEventBatch ---
+        # Augment with a lightweight orderbook snapshot if present (read-only).
+        # This supports later Stage 7 backtests with spread/slippage modeling.
+        best_bid = None
+        best_ask = None
+        try:
+            # rest is only defined in live mode
+            ob = rest.get_orderbook(market_id=m)  # type: ignore[name-defined]
+            ob_fp = ob.get("orderbook_fp") or {}
+            if isinstance(ob_fp, dict):
+                yes = ob_fp.get("yes")
+                if isinstance(yes, list) and yes:
+                    prices = [lvl[0] for lvl in yes if isinstance(lvl, list) and len(lvl) >= 1]
+                    if prices:
+                        best_bid = max(prices) / 100.0
+                no = ob_fp.get("no")
+                if isinstance(no, list) and no:
+                    prices = [lvl[0] for lvl in no if isinstance(lvl, list) and len(lvl) >= 1]
+                    if prices:
+                        best_ask = 1.0 - (max(prices) / 100.0)
+        except Exception:
+            pass
+        events.append({"type": "snapshot", "t": ts, "market_id": m, "best_bid": best_bid, "best_ask": best_ask})
+
         msg = {
             "run_id": cfg.run_id,
             "market_id": m,
