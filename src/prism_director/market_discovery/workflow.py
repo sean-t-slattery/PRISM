@@ -190,66 +190,79 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
             }
         )
 
-    # STEP 2 — Basic filters
+    # STEP 2 — Basic filters (with adaptive volume threshold if needed)
     now = _now_ts()
     min_close_ts = now + cfg.min_hours_to_close * 3600.0
 
+    def _apply_filters(volume_threshold: float) -> List[Dict[str, Any]]:
+        filtered: List[Dict[str, Any]] = []
+        for m in normalized:
+            mid = m.get("market_id")
+            if not mid:
+                continue
+
+            close_ts = _parse_iso8601_z(m.get("close_time"))
+            if close_ts is None or close_ts < min_close_ts:
+                continue
+
+            vol = _safe_float(m.get("volume"))
+            if vol is None or vol < volume_threshold:
+                continue
+
+            bid = _safe_float(m.get("bid"))
+            ask = _safe_float(m.get("ask"))
+            last = _safe_float(m.get("last_price"))
+            if bid is None or ask is None or last is None:
+                continue
+
+            # normalize cents to [0,1]
+            if bid > 1.0 and bid <= 100.0:
+                bid = bid / 100.0
+            if ask > 1.0 and ask <= 100.0:
+                ask = ask / 100.0
+            if last > 1.0 and last <= 100.0:
+                last = last / 100.0
+
+            if not (0.0 <= bid <= 1.0 and 0.0 <= ask <= 1.0 and 0.0 <= last <= 1.0):
+                continue
+
+            spread = ask - bid
+            if spread < 0 or spread > cfg.max_spread:
+                continue
+
+            status = (m.get("status") or "open").lower()
+            if status not in {"open", "active"}:
+                continue
+
+            mm = dict(m)
+            mm["bid"] = bid
+            mm["ask"] = ask
+            mm["last_price"] = last
+            mm["spread"] = spread
+            filtered.append(mm)
+        return filtered
+
+    thresholds = [float(cfg.volume_threshold), 100.0, 50.0, 10.0, 0.0]
+    used_threshold = float(cfg.volume_threshold)
     filtered: List[Dict[str, Any]] = []
-    for m in normalized:
-        mid = m.get("market_id")
-        if not mid:
-            continue
+    for thr in thresholds:
+        filtered = _apply_filters(thr)
+        used_threshold = thr
+        if len(filtered) >= 5:
+            break
 
-        close_ts = _parse_iso8601_z(m.get("close_time"))
-        if close_ts is None or close_ts < min_close_ts:
-            continue
-
-        vol = _safe_float(m.get("volume"))
-        if vol is None or vol < cfg.volume_threshold:
-            continue
-
-        bid = _safe_float(m.get("bid"))
-        ask = _safe_float(m.get("ask"))
-        last = _safe_float(m.get("last_price"))
-        if bid is None or ask is None or last is None:
-            continue
-
-        # normalize cents to [0,1]
-        if bid > 1.0 and bid <= 100.0:
-            bid = bid / 100.0
-        if ask > 1.0 and ask <= 100.0:
-            ask = ask / 100.0
-        if last > 1.0 and last <= 100.0:
-            last = last / 100.0
-
-        if not (0.0 <= bid <= 1.0 and 0.0 <= ask <= 1.0 and 0.0 <= last <= 1.0):
-            continue
-
-        spread = ask - bid
-        if spread < 0 or spread > cfg.max_spread:
-            continue
-
-        status = (m.get("status") or "open").lower()
-        if status not in {"open", "active"}:
-            continue
-
-        # Store normalized back
-        m = dict(m)
-        m["bid"] = bid
-        m["ask"] = ask
-        m["last_price"] = last
-        m["spread"] = spread
-        filtered.append(m)
+    if os.environ.get("KALSHI_DEBUG", "0") == "1":
+        print(f"[market_discovery] filtered_markets={len(filtered)} used_volume_threshold={used_threshold}")
 
     filtered_path = os.path.join(run_dir, "filtered_markets.json")
     with open(filtered_path, "w", encoding="utf-8") as f:
-        json.dump(redact(filtered), f, indent=2)
+        json.dump({"used_volume_threshold": used_threshold, "markets": redact(filtered)}, f, indent=2)
 
     # STEP 3 — Compute research metrics
     scored: List[Dict[str, Any]] = []
     for m in filtered:
         scores = _compute_scores(m)
-        scored.append({**m, **scores})
+        scored.append({**m, **scores, "used_volume_threshold": used_threshold})
 
     scored.sort(key=lambda r: float(r.get("PRISM_RESEARCH_SCORE", 0.0)), reverse=True)
 
@@ -301,7 +314,8 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
         f.write(f"- Selected markets: {len(selected_ids)}\n\n")
         f.write("## Thresholds\n\n")
         f.write(f"- min_hours_to_close: {cfg.min_hours_to_close}\n")
-        f.write(f"- volume_threshold: {cfg.volume_threshold}\n")
+        f.write(f"- volume_threshold (requested): {cfg.volume_threshold}\n")
+        f.write(f"- volume_threshold (used): {used_threshold}\n")
         f.write(f"- max_spread: {cfg.max_spread}\n\n")
         f.write("## Scoring methodology\n\n")
         f.write(
