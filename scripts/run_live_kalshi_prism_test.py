@@ -81,7 +81,7 @@ def main() -> None:
         out_root=args.out_root,
     )
 
-    # Stage 3 extras: run manifest + friendly note + live_metrics alias.
+    # Stage 3 extras: run manifest + friendly note + live_metrics alias + quote snapshots.
     try:
         import shutil
         from datetime import datetime, timezone
@@ -118,6 +118,14 @@ def main() -> None:
         if os.path.exists(src_metrics) and not os.path.exists(dst_metrics):
             shutil.copyfile(src_metrics, dst_metrics)
 
+        # optional microstructure snapshots for Stage 7
+        quote_rows = result.get("quote_rows", [])
+        if quote_rows:
+            q_path = os.path.join(out_dir, "orderbook_best_quotes.jsonl")
+            with open(q_path, "w", encoding="utf-8") as qf:
+                for r in quote_rows:
+                    qf.write(json.dumps(r, sort_keys=True) + "\n")
+
         # RUN_NOTE.md
         note_path = os.path.join(run_root, "RUN_NOTE.md")
         with open(note_path, "w", encoding="utf-8") as f:
@@ -127,6 +135,7 @@ def main() -> None:
             f.write(f"- mode: {'live' if cfg.live else 'mock'}\n")
             f.write(f"- markets: {', '.join(cfg.market_ids)}\n")
             f.write(f"- artifacts: {out_dir}\n")
+            f.write(f"- quote_snapshots: {len(quote_rows)}\n")
             f.write("\nStatement: Read-only; no trading executed.\n")
 
     except Exception:

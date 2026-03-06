@@ -73,6 +73,7 @@ def run_live_kalshi_prism_test(
     per_market_diag: Dict[str, Dict[str, Any]] = {m: {} for m in cfg.market_ids}
     metrics_rows: List[Dict[str, Any]] = []
     incidents: List[Dict[str, Any]] = []
+    quote_rows: List[Dict[str, Any]] = []
 
     t0 = time.time()
 
@@ -197,6 +198,7 @@ def run_live_kalshi_prism_test(
         except Exception:
             pass
         events.append({"type": "snapshot", "t": ts, "market_id": m, "best_bid": best_bid, "best_ask": best_ask})
+        quote_rows.append({"market_id": m, "t": ts, "best_bid": best_bid, "best_ask": best_ask, "spread": (best_ask - best_bid) if (best_bid is not None and best_ask is not None) else None})
 
         msg = {
             "run_id": cfg.run_id,
@@ -350,4 +352,5 @@ def run_live_kalshi_prism_test(
         "per_market_diagnostics": per_market_diag,
         "metrics_rows": metrics_rows,
         "incidents": incidents,
+        "quote_rows": quote_rows,
     }
