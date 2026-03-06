@@ -1,0 +1,39 @@
+% stage4_template.tex
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{array}
+
+\title{PRISM Stage 4 Report: Post-run empirical evaluation}
+\author{prism-director (automated)}
+\date{<<TIMESTAMP>>}
+
+\begin{document}
+\maketitle
+
+\section*{Run Metadata}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Run ID: & <<RUN_ID>> \\
+Git commit: & <<GIT_COMMIT>> \\
+\bottomrule
+\end{tabular}
+
+\section*{Abstract}
+<<ABSTRACT>>
+
+\section{Results (tabular)}
+\subsection*{Table 1 --- Posterior last state and stability proxies}
+<<TABLE_POSTERIOR>>
+
+\subsection*{Table 2 --- Latency summary (per market)}
+<<TABLE_LATENCY>>
+
+\subsection*{Table 3 --- Incidents breakdown}
+<<TABLE_INCIDENTS>>
+
+\section*{Conclusion}
+<<CONCLUSION>>
+
+\end{document}
