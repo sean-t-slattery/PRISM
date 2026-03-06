@@ -81,6 +81,57 @@ def main() -> None:
         out_root=args.out_root,
     )
 
+    # Stage 3 extras: run manifest + friendly note + live_metrics alias.
+    try:
+        import shutil
+        from datetime import datetime, timezone
+        import subprocess
+
+        run_root = os.path.dirname(out_dir)  # runs/<run_id>
+        # run_manifest.json
+        manifest_path = os.path.join(run_root, "run_manifest.json")
+        try:
+            git_commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=REPO_ROOT).decode("utf-8").strip()
+        except Exception:
+            git_commit = "UNKNOWN"
+
+        with open(manifest_path, "w", encoding="utf-8") as f:
+            json.dump(
+                {
+                    "workflow": wf.name,
+                    "run_id": cfg.run_id,
+                    "created_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+                    "git_commit": git_commit,
+                    "mode": "live" if cfg.live else "mock",
+                    "markets": cfg.market_ids,
+                    "artifacts_dir": out_dir,
+                    "read_only": True,
+                    "no_trading": True,
+                },
+                f,
+                indent=2,
+            )
+
+        # live_metrics.csv alias
+        src_metrics = os.path.join(out_dir, "metrics_aggregated.csv")
+        dst_metrics = os.path.join(out_dir, "live_metrics.csv")
+        if os.path.exists(src_metrics) and not os.path.exists(dst_metrics):
+            shutil.copyfile(src_metrics, dst_metrics)
+
+        # RUN_NOTE.md
+        note_path = os.path.join(run_root, "RUN_NOTE.md")
+        with open(note_path, "w", encoding="utf-8") as f:
+            f.write(f"# RUN_NOTE\n\n")
+            f.write(f"- workflow: {wf.name}\n")
+            f.write(f"- run_id: {cfg.run_id}\n")
+            f.write(f"- mode: {'live' if cfg.live else 'mock'}\n")
+            f.write(f"- markets: {', '.join(cfg.market_ids)}\n")
+            f.write(f"- artifacts: {out_dir}\n")
+            f.write("\nStatement: Read-only; no trading executed.\n")
+
+    except Exception:
+        pass
+
     # Director-owned reporting + optional email.
     try:
         from src.prism_director.reporting.report_builder import ReportBuildError, build_apa_report
