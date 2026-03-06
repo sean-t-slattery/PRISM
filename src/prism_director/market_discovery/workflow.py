@@ -294,13 +294,52 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
         for r in scored:
             w.writerow({k: r.get(k) for k in fieldnames})
 
-    # STEP 4 — Select top candidates (top-K overall)
-    selected = scored[: cfg.max_markets]
-    selected_ids = [str(m.get("market_id")) for m in selected if m.get("market_id")]
+    # STEP 4 — Select candidates
+    #  (a) top-K overall (requested)
+    selected_overall = scored[: cfg.max_markets]
+    selected_overall_ids = [str(m.get("market_id")) for m in selected_overall if m.get("market_id")]
+
+    #  (b) top-N per category (for diversification diagnostics)
+    def _bucket(m: Mapping[str, Any]) -> str:
+        # Keep it simple: category if present, else infer from ticker prefix.
+        cat = m.get("category")
+        if isinstance(cat, str) and cat.strip():
+            return cat.strip()
+        mid = str(m.get("market_id") or "")
+        if mid.startswith("KXMVECROSSCATEGORY"):
+            return "multivariate_cross_category"
+        if mid.startswith("KXMVE"):
+            return "multivariate"
+        return "uncategorized"
+
+    per_cat_n = int(os.environ.get("PRISM_DISCOVERY_TOPN_PER_CATEGORY", "3"))
+    per_category: Dict[str, List[Dict[str, Any]]] = {}
+    for m in scored:
+        b = _bucket(m)
+        per_category.setdefault(b, [])
+        if len(per_category[b]) < per_cat_n:
+            per_category[b].append(m)
+
+    selected_per_category_ids = {
+        k: [str(x.get("market_id")) for x in v if x.get("market_id")] for k, v in per_category.items()
+    }
 
     selected_path = os.path.join(run_dir, "selected_markets.json")
     with open(selected_path, "w", encoding="utf-8") as f:
-        json.dump({"run_id": cfg.run_id, "selection_policy": "top_k_overall", "selected_market_ids": selected_ids, "selected": redact(selected)}, f, indent=2)
+        json.dump(
+            {
+                "run_id": cfg.run_id,
+                "selection_policy": {
+                    "overall": "top_k_overall",
+                    "per_category": f"top_{per_cat_n}_per_category",
+                },
+                "selected_market_ids": selected_overall_ids,
+                "selected_overall": redact(selected_overall),
+                "selected_per_category_ids": selected_per_category_ids,
+            },
+            f,
+            indent=2,
+        )
 
     # Also write a score spec for reproducibility.
     score_spec_path = os.path.join(run_dir, "DISCOVERY_SCORE_SPEC.md")
@@ -335,7 +374,8 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
         f.write("## Summary\n\n")
         f.write(f"- Total markets retrieved: {len(normalized)}\n")
         f.write(f"- Markets after filtering: {len(filtered)}\n")
-        f.write(f"- Selected markets: {len(selected_ids)}\n\n")
+        f.write(f"- Selected markets (top overall): {len(selected_overall_ids)}\n")
+        f.write(f"- Selected markets (per-category bucket lists): {sum(len(v) for v in selected_per_category_ids.values())}\n\n")
         f.write("## Thresholds\n\n")
         f.write(f"- min_hours_to_close: {cfg.min_hours_to_close}\n")
         f.write(f"- volume_threshold (requested): {cfg.volume_threshold}\n")
@@ -348,13 +388,14 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
         f.write("## Selected markets (top ranked)\n\n")
         f.write("| rank | market_id | score | bid | ask | volume | close_time | title |\n")
         f.write("|---:|---|---:|---:|---:|---:|---:|---|\n")
-        for i, m in enumerate(selected, start=1):
+        for i, m in enumerate(selected_overall, start=1):
             f.write(
                 f"| {i} | {m.get('market_id')} | {m.get('PRISM_RESEARCH_SCORE'):.3f} | {m.get('bid')} | {m.get('ask')} | {m.get('volume')} | {m.get('close_time')} | {m.get('title','') or ''} |\n"
             )
         f.write("\n")
 
     # Validation: selected >= 5 markets
+    selected_ids = list(selected_overall_ids)
     if len(selected_ids) < 5:
         raise RuntimeError(f"Market discovery produced too few candidates: {len(selected_ids)}")
 
