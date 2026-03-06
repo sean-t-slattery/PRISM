@@ -24,7 +24,9 @@ class MarketDiscoveryConfig:
     max_spread: float = 0.25
     min_hours_to_close: float = 48.0
     max_markets: int = 10
-    markets_endpoint_path: str = "/v1/markets"
+    # Kalshi trade API v2 commonly uses /markets under a base like:
+    # https://api.elections.kalshi.com/trade-api/v2
+    markets_endpoint_path: str = "/markets"
 
 
 def _safe_float(x: Any) -> Optional[float]:
@@ -115,6 +117,9 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
 
     # STEP 1 — Fetch active markets
     raw = rest.list_markets({"path": cfg.markets_endpoint_path, "status": "open"})
+    if os.environ.get("KALSHI_DEBUG", "0") == "1":
+        mkts = raw.get("markets") or raw.get("data") or raw.get("results") or []
+        print(f"[market_discovery] markets_returned={len(mkts) if isinstance(mkts, list) else 'nonlist'}")
     raw_path = os.path.join(run_dir, "raw_markets.json")
     with open(raw_path, "w", encoding="utf-8") as f:
         json.dump(redact(raw), f, indent=2)
