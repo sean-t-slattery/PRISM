@@ -56,8 +56,9 @@ def run_stage7_backtest(*, cfg: Stage7Config) -> str:
         raise RuntimeError("No labeled markets available for backtest yet")
 
     # Strategy: thresholded directional bet using final posterior mean.
-    # Assumption: enter at implied price equal to p_final (YES) or 1-p_final (NO).
-    # This is not a real fill model; it's a conservative self-consistent proxy.
+    # Entry price model:
+    #   - preferred: best quote from orderbook_best_quotes.jsonl (YES ask / NO ask proxy)
+    #   - fallback: implied from p_final.
     thr = float(cfg.threshold)
     fee = float(cfg.fee_per_contract)
 
@@ -68,6 +69,24 @@ def run_stage7_backtest(*, cfg: Stage7Config) -> str:
             return "NO"
         return "HOLD"
 
+    # Load quote snapshots if available (latest per market).
+    quote_path = os.path.join(run_root, "live_kalshi", "orderbook_best_quotes.jsonl")
+    latest_quote: Dict[str, Dict[str, Any]] = {}
+    if os.path.exists(quote_path):
+        with open(quote_path, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    q = json.loads(line)
+                except Exception:
+                    continue
+                mid = str(q.get("market_id", ""))
+                if not mid:
+                    continue
+                latest_quote[mid] = q
+
     rows: List[Dict[str, Any]] = []
     for _, r in sdf.iterrows():
         mid = str(r.get("market_id"))
@@ -76,12 +95,25 @@ def run_stage7_backtest(*, cfg: Stage7Config) -> str:
         action = decide(p)
         if action == "HOLD":
             continue
+
+        q = latest_quote.get(mid, {})
+        best_bid = q.get("best_bid")
+        best_ask = q.get("best_ask")
+
         if action == "YES":
-            entry = p
+            # buy YES at ask if available, else fallback to p_final
+            entry = float(best_ask) if isinstance(best_ask, (int, float)) else p
             payout = 1.0 if y == 1 else 0.0
         else:
-            entry = 1.0 - p
+            # buy NO at implied NO ask ~= 1 - YES bid if available, else fallback
+            if isinstance(best_bid, (int, float)):
+                entry = 1.0 - float(best_bid)
+            else:
+                entry = 1.0 - p
             payout = 1.0 if y == 0 else 0.0
+
+        # clip entry to [0,1] for safety
+        entry = max(0.0, min(1.0, float(entry)))
         pnl = payout - entry - fee
         rows.append(
             {
