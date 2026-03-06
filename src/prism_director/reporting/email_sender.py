@@ -54,7 +54,7 @@ def send_report_email(*, run_id: str, pdf_path: str, markets_tested: int, events
 
     msg = EmailMessage()
     msg["Subject"] = f"PRISM Kalshi Live Report — Run {run_id}"
-    msg["From"] = cfg.user or "prism-director@localhost"
+    msg["From"] = _env("SMTP_FROM") or cfg.user or "prism-director@localhost"
     msg["To"] = cfg.to
     msg.set_content(
         "PRISM live market evaluation completed.\n\n"

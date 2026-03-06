@@ -1,0 +1,47 @@
+% market_discovery_template.tex
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{array}
+
+\title{PRISM Stage 2 Report: Kalshi Market Discovery and Selection}
+\author{prism-director (automated)}
+\date{<<TIMESTAMP>>}
+
+\begin{document}
+\maketitle
+
+\section*{Run Metadata}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Run ID: & <<RUN_ID>> \\
+Workflow: & KALSHI\_MARKET\_DISCOVERY\_AND\_SELECTION \\
+Git commit: & <<GIT_COMMIT>> \\
+\bottomrule
+\end{tabular}
+
+\section*{Summary}
+<<SUMMARY_TEXT>>
+
+\section{Thresholds and scoring}
+\subsection*{Thresholds}
+<<THRESHOLDS_TABLE>>
+
+\subsection*{Score specification}
+\noindent\texttt{DISCOVERY\_SCORE\_SPEC.md} is included in the run directory. This report summarizes the effective selection policy and thresholds.
+
+\section{Results (tabular)}
+\subsection*{Table 1 --- Top 10 overall markets}
+<<TOP10_TABLE>>
+
+\subsection*{Table 2 --- Top-N per category (diagnostic)}
+<<PERCAT_TABLE>>
+
+\section*{References}
+\begin{itemize}
+  \item Kalshi API documentation: \url{https://docs.kalshi.com/}
+  \item PRISM repo: \texttt{/repo/prism/PRISM}
+\end{itemize}
+
+\end{document}
