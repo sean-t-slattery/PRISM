@@ -174,8 +174,14 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
                 "open_time": m.get("open_time") or m.get("open_ts"),
                 "close_time": m.get("close_time") or m.get("close_ts") or m.get("expiration_ts") or m.get("expiration_time"),
                 "liquidity": m.get("liquidity") or m.get("liquidity_score") or m.get("liquidity_dollars"),
-                # Prefer 24h volume if available.
-                "volume": m.get("volume_24h") or m.get("volume") or m.get("trade_volume"),
+                # Prefer 24h volume if available; fall back to open_interest as a tradable-activity proxy.
+                "volume": (
+                    m.get("volume_24h")
+                    or m.get("volume")
+                    or m.get("trade_volume")
+                    or m.get("open_interest")
+                    or m.get("open_interest_fp")
+                ),
                 "bid": m.get("bid") or m.get("yes_bid") or m.get("best_bid"),
                 "ask": m.get("ask") or m.get("yes_ask") or m.get("best_ask"),
                 "last_price": m.get("last_price") or m.get("last") or m.get("price"),
