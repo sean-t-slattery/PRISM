@@ -93,9 +93,18 @@ def build_stage4_artifacts(cfg: Stage4Config) -> str:
     # Metrics aggregation
     mdf = metrics.copy()
     if "market_id" in mdf.columns:
+        # Ensure numeric latency
+        if "latency_ms" in mdf.columns:
+            mdf["latency_ms"] = pd.to_numeric(mdf["latency_ms"], errors="coerce")
+        mdf = mdf.dropna(subset=["latency_ms"]) if "latency_ms" in mdf.columns else mdf
+
+        def _p95(x: pd.Series) -> float:
+            arr = pd.to_numeric(x, errors="coerce").dropna().to_numpy()
+            return float(np.percentile(arr, 95)) if arr.size else float("nan")
+
         m_agg = (
             mdf.groupby("market_id")
-            .agg(latency_ms_mean=("latency_ms", "mean"), latency_ms_p95=("latency_ms", lambda x: float(np.percentile(x, 95))))
+            .agg(latency_ms_mean=("latency_ms", "mean"), latency_ms_p95=("latency_ms", _p95))
             .reset_index()
         )
     else:
