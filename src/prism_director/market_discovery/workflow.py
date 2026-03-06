@@ -38,6 +38,25 @@ def _safe_float(x: Any) -> Optional[float]:
         return None
 
 
+def _parse_iso8601_z(ts: Any) -> Optional[float]:
+    """Parse timestamps like '2026-03-20T03:00:00Z' -> unix seconds."""
+
+    if ts is None:
+        return None
+    if isinstance(ts, (int, float)):
+        return float(ts)
+    if not isinstance(ts, str):
+        return None
+    s = ts.strip()
+    try:
+        # datetime.fromisoformat doesn't accept Z, so normalize.
+        if s.endswith("Z"):
+            s = s[:-1] + "+00:00"
+        return datetime.fromisoformat(s).timestamp()
+    except Exception:
+        return None
+
+
 def _now_ts() -> float:
     return time.time()
 
@@ -115,16 +134,32 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
     run_dir = os.path.join(cfg.out_root, cfg.run_id, "market_discovery")
     os.makedirs(run_dir, exist_ok=True)
 
-    # STEP 1 — Fetch active markets
-    raw = rest.list_markets({"path": cfg.markets_endpoint_path, "status": "open"})
-    if os.environ.get("KALSHI_DEBUG", "0") == "1":
+    # STEP 1 — Fetch active markets (paginated)
+    all_markets: List[Dict[str, Any]] = []
+    cursor: Optional[str] = None
+    page = 0
+
+    while True:
+        params: Dict[str, Any] = {"path": cfg.markets_endpoint_path, "status": "open"}
+        if cursor:
+            params["cursor"] = cursor
+        raw = rest.list_markets(params)
         mkts = raw.get("markets") or raw.get("data") or raw.get("results") or []
-        print(f"[market_discovery] markets_returned={len(mkts) if isinstance(mkts, list) else 'nonlist'}")
+        if isinstance(mkts, list):
+            all_markets.extend([m for m in mkts if isinstance(m, dict)])
+        cursor = raw.get("cursor") if isinstance(raw.get("cursor"), str) and raw.get("cursor") else None
+        page += 1
+        if os.environ.get("KALSHI_DEBUG", "0") == "1":
+            print(f"[market_discovery] page={page} markets_in_page={len(mkts) if isinstance(mkts, list) else 'nonlist'} cursor={'yes' if cursor else 'no'}")
+        # Safety stop to avoid infinite pagination.
+        if not cursor or page >= 25 or len(all_markets) >= 2500:
+            break
+
     raw_path = os.path.join(run_dir, "raw_markets.json")
     with open(raw_path, "w", encoding="utf-8") as f:
-        json.dump(redact(raw), f, indent=2)
+        json.dump(redact({"pages": page, "markets": all_markets}), f, indent=2)
 
-    markets = raw.get("markets") or raw.get("data") or raw.get("results") or []
+    markets = all_markets
 
     # Normalize fields we care about (best-effort)
     normalized: List[Dict[str, Any]] = []
@@ -137,9 +172,10 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
                 "title": m.get("title") or m.get("name"),
                 "category": m.get("category") or m.get("event_type"),
                 "open_time": m.get("open_time") or m.get("open_ts"),
-                "close_time": m.get("close_time") or m.get("close_ts") or m.get("expiration_ts"),
-                "liquidity": m.get("liquidity") or m.get("liquidity_score"),
-                "volume": m.get("volume") or m.get("volume_24h") or m.get("trade_volume"),
+                "close_time": m.get("close_time") or m.get("close_ts") or m.get("expiration_ts") or m.get("expiration_time"),
+                "liquidity": m.get("liquidity") or m.get("liquidity_score") or m.get("liquidity_dollars"),
+                # Prefer 24h volume if available.
+                "volume": m.get("volume_24h") or m.get("volume") or m.get("trade_volume"),
                 "bid": m.get("bid") or m.get("yes_bid") or m.get("best_bid"),
                 "ask": m.get("ask") or m.get("yes_ask") or m.get("best_ask"),
                 "last_price": m.get("last_price") or m.get("last") or m.get("price"),
@@ -158,7 +194,7 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
         if not mid:
             continue
 
-        close_ts = _safe_float(m.get("close_time"))
+        close_ts = _parse_iso8601_z(m.get("close_time"))
         if close_ts is None or close_ts < min_close_ts:
             continue
 
