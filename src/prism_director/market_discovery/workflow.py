@@ -162,30 +162,31 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
     markets = all_markets
 
     # Normalize fields we care about (best-effort)
+    def _pick(d: Mapping[str, Any], keys: List[str]) -> Any:
+        for k in keys:
+            if k in d and d.get(k) is not None:
+                return d.get(k)
+        return None
+
     normalized: List[Dict[str, Any]] = []
     for m in markets:
         if not isinstance(m, dict):
             continue
         normalized.append(
             {
-                "market_id": m.get("market_id") or m.get("id") or m.get("ticker"),
-                "title": m.get("title") or m.get("name"),
-                "category": m.get("category") or m.get("event_type"),
-                "open_time": m.get("open_time") or m.get("open_ts"),
-                "close_time": m.get("close_time") or m.get("close_ts") or m.get("expiration_ts") or m.get("expiration_time"),
-                "liquidity": m.get("liquidity") or m.get("liquidity_score") or m.get("liquidity_dollars"),
+                "market_id": _pick(m, ["market_id", "id", "ticker"]),
+                "title": _pick(m, ["title", "name"]),
+                "category": _pick(m, ["category", "event_type"]),
+                "open_time": _pick(m, ["open_time", "open_ts"]),
+                "close_time": _pick(m, ["close_time", "close_ts", "expiration_ts", "expiration_time"]),
+                "liquidity": _pick(m, ["liquidity", "liquidity_score", "liquidity_dollars"]),
                 # Prefer 24h volume if available; fall back to open_interest as a tradable-activity proxy.
-                "volume": (
-                    m.get("volume_24h")
-                    or m.get("volume")
-                    or m.get("trade_volume")
-                    or m.get("open_interest")
-                    or m.get("open_interest_fp")
-                ),
-                "bid": m.get("bid") or m.get("yes_bid") or m.get("best_bid"),
-                "ask": m.get("ask") or m.get("yes_ask") or m.get("best_ask"),
-                "last_price": m.get("last_price") or m.get("last") or m.get("price"),
-                "event_ticker": m.get("event_ticker") or m.get("event") or m.get("series_ticker"),
+                "volume": _pick(m, ["volume_24h", "volume", "trade_volume", "open_interest", "open_interest_fp"]),
+                # Important: numeric 0 is a valid value; do not use `or` chaining.
+                "bid": _pick(m, ["bid", "yes_bid", "best_bid"]),
+                "ask": _pick(m, ["ask", "yes_ask", "best_ask"]),
+                "last_price": _pick(m, ["last_price", "last", "price"]),
+                "event_ticker": _pick(m, ["event_ticker", "event", "series_ticker"]),
                 "status": m.get("status"),
             }
         )
