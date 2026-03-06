@@ -214,8 +214,16 @@ class KalshiRestClient:
         return out
 
     def get_trades(self, *, market_id: str, since: Optional[float] = None, limit: int = 200) -> Dict[str, Any]:
-        path = f"/markets/{market_id}/trades"
-        params = {"since": since, "limit": limit}
+        """Fetch recent trades (read-only).
+
+        Kalshi trade API v2 supports a list endpoint:
+          GET /markets/trades?market_ticker=<ticker>
+
+        Some deployments do not expose /markets/<ticker>/trades.
+        """
+
+        path = "/markets/trades"
+        params = {"market_ticker": market_id, "since": since, "limit": limit}
         return self._request_json(path, params=params)
 
     def get_orderbook(self, *, market_id: str) -> Dict[str, Any]:
