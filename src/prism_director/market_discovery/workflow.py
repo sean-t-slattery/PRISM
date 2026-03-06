@@ -294,13 +294,36 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
         for r in scored:
             w.writerow({k: r.get(k) for k in fieldnames})
 
-    # STEP 4 — Select top candidates
+    # STEP 4 — Select top candidates (top-K overall)
     selected = scored[: cfg.max_markets]
     selected_ids = [str(m.get("market_id")) for m in selected if m.get("market_id")]
 
     selected_path = os.path.join(run_dir, "selected_markets.json")
     with open(selected_path, "w", encoding="utf-8") as f:
-        json.dump({"run_id": cfg.run_id, "selected_market_ids": selected_ids, "selected": redact(selected)}, f, indent=2)
+        json.dump({"run_id": cfg.run_id, "selection_policy": "top_k_overall", "selected_market_ids": selected_ids, "selected": redact(selected)}, f, indent=2)
+
+    # Also write a score spec for reproducibility.
+    score_spec_path = os.path.join(run_dir, "DISCOVERY_SCORE_SPEC.md")
+    with open(score_spec_path, "w", encoding="utf-8") as f:
+        f.write("# DISCOVERY_SCORE_SPEC (KALSHI_MARKET_DISCOVERY_AND_SELECTION)\n\n")
+        f.write(f"Run ID: {cfg.run_id}\n\n")
+        f.write("## Endpoint\n\n")
+        f.write(f"- base_url: from KALSHI_BASE_URL (default: https://api.elections.kalshi.com/trade-api/v2)\n")
+        f.write(f"- path: {cfg.markets_endpoint_path} (default /markets)\n\n")
+        f.write("## Filtering\n\n")
+        f.write(f"- status: open/active\n")
+        f.write(f"- min_hours_to_close: {cfg.min_hours_to_close}\n")
+        f.write(f"- max_spread: {cfg.max_spread}\n")
+        f.write(f"- volume_threshold_requested: {cfg.volume_threshold}\n")
+        f.write(f"- volume_threshold_used: {used_threshold}\n")
+        f.write("\nNotes:\n- Prices are normalized to probability scale in [0,1] if provided in cents.\n")
+        f.write("- Volume may fall back to open_interest if volume fields are zero/missing.\n\n")
+        f.write("## Scoring\n\n")
+        f.write("PRISM_RESEARCH_SCORE = 0.30*liquidity_score + 0.25*spread_score + 0.25*volume_score + 0.10*time_to_expiry_score + 0.10*price_variability_score\n\n")
+        f.write("Each component is scaled to approximately [0,1] with saturating transforms.\n\n")
+        f.write("## Selection\n\n")
+        f.write(f"- policy: top_k_overall\n- k: {cfg.max_markets}\n")
+        f.write("- multivariate/cross-category markets are allowed and may appear in the top-k based on score.\n")
 
     # STEP 5 — Generate documentation
     report_path = os.path.join(run_dir, "DISCOVERY_REPORT.md")
@@ -334,5 +357,9 @@ def run_kalshi_market_discovery(*, cfg: MarketDiscoveryConfig, rest: Optional[Ka
     # Validation: selected >= 5 markets
     if len(selected_ids) < 5:
         raise RuntimeError(f"Market discovery produced too few candidates: {len(selected_ids)}")
+
+    # Validation: required score spec artifact exists
+    if not os.path.exists(score_spec_path):
+        raise RuntimeError("DISCOVERY_SCORE_SPEC.md missing")
 
     return selected_ids
