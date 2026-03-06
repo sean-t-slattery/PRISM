@@ -97,6 +97,29 @@ LIVE_KALSHI_PRISM_TEST = WorkflowDef(
 )
 
 
+KALSHI_MARKET_DISCOVERY_AND_SELECTION = WorkflowDef(
+    name="KALSHI_MARKET_DISCOVERY_AND_SELECTION",
+    description="Discover and rank research-valid Kalshi markets for PRISM live testing (no inference pipeline).",
+    verticals=["PRISM-kalshi", "prism-director"],
+    dag={
+        "KalshiConnectorAgent": ["MarketUniverseAgent"],
+        "MarketUniverseAgent": [],
+        "DirectorRouter": [],
+        "RunArtifactWriter": [],
+    },
+    router=_live_kalshi_router(),
+    knobs={
+        "filters": {
+            "status": "open",
+            "min_hours_to_close": 48,
+            "volume_threshold": 500,
+            "max_spread": 0.25,
+        }
+    },
+)
+
+
 WORKFLOWS: Dict[str, WorkflowDef] = {
     LIVE_KALSHI_PRISM_TEST.name: LIVE_KALSHI_PRISM_TEST,
+    KALSHI_MARKET_DISCOVERY_AND_SELECTION.name: KALSHI_MARKET_DISCOVERY_AND_SELECTION,
 }
