@@ -70,11 +70,30 @@ def build_stage4_report(*, run_id: str, repo_root: str) -> Stage4ReportPaths:
         )
     tbl_post = _tabular(["market", "mean_last", "var_last", "n_updates"], post_rows or [["(none)", "", "", ""]])
 
+    def _fmt(v: Any) -> str:
+        try:
+            if v is None:
+                return "N/A"
+            if isinstance(v, float) and (v != v):
+                return "N/A"
+            # pandas nan
+            import pandas as _pd
+
+            if _pd.isna(v):
+                return "N/A"
+        except Exception:
+            pass
+        return str(v)
+
     lat_rows = []
     if "latency_ms_mean" in df.columns:
-        for _, r in df.sort_values("latency_ms_mean", ascending=True).head(10).iterrows():
-            lat_rows.append([r.get("market_id"), f"{r.get('latency_ms_mean','')}", f"{r.get('latency_ms_p95','')}"])
-    tbl_lat = _tabular(["market", "lat_mean_ms", "lat_p95_ms"], lat_rows or [["(none)", "", ""]])
+        # Prefer rows that actually have latency
+        df_lat = df.copy()
+        df_lat["latency_ms_mean"] = pd.to_numeric(df_lat["latency_ms_mean"], errors="coerce")
+        df_lat = df_lat.dropna(subset=["latency_ms_mean"])
+        for _, r in df_lat.sort_values("latency_ms_mean", ascending=True).head(10).iterrows():
+            lat_rows.append([r.get("market_id"), _fmt(r.get('latency_ms_mean')), _fmt(r.get('latency_ms_p95'))])
+    tbl_lat = _tabular(["market", "lat_mean_ms", "lat_p95_ms"], lat_rows or [["(no latency rows)", "N/A", "N/A"]])
 
     # Incident breakdown
     counts: Dict[str, int] = {}
