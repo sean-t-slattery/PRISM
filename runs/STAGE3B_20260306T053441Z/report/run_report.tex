@@ -1,0 +1,124 @@
+% apa_template.tex
+% Minimal APA-ish (tabular-only) report template for PRISM live Kalshi runs.
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{graphicx}
+
+\title{PRISM Kalshi Live Market Evaluation}
+\author{PRISM Director (automated report)}
+\date{2026-03-06T05:44:42.032414Z}
+
+\begin{document}
+\maketitle
+
+\section*{Run Metadata}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Run ID: & STAGE3B\_20260306T053441Z \\
+Workflow: & LIVE\_KALSHI\_PRISM\_TEST \\
+Git commit: & f9906813e5c681567bf0b7476fd13710237d377c \\
+\bottomrule
+\end{tabular}
+
+\section*{Abstract}
+This automated report summarizes a PRISM live market evaluation run. Markets tested: 10. Metric batches recorded: 0. Artifacts were generated under the standard run directory with schema-validated routing and redaction.
+
+\section{Introduction}
+This run evaluates PRISM’s streaming inference behavior on (potentially) live Kalshi markets using a read-only connector and strict vertical isolation.
+
+\section{Methods}
+The workflow ingests incremental market events (mock fixtures by default; REST polling in live mode), maps events to bounded effective evidence counts, and updates Beta posterior parameters in O(1) per batch. All cross-vertical messages are enforced by the prism-director router (allow-lists, schema validation, redaction).
+
+\section{Results}
+\subsection*{Table 1 --- Market Coverage}
+\begin{tabular}{|l|l|l|}
+\hline
+Market & Has posterior & Has diagnostics \\
+\hline
+KXMVECROSSCATEGORY-S2026073CA57F42F-FCD5A63F55B & True & true \\
+KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D & True & true \\
+KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63 & True & true \\
+KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE & True & true \\
+KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098 & True & true \\
+KXMVECROSSCATEGORY-S2026A933E70ED96-03B3077607C & True & true \\
+KXMVECROSSCATEGORY-S2026AC448934107-67C836AD29C & True & true \\
+KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947 & True & true \\
+KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD & True & true \\
+KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB & True & true \\
+\hline
+\end{tabular}
+
+\subsection*{Table 2 --- Event Processing Summary}
+\begin{tabular}{|l|l|}
+\hline
+Rows & Example fields \\
+\hline
+0 & (none) \\
+\hline
+\end{tabular}
+
+\subsection*{Table 3 --- Posterior Statistics (last observed state)}
+\begin{tabular}{|l|l|l|l|l|l|}
+\hline
+Market & t & alpha & beta & mean & var \\
+\hline
+KXMVECROSSCATEGORY-S2026073CA57F42F-FCD5A63F55B & 1772775281.3984928 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D & 1772775282.153148 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63 & 1772775282.2991352 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE & 1772775281.0759346 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098 & 1772775281.7121227 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+KXMVECROSSCATEGORY-S2026A933E70ED96-03B3077607C & 1772775282.0062938 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+KXMVECROSSCATEGORY-S2026AC448934107-67C836AD29C & 1772775281.848155 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947 & 1772775281.277527 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD & 1772775282.439785 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB & 1772775281.5521636 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+\hline
+\end{tabular}
+
+\subsection*{Table 4 --- Evidence Aggregation Metrics}
+\begin{tabular}{|l|l|}
+\hline
+Key & Value \\
+\hline
+knobs & \{'market\_filters': \{'series': [], 'tickers': [], 'event\_type\_allowlist': [], 'min\_volume': 0, 'max\_bid\_ask\_spread': None\}, 'streaming': \{'batch\_size': 50, 'update\_cadence\_ms': 250\}, 'pause\_thresholds': \{'stale\_feed\_seconds': 30, 'max\_error\_rate': 0.05\}, 'artifact\_pins': \{'prior\_template\_artifact\_id': None, 'calibration\_table\_artifact\_id': None, 'feature\_mapping\_artifact\_id': None\}\} \\
+markets & ['KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE', 'KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947', 'KXMVECROSSCATEGORY-S2026073CA57F42F-FCD5A63F55B', 'KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB', 'KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098', 'KXMVECROSSCATEGORY-S2026AC448934107-67C836AD29C', 'KXMVECROSSCATEGORY-S2026A933E70ED96-03B3077607C', 'KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D', 'KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63', 'KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD'] \\
+\hline
+\end{tabular}
+
+\subsection*{Table 5 --- Guardrail Incidents}
+\begin{tabular}{|l|l|l|}
+\hline
+Type & Market & Reason \\
+\hline
+pause\_market & KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE & price\_jump \\
+pause\_market & KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947 & price\_jump \\
+pause\_market & KXMVECROSSCATEGORY-S2026073CA57F42F-FCD5A63F55B & price\_jump \\
+pause\_market & KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB & price\_jump \\
+pause\_market & KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098 & price\_jump \\
+pause\_market & KXMVECROSSCATEGORY-S2026AC448934107-67C836AD29C & price\_jump \\
+pause\_market & KXMVECROSSCATEGORY-S2026A933E70ED96-03B3077607C & price\_jump \\
+pause\_market & KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D & price\_jump \\
+pause\_market & KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63 & price\_jump \\
+pause\_market & KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD & price\_jump \\
+max\_runtime\_reached &  &  \\
+\hline
+\end{tabular}
+
+\section{Discussion}
+Results should be interpreted in light of connector mode (mock vs live), data quality flags, and any incidents. Posterior stability and guardrail behavior are summarized in the tables below.
+
+\section{Conclusion}
+PRISM produced reproducible streaming artifacts; next steps include expanding market discovery and improving connector robustness.
+
+\section*{References}
+\begin{itemize}
+  \item Kalshi API documentation: \url{https://docs.kalshi.com/}
+  \item PRISM framework: this repository (see manuscript under \texttt{paper/prism/}).
+  \item Market microstructure (background): see PRISM bibliography in \texttt{paper/prism/Refs.bib}.
+\end{itemize}
+
+\end{document}

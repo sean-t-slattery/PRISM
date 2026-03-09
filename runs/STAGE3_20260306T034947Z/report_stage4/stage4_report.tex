@@ -1,0 +1,67 @@
+% stage4_template.tex
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{array}
+
+\title{PRISM Stage 4 Report: Post-run empirical evaluation}
+\author{prism-director (automated)}
+\date{2026-03-06T04:27:47.597847Z}
+
+\begin{document}
+\maketitle
+
+\section*{Run Metadata}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Run ID: & STAGE3\_20260306T034947Z \\
+Git commit: & d5dae08f80183774f81a413a535d0f9c564feb99 \\
+\bottomrule
+\end{tabular}
+
+\section*{Abstract}
+This report summarizes empirical evaluation tables derived from run artifacts for run\_id=STAGE3\_20260306T034947Z.
+
+\section{Results (tabular)}
+\subsection*{Table 1 --- Posterior last state and stability proxies}
+\begin{tabular}{|l|l|l|l|}
+\hline
+market & mean\_last & var\_last & n\_updates \\
+\hline
+KXMVECROSSCATEGORY-S2026073CA57F42F-FCD5A63F55B & 0.5 & 0.0833333333333333 & 1 \\
+KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D & 0.5 & 0.0833333333333333 & 1 \\
+KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63 & 0.5 & 0.0833333333333333 & 1 \\
+KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE & 0.5 & 0.0833333333333333 & 1 \\
+KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098 & 0.5 & 0.0833333333333333 & 1 \\
+KXMVECROSSCATEGORY-S2026A933E70ED96-03B3077607C & 0.5 & 0.0833333333333333 & 1 \\
+KXMVECROSSCATEGORY-S2026AC448934107-67C836AD29C & 0.5 & 0.0833333333333333 & 1 \\
+KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947 & 0.5 & 0.0833333333333333 & 1 \\
+KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD & 0.5 & 0.0833333333333333 & 1 \\
+KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB & 0.5 & 0.0833333333333333 & 1 \\
+\hline
+\end{tabular}
+
+\subsection*{Table 2 --- Latency summary (per market)}
+\begin{tabular}{|l|l|l|}
+\hline
+market & lat\_mean\_ms & lat\_p95\_ms \\
+\hline
+(no latency rows) & N/A & N/A \\
+\hline
+\end{tabular}
+
+\subsection*{Table 3 --- Incidents breakdown}
+\begin{tabular}{|l|l|}
+\hline
+incident\_type & count \\
+\hline
+pause\_market & 10 \\
+max\_runtime\_reached & 1 \\
+\hline
+\end{tabular}
+
+\section*{Conclusion}
+These results are preliminary; use them to guide Stage 5 workflow improvement proposals.
+
+\end{document}

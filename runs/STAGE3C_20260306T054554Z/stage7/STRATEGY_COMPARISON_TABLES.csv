@@ -1,0 +1,2 @@
+strategy,n_trades,pnl_sum,pnl_mean,hit_rate,fee_per_contract
+threshold_dir_0.05,0,0.0,0.0,,0.01

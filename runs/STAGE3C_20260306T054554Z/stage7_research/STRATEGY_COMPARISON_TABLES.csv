@@ -1,0 +1,5 @@
+strategy,n_trades,pnl_sum,pnl_mean,hit_rate,used_quotes_any
+threshold_dir_0.02,0,0.0,,,False
+threshold_dir_0.05,0,0.0,,,False
+threshold_dir_0.10,0,0.0,,,False
+threshold_dir_0.15,0,0.0,,,False

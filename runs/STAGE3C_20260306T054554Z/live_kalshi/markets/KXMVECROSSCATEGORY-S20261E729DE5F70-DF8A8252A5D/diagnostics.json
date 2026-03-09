@@ -1,0 +1,53 @@
+{
+  "workflow": "LIVE_KALSHI_PRISM_TEST",
+  "run_id": "STAGE3C_20260306T054554Z",
+  "git_commit": "8021526412cc638c83106d6cf7b8b68690ad507b",
+  "created_at": "2026-03-06T05:47:54.320195Z",
+  "schema_versions": {
+    "MarketEventBatch": "1.0",
+    "ActiveMarketSet": "1.0",
+    "EvidenceUpdate": "1.0",
+    "PosteriorState": "1.0",
+    "LiveMetrics": "1.0",
+    "RedactedDiagnosticsSummary": "1.0",
+    "FrozenArtifact": "1.0",
+    "ResearchAdvisory": "1.0"
+  },
+  "config_snapshot": {
+    "knobs": {
+      "market_filters": {
+        "series": [],
+        "tickers": [],
+        "event_type_allowlist": [],
+        "min_volume": 0,
+        "max_bid_ask_spread": null
+      },
+      "streaming": {
+        "batch_size": 50,
+        "update_cadence_ms": 250
+      },
+      "pause_thresholds": {
+        "stale_feed_seconds": 30,
+        "max_error_rate": 0.05
+      },
+      "artifact_pins": {
+        "prior_template_artifact_id": null,
+        "calibration_table_artifact_id": null,
+        "feature_mapping_artifact_id": null
+      }
+    },
+    "markets": [
+      "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "KXMVECROSSCATEGORY-S2026073CA57F42F-FCD5A63F55B",
+      "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "KXMVECROSSCATEGORY-S2026AC448934107-67C836AD29C",
+      "KXMVECROSSCATEGORY-S2026A933E70ED96-03B3077607C",
+      "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD"
+    ]
+  },
+  "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D"
+}

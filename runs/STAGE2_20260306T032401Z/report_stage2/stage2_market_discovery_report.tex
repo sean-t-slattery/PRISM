@@ -1,0 +1,78 @@
+% market_discovery_template.tex
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{array}
+
+\title{PRISM Stage 2 Report: Kalshi Market Discovery and Selection}
+\author{prism-director (automated)}
+\date{2026-03-06T03:24:08.046919Z}
+
+\begin{document}
+\maketitle
+
+\section*{Run Metadata}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Run ID: & STAGE2\_20260306T032401Z \\
+Workflow: & KALSHI\_MARKET\_DISCOVERY\_AND\_SELECTION \\
+Git commit: & eeae31f2fc01bc4c7bd7416a2f2679e0f1f9e8b6 \\
+\bottomrule
+\end{tabular}
+
+\section*{Summary}
+This report summarizes the Stage 2 Kalshi market discovery run. Selected overall markets: 10. Per-category buckets: 2.
+
+\section{Thresholds and scoring}
+\subsection*{Thresholds}
+\begin{tabular}{|l|l|}
+\hline
+key & value \\
+\hline
+selection\_policy & \{"overall": "top\_k\_overall", "per\_category": "top\_3\_per\_category"\} \\
+used\_volume\_threshold & 0.0 \\
+top\_overall\_count & 10 \\
+per\_category\_buckets & 2 \\
+\hline
+\end{tabular}
+
+\subsection*{Score specification}
+\noindent\texttt{DISCOVERY\_SCORE\_SPEC.md} is included in the run directory. This report summarizes the effective selection policy and thresholds.
+
+\section{Results (tabular)}
+\subsection*{Table 1 --- Top 10 overall markets}
+\begin{tabular}{|l|l|}
+\hline
+rank & market\_id \\
+\hline
+1 & KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE \\
+2 & KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947 \\
+3 & KXMVECROSSCATEGORY-S2026073CA57F42F-FCD5A63F55B \\
+4 & KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB \\
+5 & KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098 \\
+6 & KXMVECROSSCATEGORY-S2026AC448934107-67C836AD29C \\
+7 & KXMVECROSSCATEGORY-S2026A933E70ED96-03B3077607C \\
+8 & KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D \\
+9 & KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63 \\
+10 & KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD \\
+\hline
+\end{tabular}
+
+\subsection*{Table 2 --- Top-N per category (diagnostic)}
+\begin{tabular}{|l|l|}
+\hline
+category & market\_ids \\
+\hline
+multivariate\_cross\_category & KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE,KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947,KXMVECROSSCATEGORY-S2026073CA57F42F-FCD5A63F55B \\
+multivariate & KXMVESPORTSMULTIGAMEEXTENDED-S2026D3E9E076EF7-51438834A01,KXMVESPORTSMULTIGAMEEXTENDED-S2026CA7C637C84E-AF4E4EB4222,KXMVESPORTSMULTIGAMEEXTENDED-S202615ED1DC3E97-EF5BDFB0944 \\
+\hline
+\end{tabular}
+
+\section*{References}
+\begin{itemize}
+  \item Kalshi API documentation: \url{https://docs.kalshi.com/}
+  \item PRISM repo: \texttt{/repo/prism/PRISM}
+\end{itemize}
+
+\end{document}

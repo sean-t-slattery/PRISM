@@ -1,0 +1,18 @@
+{
+  "run_id": "STAGE3_20260306T034947Z",
+  "created_at": "2026-03-06T04:26:52.181652Z",
+  "proposals": [
+    {
+      "id": "proposal_add_schema_stats",
+      "title": "Add discovery schema_stats.json artifact",
+      "motivation": "Improve auditability of market discovery field coverage and API drift.",
+      "risk": "low"
+    },
+    {
+      "id": "proposal_add_orderbook_snapshots",
+      "title": "Persist best-bid/ask snapshots during live runs",
+      "motivation": "Enable microstructure-aware evaluation and strategy backtests (still read-only).",
+      "risk": "low"
+    }
+  ]
+}
