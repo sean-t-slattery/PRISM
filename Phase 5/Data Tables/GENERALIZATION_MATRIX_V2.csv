@@ -1,9 +1,9 @@
 criterion,metric,value,status,refresh_status,dependency_if_missing
 C2,survivor_ratio,0.4348,RED,REFRESHED,
-C3,top_decile_bucket_count,NA,UNREFRESHED,MISSING_DEPENDENCY,WS3 optimization leaderboard with objective scores and bucket labels
-C4,shortlist_robust_pct,NA,UNREFRESHED,MISSING_DEPENDENCY,WS3 robustness label table keyed by optimization_id (ROBUST/BORDERLINE/UNREALISTIC)
+C3,top_decile_bucket_count,,UNREFRESHED,MISSING_DEPENDENCY,WS3 optimization leaderboard with objective scores and bucket labels
+C4,shortlist_robust_pct,,UNREFRESHED,MISSING_DEPENDENCY,WS3 robustness label table keyed by optimization_id (ROBUST/BORDERLINE/UNREALISTIC)
 C6,median_roi_linked_only,0.0277,PASS_POINT_ESTIMATE,REFRESHED,
-C7,resolved_family_coverage,6,PARTIAL,REFRESHED,
-C7,resolved_category_coverage,2,PARTIAL,REFRESHED,
-C7,thin_support_cells,1,FAIL,REFRESHED,
-C7,unknown_category_rows,79,FAIL,REFRESHED,
+C7,resolved_family_coverage,6.0,PARTIAL,REFRESHED,
+C7,resolved_category_coverage,2.0,PARTIAL,REFRESHED,
+C7,thin_support_cells,1.0,FAIL,REFRESHED,
+C7,unknown_category_rows,79.0,FAIL,REFRESHED,

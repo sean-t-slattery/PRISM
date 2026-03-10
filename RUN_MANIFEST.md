@@ -1371,3 +1371,10 @@ Pending expected outputs:
 
 ### next action
 - Wait for WS1-WS5 artifact returns; validate freshness/provisional tags, linked-only evidence use, and explicit current-state terminal decision.
+
+
+## Integrated Phase5 pass4 checkpoint (2026-03-10T23:48:38.928426)
+- Reconciled resolved scope counts: 100 baseline / 100 post-V2 / 160 current working
+- V3 expansion executed: +60 (20 tennis, 20 hockey, 20 soccer) deterministic finalized-only not-yet-ingested
+- Gate-facing metrics restricted to linked-only simulations (no orphan sims in gate metrics)
+- Terminal decision: NO-GO pending C2/C5 clearance

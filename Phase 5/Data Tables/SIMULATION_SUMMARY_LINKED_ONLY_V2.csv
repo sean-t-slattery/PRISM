@@ -1,2 +1,2 @@
 sim_rows_linked_only,sim_unique_ids_linked_only,positive_rate_pct,median_roi,p10_roi,mean_roi,total_net_pnl,gate_facing_uses_orphan_sims,continuity_complete_for_trade_placement,trade_placement_validity
-150,150,100.0,0.0277,0.0185,0.069416,52070.24,FALSE,FALSE,INVALID_CONTINUITY_INCOMPLETE
+150,150,100.0,0.0277,0.0185,0.069416,52070.24,False,False,INVALID_CONTINUITY_INCOMPLETE

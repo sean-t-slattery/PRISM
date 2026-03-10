@@ -1,0 +1,9 @@
+criterion_id,criterion_name,status,freshness,metric,observed,policy,evaluation
+C1,Label Integrity,PASS,FRESH,linkage_coverage,99.09%,>=95%,PASS
+C2,Leakage/Support,FAIL,FRESH,survivor_ratio,0.4348,>=0.60,HARD_FAIL
+C3,Signal Breadth,FAIL_SOFT,PROVISIONAL,top_decile_bucket_count,NA,>=2,UNREFRESHED
+C4,Robustness Quality,PROVISIONAL_PASS,PROVISIONAL,shortlist_robust_pct,NA,>=80%,UNREFRESHED
+C5,Opt→Sim Continuity,FAIL,FRESH,linked/total,150/200 raw; gate uses 150 linked only,100% and 0 orphan,HARD_FAIL
+C6,Sim Risk-Return,PASS_POINT_ESTIMATE,FRESH,median_roi_linked_only,0.0277,>0,PASS
+C7,Transferability,FAIL_SOFT,FRESH+PROVISIONAL,clean_category_breadth,not established,clean breadth required for strong claim,FAIL
+C8,Documentation,PASS,FRESH,packet_complete,true,true,PASS

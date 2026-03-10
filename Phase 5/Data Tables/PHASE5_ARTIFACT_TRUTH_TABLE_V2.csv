@@ -1,0 +1,8 @@
+artifact_metric,value,scope,definition,status
+resolved_count_baseline_inherited,100,resolved_market,finalized+ingested,fresh
+resolved_count_post_v2,100,resolved_market,finalized+ingested,fresh
+resolved_count_current_working,160,resolved_market,includes_v3_not_yet_ingested,fresh
+resolved_count_v3_delta,60,resolved_market,deterministic_selection,fresh
+simulation_rows_raw,200,strategy_simulation,phase4_legacy_scope,fresh
+simulation_rows_linked_only,150,strategy_simulation,gate_facing_scope,fresh
+gate_eligible_linked_ids,150,continuity,opt_to_sim_linked,fresh

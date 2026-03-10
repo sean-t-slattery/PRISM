@@ -1,0 +1,4 @@
+inferred_category,selected_markets,category_quality,support_status
+sports_hockey,20,proxy_taxonomy_not_clean,PASS_MIN_SUPPORT
+sports_soccer,20,proxy_taxonomy_not_clean,PASS_MIN_SUPPORT
+sports_tennis,20,proxy_taxonomy_not_clean,PASS_MIN_SUPPORT

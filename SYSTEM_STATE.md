@@ -1183,3 +1183,10 @@ Result:
 - No orphan simulations in gate-facing evidence.
 - Missing metadata must be reported separately from thin support.
 - Legacy/reconstructed evidence must be marked provisional when fresh recompute unavailable.
+
+
+## Integrated Phase5 pass4 checkpoint (2026-03-10T23:48:38.928426)
+- Reconciled resolved scope counts: 100 baseline / 100 post-V2 / 160 current working
+- V3 expansion executed: +60 (20 tennis, 20 hockey, 20 soccer) deterministic finalized-only not-yet-ingested
+- Gate-facing metrics restricted to linked-only simulations (no orphan sims in gate metrics)
+- Terminal decision: NO-GO pending C2/C5 clearance

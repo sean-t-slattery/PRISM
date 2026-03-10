@@ -1,0 +1,4 @@
+inferred_category,selected_markets,volume_sum,liquidity_mean,horizon_days_median,market_family,category_quality
+sports_hockey,20,280671,0.0,0.08514290996527775,crosscategory_combo,proxy_taxonomy_not_clean
+sports_soccer,20,62544,0.0,0.12826531263888885,crosscategory_combo,proxy_taxonomy_not_clean
+sports_tennis,20,133636,0.0,0.07612637365740735,crosscategory_combo,proxy_taxonomy_not_clean
