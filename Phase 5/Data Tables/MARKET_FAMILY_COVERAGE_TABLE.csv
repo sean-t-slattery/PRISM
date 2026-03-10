@@ -1,0 +1,4 @@
+family,category,horizon_bucket,liquidity_profile,contract_type,markets,unique_markets,unique_events,median_horizon_days,median_liquidity,median_volume,duplicate_tickers,duplicate_event_title
+sports_sgp_crosscategory,sports_basketball,,thin,binary,75,75,54,,0.0,0.0,0,0
+sports_sgp_crosscategory,crosscategory_unknown,,thin,binary,4,4,4,,0.0,0.0,0,0
+sports_nba_total_points,sports_basketball,8-30d,thin,binary,1,1,1,15.0375,0.0,0.0,0,0

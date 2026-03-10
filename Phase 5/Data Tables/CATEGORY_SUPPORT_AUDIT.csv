@@ -1,0 +1,4 @@
+category,family,horizon_bucket,liquidity_profile,observations,unique_markets,unique_events,unique_contract_types,duplicate_rate,median_volume,p10_volume,p90_volume,median_horizon_days,support_depth,artifact_alpha_risk
+crosscategory_unknown,sports_sgp_crosscategory,,thin,4,4,4,1,0.0,0.0,0.0,0.0,,critical_thin,HIGH
+sports_basketball,sports_nba_total_points,8-30d,thin,1,1,1,1,0.0,0.0,0.0,0.0,15.0375,critical_thin,HIGH
+sports_basketball,sports_sgp_crosscategory,,thin,75,75,54,1,0.0,0.0,0.0,0.0,,moderate,MEDIUM
