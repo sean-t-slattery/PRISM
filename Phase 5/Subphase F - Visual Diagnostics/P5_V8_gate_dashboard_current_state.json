@@ -1,0 +1,39 @@
+{
+  "figure_id": "P5_V8_gate_dashboard_current_state",
+  "criteria": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+  ],
+  "source_artifacts": [
+    "SIMULATION_COVERAGE_REPORT_V2.csv",
+    "CONTINUITY_AUDIT_PHASE5_V2.md",
+    "PHASE5_ARTIFACT_STATUS_LEDGER.md",
+    "PHASE5_GATE_SPEC_V2.md",
+    "LINKED_ONLY_SIMULATION_RECOMPUTE_REPORT.md"
+  ],
+  "filters_applied": "current data + provisional legacy inference where direct metric unavailable",
+  "timestamp": "2026-03-10T23:37:48.747357+00:00",
+  "owner": "p5-pass3-ws5-shortlist-playbook-visuals",
+  "key_values": {
+    "terminal_state": "TERMINAL_NO_TRADE",
+    "hard_fail_criteria": [
+      "C5",
+      "C8*"
+    ],
+    "provisional_flags": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C6",
+      "C7",
+      "C8"
+    ]
+  }
+}

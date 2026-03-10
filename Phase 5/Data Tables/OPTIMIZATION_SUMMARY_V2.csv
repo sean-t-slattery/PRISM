@@ -1,0 +1,6 @@
+stage,count,rate_vs_tested_pct
+tested,966,100.0
+retained_after_leakage,420,43.48
+optimized,150,15.53
+simulated_raw,200,20.7
+linked_gate_eligible,150,15.53

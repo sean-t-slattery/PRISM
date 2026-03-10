@@ -1339,3 +1339,35 @@ Pending expected outputs:
 
 ### next action
 - Validate A-F outputs; then execute Workstream G memo with explicit repaired-vs-diagnosed accounting and terminal posture.
+
+## Checkpoint — Phase 5 Pass 3 Integrated Execution Opened (C/D/F/G/I-focused)
+- Timestamp: 2026-03-10 18:36 America/Chicago
+
+### stage
+- Integrated pass opened with Workstreams 1-5 (current-state gate packet, breadth-gap+targeted expansion, alpha-generation C/D, refreshed eval chain, shortlist+playbook+visual refresh)
+
+### agents spawned
+- WS1 current-state gate packet: `95cb6465-91cd-4f10-b981-698fbc87a2b2`
+- WS2 breadth-gap + targeted expansion: `e408ed2d-6604-4b4d-b023-d8756028f08c`
+- WS3 alpha-generation C/D: `19cb196e-3878-4dd2-a35e-1c1c05a65c61`
+- WS4 refreshed eval chain recompute: `675c2509-da51-49d0-a792-e5f53b11a325`
+- WS5 shortlist/playbook/visuals: `3fd9ccfa-f5c9-4ec4-91af-b315819a131d`
+
+### artifacts produced
+- Pending from active integrated pass (WS1-WS5)
+
+### key metrics
+- Carry-in: resolved rows 80->200; family 2->6; continuity remains invalid for trade placement due incomplete tested->full-chain coverage.
+
+### gate status
+- WS1: IN_PROGRESS
+- WS2: IN_PROGRESS
+- WS3: IN_PROGRESS
+- WS4: IN_PROGRESS
+- WS5: IN_PROGRESS
+
+### blockers
+- None at launch.
+
+### next action
+- Wait for WS1-WS5 artifact returns; validate freshness/provisional tags, linked-only evidence use, and explicit current-state terminal decision.

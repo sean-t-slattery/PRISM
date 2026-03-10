@@ -1159,3 +1159,27 @@ Result:
 - No orphan simulations in gate-facing evidence.
 - Missing metadata != thin support (explicitly separated in reporting).
 - No completion claim for B/E without before-after execution deltas.
+
+---
+
+# Phase 5 Pass 3 Integrated Mode Update
+
+**Update Timestamp:** 2026-03-10 18:36 America/Chicago
+
+## Integrated execution objective
+- Shift from isolated workstream outputs to integrated Phase 5 sequence:
+  1) rigorous current-state terminal no-trade packet,
+  2) stronger ranked alpha shortlist,
+  3) reassessment of proximity to approval.
+
+## Active workstreams
+- WS1 authoritative current-state gate packet
+- WS2 breadth-gap diagnosis + targeted non-basketball/horizon expansion proof
+- WS3 real alpha-generation expansion (Sub-phases C/D)
+- WS4 refreshed evaluation chain (linked-only gate evidence)
+- WS5 shortlist/playbook + refreshed diagnostics
+
+## Guardrail emphasis
+- No orphan simulations in gate-facing evidence.
+- Missing metadata must be reported separately from thin support.
+- Legacy/reconstructed evidence must be marked provisional when fresh recompute unavailable.

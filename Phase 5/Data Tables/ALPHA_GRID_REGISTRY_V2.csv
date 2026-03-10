@@ -1,0 +1,21 @@
+grid_id,signal_id,strategy_family_id,hypothesis_id,category_scope,time_horizon,status,priority,notes
+G001,S1,ST1,H001,all,1h-3d,candidate,P1,Baseline directional mispricing with cost-aware gating
+G002,S2,ST1,H002,all,1h-3d,candidate,P2,Conviction weighting may improve precision at cost of coverage
+G003,S3,ST2,H003,politics_macro,5m-6h,candidate,P1,Imbalance pressure drives short-horizon continuation
+G004,S4,ST2,H004,politics_macro,5m-6h,candidate,P2,Spread compression breakout signal for tactical entries
+G005,S5,ST2,H005,all,5m-6h,candidate,P1,Liquidity vacuum should reduce participation or trigger fades
+G006,S6,ST3,H006,category_grouped,1h-3d,candidate,P1,Relative z-edge captures cross-sectional mispricing
+G007,S7,ST3,H007,linked_markets,1h-3d,research,P2,Consistency gap convergence in coupled contracts
+G008,S8,ST4,H008,all,1h-3d,candidate,P2,High disagreement predicts lower reliability unless filtered
+G009,S9,ST4,H009,all,30m-3d,candidate,P1,Cross-family consensus improves realized hit rate stability
+G010,S12,ST4,H010,all,all,candidate,P1,Regime gate should reduce tail losses during unstable conditions
+G011,S10,ST5,H011,all,5m-1d,research,P3,Update velocity differential as lifecycle timing input
+G012,S12,ST5,H012,all,all,candidate,P1,Time-to-settlement ladder improves entry/exit discipline
+G013,S3,ST6,H013,all,5m-1d,candidate,P1,Participation scaled by microstructure health metrics
+G014,S5,ST6,H014,all,5m-1d,candidate,P1,Vacuum risk throttle expected to lower slippage/drawdown
+G015,S6,ST7,H015,category_grouped,1h-3d,candidate,P2,Rotational ranking on relative edge outperforms static picks
+G016,S9,ST7,H016,category_grouped,1h-3d,candidate,P2,Consensus-conditioned rotation lowers churn noise
+G017,S1,ST8,H017,all,1h-3d,candidate,P2,Hybrid sleeve includes directional core when gates align
+G018,S6,ST8,H018,category_grouped,1h-3d,candidate,P2,Hybrid sleeve includes RV component for diversification
+G019,S12,ST8,H019,all,all,candidate,P1,Meta gate controls activation of all sleeves
+G020,S11,ST2,H020,all,5m-6h,research,P3,Edge acceleration may improve switch timing but high noise risk
