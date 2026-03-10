@@ -26,3 +26,10 @@ results/FINAL_EXPERIMENT_SUMMARY.csv
 # Local reference clones (do not vendor third-party repos)
 external/kalshi_org/**
 !external/kalshi_org/KALSHI_REFS.lock
+
+# OpenClaw local runtime/cache
+.openclaw/
+
+# Local homework/auxiliary artifacts (not part of PRISM repo)
+hw5_*
+hw5_exercises_extract.txt
