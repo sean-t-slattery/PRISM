@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:DejaVu Sans,sans-serif;}</style>
+<text x="40" y="50" font-size="30" font-weight="bold">P5_V1 Leakage Funnel + Support Histogram</text>
+<text x="70" y="95" font-size="18">Funnel</text>
+<rect x="90" y="130" width="90" height="300" fill="#4C78A8"/><text x="135" y="450" text-anchor="middle" font-size="14">Input</text><text x="135" y="122" text-anchor="middle" font-size="14">966</text>
+<rect x="240" y="260" width="90" height="170" fill="#E45756"/><text x="285" y="450" text-anchor="middle" font-size="14">Excluded</text><text x="285" y="252" text-anchor="middle" font-size="14">546</text>
+<rect x="390" y="300" width="90" height="130" fill="#72B7B2"/><text x="435" y="450" text-anchor="middle" font-size="14">Survivors</text><text x="435" y="292" text-anchor="middle" font-size="14">420</text>
+<line x1="70" y1="430" x2="560" y2="430" stroke="black"/>
+<text x="660" y="95" font-size="18">Survivor Support (coarse bins)</text>
+<rect x="700" y="170" width="80" height="260" fill="#54A24B"/><text x="740" y="450" text-anchor="middle" font-size="13">n&lt;10</text><text x="740" y="162" text-anchor="middle" font-size="13">315</text>
+<rect x="830" y="361" width="80" height="69" fill="#54A24B"/><text x="870" y="450" text-anchor="middle" font-size="13">10 to 19</text><text x="870" y="353" text-anchor="middle" font-size="13">84</text>
+<rect x="960" y="413" width="80" height="17" fill="#54A24B"/><text x="1000" y="450" text-anchor="middle" font-size="13">n&gt;=20</text><text x="1000" y="405" text-anchor="middle" font-size="13">21</text>
+<line x1="680" y1="430" x2="1090" y2="430" stroke="black"/>
+<text x="680" y="520" font-size="18">Survivor ratio: 43.5% | % n&lt;10: 75.0% | % n&lt;20: 95.0%</text>
+<text x="680" y="550" font-size="14" fill="#666">Threshold markers n=10 and n=20 represented by bin boundaries (aggregate-only support data).</text>
+</svg>

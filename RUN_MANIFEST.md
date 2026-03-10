@@ -1263,3 +1263,79 @@ Pending expected outputs:
 - P4-M9: PASSED
 - P4-M10: PASSED (TRADE_PLACEMENT_NOT_APPROVED)
 - P4-M11: PASSED
+
+## Checkpoint — PHASE 5 Program Kickoff (Concurrent Lanes Activated)
+- Timestamp: 2026-03-10 15:05 America/Chicago
+
+### stage
+- Phase 5 initialized as integrated concurrent program
+- Activated: Sub-phase A (governance reset), Sub-phase B (resolved expansion), Sub-phase E (continuity repair)
+
+### agents spawned
+- Sub-phase A gate redesign: `b409d2fe-99d7-471a-b378-fc0b3d0f97c2`
+- Sub-phase B resolved expansion: `57cacd16-49d6-428b-924e-a1133b6875f2`
+- Sub-phase E continuity repair: `de59fe85-2c7a-41cc-ad12-e1bfc3be4b9b`
+
+### artifacts produced
+- Pending initial Phase 5 lane outputs:
+  - `PHASE5_GATE_SPEC.md`
+  - `TRADE_PLACEMENT_PHASE5_TEMPLATE.md`
+  - `PHASE5_METRIC_MAP.md`
+  - `PHASE5_VISUAL_DIAGNOSTICS_SPEC.md`
+  - `RESOLVED_MARKET_EXPANSION_PLAN.md`
+  - `MARKET_FAMILY_COVERAGE_TABLE.csv`
+  - `CATEGORY_SUPPORT_AUDIT.csv`
+  - `DATASET_LINEAGE_REPORT.md`
+  - `CONTINUITY_AUDIT_PHASE5.md`
+  - `OPT_TO_SIM_ID_MAP.csv`
+  - `SIMULATION_COVERAGE_REPORT.csv`
+  - `CONTINUITY_DIAGNOSTICS.md`
+
+### key metrics
+- Carry-in posture from Phase 4: possible alpha, insufficient deployment confidence; trade placement not approved.
+- Phase 5 explicit priority: criterion-to-metric gate clarity + continuity closure + support breadth expansion.
+
+### gate status
+- Sub-phase A: IN_PROGRESS
+- Sub-phase B: IN_PROGRESS
+- Sub-phase E: IN_PROGRESS
+- Sub-phases C/D/F/G/H/I: NOT_STARTED (depend on A/B/E outputs)
+
+### blockers
+- None at kickoff.
+
+### next action
+- On return of A/B/E artifacts, open Sub-phases C/D/F in parallel with support-aware controls, then progress to G/H/I adjudication stack.
+
+## Checkpoint — Phase 5 Pass 2 Repair Wave Opened
+- Timestamp: 2026-03-10 16:15 America/Chicago
+
+### stage
+- Pass 2 repair execution across Workstreams A/B/C/D+E/F
+
+### agents spawned
+- A ledger: `320167cb-0c43-4737-b6d2-63f782b162e0`
+- B resolved expansion V2: `0e5f71d9-91e2-44bf-b1d7-3defa971fdec`
+- C continuity repair V2: `3783b75d-a8a3-4218-81f9-540a9bf08929`
+- D+E gate+finite-sample V2: `58a4377e-1942-4d92-b0be-67ffbad553cd`
+- F visual diagnostics generation: `acbf7461-6fe0-4979-8381-b93613c303db`
+
+### artifacts produced
+- Pending from active runs (A/B/C/D+E/F)
+
+### key metrics
+- Carry-in baseline: Sub-phase B diagnostic concentration, Sub-phase E continuity incomplete (150 linked / 50 orphan sims).
+
+### gate status
+- A: IN_PROGRESS
+- B: IN_PROGRESS
+- C: IN_PROGRESS
+- D/E: IN_PROGRESS
+- F: IN_PROGRESS
+- G: NOT_STARTED (to run after A-F artifact returns)
+
+### blockers
+- None at launch.
+
+### next action
+- Validate A-F outputs; then execute Workstream G memo with explicit repaired-vs-diagnosed accounting and terminal posture.

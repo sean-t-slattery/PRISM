@@ -1,0 +1,7 @@
+family,category,horizon_bucket,liquidity_profile,contract_type,markets,unique_markets,unique_events,median_horizon_days,median_liquidity,median_volume,duplicate_tickers,duplicate_event_title
+sports_nba_player_assists,sports_basketball,8-30d,thin,binary,25,25,24,,0.0,2364.0,0,21
+sports_nba_player_points,sports_basketball,8-30d,thin,binary,25,25,25,,0.0,14395.0,0,21
+sports_nba_player_rebounds,sports_basketball,8-30d,thin,binary,20,20,20,,0.0,2757.0,0,21
+sports_nba_spread,sports_basketball,8-30d,thin,binary,25,25,25,,0.0,10150.0,0,21
+sports_nba_total_points,sports_basketball,8-30d,thin,binary,26,26,23,,0.0,5112.0,0,21
+sports_sgp_crosscategory,crosscategory_unknown,unknown,unknown,binary,79,79,58,,,,0,21

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+    <rect width="100%" height="100%" fill="white"/>
+    <style>text{font-family:Arial,sans-serif;}</style>
+    
+<text x="40" y="50" font-size="30" font-weight="bold">P5_V5 Optimization→Simulation Continuity</text>
+<rect x="120" y="180" width="260" height="320" fill="#4C78A844" stroke="black"/>
+<rect x="780" y="180" width="260" height="320" fill="#72B7B244" stroke="black"/>
+<text x="250" y="220" text-anchor="middle" font-size="22" font-weight="bold">Optimization IDs</text>
+<text x="250" y="255" text-anchor="middle" font-size="30">150</text>
+<text x="910" y="220" text-anchor="middle" font-size="22" font-weight="bold">Simulation IDs</text>
+<text x="910" y="255" text-anchor="middle" font-size="30">200</text>
+<line x1="380" y1="300" x2="780" y2="300" stroke="#54A24B" stroke-width="24"/>
+<polygon points="780,286 780,314 820,300" fill="#54A24B"/>
+<text x="560" y="285" text-anchor="middle" font-size="22" fill="#2E7D32">Linked: 150</text>
+<line x1="380" y1="390" x2="780" y2="390" stroke="#E45756" stroke-width="14"/>
+<polygon points="780,378 780,402 818,390" fill="#E45756"/>
+<text x="560" y="375" text-anchor="middle" font-size="22" fill="#B71C1C">Orphan sim IDs: 50</text>
+<text x="120" y="560" font-size="20">Coverage linked: 75.0% (required 100%)</text>
+<text x="120" y="595" font-size="14" fill="#666">Sample orphan IDs: STRAT_NO_t0.01_u0.2_v25_pc3 | STRAT_NO_t0.01_u0.2_v25_pc8 | STRAT_NO_t0.01_u0.4_v25_pc3 | STRAT_NO_t0.01_u0.65_v25_pc3</text>
+
+    </svg>

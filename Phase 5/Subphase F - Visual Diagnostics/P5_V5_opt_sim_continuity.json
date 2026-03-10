@@ -1,0 +1,32 @@
+{
+  "figure_id": "P5_V5",
+  "criteria": [
+    "C5"
+  ],
+  "source_artifacts": [
+    "Phase 5/Data Tables/OPT_TO_SIM_ID_MAP.csv",
+    "Phase 5/Data Tables/SIMULATION_COVERAGE_REPORT.csv",
+    "CONTINUITY_AUDIT_PHASE5.md"
+  ],
+  "filters_applied": [
+    "simulated==True",
+    "unsupported==True for orphan detection"
+  ],
+  "scope": "Current gate artifact TRADE_PLACEMENT_GATE_DECISION::2026-03-10",
+  "thresholds_annotations": {
+    "required_opt_sim_coverage_pct": 1.0,
+    "required_orphan_count": 0
+  },
+  "timestamp": "2026-03-10T21:19:01.711917+00:00",
+  "owner": "p5-pass2-F-visuals-subagent",
+  "key_values": {
+    "sim_ids_total": 200,
+    "opt_ids_total": 150,
+    "linked_ids": 150,
+    "orphan_sim_ids": 50,
+    "opt_sim_coverage_pct": 0.75
+  },
+  "caveats": [
+    "Flow shown as aggregate to keep figure legible; full IDs are preserved in set_* fields in SIMULATION_COVERAGE_REPORT.csv."
+  ]
+}

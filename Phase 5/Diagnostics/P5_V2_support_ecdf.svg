@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+    <rect width="100%" height="100%" fill="white"/>
+    <style>text{font-family:Arial,sans-serif;}</style>
+    
+<text x="40" y="50" font-size="30" font-weight="bold">P5_V2 Support ECDF</text>
+<line x1="120" y1="120" x2="120" y2="520" stroke="black"/><line x1="120" y1="520" x2="980" y2="520" stroke="black"/>
+<path d="M 120,520 L 420,205 L 760,121 L 820,120" fill="none" stroke="#4C78A8" stroke-width="4"/>
+<line x1="460" y1="120" x2="460" y2="520" stroke="#E45756" stroke-dasharray="8,6"/>
+<line x1="800" y1="120" x2="800" y2="520" stroke="#E45756" stroke-dasharray="8,6"/>
+<text x="450" y="545" font-size="13">n=10</text><text x="790" y="545" font-size="13">n=20</text>
+<text x="560" y="170" font-size="20">P(n≥10)=25.0%</text>
+<text x="560" y="205" font-size="20">P(n≥20)=5.0%</text>
+<text x="120" y="575" font-size="14" fill="#666">ECDF reconstructed from reported counts (n&lt;10=315, n&lt;20=399, survivors=420).</text>
+
+    </svg>

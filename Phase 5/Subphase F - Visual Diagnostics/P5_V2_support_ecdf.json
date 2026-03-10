@@ -1,0 +1,28 @@
+{
+  "figure_id": "P5_V2",
+  "criteria": [
+    "C2"
+  ],
+  "source_artifacts": [
+    "PHASE4_TRADE_PLACEMENT_POSTMORTEM.md"
+  ],
+  "filters_applied": [
+    "Leakage survivors only"
+  ],
+  "scope": "Reconstructed ECDF from current support tallies",
+  "thresholds_annotations": {
+    "support_targets": [
+      10,
+      20
+    ]
+  },
+  "timestamp": "2026-03-10T21:19:01.711917+00:00",
+  "owner": "p5-pass2-F-visuals-subagent",
+  "key_values": {
+    "P_n_ge_10": 0.25,
+    "P_n_ge_20": 0.05
+  },
+  "caveats": [
+    "No per-ID support values were available in supplied phase artifacts."
+  ]
+}

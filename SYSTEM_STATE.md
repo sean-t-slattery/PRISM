@@ -1120,3 +1120,42 @@ Result:
 - Realistic sim rows: 200
 - Robust optimization rows: 2250
 - Trade posture: TRADE_PLACEMENT_NOT_APPROVED
+
+---
+
+# Phase 5 (Alpha-Research) Launch Update
+
+**Update Timestamp:** 2026-03-10 15:05 America/Chicago
+
+## Program mode
+- Phase 5 launched as integrated concurrent program across PRISM and Kalshi verticals.
+- Resolved track designated primary research backbone; live track retained for deployment realism and monitoring.
+
+## Active concurrent lanes
+1. Evidence architecture (Sub-phase A): gate redesign + metric map + diagnostics spec.
+2. Resolved-track expansion (Sub-phase B): family/category support breadth and lineage.
+3. Continuity repair (Sub-phase E): canonical ID chain and opt-to-sim coverage audit.
+
+## Guardrails (active)
+- No lowering of standards.
+- Strict live/resolved separation.
+- Mandatory leakage control prior to any placement gate.
+- Realistic 1–1 payoff simulation for placement readiness claims.
+- Final gate must map criteria -> metrics -> evidence artifacts explicitly.
+
+---
+
+# Phase 5 Pass 2 Repair Execution Update
+
+**Update Timestamp:** 2026-03-10 16:15 America/Chicago
+
+## Active repair objectives
+1. Convert Sub-phase B from diagnostic to executed resolved expansion.
+2. Convert Sub-phase E from continuity audit to continuity repair + linked-only recompute.
+3. Tighten Sub-phase A thresholds with explicit rationale and metric-role mapping.
+4. Generate actual gate visuals (not spec-only).
+
+## Guardrails preserved
+- No orphan simulations in gate-facing evidence.
+- Missing metadata != thin support (explicitly separated in reporting).
+- No completion claim for B/E without before-after execution deltas.

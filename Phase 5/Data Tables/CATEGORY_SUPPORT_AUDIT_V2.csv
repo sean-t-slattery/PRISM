@@ -1,0 +1,7 @@
+category,family,horizon_bucket,liquidity_profile,observations,unique_markets,unique_events,unique_contract_types,duplicate_rate,median_volume,p10_volume,p90_volume,median_horizon_days,support_depth,artifact_alpha_risk
+crosscategory_unknown,sports_sgp_crosscategory,unknown,unknown,79,79,58,1,0.0,,0.0,0.0,,deep,LOW
+sports_basketball,sports_nba_player_assists,8-30d,thin,25,25,24,1,0.0,2364.0,1470.0,9129.400000000003,,moderate,MEDIUM
+sports_basketball,sports_nba_player_points,8-30d,thin,25,25,25,1,0.0,14395.0,8808.6,23320.4,,moderate,MEDIUM
+sports_basketball,sports_nba_player_rebounds,8-30d,thin,20,20,20,1,0.0,2757.0,1723.1,5042.300000000006,,thin,HIGH
+sports_basketball,sports_nba_spread,8-30d,thin,25,25,25,1,0.0,10150.0,5994.8,16254.000000000002,,moderate,MEDIUM
+sports_basketball,sports_nba_total_points,8-30d,thin,26,26,23,1,0.0,5112.0,2699.0,16115.5,,moderate,MEDIUM
