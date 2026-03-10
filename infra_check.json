@@ -1,0 +1,6 @@
+{
+  "overall_status": "BLOCKED",
+  "blocking_issue": "Required package import failed: httpx",
+  "recommended_owner": "kalshi-data",
+  "recommended_next_step": "Install/fix package(s): httpx; rerun package and infra checks."
+}

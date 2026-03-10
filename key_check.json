@@ -1,0 +1,7 @@
+{
+  "path": "/secrets/kalshi_private_key.pem",
+  "exists": true,
+  "is_file": true,
+  "readable": true,
+  "pem_header_present": true
+}

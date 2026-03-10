@@ -1,0 +1,4 @@
+# TRADE_PLACEMENT_GATE_DECISION.md
+
+Generated: 2026-03-10 05:28 America/Chicago
+Decision: **TRADE_PLACEMENT_NOT_APPROVED**

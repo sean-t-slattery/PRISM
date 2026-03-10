@@ -1,0 +1,57 @@
+{
+  "timestamp_utc": "2026-03-10T00:55:13Z",
+  "run_id": "KALSHI_RUN_002",
+  "kalshi_api_authentication": {
+    "checked": true,
+    "url": "https://api.elections.kalshi.com/trade-api/v2/portfolio/balance",
+    "status_code": 200,
+    "body_preview": "{\"balance\":1000,\"portfolio_value\":0,\"updated_ts\":1773104114}",
+    "message_to_sign": "1773104114418GET/trade-api/v2/portfolio/balance",
+    "ok": true
+  },
+  "prism_posterior_generation": {
+    "artifact_exists": true,
+    "generation_report_exists": true,
+    "rows": 40,
+    "required_columns_present": true,
+    "ok": true
+  },
+  "contract_registry": {
+    "path": "/home/node/.openclaw/workspace/kalshi-data/contracts.json",
+    "exists": true,
+    "ok": true,
+    "parse_ok": true,
+    "top_keys": [
+      "http_status_last",
+      "pages_fetched",
+      "pages_fetched_total",
+      "pages_fetched_this_cycle",
+      "total_markets",
+      "market_count_captured",
+      "cursor",
+      "cursor_present",
+      "cursor_exhausted",
+      "cap_reached"
+    ]
+  },
+  "required_python_packages": {
+    "requests": {
+      "status": "ok",
+      "version": "2.32.5"
+    },
+    "cryptography": {
+      "status": "ok",
+      "version": "46.0.5"
+    },
+    "pandas": {
+      "status": "ok",
+      "version": "3.0.1"
+    },
+    "numpy": {
+      "status": "ok",
+      "version": "2.4.2"
+    }
+  },
+  "required_packages_ok": true,
+  "overall_ok": true
+}

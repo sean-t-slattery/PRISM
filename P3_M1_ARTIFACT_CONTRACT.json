@@ -1,0 +1,125 @@
+{
+  "contract_id": "P3_M1_TEMPORAL_DEPTH_EXECUTION_CONTRACT",
+  "version": "1.0.0",
+  "scope": "Planning contract for temporal-depth correction execution (no collection executed in this step)",
+  "input_references": [
+    "/home/node/.openclaw/workspace/prism-director/P3_M0_TEMPORAL_DIAGNOSIS.md",
+    "/home/node/.openclaw/workspace/kalshi-market/TEMPORAL_DEPTH_REPORT.md",
+    "/home/node/.openclaw/workspace/kalshi-market/M2_MARKET_DEPTH_REPORT.md",
+    "/home/node/.openclaw/workspace/prism-director/STAGE_GATE_CHECKLISTS.md"
+  ],
+  "universe": {
+    "source_file": "/home/node/.openclaw/workspace/kalshi-market/optimized_contract_universe.json",
+    "expected_contract_count": 30,
+    "freeze_membership_during_cycle": true
+  },
+  "required_outputs": [
+    {
+      "path": "/home/node/.openclaw/workspace/kalshi-data/targeted_market_snapshots.csv",
+      "type": "csv",
+      "description": "Append-only raw snapshot captures with repeated timestamps per market_ticker",
+      "required_fields": [
+        "market_ticker",
+        "timestamp",
+        "price_yes",
+        "price_no",
+        "volume",
+        "liquidity"
+      ]
+    },
+    {
+      "path": "/home/node/.openclaw/workspace/kalshi-market/market_history_timeseries.csv",
+      "type": "csv",
+      "description": "Normalized market time-series used for depth validation",
+      "required_fields": [
+        "market_ticker",
+        "timestamp",
+        "price_yes",
+        "price_no",
+        "volume",
+        "liquidity"
+      ]
+    },
+    {
+      "path": "/home/node/.openclaw/workspace/kalshi-market/P3_M1_CAPTURE_PASSES_LOG.csv",
+      "type": "csv",
+      "description": "Pass-by-pass telemetry with row deltas, duplicate counts, and coverage",
+      "required_fields": [
+        "pass_id",
+        "pass_start_ts",
+        "pass_end_ts",
+        "rows_before",
+        "rows_after",
+        "delta_rows",
+        "unique_keys_before",
+        "unique_keys_after",
+        "delta_unique_keys",
+        "contracts_expected",
+        "contracts_captured",
+        "duplicate_key_count",
+        "status"
+      ]
+    },
+    {
+      "path": "/home/node/.openclaw/workspace/kalshi-market/P3_M1_TEMPORAL_DEPTH_VALIDATION.md",
+      "type": "markdown",
+      "description": "Depth distribution and threshold outcome report for >=3 (mandatory) and >=5 (preferred)",
+      "must_include": [
+        "required_snapshots_per_contract_mandatory",
+        "required_snapshots_per_contract_preferred",
+        "observed_snapshot_count_distribution",
+        "contracts_meeting_mandatory",
+        "contracts_meeting_preferred",
+        "contracts_failing_mandatory",
+        "contracts_failing_preferred",
+        "timestamp_range",
+        "final_decision"
+      ]
+    },
+    {
+      "path": "/home/node/.openclaw/workspace/kalshi-market/M2_MARKET_DEPTH_REPORT.md",
+      "type": "markdown",
+      "description": "Updated M2 report reflecting corrected temporal depth"
+    }
+  ],
+  "quantitative_thresholds": {
+    "mandatory": {
+      "min_snapshots_per_contract": 3,
+      "all_contracts_must_meet": true,
+      "label": "M2 temporal guardrail"
+    },
+    "preferred": {
+      "min_snapshots_per_contract": 5,
+      "all_contracts_must_meet": true,
+      "label": "M3 alignment readiness target"
+    },
+    "capture_quality": {
+      "strictly_increasing_timestamps_per_contract": true,
+      "no_missing_required_fields": true,
+      "full_contract_coverage": true,
+      "per_pass_unique_key_growth_required": true
+    }
+  },
+  "pass_fail_logic": {
+    "PASS_MANDATORY": [
+      "mandatory.min_snapshots_per_contract satisfied for every contract",
+      "capture_quality.strictly_increasing_timestamps_per_contract == true",
+      "capture_quality.no_missing_required_fields == true",
+      "capture_quality.full_contract_coverage == true",
+      "all required outputs present and non-empty"
+    ],
+    "PASS_PREFERRED": [
+      "PASS_MANDATORY achieved",
+      "preferred.min_snapshots_per_contract satisfied for every contract"
+    ],
+    "FAIL": [
+      "Any contract below 3 snapshots after scheduled + contingency passes",
+      "Required artifact missing/corrupt/empty",
+      "Schema or timestamp integrity violation unresolved"
+    ]
+  },
+  "execution_constraints": {
+    "this_contract_step_is_planning_only": true,
+    "collection_not_executed_in_this_step": true
+  }
+}

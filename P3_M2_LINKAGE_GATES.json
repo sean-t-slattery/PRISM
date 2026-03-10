@@ -1,0 +1,78 @@
+{
+  "gate_set": "P3_M2_LINKAGE_GATES",
+  "version": "1.0.0",
+  "status_semantics": {
+    "PASS": "All required gates pass",
+    "FAIL": "Any required gate fails",
+    "BLOCK": "Required fields missing or gate computation not possible"
+  },
+  "required_gates": {
+    "coverage": {
+      "id": "LNK_COVERAGE_001",
+      "description": "Share of rows with deterministic, non-ambiguous settlement linkage",
+      "metric": "resolved_rows / total_rows",
+      "operator": ">=",
+      "threshold": 0.95,
+      "required": true
+    },
+    "ambiguity": {
+      "id": "LNK_AMBIGUITY_001",
+      "description": "Share of rows with ambiguous or conflicting settlement mapping",
+      "metric": "(ambiguous_rows + conflict_rows) / total_rows",
+      "operator": "<=",
+      "threshold": 0.0,
+      "required": true
+    },
+    "outcome_label_realized_coverage": {
+      "id": "LNK_LABEL_001",
+      "description": "Share of rows used for final scoring that have realized settlement outcome label",
+      "metric": "rows_scored_with_realized_label / rows_scored_total",
+      "operator": "=",
+      "threshold": 1.0,
+      "required": true
+    },
+    "outcome_label_source_purity": {
+      "id": "LNK_LABEL_002",
+      "description": "Proxy label contamination in final scoring path",
+      "metric": "rows_scored_with_proxy_or_non_realized_source / rows_scored_total",
+      "operator": "=",
+      "threshold": 0.0,
+      "required": true
+    }
+  },
+  "required_dimensions": [
+    "convergence_path",
+    "lookahead_validation_path",
+    "strategy_evaluation_path"
+  ],
+  "dimension_policy": {
+    "all_dimensions_must_pass": true,
+    "notes": "A global PASS requires each required dimension to pass every required gate."
+  },
+  "missing_data_policy": {
+    "if_total_rows_zero": "BLOCK",
+    "if_metric_uncomputable": "BLOCK",
+    "if_required_field_missing": "BLOCK"
+  },
+  "failure_actions": {
+    "on_fail": [
+      "block_settlement_grounded_backtest_claims",
+      "mark_stage_status_FAILED_or_BLOCKED",
+      "route_to_M2_M3_repair"
+    ]
+  },
+  "reporting_requirements": {
+    "emit_metrics": [
+      "total_rows",
+      "resolved_rows",
+      "unresolved_rows",
+      "ambiguous_rows",
+      "conflict_rows",
+      "rows_scored_total",
+      "rows_scored_with_realized_label",
+      "rows_scored_with_proxy_or_non_realized_source"
+    ],
+    "emit_status_per_gate": true,
+    "emit_overall_status": true
+  }
+}
