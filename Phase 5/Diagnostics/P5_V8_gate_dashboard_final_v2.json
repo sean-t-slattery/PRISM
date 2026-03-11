@@ -1,0 +1,9 @@
+{
+  "sources": [
+    "PHASE5_CANONICAL_STATUS_TABLE.csv",
+    "C1_C8_CURRENT_STATE_EVIDENCE_TABLE_V3.csv"
+  ],
+  "scope": "restricted placement whitelist only",
+  "freshness": "2026-03-10 pass",
+  "decision_question": "Are gates sufficient for restricted monitored-go placement?"
+}

@@ -1,0 +1,9 @@
+{
+  "sources": [
+    "SHORTLIST_SUPPORT_ADJUSTED_RANKINGS_V4.csv",
+    "PHASE5_CANONICAL_STATUS_TABLE.csv"
+  ],
+  "scope": "denominator sensitivity across broad/candidate/authoritative universes",
+  "freshness": "2026-03-10 pass",
+  "decision_question": "Does C2/C5 validity depend on authoritative scope lock?"
+}
