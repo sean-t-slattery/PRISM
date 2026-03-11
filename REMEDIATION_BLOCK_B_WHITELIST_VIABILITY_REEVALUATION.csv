@@ -1,0 +1,5 @@
+family,whitelist_status,capital_300_classification,primary_constraints,edge_after_friction_assessment,throughput_risk,recommended_cap_per_position_usd,max_concurrent_in_family,viability_label,notes
+sports_nba_player_points,WHITELISTED,tradable_under_controls,fill_quality_and_event_volatility,moderate_positive_only_on_selective_entries,medium,15,2,FRAGILE,Viable when price in soft band and projected edge clears >50 bps friction buffer
+sports_nba_spread,WHITELISTED,tradable_under_controls,thin_books_near_news_windows,low_to_moderate_edge_post_friction,high,12,1,NOT_VIABLE,At $300, realistic slippage/queue risk often erases edge; keep research-only unless liquidity filter improves
+sports_nba_total_points,WHITELISTED,tradable_under_controls,correlated_shocks_and_late_line_moves,moderate_edge_if_timing_disciplined,medium,15,2,FRAGILE,Operationally feasible but cadence instability makes PnL path fragile
+sports_nba_player_assists,WHITELISTED,tradable_under_controls,sporadic_depth_and_wider_effective_spread,selective_positive_edge_only,high,10,1,NOT_VIABLE,Microstructure costs dominate for many contracts at small ticket sizes; restrict to rare high-confidence setups

@@ -1,0 +1,29 @@
+rule_id,dimension,rule_value,units,formula_or_logic,rationale
+B_POS_01,capital_base,300,USD,fixed_capital_no_compounding,Re-underwrite under constrained bankroll
+B_POS_02,reserve_floor,180,USD,cash_available_after_entries>=180,Protect against drawdowns and retry/fill variance
+B_POS_03,max_deployed_total,120,USD,sum(open_position_notional)<=120,Hard portfolio exposure ceiling
+B_POS_04,max_concurrent_positions,4,count,open_positions<=4,Operational and concentration control
+B_POS_05,max_positions_per_family,2,count,open_positions_in_same_family<=2,Reduce family correlation shocks
+B_POS_06,base_notional_soft_band,15,USD,if 0.05<=price<=0.95 then target_notional=15,Balances participation vs survivability
+B_POS_07,micro_band_notional,7.5,USD,if price in [0.01,0.05) or (0.95,0.99] then target_notional=7.5,Limit tail-price convexity and fill noise
+B_POS_08,hard_position_cap,30,USD,position_notional<=30,Prevents averaging-down blowups
+B_POS_09,soft_band,0.05_to_0.95,probability,preferred_execution_range,Better liquidity and less extreme payoff skew
+B_POS_10,hard_guard_band,0.01_to_0.99,probability,orders_rejected_outside_hard_guard,Disallow pathological quotes
+B_POS_11,share_rounding,integer_floor,shares,shares=floor(target_notional/price),Contract count must be integer
+B_POS_12,min_shares,1,count,reject_if_shares<1,Prevents null/trivial placements
+B_POS_13,entry_fee_rate,0.001,ratio,entry_fee=0.001*entry_notional,Explicit per-side fee assumption
+B_POS_14,exit_fee_rate,0.001,ratio,exit_fee=0.001*exit_notional,Explicit per-side fee assumption
+B_POS_15,entry_slippage_rate,0.0015,ratio,entry_slip=0.0015*entry_notional,Explicit per-side slippage assumption
+B_POS_16,exit_slippage_rate,0.0015,ratio,exit_slip=0.0015*exit_notional,Explicit per-side slippage assumption
+B_POS_17,round_trip_friction_rate,0.005,ratio,total_friction=0.005*avg_roundtrip_notional,Fee+slippage drag for economics screens
+B_POS_18,expected_value_gate,positive_after_friction,boolean,expected_gross_edge_bps>50,Only trade if modeled edge exceeds friction
+B_POS_19,fourth_slot_restriction,soft_band_only,rule,if open_positions==3 new_position_requires_soft_band,Avoid weakest-liquidity fills at max concurrency
+B_POS_20,loss_streak_throttle,reduce_size_50pct_after_3_losses,rule,after_3_net_losses_in_row target_notional*=0.5,Adaptive drawdown control
+B_POS_21,daily_loss_stop,18,USD,halt_new_entries_if_day_net_pnl<=-18,~6% capital daily circuit breaker
+B_POS_22,weekly_loss_stop,36,USD,halt_new_entries_if_week_net_pnl<=-36,~12% capital weekly survival gate
+B_POS_23,single_order_mode_micro_band,true,boolean,micro_band_orders_no_layering,Reduce adverse selection in extreme prices
+B_POS_24,price_tick_handling,cent_ticks,rule,prices_rounded_to_0.01_and_recompute_notional,Realistic contract-price handling
+B_POS_25,hold_to_resolution_path,enabled,rule,if no_liquidity_exit_assume_settlement_at_{0,1},Capture realistic binary payout dynamics
+B_POS_26,mark_to_exit_path,enabled,rule,if liquid_exit_available_use_executable_mid_minus_slippage,Separate liquidity-dependent realization
+B_POS_27,stress_concurrency_mode,2,count,if spread_or_depth_stress then max_concurrent_positions=2,Dynamic risk compression under poor microstructure
+B_POS_28,exposure_snapshot_examples,4x15=60_base|4x30=120_ceiling,USD,deployed_utilization_20pct_to_40pct,Clarifies normal vs stressed deployment

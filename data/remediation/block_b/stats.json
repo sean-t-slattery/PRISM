@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-03-11T07:17:24.008490Z",
+  "run_id": "BLOCK_B_20260311T071724Z",
+  "rows_inputs_total": 130,
+  "rows_lookup_ok": 48,
+  "rows_lookup_failed": 82,
+  "rows_resolved_labeled": 45,
+  "coverage_labeled_over_inputs": 0.34615384615384615,
+  "label_yes_n": 2,
+  "label_no_n": 43,
+  "label_yes_rate": 0.044444444444444446,
+  "p_mean": 0.3267391333333334,
+  "p_std": 0.19882353730307964,
+  "p_min": 0.01,
+  "p_q25": 0.15756,
+  "p_median": 0.35756,
+  "p_q75": 0.472031,
+  "p_max": 0.639958,
+  "p_bin_counts": {
+    "[0.00,0.10)": 10,
+    "[0.10,0.25)": 5,
+    "[0.25,0.40)": 12,
+    "[0.40,0.55)": 12,
+    "[0.55,0.70)": 6,
+    "[0.70,1.00]": 0
+  },
+  "missingness": {
+    "p_final_missing": 0,
+    "status_missing": 82,
+    "close_time_missing": 82,
+    "raw_result_missing": 84,
+    "resolved_label_missing": 85
+  },
+  "paths": {
+    "canonical_upstream_inputs": "data/remediation/block_b/phase9_canonical_upstream_inputs.csv",
+    "resolution_lookup": "data/remediation/block_b/kalshi_resolution_lookup.csv",
+    "enriched_dataset": "data/remediation/block_b/remediated_resolution_enriched_dataset.csv",
+    "resolved_dataset": "data/remediation/block_b/remediated_resolved_dataset.csv",
+    "run_stage7_remediated_inputs": "runs/BLOCK_B_20260311T071724Z/stage7_remediated_inputs"
+  }
+}

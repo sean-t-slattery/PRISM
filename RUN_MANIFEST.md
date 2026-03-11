@@ -1,6 +1,6 @@
 # Run Manifest
-Run: p5-closure-hardening-final + block-a-canonical-remediation
-Timestamp: 2026-03-11 02:02 CDT
+Run: p5-closure-hardening-final + phase7-13-remediation-sprint
+Timestamp: 2026-03-11 02:20 CDT
 Decision enum: CLOSED_RESTRICTED_GO
 
 ## Block A Remediation (Phases 7-13)
@@ -11,3 +11,20 @@ Deliverables:
 - REMEDIATION_BLOCK_A_ARTIFACT_CONFORMANCE_TABLE.csv
 - REMEDIATION_BLOCK_A_SUPERSESSION_MATRIX.csv
 - REMEDIATION_BLOCK_A_DELEGATION_LEDGER.md
+
+## Block B Remediation (300 USD viability + upstream sufficiency)
+Status: COMPLETE
+Mode: paper-only, no-live-trade
+Deliverables:
+- REMEDIATION_BLOCK_B_300USD_ECONOMICS_REBUILD.md
+- REMEDIATION_BLOCK_B_POSITION_SIZING_AND_EXPOSURE.csv
+- REMEDIATION_BLOCK_B_WHITELIST_VIABILITY_REEVALUATION.csv
+- REMEDIATION_BLOCK_B_UPSTREAM_DATA_SUFFICIENCY_REPORT.md
+- REMEDIATION_BLOCK_B_INGESTION_TRIGGER_DECISION.md
+- REMEDIATION_BLOCK_B_NEW_MARKET_INGESTION_REPORT.md
+- REMEDIATION_BLOCK_B_CANONICAL_UPSTREAM_INPUTS_INDEX.md
+- REMEDIATION_BLOCK_B_DELEGATION_LEDGER.md
+
+## Block C Remediation (signal/strategy redevelopment)
+Status: IN_PROGRESS
+Mode: paper-only, no-live-trade
