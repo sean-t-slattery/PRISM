@@ -1,0 +1,8 @@
+segment,step,cash,realized_pnl,gross_cost,fees
+historical_replay,0,287.5,-12.5,12.5,0.0
+historical_replay,1,275.0,-25.0,25.0,0.0
+historical_replay,2,262.5,-37.5,37.5,0.0
+historical_replay,3,250.0,-50.0,50.0,0.0
+forward_paper_sim,0,237.5,-12.5,12.5,0.0
+forward_paper_sim,1,250.0,0.0,25.0,0.0
+forward_paper_sim,2,237.5,-12.5,37.5,0.0

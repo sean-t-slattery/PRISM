@@ -1,0 +1,42 @@
+{
+  "phase": "phase10",
+  "mode": "paper_only",
+  "created_at": "2026-03-11T06:32:16.241198Z",
+  "config": {
+    "stage3_run_id": "STAGE3C_20260306T054554Z",
+    "runs_root": "runs",
+    "starting_capital": 300.0,
+    "max_contracts_per_trade": 25,
+    "replay_fraction": 0.7
+  },
+  "subtasks": [
+    {
+      "task": "historical_replay_simulation",
+      "status": "done"
+    },
+    {
+      "task": "forward_paper_simulation",
+      "status": "done"
+    },
+    {
+      "task": "artifact_emission",
+      "status": "done"
+    },
+    {
+      "task": "reconciliation",
+      "status": "done"
+    }
+  ],
+  "outputs": [
+    "replay_report.md",
+    "runlog.jsonl",
+    "trade_journal.csv",
+    "portfolio_state_log.csv",
+    "pnl_attribution_report.json",
+    "reconciliation_report.json",
+    "daily_report_sample.md",
+    "validation_dashboard.json",
+    "validation_dashboard.png",
+    "delegation_ledger.json"
+  ]
+}
