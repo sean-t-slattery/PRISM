@@ -1,0 +1,9 @@
+row_index,order_id,is_valid,reason_code,reason_detail,notional,trigger_action,trigger_severity
+0,ord-1001,True,OK,validated,23.2000,PLACE_ORDER,info
+1,ord-1002,False,E_MARKET_NOT_WHITELISTED,market not in whitelist: NOT-WHITELISTED,23.2000,BLOCK_ORDER,high
+2,ord-1003,False,E_PRICE_OUT_OF_BOUNDS,"price 1.2000 outside [0.01, 0.99]",48.0000,BLOCK_ORDER,high
+3,ord-1004,False,E_QTY_OUT_OF_BOUNDS,"qty 0 outside [1, 1000]",0.0000,BLOCK_ORDER,high
+4,ord-1005,False,E_NOTIONAL_LIMIT,notional 450.00 exceeds max_notional_per_order 300.00,450.0000,BLOCK_ORDER,high
+5,ord-1006,False,E_METADATA_INTEGRITY,metadata missing required integrity fields,23.2000,BLOCK_ORDER,high
+6,ord-1001,False,E_DUPLICATE_ORDER,order_id already processed,0.0000,BLOCK_ORDER,high
+7,ord-1008,False,E_DUPLICATE_NONCE,nonce already processed,0.0000,BLOCK_ORDER,high
