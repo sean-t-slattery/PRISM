@@ -11,6 +11,7 @@ from src.prism_kalshi_live.connectors.interface import MarketRef
 from src.prism_kalshi_live.connectors.kalshi_rest import KalshiRestClient
 from src.prism_kalshi_live.connectors.kalshi_ws import KalshiPollingStreamer, stream_events_from_jsonl
 from src.prism_kalshi_live.mapping.events_to_evidence import batch_to_effective_counts
+from src.prism_director.live_kalshi.service_registry import build_live_infra_services
 
 
 @dataclass
@@ -27,6 +28,9 @@ class LiveKalshiWorkflowConfig:
     fixture_path: Optional[str] = None
     max_runtime_s: Optional[float] = None
     guardrails: Optional[Dict[str, Any]] = None
+    kill_switch_path: str = "runs/_infra/global_kill_switch.json"
+    state_store_path: str = "runs/_infra/live_state_store.json"
+    paper_orders_path: str = "runs/_infra/paper_orders.jsonl"
 
 
 class StreamingPosteriorStore:
@@ -68,6 +72,13 @@ def run_live_kalshi_prism_test(
     """
 
     posterior = StreamingPosteriorStore(prior_alpha=cfg.prior_alpha, prior_beta=cfg.prior_beta)
+    infra = build_live_infra_services(
+        kill_switch_path=cfg.kill_switch_path,
+        state_store_path=cfg.state_store_path,
+        paper_orders_path=cfg.paper_orders_path,
+    )
+    infra.state_store.set_meta("workflow_name", cfg.workflow_name)
+    infra.state_store.set_meta("run_id", cfg.run_id)
 
     per_market_timeseries: Dict[str, List[Dict[str, Any]]] = {m: [] for m in cfg.market_ids}
     per_market_diag: Dict[str, Dict[str, Any]] = {m: {} for m in cfg.market_ids}
@@ -140,6 +151,9 @@ def run_live_kalshi_prism_test(
     for ev in _event_source():
         if cfg.max_runtime_s is not None and (time.time() - start) > float(cfg.max_runtime_s):
             incidents.append({"type": "max_runtime_reached", "t": time.time()})
+            break
+        if infra.kill_switch.is_tripped():
+            incidents.append({"type": "global_kill_switch", "detail": infra.kill_switch.snapshot(), "t": time.time()})
             break
         m = ev.get("market_id")
         if not m or m not in buffers:
@@ -261,6 +275,17 @@ def run_live_kalshi_prism_test(
             payload=post_msg,
         )
         per_market_timeseries[m].append({"t": post_msg["t"], **post})
+        infra.state_store.upsert_market_state(m, {"t": post_msg["t"], **post})
+
+        paper_order = infra.paper_order_router.maybe_route(
+            run_id=cfg.run_id,
+            market_id=m,
+            posterior_mean=float(post["mean"]),
+            t=ts,
+            min_edge=0.03,
+        )
+        if paper_order is not None:
+            incidents.append({"type": "paper_order_routed", "market_id": m, "side": paper_order["side"], "t": time.time()})
 
         # --- LiveEvaluatorAgent emits LiveMetrics ---
         latency_ms = (time.time() - t0) * 1000.0
@@ -353,4 +378,9 @@ def run_live_kalshi_prism_test(
         "metrics_rows": metrics_rows,
         "incidents": incidents,
         "quote_rows": quote_rows,
+        "infra": {
+            "kill_switch": infra.kill_switch.snapshot(),
+            "state_store": infra.state_store.snapshot(),
+            "paper_orders_path": infra.paper_order_router.path(),
+        },
     }

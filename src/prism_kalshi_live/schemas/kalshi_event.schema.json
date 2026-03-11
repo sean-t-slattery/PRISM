@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.kalshi/schemas/kalshi_event.schema.json",
+  "title": "Kalshi Event",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["event_ticker", "title"],
+  "properties": {
+    "event_ticker": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "status": {"type": ["string", "null"]},
+    "category": {"type": ["string", "null"]},
+    "series_ticker": {"type": ["string", "null"]},
+    "markets": {
+      "type": ["array", "null"],
+      "items": {"type": "object"}
+    }
+  }
+}

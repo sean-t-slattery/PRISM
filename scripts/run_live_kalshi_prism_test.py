@@ -54,6 +54,7 @@ def main() -> None:
         args.live = True
 
     wf = WORKFLOWS["LIVE_KALSHI_PRISM_TEST"]
+    infra = wf.knobs.get("infra_services", {})
     cfg = LiveKalshiWorkflowConfig(
         run_id=args.run_id,
         workflow_name=wf.name,
@@ -65,6 +66,9 @@ def main() -> None:
         fixture_path=args.fixture_path,
         max_runtime_s=args.max_runtime_s,
         guardrails=wf.knobs.get("pause_thresholds", {}),
+        kill_switch_path=infra.get("kill_switch_path", "runs/_infra/global_kill_switch.json"),
+        state_store_path=infra.get("state_store_path", "runs/_infra/live_state_store.json"),
+        paper_orders_path=infra.get("paper_orders_path", "runs/_infra/paper_orders.jsonl"),
     )
 
     result = run_live_kalshi_prism_test(router=wf.router, cfg=cfg)
@@ -160,7 +164,7 @@ def main() -> None:
         # Do not crash the run if report/email fails.
         pass
 
-    print(json.dumps({"status": "ok", "workflow": wf.name, "run_id": cfg.run_id, "out_dir": out_dir}, indent=2))
+    print(json.dumps({"status": "ok", "workflow": wf.name, "run_id": cfg.run_id, "out_dir": out_dir, "infra": result.get("infra", {})}, indent=2))
 
 
 if __name__ == "__main__":

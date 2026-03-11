@@ -1,0 +1,143 @@
+{
+  "task_id": "KALSHI_RUN_001",
+  "artifact": "validation_gate_map",
+  "gate": "EMAIL_REPORT_VALIDATION_LAYER",
+  "policy_mode": "deny_by_default",
+  "allowed_internal_destination": "prism-director",
+  "external_send_default": "DISABLED",
+  "external_send_requires": "director_authorized_send_action",
+  "classes": {
+    "FULL_ANALYTIC": {
+      "description": "Full workflow analytic summary",
+      "eligibility": [
+        "meaningful_analytic_update_present",
+        "full_validation_suite_executed"
+      ],
+      "branches": {
+        "PASS": {
+          "action": "ROUTE_INTERNAL",
+          "allowed": true,
+          "destination": "prism-director",
+          "constraints": [
+            "full_validations_passed",
+            "include_validation_evidence"
+          ]
+        },
+        "FAIL": {
+          "action": "DO_NOT_ROUTE",
+          "allowed": false,
+          "destination": null,
+          "reason": "Validation failed"
+        },
+        "ERROR": {
+          "action": "DO_NOT_ROUTE",
+          "allowed": false,
+          "destination": null,
+          "reason": "Validation execution error"
+        },
+        "UNKNOWN": {
+          "action": "DO_NOT_ROUTE",
+          "allowed": false,
+          "destination": null,
+          "reason": "Indeterminate validation state"
+        }
+      }
+    },
+    "HEARTBEAT": {
+      "description": "Operational heartbeat/non-analytic status",
+      "eligibility": [
+        "no_meaningful_analytic_update",
+        "or_structural_informational_non_analytic_status"
+      ],
+      "branches": {
+        "PASS": {
+          "action": "ROUTE_INTERNAL",
+          "allowed": true,
+          "destination": "prism-director",
+          "constraints": [
+            "non_analytic_only",
+            "no_analytic_claims"
+          ]
+        },
+        "FAIL": {
+          "action": "DO_NOT_ROUTE",
+          "allowed": false,
+          "destination": null,
+          "reason": "Validation failed"
+        },
+        "ERROR": {
+          "action": "DO_NOT_ROUTE",
+          "allowed": false,
+          "destination": null,
+          "reason": "Validation execution error"
+        },
+        "UNKNOWN": {
+          "action": "DO_NOT_ROUTE",
+          "allowed": false,
+          "destination": null,
+          "reason": "Indeterminate validation state"
+        }
+      }
+    },
+    "ANOMALY": {
+      "description": "Anomaly alert/report",
+      "eligibility": [
+        "anomaly_signal_detected_or_validation_failure_present"
+      ],
+      "validation_failure_conditions": [
+        "data_failure",
+        "stat_failure",
+        "math_failure"
+      ],
+      "branches": {
+        "PASS": {
+          "action": "ROUTE_INTERNAL",
+          "allowed": true,
+          "destination": "prism-director",
+          "constraints": [
+            "include_anomaly_evidence",
+            "include_uncertainty_bounds"
+          ]
+        },
+        "FAIL": {
+          "action": "ROUTE_INTERNAL_ALERT",
+          "allowed": true,
+          "destination": "prism-director",
+          "internal_only": true,
+          "external_send": "blocked_unless_director_authorized",
+          "reason": "Required anomaly path for validation failure"
+        },
+        "ERROR": {
+          "action": "ROUTE_INTERNAL_ALERT",
+          "allowed": true,
+          "destination": "prism-director",
+          "internal_only": true,
+          "external_send": "blocked_unless_director_authorized",
+          "reason": "Validation execution error requires internal anomaly escalation"
+        },
+        "UNKNOWN": {
+          "action": "ROUTE_INTERNAL_ALERT",
+          "allowed": true,
+          "destination": "prism-director",
+          "internal_only": true,
+          "external_send": "blocked_unless_director_authorized",
+          "reason": "Indeterminate validation state requires internal anomaly escalation"
+        }
+      }
+    }
+  },
+  "fallback": {
+    "unmapped_class": {
+      "action": "DO_NOT_ROUTE",
+      "allowed": false,
+      "destination": null,
+      "reason": "Unmapped class"
+    },
+    "unmapped_validation_state": {
+      "action": "DO_NOT_ROUTE",
+      "allowed": false,
+      "destination": null,
+      "reason": "Unmapped validation state"
+    }
+  }
+}
