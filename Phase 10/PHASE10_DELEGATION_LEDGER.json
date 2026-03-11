@@ -1,13 +1,16 @@
 {
   "phase": "phase10",
   "mode": "paper_only",
-  "created_at": "2026-03-11T06:32:16.241198Z",
+  "created_at": "2026-03-11T15:06:01.290762Z",
   "config": {
     "stage3_run_id": "STAGE3C_20260306T054554Z",
     "runs_root": "runs",
     "starting_capital": 300.0,
     "max_contracts_per_trade": 25,
-    "replay_fraction": 0.7
+    "replay_fraction": 0.7,
+    "reserve_cash_floor_usd": 180.0,
+    "max_concurrent_positions": 4,
+    "settlement_lag_trades": 4
   },
   "subtasks": [
     {

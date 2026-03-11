@@ -1,0 +1,73 @@
+{
+  "artifact": "PHASE10_VALIDATION_DASHBOARD_REMEDIATED_SIDECAR",
+  "version": "1.0",
+  "generated_date_cdt": "2026-03-11",
+  "decision_question": "Do the current Block D remediated paper-desk outputs provide materially stronger evidence quality than pre-remediation Block D, with fallback use eliminated and reconciliation integrity preserved?",
+  "scope": {
+    "mode": "paper_only",
+    "package_under_review": "Block D support package",
+    "primary_run_id": "STAGE3C_20260306T054554Z",
+    "phase10_surface": "Phase 10/*",
+    "comparison_basis": "runs/STAGE3C_20260306T054554Z/stage10_paper_desk/* (legacy baseline mirrored into Phase 10/)"
+  },
+  "freshness": {
+    "phase10_artifacts_timestamp_utc": "2026-03-11T06:32:16Z",
+    "block_b_remediation_timestamp_utc": "2026-03-11T07:17:24Z",
+    "note": "Phase10 outputs postdate file promotion but remain tied to legacy Stage3C run_id."
+  },
+  "sources": [
+    "Phase 10/PHASE10_VALIDATION_DASHBOARD.json",
+    "Phase 10/PHASE10_RECONCILIATION_REPORT.json",
+    "Phase 10/PHASE10_PNL_ATTRIBUTION_REPORT.json",
+    "Phase 10/PHASE10_TRADE_JOURNAL.csv",
+    "Phase 10/PHASE10_DELEGATION_LEDGER.json",
+    "Phase 10/PHASE10_REPLAY_REPORT.md",
+    "runs/STAGE3C_20260306T054554Z/stage10_paper_desk/runlog.jsonl",
+    "runs/STAGE3C_20260306T054554Z/stage7/BACKTEST_RESULTS.csv",
+    "runs/STAGE3C_20260306T054554Z/stage7_research/BACKTEST_RESULTS.csv",
+    "runs/STAGE3C_20260306T054554Z/stage6/BENCHMARK_COMPARISON_TABLES.csv",
+    "src/prism_director/stage10/paper_desk.py",
+    "scripts/run_phase10_paper_desk.py",
+    "REMEDIATION_BLOCK_B_CANONICAL_UPSTREAM_INPUTS_INDEX.md",
+    "REMEDIATION_BLOCK_B_UPSTREAM_DATA_SUFFICIENCY_REPORT.md",
+    "REMEDIATION_BLOCK_C_CANDIDATE_SET_FOR_RERUN.csv"
+  ],
+  "explicit_checks": {
+    "source_inputs": {
+      "status": "fail",
+      "evidence": "Phase10 tied to STAGE3C legacy run; Stage7 backtests empty; Stage6 fallback pathway present and apparently used; remediated Block B/C provenance not demonstrated in Phase10 artifacts."
+    },
+    "candidate_coverage": {
+      "status": "partial_not_provable",
+      "evidence": "13 Block C candidates exist, but Phase10 trade outputs do not carry candidate/strategy IDs; coverage cannot be reconciled."
+    },
+    "trade_count_sufficiency": {
+      "status": "insufficient_for_strong_inference",
+      "metrics": {
+        "executed_trade_count": 7,
+        "realized_pnl_usd": -62.5,
+        "starting_capital_usd": 300.0
+      }
+    },
+    "reconciliation_consistency": {
+      "status": "pass",
+      "metrics": {
+        "starting_plus_pnl": 237.5,
+        "ending_cash": 237.5,
+        "difference": 0.0,
+        "runlog_rows": 7,
+        "journal_rows": 7,
+        "silent_failure_detected": false
+      }
+    },
+    "fallback_use_elimination": {
+      "status": "fail",
+      "evidence": "Fallback logic in _load_backtest remains active; observed artifact pattern is consistent with fallback-derived stream."
+    }
+  },
+  "interpretation": {
+    "materially_stronger_than_pre_remediation_block_d": false,
+    "confidence": "high",
+    "summary": "Accounting reconciliation quality is good, but evidence provenance, fallback elimination, candidate traceability, and sample sufficiency do not support a materially stronger-claim."
+  }
+}

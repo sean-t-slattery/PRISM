@@ -1,15 +1,25 @@
 {
   "run_id": "STAGE3C_20260306T054554Z",
-  "created_at": "2026-03-11T06:32:16.240749Z",
+  "created_at": "2026-03-11T15:06:01.290192Z",
+  "risk_controls": {
+    "starting_capital_usd": 300.0,
+    "reserve_cash_floor_usd": 180.0,
+    "max_concurrent_positions": 4,
+    "settlement_lag_trades": 4
+  },
   "metrics": {
     "executed_trade_count": 7,
     "realized_pnl": -62.5,
     "ending_cash": 237.5,
-    "max_drawdown_proxy": 50.0
+    "max_drawdown_proxy": 75.0,
+    "max_open_positions_observed": 4,
+    "reserve_floor_breaches": 0
   },
   "checks": {
     "cash_nonnegative": true,
     "reconciliation_pass": true,
-    "no_silent_failure": true
+    "no_silent_failure": true,
+    "reserve_floor_respected": true,
+    "max_concurrency_respected": true
   }
 }

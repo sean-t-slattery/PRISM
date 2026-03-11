@@ -33,6 +33,9 @@ def main() -> None:
     ap.add_argument("--capital", type=float, default=300.0)
     ap.add_argument("--max-contracts", type=int, default=25)
     ap.add_argument("--replay-fraction", type=float, default=0.7)
+    ap.add_argument("--reserve-floor", type=float, default=180.0)
+    ap.add_argument("--max-concurrent", type=int, default=4)
+    ap.add_argument("--settlement-lag", type=int, default=4)
     args = ap.parse_args()
 
     run_id = args.run_id or _latest_run_with_stage7(args.runs_root)
@@ -43,6 +46,9 @@ def main() -> None:
             starting_capital=args.capital,
             max_contracts_per_trade=args.max_contracts,
             replay_fraction=args.replay_fraction,
+            reserve_cash_floor_usd=args.reserve_floor,
+            max_concurrent_positions=args.max_concurrent,
+            settlement_lag_trades=args.settlement_lag,
         )
     )
     print(out_dir)

@@ -1,0 +1,7 @@
+control_id,constraint,target_value,observed_value,operator,result,policy_source,artifact_evidence
+D_CTRL_01,capital_base_usd,300.0,300.0,==,PASS,Phase 7/PHASE7_PNL_ASSUMPTIONS_TABLE.csv:P7_A1,Phase 10/PHASE10_VALIDATION_DASHBOARD.json:risk_controls.starting_capital_usd
+D_CTRL_02,reserve_cash_floor_usd,180.0,180.0,==,PASS,Phase 7/PHASE7_PNL_ASSUMPTIONS_TABLE.csv:P7_A17,Phase 10/PHASE10_VALIDATION_DASHBOARD.json:risk_controls.reserve_cash_floor_usd
+D_CTRL_03,reserve_floor_enforcement_min_cash_after,180.0,212.5,>=,PASS,Phase 7/PHASE7_PNL_ASSUMPTIONS_TABLE.csv:P7_A17,Phase 10/PHASE10_TRADE_JOURNAL.csv:cash_after(min)
+D_CTRL_04,max_concurrent_positions,4,4,==,PASS,Phase 7/PHASE7_PNL_ASSUMPTIONS_TABLE.csv:P7_A9,Phase 10/PHASE10_VALIDATION_DASHBOARD.json:risk_controls.max_concurrent_positions
+D_CTRL_05,max_concurrency_observed_bound,4,4,<=,PASS,Phase 7/PHASE7_PNL_ASSUMPTIONS_TABLE.csv:P7_A9,Phase 10/PHASE10_TRADE_JOURNAL.csv:open_positions_after(max)
+D_CTRL_06,dashboard_control_checks,1,1,==,PASS,Phase 7/PHASE7_CAPITAL_REBASE_PLAN.md (guardrails binding),Phase 10/PHASE10_VALIDATION_DASHBOARD.json:checks

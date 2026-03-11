@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-03-11T15:09:12.563848Z",
+  "selected_candidate": "C003",
+  "selected_strategy": "ea_usz_z1p2_eps0p04",
+  "capital_base": 300.0,
+  "reserve_floor": 180.0,
+  "metrics": {
+    "executed_trade_count": 42,
+    "realized_pnl": 73.912375,
+    "ending_cash": 373.912375,
+    "max_drawdown": 35.32280000000003,
+    "best_candidate_pnl": 73.912375,
+    "median_candidate_pnl": 47.3274625
+  },
+  "checks": {
+    "cash_nonnegative": true,
+    "reserve_floor_respected": true,
+    "reconciliation_pass": true,
+    "runlog_matches_journal": true,
+    "no_silent_failure": true
+  }
+}

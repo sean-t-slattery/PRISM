@@ -6,4 +6,7 @@ Block B remediation complete for 300 USD viability reassessment + upstream data 
 
 System remains paper-only for remediation outputs; no live trading executed.
 Canonical naming coverage restored via supersession-safe promotion and run-evidence regeneration.
-Current execution focus: Block D paper-desk rerun on remediated Block B/Block C inputs.
+Block D remediation complete with remediated Phase10 rerun artifacts and risk-control enforcement updates.
+Independent evidence review flagged legacy runner fallback/provenance gaps; remediated runner artifacts are now canonical for downstream use.
+
+Current execution focus: Block E correction-loop rerun plus full system-level fault/stress taxonomy coverage.

@@ -23,6 +23,9 @@ class Phase10PaperDeskConfig:
     starting_capital: float = 300.0
     max_contracts_per_trade: int = 25
     replay_fraction: float = 0.7
+    reserve_cash_floor_usd: float = 180.0
+    max_concurrent_positions: int = 4
+    settlement_lag_trades: int = 4
 
 
 def _utc_now_iso() -> str:
@@ -84,6 +87,14 @@ def _validate_inputs(cfg: Phase10PaperDeskConfig, bt: pd.DataFrame) -> None:
         raise RuntimeError("starting_capital must be > 0")
     if cfg.max_contracts_per_trade <= 0:
         raise RuntimeError("max_contracts_per_trade must be > 0")
+    if cfg.reserve_cash_floor_usd < 0:
+        raise RuntimeError("reserve_cash_floor_usd must be >= 0")
+    if cfg.reserve_cash_floor_usd >= cfg.starting_capital:
+        raise RuntimeError("reserve_cash_floor_usd must be < starting_capital")
+    if cfg.max_concurrent_positions <= 0:
+        raise RuntimeError("max_concurrent_positions must be > 0")
+    if cfg.settlement_lag_trades <= 0:
+        raise RuntimeError("settlement_lag_trades must be > 0")
 
 
 def _qty_for_trade(cash: float, entry_price: float, max_contracts: int) -> int:
@@ -92,7 +103,16 @@ def _qty_for_trade(cash: float, entry_price: float, max_contracts: int) -> int:
     return max(0, min(max_contracts, affordable))
 
 
-def _simulate_book(df: pd.DataFrame, *, start_cash: float, max_contracts: int, segment: str) -> Tuple[pd.DataFrame, pd.DataFrame]:
+def _simulate_book(
+    df: pd.DataFrame,
+    *,
+    start_cash: float,
+    max_contracts: int,
+    reserve_floor: float,
+    max_concurrent_positions: int,
+    settlement_lag_trades: int,
+    segment: str,
+) -> Tuple[pd.DataFrame, pd.DataFrame]:
     cash = float(start_cash)
     records: List[Dict[str, Any]] = []
     states: List[Dict[str, Any]] = []
@@ -101,7 +121,15 @@ def _simulate_book(df: pd.DataFrame, *, start_cash: float, max_contracts: int, s
     gross_cost = 0.0
     fees = 0.0
 
+    open_positions: List[Dict[str, Any]] = []
+
     for i, row in df.reset_index(drop=True).iterrows():
+        matured = [p for p in open_positions if (i - int(p["open_step"])) >= settlement_lag_trades]
+        for p in matured:
+            settle = float(p["qty"]) * float(p["payout_per_contract"])
+            cash += settle
+            open_positions.remove(p)
+
         mkt = str(row.get("market_id", f"unknown_{i}"))
         action = str(row.get("action", "HOLD"))
         entry = float(row.get("entry_price_assumed", 0.5))
@@ -110,27 +138,41 @@ def _simulate_book(df: pd.DataFrame, *, start_cash: float, max_contracts: int, s
 
         qty = 0
         status = "skipped"
+        trade_cost = 0.0
+        settle = 0.0
+        trade_pnl = 0.0
+
         if action != "HOLD":
-            qty = _qty_for_trade(cash, entry + fee, max_contracts)
-            if qty > 0:
-                trade_cost = qty * (entry + fee)
-                cash -= trade_cost
-                gross_cost += qty * entry
-                fees += qty * fee
-                settle = qty * payout
-                cash += settle
-                trade_pnl = settle - trade_cost
-                realized += trade_pnl
-                status = "executed"
+            if len(open_positions) >= int(max_concurrent_positions):
+                status = "blocked_max_concurrency"
             else:
-                trade_cost = 0.0
-                settle = 0.0
-                trade_pnl = 0.0
-                status = "insufficient_cash"
-        else:
-            trade_cost = 0.0
-            settle = 0.0
-            trade_pnl = 0.0
+                px_plus_fee = entry + fee
+                px_safe = float(max(px_plus_fee, 0.01))
+                max_qty_reserve = int(math.floor(max(cash - reserve_floor, 0.0) / px_safe))
+                qty = max(0, min(max_contracts, max_qty_reserve))
+                if qty > 0:
+                    trade_cost = qty * px_plus_fee
+                    projected_cash = cash - trade_cost
+                    if projected_cash < reserve_floor - 1e-9:
+                        qty = 0
+                        trade_cost = 0.0
+                        status = "blocked_reserve_floor"
+                    else:
+                        cash = projected_cash
+                        gross_cost += qty * entry
+                        fees += qty * fee
+                        open_positions.append(
+                            {
+                                "open_step": i,
+                                "qty": qty,
+                                "payout_per_contract": payout,
+                                "entry_price": entry,
+                                "fee_per_contract": fee,
+                            }
+                        )
+                        status = "executed"
+                else:
+                    status = "blocked_reserve_floor"
 
         records.append(
             {
@@ -147,9 +189,20 @@ def _simulate_book(df: pd.DataFrame, *, start_cash: float, max_contracts: int, s
                 "trade_pnl": round(trade_pnl, 6),
                 "cash_after": round(cash, 6),
                 "status": status,
+                "open_positions_after": int(len(open_positions)),
+                "reserve_floor_usd": float(reserve_floor),
                 "timestamp_utc": _utc_now_iso(),
             }
         )
+
+        settled_notional = 0.0
+        if matured:
+            for p in matured:
+                settle_i = float(p["qty"]) * float(p["payout_per_contract"])
+                cost_i = float(p["qty"]) * (float(p["entry_price"]) + float(p["fee_per_contract"]))
+                settled_notional += settle_i
+                realized += settle_i - cost_i
+
         states.append(
             {
                 "segment": segment,
@@ -158,10 +211,47 @@ def _simulate_book(df: pd.DataFrame, *, start_cash: float, max_contracts: int, s
                 "realized_pnl": round(realized, 6),
                 "gross_cost": round(gross_cost, 6),
                 "fees": round(fees, 6),
+                "open_positions": int(len(open_positions)),
+                "settlements_released": round(settled_notional, 6),
             }
         )
 
-    return pd.DataFrame(records), pd.DataFrame(states)
+    if open_positions:
+        tail_settlement = 0.0
+        tail_realized = 0.0
+        for p in list(open_positions):
+            settle_i = float(p["qty"]) * float(p["payout_per_contract"])
+            cost_i = float(p["qty"]) * (float(p["entry_price"]) + float(p["fee_per_contract"]))
+            tail_settlement += settle_i
+            tail_realized += settle_i - cost_i
+            cash += settle_i
+            open_positions.remove(p)
+        realized += tail_realized
+        states.append(
+            {
+                "segment": segment,
+                "step": int(len(df)),
+                "cash": round(cash, 6),
+                "realized_pnl": round(realized, 6),
+                "gross_cost": round(gross_cost, 6),
+                "fees": round(fees, 6),
+                "open_positions": 0,
+                "settlements_released": round(tail_settlement, 6),
+            }
+        )
+
+    if records:
+        rec_df = pd.DataFrame(records)
+        rec_df["trade_pnl"] = rec_df.apply(
+            lambda r: round(float(r["qty"]) * (float(r["payout_per_contract"]) - float(r["entry_price"]) - float(r["fee_per_contract"])), 6)
+            if r["status"] == "executed"
+            else 0.0,
+            axis=1,
+        )
+    else:
+        rec_df = pd.DataFrame(records)
+
+    return rec_df, pd.DataFrame(states)
 
 
 def run_phase10_paper_desk(*, cfg: Phase10PaperDeskConfig) -> str:
@@ -180,6 +270,9 @@ def run_phase10_paper_desk(*, cfg: Phase10PaperDeskConfig) -> str:
         replay_df,
         start_cash=float(cfg.starting_capital),
         max_contracts=int(cfg.max_contracts_per_trade),
+        reserve_floor=float(cfg.reserve_cash_floor_usd),
+        max_concurrent_positions=int(cfg.max_concurrent_positions),
+        settlement_lag_trades=int(cfg.settlement_lag_trades),
         segment="historical_replay",
     )
 
@@ -192,6 +285,9 @@ def run_phase10_paper_desk(*, cfg: Phase10PaperDeskConfig) -> str:
         forward_df,
         start_cash=start_forward_cash,
         max_contracts=int(cfg.max_contracts_per_trade),
+        reserve_floor=float(cfg.reserve_cash_floor_usd),
+        max_concurrent_positions=int(cfg.max_concurrent_positions),
+        settlement_lag_trades=int(cfg.settlement_lag_trades),
         segment="forward_paper_sim",
     )
 
@@ -213,15 +309,17 @@ def run_phase10_paper_desk(*, cfg: Phase10PaperDeskConfig) -> str:
         float(portfolio_state.iloc[-1]["cash"]) if not portfolio_state.empty else float(cfg.starting_capital)
     )
 
+    gross_cost_total = float(trade_journal["gross_cost"].sum()) if not trade_journal.empty else 0.0
+    fees_total = float((trade_journal["qty"] * trade_journal["fee_per_contract"]).sum()) if not trade_journal.empty else 0.0
+    settlement_total = float(total_pnl + gross_cost_total)
+
     pnl_attr = {
         "starting_capital": float(cfg.starting_capital),
         "ending_cash": final_cash,
         "realized_pnl_total": total_pnl,
-        "gross_cost_total": float(trade_journal["gross_cost"].sum()) if not trade_journal.empty else 0.0,
-        "settlement_total": float(trade_journal["settlement"].sum()) if not trade_journal.empty else 0.0,
-        "fees_total": float(
-            (trade_journal["qty"] * trade_journal["fee_per_contract"]).sum()
-        ) if not trade_journal.empty else 0.0,
+        "gross_cost_total": gross_cost_total,
+        "settlement_total": settlement_total,
+        "fees_total": fees_total,
         "executed_trade_count": total_trades,
     }
     with open(os.path.join(out_dir, "pnl_attribution_report.json"), "w", encoding="utf-8") as f:
@@ -268,12 +366,22 @@ def run_phase10_paper_desk(*, cfg: Phase10PaperDeskConfig) -> str:
         f.write(f"- Reconciliation: {'PASS' if rec['reconciled'] else 'FAIL'}\n\n")
         f.write("## Notes\n")
         f.write("- Paper mode only; no live orders sent.\n")
-        f.write("- Capital envelope hard-limited to starting bankroll and affordability checks.\n")
+        f.write("- Capital envelope hard-limited to starting bankroll, reserve floor, and affordability checks.\n")
+        f.write(f"- Guardrails: reserve floor ${cfg.reserve_cash_floor_usd:.2f}, max concurrent positions {cfg.max_concurrent_positions}.\n")
 
     # Validation dashboard artifacts
+    reserve_check = bool((trade_journal["cash_after"] >= (float(cfg.reserve_cash_floor_usd) - 1e-9)).all()) if not trade_journal.empty else True
+    concurrency_check = bool((trade_journal.get("open_positions_after", pd.Series(dtype=float)) <= int(cfg.max_concurrent_positions)).all()) if not trade_journal.empty else True
+
     dashboard = {
         "run_id": cfg.stage3_run_id,
         "created_at": _utc_now_iso(),
+        "risk_controls": {
+            "starting_capital_usd": float(cfg.starting_capital),
+            "reserve_cash_floor_usd": float(cfg.reserve_cash_floor_usd),
+            "max_concurrent_positions": int(cfg.max_concurrent_positions),
+            "settlement_lag_trades": int(cfg.settlement_lag_trades),
+        },
         "metrics": {
             "executed_trade_count": total_trades,
             "realized_pnl": total_pnl,
@@ -281,11 +389,15 @@ def run_phase10_paper_desk(*, cfg: Phase10PaperDeskConfig) -> str:
             "max_drawdown_proxy": float((portfolio_state["cash"].cummax() - portfolio_state["cash"]).max())
             if not portfolio_state.empty
             else 0.0,
+            "max_open_positions_observed": int(trade_journal["open_positions_after"].max()) if (not trade_journal.empty and "open_positions_after" in trade_journal.columns) else 0,
+            "reserve_floor_breaches": int((trade_journal["cash_after"] < float(cfg.reserve_cash_floor_usd)).sum()) if not trade_journal.empty else 0,
         },
         "checks": {
             "cash_nonnegative": bool((portfolio_state["cash"] >= -1e-9).all()) if not portfolio_state.empty else True,
             "reconciliation_pass": bool(rec["reconciled"]),
             "no_silent_failure": not bool(rec["silent_failure_detected"]),
+            "reserve_floor_respected": reserve_check,
+            "max_concurrency_respected": concurrency_check,
         },
     }
     with open(os.path.join(out_dir, "validation_dashboard.json"), "w", encoding="utf-8") as f:
