@@ -28,9 +28,9 @@ class LiveKalshiWorkflowConfig:
     fixture_path: Optional[str] = None
     max_runtime_s: Optional[float] = None
     guardrails: Optional[Dict[str, Any]] = None
-    kill_switch_path: str = "runs/_infra/global_kill_switch.json"
-    state_store_path: str = "runs/_infra/live_state_store.json"
-    paper_orders_path: str = "runs/_infra/paper_orders.jsonl"
+    kill_switch_path: str = "data/live_kalshi/infra/global_kill_switch.json"
+    state_store_path: str = "data/live_kalshi/infra/live_state_store.json"
+    paper_orders_path: str = "data/live_kalshi/infra/paper_orders.jsonl"
 
 
 class StreamingPosteriorStore:

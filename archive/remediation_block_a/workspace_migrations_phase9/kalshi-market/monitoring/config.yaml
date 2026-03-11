@@ -1,0 +1,19 @@
+run_mode: bootstrap
+agent: kalshi-market
+artifacts:
+  base_dir: artifacts/bootstrap
+  price_history_file: price_history.bootstrap.csv
+  volume_history_file: volume_history.bootstrap.csv
+logging:
+  level: INFO
+  log_dir: monitoring_logs
+bootstrap:
+  synthetic_data: true
+  label: bootstrap_synthetic
+  contract_ids:
+    - KXBT-2026-YES
+    - KXBT-2026-NO
+  intervals_minutes: 5
+  sample_points: 3
+notes:
+  - "Bootstrap configuration only; no live Kalshi API collection performed by default."

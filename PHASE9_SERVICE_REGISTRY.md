@@ -9,9 +9,9 @@
 ## Workflow wiring
 - `src/prism_director/workflows/registry.py`
   - `LIVE_KALSHI_PRISM_TEST.knobs.infra_services` now provides canonical paths:
-    - `runs/_infra/global_kill_switch.json`
-    - `runs/_infra/live_state_store.json`
-    - `runs/_infra/paper_orders.jsonl`
+    - `data/live_kalshi/infra/global_kill_switch.json`
+    - `data/live_kalshi/infra/live_state_store.json`
+    - `data/live_kalshi/infra/paper_orders.jsonl`
 
 - `src/prism_director/live_kalshi/workflow.py`
   - Initializes infra services via `build_live_infra_services`

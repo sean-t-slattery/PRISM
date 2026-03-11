@@ -1,0 +1,12 @@
+case_id,expected_reason,observed_reason,pass_expected,is_valid,trigger_action,trigger_severity,autoblock_confirmed,evidence
+C00_OK,OK,OK,True,True,PLACE_ORDER,info,True,"{""trigger_detail"": ""pretrade validation passed"", ""validator_detail"": ""validated""}"
+C01_DUPLICATE_ORDER,E_DUPLICATE_ORDER,E_DUPLICATE_ORDER,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""order_id already processed"", ""validator_detail"": ""order_id already processed""}"
+C02_DUPLICATE_NONCE,E_DUPLICATE_NONCE,E_DUPLICATE_NONCE,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""nonce already processed"", ""validator_detail"": ""nonce already processed""}"
+C03_MISSING_FIELD,E_MISSING_FIELD,E_MISSING_FIELD,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""missing field: side"", ""validator_detail"": ""missing field: side""}"
+C04_BAD_TYPE,E_BAD_TYPE,E_BAD_TYPE,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""price/qty/account_id malformed"", ""validator_detail"": ""price/qty/account_id malformed""}"
+C05_METADATA_INTEGRITY,E_METADATA_INTEGRITY,E_METADATA_INTEGRITY,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""metadata missing required integrity fields"", ""validator_detail"": ""metadata missing required integrity fields""}"
+C06_MARKET_NOT_WHITELISTED,E_MARKET_NOT_WHITELISTED,E_MARKET_NOT_WHITELISTED,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""market not in whitelist: MKT-BLACKLIST"", ""validator_detail"": ""market not in whitelist: MKT-BLACKLIST""}"
+C07_PRICE_OUT_OF_BOUNDS,E_PRICE_OUT_OF_BOUNDS,E_PRICE_OUT_OF_BOUNDS,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""price 1.2000 outside [0.01, 0.99]"", ""validator_detail"": ""price 1.2000 outside [0.01, 0.99]""}"
+C08_QTY_OUT_OF_BOUNDS,E_QTY_OUT_OF_BOUNDS,E_QTY_OUT_OF_BOUNDS,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""qty 0 outside [1, 250]"", ""validator_detail"": ""qty 0 outside [1, 250]""}"
+C09_CAPITAL_INSUFFICIENT,E_CAPITAL_INSUFFICIENT,E_CAPITAL_INSUFFICIENT,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""notional 190.00 exceeds available 100.00"", ""validator_detail"": ""notional 190.00 exceeds available 100.00""}"
+C10_NOTIONAL_LIMIT,E_NOTIONAL_LIMIT,E_NOTIONAL_LIMIT,True,False,BLOCK_ORDER,high,True,"{""trigger_detail"": ""notional 40.50 exceeds max_notional_per_order 25.00"", ""validator_detail"": ""notional 40.50 exceeds max_notional_per_order 25.00""}"

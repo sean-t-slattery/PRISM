@@ -1,0 +1,18 @@
+component,file_path,exists,category,entrypoint_or_caller
+economics,src/prism_director/live_kalshi/workflow.py,True,code,scripts/run_live_kalshi_prism_test.py
+economics,src/prism_director/stage10/paper_desk.py,True,code,scripts/run_phase10_paper_desk.py
+validator_trigger,src/prism_director/stage8/control_plane.py,True,code,scripts/dryrun_phase8_control_plane.py
+routing,src/prism_director/boundary/router.py,True,code,src/prism_director/workflows/registry.py
+routing,src/prism_director/workflows/registry.py,True,code,src/prism_director/workflows/registry.py
+state_store,src/prism_director/live_kalshi/state_store.py,True,code,src/prism_director/live_kalshi/service_registry.py
+state_store,src/prism_director/live_kalshi/kill_switch.py,True,code,src/prism_director/live_kalshi/service_registry.py
+paper_desk,src/prism_director/live_kalshi/paper_order_router.py,True,code,src/prism_director/live_kalshi/workflow.py
+paper_desk,src/prism_director/stage10/paper_desk.py,True,code,scripts/run_phase10_paper_desk.py
+correction,src/prism_director/stage11/workflow.py,True,code,scripts/run_phase11_autocorrection.py
+stress_harness,src/prism_director/stage12/stress_fault.py,True,code,scripts/run_phase12_stress_fault.py
+final_packet_generator,src/prism_director/stage13/final_packet.py,True,code,scripts/run_phase13_final_packet.py
+routing,src/prism_director/boundary/schemas.py,True,schema_contract,called_by boundary/router.py
+state_store,src/prism_director/live_kalshi/service_registry.py,True,service_wiring,called_by live_kalshi/workflow.py
+economics,src/prism_director/live_kalshi/microstructure.py,True,quote_persistence,called_by live runs/offline ingest
+stress_harness,src/prism_director/stage12/__init__.py,True,module_export,imported by scripts/run_phase12_stress_fault.py
+final_packet_generator,src/prism_director/stage13/__init__.py,True,module_export,imported by scripts/run_phase13_final_packet.py

@@ -66,9 +66,9 @@ def main() -> None:
         fixture_path=args.fixture_path,
         max_runtime_s=args.max_runtime_s,
         guardrails=wf.knobs.get("pause_thresholds", {}),
-        kill_switch_path=infra.get("kill_switch_path", "runs/_infra/global_kill_switch.json"),
-        state_store_path=infra.get("state_store_path", "runs/_infra/live_state_store.json"),
-        paper_orders_path=infra.get("paper_orders_path", "runs/_infra/paper_orders.jsonl"),
+        kill_switch_path=infra.get("kill_switch_path", "data/live_kalshi/infra/global_kill_switch.json"),
+        state_store_path=infra.get("state_store_path", "data/live_kalshi/infra/live_state_store.json"),
+        paper_orders_path=infra.get("paper_orders_path", "data/live_kalshi/infra/paper_orders.jsonl"),
     )
 
     result = run_live_kalshi_prism_test(router=wf.router, cfg=cfg)

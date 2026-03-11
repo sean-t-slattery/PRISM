@@ -1,0 +1,45 @@
+old_artifact_path,new_canonical_artifact_path,supersession_state,notes
+Phase 7/01 Economics/PHASE7_300_CAPITAL_ECONOMICS_SPEC.md,Phase 7/PHASE7_CAPITAL_ECONOMICS_SPEC.md,SUPERSEDED,old retained + canonical promoted
+Phase 7/01 Economics/PHASE7_300_PNL_ASSUMPTIONS_TABLE.csv,Phase 7/PHASE7_PNL_ASSUMPTIONS_TABLE.csv,SUPERSEDED,old retained + canonical promoted
+Phase 7/03 Decision/PHASE7_300_CAPITAL_REBASE_PLAN.md,Phase 7/PHASE7_CAPITAL_REBASE_PLAN.md,SUPERSEDED,old retained + canonical promoted
+Phase 7/01 Economics/PHASE7_POSITION_SIZING_POLICY.md,Phase 7/PHASE7_POSITION_SIZING_POLICY.md,SUPERSEDED,old retained + canonical promoted
+Phase 7/02 Viability/PHASE7_FEASIBILITY_REPORT.md,Phase 7/PHASE7_FEASIBILITY_REPORT.md,SUPERSEDED,old retained + canonical promoted
+Phase 7/02 Viability/PHASE7_WHITELIST_VIABILITY_TABLE.csv,Phase 7/PHASE7_WHITELIST_VIABILITY_TABLE.csv,SUPERSEDED,old retained + canonical promoted
+Phase 7/03 Decision/PHASE7_REBASE_DECISION.md,Phase 7/PHASE7_REBASE_DECISION.md,SUPERSEDED,old retained + canonical promoted
+Phase 7/03 Decision/PHASE7_RECONCILIATION_MEMO.md,Phase 7/PHASE7_RECONCILIATION_MEMO.md,SUPERSEDED,old retained + canonical promoted
+Phase 8/CONTROL_PLANE_SCHEMA.json,Phase 8/PHASE8_CONTROL_PLANE_SCHEMA.json,SUPERSEDED,old retained + canonical promoted
+Phase 8/Data Tables/TRIGGER_TABLE.csv,Phase 8/PHASE8_TRIGGER_TABLE.csv,SUPERSEDED,old retained + canonical promoted
+Phase 8/Data Tables/DRYRUN_VALIDATION_ROWS.csv,Phase 8/PHASE8_DRYRUN_VALIDATION_ROWS.csv,SUPERSEDED,old retained + canonical promoted
+Phase 8/PHASE8_CONTROL_PLANE_SPEC.md,Phase 8/PHASE8_CONTROL_PLANE_SPEC.md,UNCHANGED,already canonical
+Phase 8/PHASE8_VALIDATION_REPORT.md,Phase 8/PHASE8_VALIDATION_REPORT.md,UNCHANGED,already canonical
+Phase 8/PHASE8_DELEGATION_LEDGER.md,Phase 8/PHASE8_DELEGATION_LEDGER.md,UNCHANGED,already canonical
+Phase 8/PHASE8_CODE_AUDIT.md,Phase 8/PHASE8_CODE_AUDIT.md,UNCHANGED,already canonical
+runs/STAGE3C_20260306T054554Z/stage10_paper_desk/validation_dashboard.json,Phase 10/PHASE10_VALIDATION_DASHBOARD.json,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage10_paper_desk/trade_journal.csv,Phase 10/PHASE10_TRADE_JOURNAL.csv,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage10_paper_desk/pnl_attribution_report.json,Phase 10/PHASE10_PNL_ATTRIBUTION_REPORT.json,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage10_paper_desk/reconciliation_report.json,Phase 10/PHASE10_RECONCILIATION_REPORT.json,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage10_paper_desk/replay_report.md,Phase 10/PHASE10_REPLAY_REPORT.md,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage10_paper_desk/daily_report_sample.md,Phase 10/PHASE10_DAILY_REPORT_SAMPLE.md,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage10_paper_desk/delegation_ledger.json,Phase 10/PHASE10_DELEGATION_LEDGER.json,SUPERSEDED,old retained + canonical promoted
+Phase 11/02 Governance/PHASE11_CODE_AUDIT_AND_CONTROLS.md,Phase 11/PHASE11_CODE_AUDIT.md,SUPERSEDED,old retained + canonical promoted
+Phase 11/01 Spec/PHASE11_AUTONOMOUS_CORRECTION_SPEC.md,Phase 11/PHASE11_AUTONOMOUS_CORRECTION_SPEC.md,SUPERSEDED,old retained + canonical promoted
+Phase 11/02 Governance/PHASE11_DELEGATION_LEDGER.md,Phase 11/PHASE11_DELEGATION_LEDGER.md,SUPERSEDED,old retained + canonical promoted
+Phase 11/03 Execution/PHASE11_RUNBOOK.md,Phase 11/PHASE11_RUNBOOK.md,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage12_stress_fault/FAULT_INJECTION_MATRIX.csv,Phase 12/PHASE12_FAULT_INJECTION_MATRIX.csv,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage12_stress_fault/AUTOBLOCK_PROOF.json,Phase 12/PHASE12_AUTOBLOCK_PROOF.json,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage12_stress_fault/STRESS_DASHBOARD.json,Phase 12/PHASE12_STRESS_DASHBOARD.json,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage12_stress_fault/STRESS_FAULT_REPORT.md,Phase 12/PHASE12_STRESS_FAULT_REPORT.md,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage12_stress_fault/RECOVERY_PLAYBOOK.md,Phase 12/PHASE12_RECOVERY_PLAYBOOK.md,SUPERSEDED,old retained + canonical promoted
+runs/STAGE3C_20260306T054554Z/stage12_stress_fault/DELEGATION_LEDGER.md,Phase 12/PHASE12_DELEGATION_LEDGER.md,SUPERSEDED,old retained + canonical promoted
+PHASE9_CODE_AUDIT.md,PHASE9_CODE_AUDIT.md,UNCHANGED,already canonical
+PHASE9_DEPENDENCY_AUDIT.md,PHASE9_DEPENDENCY_AUDIT.md,UNCHANGED,already canonical
+PHASE9_FILE_MIGRATION_MAP.md,PHASE9_FILE_MIGRATION_MAP.md,UNCHANGED,already canonical
+PHASE9_REPO_REORG_REPORT.md,PHASE9_REPO_REORG_REPORT.md,UNCHANGED,already canonical
+PHASE9_REWIRE_REPORT.md,PHASE9_REWIRE_REPORT.md,UNCHANGED,already canonical
+PHASE9_RUNBOOK.md,PHASE9_RUNBOOK.md,UNCHANGED,already canonical
+PHASE9_SERVICE_REGISTRY.md,PHASE9_SERVICE_REGISTRY.md,UNCHANGED,already canonical
+Phase 13/PHASE13_APPROVAL_PACKET.md,Phase 13/PHASE13_APPROVAL_PACKET.md,UNCHANGED,already canonical
+Phase 13/PHASE13_INDEX.md,Phase 13/PHASE13_INDEX.md,UNCHANGED,already canonical
+Phase 13/PHASE13_MANIFEST.json,Phase 13/PHASE13_MANIFEST.json,UNCHANGED,already canonical
+Phase 13/PHASE13_REGISTRY.json,Phase 13/PHASE13_REGISTRY.json,UNCHANGED,already canonical
+Phase 13/PHASE13_STOP_STATE_CERTIFICATE.md,Phase 13/PHASE13_STOP_STATE_CERTIFICATE.md,UNCHANGED,already canonical

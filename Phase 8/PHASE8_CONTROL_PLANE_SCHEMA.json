@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "prism.phase8.control_plane.order.schema.json",
+  "title": "Phase8ControlPlaneOrder",
+  "type": "object",
+  "required": [
+    "order_id",
+    "account_id",
+    "market_id",
+    "side",
+    "price",
+    "qty",
+    "metadata"
+  ],
+  "properties": {
+    "order_id": {"type": "string", "minLength": 1},
+    "account_id": {"type": "string", "minLength": 1},
+    "market_id": {"type": "string", "minLength": 1},
+    "side": {"type": "string", "enum": ["YES", "NO"]},
+    "price": {"type": "number", "minimum": 0.01, "maximum": 0.99},
+    "qty": {"type": "integer", "minimum": 1, "maximum": 1000},
+    "nonce": {"type": "string"},
+    "metadata": {
+      "type": "object",
+      "required": ["strategy_id", "signal_version", "checksum", "event_ts"],
+      "properties": {
+        "strategy_id": {"type": "string", "minLength": 1},
+        "signal_version": {"type": "string", "minLength": 1},
+        "checksum": {"type": "string", "minLength": 8},
+        "event_ts": {"type": "string", "format": "date-time"}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

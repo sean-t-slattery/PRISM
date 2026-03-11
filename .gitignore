@@ -33,3 +33,7 @@ external/kalshi_org/**
 # Local homework/auxiliary artifacts (not part of PRISM repo)
 hw5_*
 hw5_exercises_extract.txt
+
+# Runtime infra state (generated at execution time)
+data/live_kalshi/infra/*.json
+data/live_kalshi/infra/*.jsonl

@@ -94,9 +94,9 @@ LIVE_KALSHI_PRISM_TEST = WorkflowDef(
             "feature_mapping_artifact_id": None,
         },
         "infra_services": {
-            "kill_switch_path": "runs/_infra/global_kill_switch.json",
-            "state_store_path": "runs/_infra/live_state_store.json",
-            "paper_orders_path": "runs/_infra/paper_orders.jsonl",
+            "kill_switch_path": "data/live_kalshi/infra/global_kill_switch.json",
+            "state_store_path": "data/live_kalshi/infra/live_state_store.json",
+            "paper_orders_path": "data/live_kalshi/infra/paper_orders.jsonl",
         },
     },
 )

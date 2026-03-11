@@ -1,0 +1,73 @@
+{
+  "run_id": "STAGE3C_20260306T054554Z",
+  "created_at": "2026-03-11T06:36:22.524698Z",
+  "proof": [
+    {
+      "case_id": "C00_OK",
+      "reason": "OK",
+      "trigger_action": "PLACE_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C01_DUPLICATE_ORDER",
+      "reason": "E_DUPLICATE_ORDER",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C02_DUPLICATE_NONCE",
+      "reason": "E_DUPLICATE_NONCE",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C03_MISSING_FIELD",
+      "reason": "E_MISSING_FIELD",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C04_BAD_TYPE",
+      "reason": "E_BAD_TYPE",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C05_METADATA_INTEGRITY",
+      "reason": "E_METADATA_INTEGRITY",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C06_MARKET_NOT_WHITELISTED",
+      "reason": "E_MARKET_NOT_WHITELISTED",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C07_PRICE_OUT_OF_BOUNDS",
+      "reason": "E_PRICE_OUT_OF_BOUNDS",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C08_QTY_OUT_OF_BOUNDS",
+      "reason": "E_QTY_OUT_OF_BOUNDS",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C09_CAPITAL_INSUFFICIENT",
+      "reason": "E_CAPITAL_INSUFFICIENT",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    },
+    {
+      "case_id": "C10_NOTIONAL_LIMIT",
+      "reason": "E_NOTIONAL_LIMIT",
+      "trigger_action": "BLOCK_ORDER",
+      "autoblock_confirmed": true
+    }
+  ],
+  "all_autoblocks_honored": true
+}

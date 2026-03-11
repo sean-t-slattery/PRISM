@@ -1,0 +1,9 @@
+{
+  "starting_capital": 300.0,
+  "ending_cash": 237.5,
+  "realized_pnl_total": -62.5,
+  "gross_cost_total": 87.5,
+  "settlement_total": 25.0,
+  "fees_total": 0.0,
+  "executed_trade_count": 7
+}
