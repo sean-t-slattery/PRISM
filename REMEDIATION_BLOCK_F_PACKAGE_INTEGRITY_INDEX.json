@@ -1,0 +1,552 @@
+{
+  "generated_at_local": "2026-03-11 15:27:05 UTC",
+  "generated_at_utc": "2026-03-11T15:27:05Z",
+  "source_contract": "RUN_MANIFEST.md Blocks A-F Deliverables",
+  "required_file_count": 68,
+  "files": [
+    {
+      "path": "REMEDIATION_BLOCK_A_CANONICAL_AUDIT.md",
+      "exists": true,
+      "size_bytes": 1210,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:04:49 UTC",
+      "sha256": "4e48b7f77a9889eda07044d067277430001faa3f9fdde9d1e9cac09b9fd5afec"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_A_ARTIFACT_CONFORMANCE_TABLE.csv",
+      "exists": true,
+      "size_bytes": 6848,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:05:33 UTC",
+      "sha256": "dd3b763aabb297cf30174f06131170a7dcb0547b927ef84ed43cc911a3e2f9b7"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_A_SUPERSESSION_MATRIX.csv",
+      "exists": true,
+      "size_bytes": 5574,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:05:33 UTC",
+      "sha256": "666ff51a555258e6d9487bd637093042ed64b1d342d75ae448edf8bd7a9df673"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_A_DELEGATION_LEDGER.md",
+      "exists": true,
+      "size_bytes": 726,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:04:49 UTC",
+      "sha256": "319191c6799ce97a9352f72e338788d61cd34799f3d3896b7da2744bedca9453"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_B_300USD_ECONOMICS_REBUILD.md",
+      "exists": true,
+      "size_bytes": 4331,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:15:36 UTC",
+      "sha256": "68f517a186713d0edc4d08ebc4ab189f5b3a2e899764771d611a6a83ae0ef40c"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_B_POSITION_SIZING_AND_EXPOSURE.csv",
+      "exists": true,
+      "size_bytes": 3367,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:15:36 UTC",
+      "sha256": "4f0bc3087d966ba21ea78a65f59c7068f82ece2ddfa582abc2289b0fdd57e52f"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_B_WHITELIST_VIABILITY_REEVALUATION.csv",
+      "exists": true,
+      "size_bytes": 1176,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:15:36 UTC",
+      "sha256": "2656b588e5aa64979d7d27080ff924140266e937358228cffe8c0ad030735022"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_B_UPSTREAM_DATA_SUFFICIENCY_REPORT.md",
+      "exists": true,
+      "size_bytes": 3606,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:18:19 UTC",
+      "sha256": "627536a0a80ee182aa77743233b97bd9bf863abc266ffd9d84400e75c9950747"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_B_INGESTION_TRIGGER_DECISION.md",
+      "exists": true,
+      "size_bytes": 4098,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:16:30 UTC",
+      "sha256": "5cd475f4ca71f05db906ec8a289cbcd25ec47d004a2b6b7fc7a2df876b355478"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_B_NEW_MARKET_INGESTION_REPORT.md",
+      "exists": true,
+      "size_bytes": 5081,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:16:58 UTC",
+      "sha256": "5cec624054361788dea45b7c736ffa28f88d21eeff3d4c9440f4894890ed98be"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_B_CANONICAL_UPSTREAM_INPUTS_INDEX.md",
+      "exists": true,
+      "size_bytes": 1701,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:17:51 UTC",
+      "sha256": "f8cda2320d73460e1703e0a22f3fdb3e264108435332a42cc693522a8bf638b5"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_B_DELEGATION_LEDGER.md",
+      "exists": true,
+      "size_bytes": 1199,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:15:39 UTC",
+      "sha256": "f6ba54875102e517e7cad1b4798e030f6e2d73976777a99044ec7f51e76b7aca"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_SIGNAL_AUDIT.md",
+      "exists": true,
+      "size_bytes": 2545,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:01:50 UTC",
+      "sha256": "5f567c37419cd4f755c0f4b21b6c1be165475a189e8af5224f14383f7f976e18"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_STRATEGY_AUDIT.md",
+      "exists": true,
+      "size_bytes": 5754,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:22:48 UTC",
+      "sha256": "95242b1a8dbd6e5b74dc75159e0cd887c0e7c59b3a29fb1976f1c5a54d909315"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_PROMOTE_REVISE_QUARANTINE_RETIRE.csv",
+      "exists": true,
+      "size_bytes": 3487,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:23:44 UTC",
+      "sha256": "c5843653cc15fabcd3c98c6734b7d9b25bf35efaa393ae531672f3ad8e1122b8"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_NEW_SIGNAL_LIBRARY.md",
+      "exists": true,
+      "size_bytes": 1412,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:01:50 UTC",
+      "sha256": "7df9a4ef84c9b1fb3539dcf1ce9a6d2cffe07f871fc157ae59071f68044c9015"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_NEW_STRATEGY_LIBRARY.md",
+      "exists": true,
+      "size_bytes": 5359,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:23:21 UTC",
+      "sha256": "2c600c1197719e207d0b9b6ecbfcf99467753484273cc8dabddb9bb6dd9bcd88"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_OLD_VS_NEW_COMPARISON.csv",
+      "exists": true,
+      "size_bytes": 1250,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:01:50 UTC",
+      "sha256": "2785805a1e90e127148e03facf910ba78ad4ea593ac8fa4ed95e75f70a04b8fc"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_CANDIDATE_SET_FOR_RERUN.csv",
+      "exists": true,
+      "size_bytes": 3196,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:24:11 UTC",
+      "sha256": "421f1840647a023049bdf9bd4a374b855eea5d4ddbd0f8dbc21bd5166d60c525"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_CODE_AUDIT.md",
+      "exists": true,
+      "size_bytes": 4966,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:23:09 UTC",
+      "sha256": "51efc2017ed9ccc2c5f3dff0f825b433800ec30b1360727af21d3286c74f1067"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_DELEGATION_LEDGER.md",
+      "exists": true,
+      "size_bytes": 2593,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 07:23:34 UTC",
+      "sha256": "7a82fe617f92368a97c5c2f5b9d83d036842142ef233d6aaba5ea0dafc78e44f"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_SIGNAL_COMPARISON.png",
+      "exists": true,
+      "size_bytes": 8524,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:01:50 UTC",
+      "sha256": "ab2a6629131a1abeb6d3ee8a8b42a7fc661be793d987c2dcd2eac0db38f0787c"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_C_SIGNAL_COMPARISON_SIDECAR.json",
+      "exists": true,
+      "size_bytes": 711,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:01:50 UTC",
+      "sha256": "bb2445d1c997b4914e6e389de7e1f1bbd12a00c15ea5f2d4afe1789c2ff128fa"
+    },
+    {
+      "path": "PHASE10_REPLAY_TEST_REPORT_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 504,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "80471f15c526675eae096d64a5de273af4446e93bc60a89450814c337de52181"
+    },
+    {
+      "path": "PHASE10_PAPER_TRADING_RUNLOG_REMEDIATED.csv",
+      "exists": true,
+      "size_bytes": 7078,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "9d406157ece16d06fb4247f3bc47173dd7d3b8915a8ff55b0b323f254d554a9f"
+    },
+    {
+      "path": "PHASE10_TRADE_JOURNAL_REMEDIATED.csv",
+      "exists": true,
+      "size_bytes": 8228,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "8e5f9587ee8362895ec95956ead81ecb070cda280d29ae602c6cfe695d50c263"
+    },
+    {
+      "path": "PHASE10_PORTFOLIO_STATE_LOG_REMEDIATED.csv",
+      "exists": true,
+      "size_bytes": 2300,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "f09cfa0ea3b7b691806269de599f5162b00b94adcc181752e63795bd26b7a617"
+    },
+    {
+      "path": "PHASE10_PNL_ATTRIBUTION_REPORT_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 300,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "5fd677e07899334f354ea7a33618ea1861d4014856dbf6681778be9b2804bc97"
+    },
+    {
+      "path": "PHASE10_RECONCILIATION_REPORT_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 218,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "9f4a4dda9632d7cedabd347fcd9e6bdb59bf653ecc190bdf00077899a6635340"
+    },
+    {
+      "path": "PHASE10_AUTOGENERATED_DAILY_REPORT_SAMPLE_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 410,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "412c1fc2832461bf62b6a3824b156dfbafd7787a29b5cbe7c69b5385fa5a5336"
+    },
+    {
+      "path": "PHASE10_VALIDATION_DASHBOARD_REMEDIATED.png",
+      "exists": true,
+      "size_bytes": 9924,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "c1a98fb36bc02646a3befab4672aa2e33bbb5b3f791556beded2192b6a9e2aa0"
+    },
+    {
+      "path": "PHASE10_VALIDATION_DASHBOARD_REMEDIATED.json",
+      "exists": true,
+      "size_bytes": 594,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "39fc2391d5933aa41f55966ae419f4f988c666a472332ebf14e1dcf7d1e44049"
+    },
+    {
+      "path": "PHASE10_VALIDATION_DASHBOARD_REMEDIATED_SIDECAR.json",
+      "exists": true,
+      "size_bytes": 3285,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:05:56 UTC",
+      "sha256": "3f1f1324519297764f15d1522a1a904502eda415ceba0e110ec7c6ca34a5e45e"
+    },
+    {
+      "path": "PHASE10_RUN_COMPARISON_TABLE.csv",
+      "exists": true,
+      "size_bytes": 1532,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "a9bd71627615cc1d2a343dd7ccd5dd283883017f98859373d10146b4e9f40ae0"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_D_DELEGATION_LEDGER.md",
+      "exists": true,
+      "size_bytes": 795,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:09:12 UTC",
+      "sha256": "ffade3f50ae37795265aad0006bd4ba0894dc0393abcc102f30e0cf6793729b9"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_D_RISK_CONTROL_AUDIT.md",
+      "exists": true,
+      "size_bytes": 2963,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:07:07 UTC",
+      "sha256": "fd312bd9030bf5b0d161b283892d59d589b74e1e83b2fb655587718a568790e2"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_D_RISK_CONTROL_EVIDENCE.csv",
+      "exists": true,
+      "size_bytes": 1121,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:06:46 UTC",
+      "sha256": "772b50c305e5c054d4f5a7beab1a2afa47926740e1a7f06d5b1430733e513026"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_D_EVIDENCE_QUALITY_REVIEW.md",
+      "exists": true,
+      "size_bytes": 5216,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:05:35 UTC",
+      "sha256": "7ae212d55716f2fbc40093b2e2287615144608f37a5173ba3138d401c2942933"
+    },
+    {
+      "path": "PHASE11_CORRECTION_LOG_REMEDIATED.csv",
+      "exists": true,
+      "size_bytes": 2216,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:57 UTC",
+      "sha256": "48b0e8c7d791e9834a41e530da04090f2be1804e0a058af38dbd1e0e21b40c3c"
+    },
+    {
+      "path": "PHASE11_POSTRUN_RE_RANKING_REMEDIATED.csv",
+      "exists": true,
+      "size_bytes": 1737,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:57 UTC",
+      "sha256": "aa620b20cf972096b34d1d206aa2b2a89e503b1e9a7e9aac37b33919ebbed05c"
+    },
+    {
+      "path": "PHASE11_AUTOGENERATED_CORRECTION_MEMO_SAMPLE_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 765,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:57 UTC",
+      "sha256": "b37e1206f5cd666a6290787969378c21da613adf3c1d44dfb3f8cd5bf27ef421"
+    },
+    {
+      "path": "PHASE11_CORRECTION_EVIDENCE_REVIEW.md",
+      "exists": true,
+      "size_bytes": 1309,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:57 UTC",
+      "sha256": "dfa2b53541f5fae1759e9d1db9d96ddb73e3f6757582f85169c7042dda06911c"
+    },
+    {
+      "path": "PHASE12_FAULT_TEST_MATRIX_REMEDIATED.csv",
+      "exists": true,
+      "size_bytes": 1534,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:53 UTC",
+      "sha256": "fd9860e580e88d6c912240a5c790ef5ce05e8df4bbb60eaf4eb6a32e40ba203c"
+    },
+    {
+      "path": "PHASE12_FAILURE_INJECTION_REPORT_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 1398,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:53 UTC",
+      "sha256": "e3fdaa03d54f4c977143ade970033b6a879cb8d6b87a8c21850c39618fed1b13"
+    },
+    {
+      "path": "PHASE12_RECOVERY_REPORT_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 1978,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:53 UTC",
+      "sha256": "54516ee37d7efe1ac3d4696c5351e1d710b8c54fbd8665d13e99b0061be62a35"
+    },
+    {
+      "path": "PHASE12_AUTO_BLOCK_PROOF_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 1902,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:53 UTC",
+      "sha256": "90864406383eb3c98e7a83072bd98c5b3c6425367ade8c864d2b3c3dbc343700"
+    },
+    {
+      "path": "PHASE12_STRESS_TEST_DASHBOARD_REMEDIATED.png",
+      "exists": true,
+      "size_bytes": 1843,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:53 UTC",
+      "sha256": "b273436f8b3fd39d0fb357a43dd23c6579d88c547ca9bef9b2de60f90fd4f30b"
+    },
+    {
+      "path": "PHASE12_STRESS_TEST_DASHBOARD_REMEDIATED.json",
+      "exists": true,
+      "size_bytes": 971,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:53 UTC",
+      "sha256": "f1e1ba77c6a5ee54e7253d58e20396f57495c9569877b123ef1e676867a12f47"
+    },
+    {
+      "path": "PHASE12_SYSTEM_LEVEL_FAULT_EVIDENCE.jsonl",
+      "exists": true,
+      "size_bytes": 5096,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:53 UTC",
+      "sha256": "fe01170a1bf9c99a3893dc14b435120b5ced4183ddfd526cca2b2c0a332d4ee3"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_E_QUALITY_AUDIT.md",
+      "exists": true,
+      "size_bytes": 7441,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:16:27 UTC",
+      "sha256": "1b1ffffeb896626b8b5faba156188aa2bc1c9b5bf40ae9d44cb494094b6635d9"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_E_DELEGATION_LEDGER.md",
+      "exists": true,
+      "size_bytes": 3190,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:19:05 UTC",
+      "sha256": "f54145aea7bc86d04a77a304a7148e8459244ef47ceb37f83111c12a295a9fed"
+    },
+    {
+      "path": "PHASE13_AUTONOMOUS_DESK_PACKET_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 1912,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:21:28 UTC",
+      "sha256": "d386fd9e90b5d8ea39093f211ce51018623604d247f8ef88080cf1322be647fa"
+    },
+    {
+      "path": "PHASE13_CANONICAL_FILE_INDEX_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 11014,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:26:33 UTC",
+      "sha256": "a80f612f3d95f87fc4fd7e3efeefa816dd726ac2b9e9ce924d328696b6eef874"
+    },
+    {
+      "path": "PHASE13_DEPLOYABLE_REGISTRY_FINAL_REMEDIATED.csv",
+      "exists": true,
+      "size_bytes": 11763,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:26:33 UTC",
+      "sha256": "e1495cbe428cedbc33ebdbfb0c0f67dfbc6eb1372e37732b5164df92fe32598a"
+    },
+    {
+      "path": "PHASE13_PAPER_MODE_OPERATIONAL_BOUNDARY_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 920,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:21:28 UTC",
+      "sha256": "ba78d45b00e32aeaa51f1d1ec5f2cd8b5e716fbf870028c819d3b4a8999a1199"
+    },
+    {
+      "path": "PHASE13_MONITORING_AND_CORRECTION_PACKET_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 1335,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:21:28 UTC",
+      "sha256": "5a6467c70b2ee114ba46eee35ba3cd9247b16e6be94756845330f169c43481f5"
+    },
+    {
+      "path": "PHASE13_AUTONOMY_EVIDENCE_REPORT_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 1143,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:21:28 UTC",
+      "sha256": "94aa328e13c24d2d1bbddf50ca06f801b08623ee9d242ac2de6f2f196cf55745"
+    },
+    {
+      "path": "PHASE13_APPROVAL_REQUEST_PACKET_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 1012,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:24:48 UTC",
+      "sha256": "52cfca770b8169ec14eefd292e659e7c672a20be858cc455502f97ee2b32a49d"
+    },
+    {
+      "path": "PHASE13_STOP_STATE_CERTIFICATE_REMEDIATED.md",
+      "exists": true,
+      "size_bytes": 634,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:24:57 UTC",
+      "sha256": "34455eb098afece7296b80405098f298b57f4d50a5197ad93571cdf3649fcf0e"
+    },
+    {
+      "path": "PHASE13_CROSS_PHASE_GREEN_REVIEW.md",
+      "exists": true,
+      "size_bytes": 7316,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:21:53 UTC",
+      "sha256": "266bd67c27ccfac44fdf0077887548c160711e8722855d298246d9f681fa004a"
+    },
+    {
+      "path": "PHASE13_FINAL_PASS_DECISION.md",
+      "exists": true,
+      "size_bytes": 1975,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:22:03 UTC",
+      "sha256": "95cd697fbbae05d37095ff8b91b6cf8893220a551ee3565d69686e9625451eea"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_F_DELEGATION_LEDGER.md",
+      "exists": true,
+      "size_bytes": 787,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:21:28 UTC",
+      "sha256": "fad46889617323cb38a90ebab416be60c9364de6b3ccd88ef0da847ade5422fe"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_F_PACKAGE_INTEGRITY_AUDIT.md",
+      "exists": true,
+      "size_bytes": 835,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:25:58 UTC",
+      "sha256": "def089efdfd7e202e2d9ee6f59f5771facd21a07efe44ce2af864540086ac4c6"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_F_PACKAGE_INTEGRITY_INDEX.json",
+      "exists": true,
+      "size_bytes": 19144,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:25:58 UTC",
+      "sha256": "d27338230a5b21a276edf798e1301227397f1954207fa29d133ac2d748578a14"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_F_CHECKSUMS_SHA256.csv",
+      "exists": true,
+      "size_bytes": 8033,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:25:58 UTC",
+      "sha256": "d03a48e12c1d039f4b9d8c5e0aaceda43bf41eb198c6ccad7c692031b1ea5029"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_F_FRESHNESS_TIMESTAMPS.csv",
+      "exists": true,
+      "size_bytes": 5947,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:25:58 UTC",
+      "sha256": "13283e8554ff2bd80183a44f22a5cda008b7664f63348dced4e7e007eb3f379b"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_F_SOURCE_MAPPING.csv",
+      "exists": true,
+      "size_bytes": 4373,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:25:58 UTC",
+      "sha256": "f331834fccd0f50c46eed403183aa7288e86d18321cb162039cb322107cb5246"
+    },
+    {
+      "path": "REMEDIATION_BLOCK_F_MISSING_ITEMS_NOTE.md",
+      "exists": true,
+      "size_bytes": 99,
+      "non_empty": true,
+      "mtime_local": "2026-03-11 15:25:58 UTC",
+      "sha256": "d5a99fbacf914e4b5e953c7febb48eed4794e44cb369aa3ff2b04a47f1d4e237"
+    }
+  ]
+}

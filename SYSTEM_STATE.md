@@ -10,4 +10,7 @@ Block D remediation complete with remediated Phase10 rerun artifacts and risk-co
 Independent evidence review flagged legacy runner fallback/provenance gaps; remediated runner artifacts are now canonical for downstream use.
 
 Block E remediation complete with remediated Phase11 correction rerun and Phase12 system-level fault taxonomy injection artifacts.
-Current execution focus: Block F final packet rebuild, cross-phase consistency review, and GREEN_PASS_PAPER_ONLY vs NOT_GREEN_PASS decision.
+Block F remediation complete with final packet rebuild, independent cross-phase review, and final decision issuance.
+
+Final program decision: NOT_GREEN_PASS.
+System remains strictly PAPER_ONLY; live trading is DISABLED and prohibited until additional residual blockers are remediated and a new approval cycle is completed.
