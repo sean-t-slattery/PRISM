@@ -1,0 +1,11 @@
+{
+  "version": "phase5-final",
+  "source": "P5_V2_support_ecdf.json",
+  "focus": "denominator sensitivity",
+  "universes": [
+    "broad_research",
+    "post_filter_candidate",
+    "authoritative_placement"
+  ],
+  "note": "authoritative scope stable; broader scopes fragile"
+}

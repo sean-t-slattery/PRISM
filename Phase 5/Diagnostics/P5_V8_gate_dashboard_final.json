@@ -1,0 +1,15 @@
+{
+  "version": "phase5-final",
+  "source": "P5_V8_gate_dashboard_current_state_v3.json",
+  "decision": "GO_RESTRICTED_MONITORED",
+  "c_status": {
+    "C1": "GREEN",
+    "C2": "GREEN_SCOPE_LIMITED",
+    "C3": "GREEN",
+    "C4": "GREEN",
+    "C5": "GREEN_PLACEMENT_ONLY",
+    "C6": "GREEN",
+    "C7": "YELLOW",
+    "C8": "GREEN"
+  }
+}

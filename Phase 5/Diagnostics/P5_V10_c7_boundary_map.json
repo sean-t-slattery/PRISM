@@ -1,0 +1,15 @@
+{
+  "version": "phase5-final",
+  "source": "P5_V3_resolved_family_category_heatmap_v2.json",
+  "focus": "taxonomy transfer boundary",
+  "placement_whitelist": [
+    "sports_nba_player_points",
+    "sports_nba_spread",
+    "sports_nba_total_points",
+    "sports_nba_player_assists"
+  ],
+  "exploratory_only": [
+    "sports_sgp_crosscategory",
+    "sports_nba_player_rebounds"
+  ]
+}
