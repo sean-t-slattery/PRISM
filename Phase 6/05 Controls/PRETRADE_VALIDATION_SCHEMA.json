@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "required": [
+    "signal_id",
+    "strategy_spec_id",
+    "optimization_id",
+    "simulation_id",
+    "whitelist_status",
+    "placement_eligibility",
+    "continuity_scope",
+    "transfer_confidence_tier"
+  ]
+}

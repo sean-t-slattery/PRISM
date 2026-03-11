@@ -1,0 +1,16 @@
+file,superseded_by,status,reason
+PHASE5_CLOSURE_CERTIFICATE.md,RESTRICTED_GO_ACTIVATION_DECISION.md,ARCHIVED_SUPERSEDED,legacy terminal enum CLOSED_RESTRICTED_GO superseded in Phase 6
+PHASE5_FINAL_CONSISTENCY_AUDIT.md,PHASE6_PACKAGE_COMPLETENESS_CERTIFICATE.md,ARCHIVED_SUPERSEDED,phase5 closure audit superseded by phase6 closure-hardening certificate
+RUN_MANIFEST.md,RUN_MANIFEST.md,CANONICAL_ACTIVE,refreshed canonical package state record
+SYSTEM_STATE.md,SYSTEM_STATE.md,CANONICAL_ACTIVE,refreshed canonical system state
+RESTRICTED_GO_ACTIVATION_DECISION.md,self,CANONICAL_ACTIVE,single active terminal enum source
+PHASE6_PACKAGE_TRUTH_AUDIT.md,self,CANONICAL_ACTIVE,canonical truth audit
+Phase 5/Diagnostics/P6_V1_gate_dashboard_canonical.png,self,CANONICAL_ACTIVE,canonical phase6 diagnostic visual
+Phase 5/Diagnostics/P6_V2_scope_sensitivity_canonical.png,self,CANONICAL_ACTIVE,canonical phase6 diagnostic visual
+Phase 5/Diagnostics/P6_V3_whitelist_boundary_canonical.png,self,CANONICAL_ACTIVE,canonical phase6 diagnostic visual
+Phase 5/Diagnostics/P5_V8_gate_dashboard_current_state_v3.png,Phase 5/Diagnostics/P6_V1_gate_dashboard_canonical.png,ARCHIVED_SUPERSEDED,superseded by phase6 canonical
+Phase 5/Diagnostics/P5_V9_scope_sensitivity_v2.png,Phase 5/Diagnostics/P6_V2_scope_sensitivity_canonical.png,ARCHIVED_SUPERSEDED,superseded by phase6 canonical
+Phase 5/Diagnostics/P5_V10_c7_boundary_map_v2.png,Phase 5/Diagnostics/P6_V3_whitelist_boundary_canonical.png,ARCHIVED_SUPERSEDED,superseded by phase6 canonical
+Phase 5/Diagnostics/P5_V1_leakage_funnel.svg,none,DIAGNOSTIC_ONLY,legacy exploratory diagnostic not in closure decision path
+PHASE5_CLOSURE_BUNDLE_MANIFEST.md,PHASE6_DELIVERABLE_BUNDLE_MANIFEST.csv,ARCHIVED_SUPERSEDED,manifest superseded by phase6 deliverable bundle manifest
+TRADE_PLACEMENT_GATE_DECISION.md,RESTRICTED_GO_ACTIVATION_DECISION.md,INVALID_REMOVE_FROM_CLOSURE_BUNDLE,obsolete gate memo with non-phase6 enum contract

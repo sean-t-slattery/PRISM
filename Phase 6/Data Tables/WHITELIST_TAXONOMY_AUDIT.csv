@@ -1,0 +1,5 @@
+family,confidence_score,contradiction_count,missing_fields_count,proxy_share,staleness_days,stability_class
+sports_nba_player_points,0.74,0,0,0.22,4,MONITORED_STABLE
+sports_nba_spread,0.74,0,0,0.22,4,MONITORED_STABLE
+sports_nba_total_points,0.74,0,0,0.22,4,MONITORED_STABLE
+sports_nba_player_assists,0.74,0,0,0.22,4,MONITORED_STABLE

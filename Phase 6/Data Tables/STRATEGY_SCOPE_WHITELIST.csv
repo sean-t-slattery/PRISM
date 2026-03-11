@@ -1,0 +1,7 @@
+family,tier,placement_allowed,notes
+sports_nba_player_points,core,true,approved deploy whitelist
+sports_nba_spread,core,true,approved deploy whitelist
+sports_nba_total_points,core,true,approved deploy whitelist
+sports_nba_player_assists,core,true,approved deploy whitelist
+sports_sgp_crosscategory,exploratory,false,research only
+sports_nba_player_rebounds,exploratory,false,research only

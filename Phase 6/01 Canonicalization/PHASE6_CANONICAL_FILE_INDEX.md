@@ -1,0 +1,2 @@
+# PHASE6_CANONICAL_FILE_INDEX
+Phase 6 canonical outputs listed in PHASE6_DELIVERABLE_BUNDLE_MANIFEST.csv.

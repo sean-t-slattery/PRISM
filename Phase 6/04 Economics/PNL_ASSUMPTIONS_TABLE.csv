@@ -1,0 +1,9 @@
+assumption_id,parameter,value,units,semantics
+A1,capital_base_usd,100000,USD,fixed starting capital
+A2,position_unit,1,unit,one contract-equivalent unit
+A3,notional_per_trade_usd,500,USD,fixed trade notional
+A4,compounding_mode,none_static_capital,enum,no compounding
+A5,fee_bps_per_side,10,bps,entry+exit fee
+A6,slippage_bps_per_side,15,bps,entry+exit slippage
+A7,pnl_formula,gross_pnl-fees-slippage,formula,net PnL
+A8,roi_definition,net_pnl/capital_base,ratio,fixed-capital ROI

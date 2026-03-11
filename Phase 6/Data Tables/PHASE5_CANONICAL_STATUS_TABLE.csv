@@ -1,0 +1,9 @@
+criterion_id,canonical_status,canonical_interpretation,boundary_condition,evidence_artifact
+C1,GREEN_LINKED,Fully linked chain validated,No broadening beyond linked scope,OPT_TO_SIM_ID_MAP_V3.csv
+C2,GREEN_SCOPE_LIMITED,Pass only within authoritative placement scope,Fails if denominator broadened,SUPPORT_VIABILITY_REPORT_V3.md
+C3,GREEN_REFRESHED,Bucket tables regenerated,N/A,C3_BUCKET_TABLES_V2.csv
+C4,GREEN_REFRESHED,Robustness tables regenerated,N/A,C4_ROBUSTNESS_TABLES_V2.csv
+C5,GREEN_PLACEMENT_ONLY,Continuity pass only for linked placement chain,No global continuity claim,SIMULATION_SUMMARY_LINKED_ONLY_V3.csv
+C6,GREEN_LINKED,Positive ROI in linked scope,Not unrestricted deployment claim,OPTIMIZATION_SUMMARY_V3.csv
+C7,YELLOW_MONITORED_RISK,Transfer risk bounded to whitelist families,Auto-downgrade on contradiction/staleness,GENERALIZATION_MATRIX_V3.csv
+C8,GREEN_DOCUMENTED,Closure packet complete,Must retain restricted-go language,PHASE5_CLOSURE_CERTIFICATE.md
