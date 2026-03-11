@@ -6,4 +6,4 @@ Block B remediation complete for 300 USD viability reassessment + upstream data 
 
 System remains paper-only for remediation outputs; no live trading executed.
 Canonical naming coverage restored via supersession-safe promotion and run-evidence regeneration.
-Current execution focus: Block C signal/strategy redevelopment on remediated upstream base.
+Current execution focus: Block D paper-desk rerun on remediated Block B/Block C inputs.

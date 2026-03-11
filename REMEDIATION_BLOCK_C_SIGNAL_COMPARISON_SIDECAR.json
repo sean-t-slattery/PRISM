@@ -1,0 +1,10 @@
+{
+  "source": {
+    "primary": "runs/BLOCK_B_20260311T071724Z/stage7_remediated_inputs/RESOLVED_MARKET_LABELS_REMEDIATED.csv",
+    "fallback": "data/remediation/block_b/remediated_resolution_enriched_dataset.csv"
+  },
+  "scope": "Resolved Block B remediated markets with posterior + resolution labels",
+  "freshness": "Point-in-time snapshot from BLOCK_B_20260311T071724Z",
+  "decision_question": "Which signal families provide materially better information-content and more resilient behavior under a strict $300 deployment cap?",
+  "interpretation": "Higher MI indicates stronger label association after median split; ROI line shows economic fragility/robustness under constrained capital and fee friction."
+}
