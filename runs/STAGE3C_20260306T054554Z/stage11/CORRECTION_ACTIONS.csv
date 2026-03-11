@@ -1,0 +1,5 @@
+strategy,action,severity,underperforming,health_score,n_trades,pnl_sum,pnl_mean,hit_rate,reasons
+threshold_dir_0.02,demote,moderate,True,nan,0,0.0,nan,nan,low_support:n_trades<5
+threshold_dir_0.05,demote,moderate,True,nan,0,0.0,nan,nan,low_support:n_trades<5
+threshold_dir_0.10,demote,moderate,True,nan,0,0.0,nan,nan,low_support:n_trades<5
+threshold_dir_0.15,demote,moderate,True,nan,0,0.0,nan,nan,low_support:n_trades<5

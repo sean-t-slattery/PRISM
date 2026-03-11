@@ -1,0 +1,5 @@
+rank,tier,strategy,n_trades,pnl_sum,pnl_mean,hit_rate,health_score,underperforming,severity,reasons,action
+1,watchlist,threshold_dir_0.02,0,0.0,,,,True,moderate,['low_support:n_trades<5'],demote
+2,watchlist,threshold_dir_0.05,0,0.0,,,,True,moderate,['low_support:n_trades<5'],demote
+3,watchlist,threshold_dir_0.10,0,0.0,,,,True,moderate,['low_support:n_trades<5'],demote
+4,watchlist,threshold_dir_0.15,0,0.0,,,,True,moderate,['low_support:n_trades<5'],demote

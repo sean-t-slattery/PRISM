@@ -1,0 +1,10 @@
+{
+  "stage3_run_id": "STAGE3C_20260306T054554Z",
+  "runs_root": "runs",
+  "min_trades_support": 5,
+  "min_hit_rate": 0.5,
+  "severe_hit_rate": 0.4,
+  "min_pnl_mean": 0.0,
+  "severe_pnl_sum": -0.1,
+  "min_health_score": 0.0
+}

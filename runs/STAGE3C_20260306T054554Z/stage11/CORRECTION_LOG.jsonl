@@ -1,0 +1,4 @@
+{"ts": "2026-03-11T06:32:00.643024Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "threshold_dir_0.02", "decision": "demote", "severity": "moderate", "reasons": ["low_support:n_trades<5"], "health_score": NaN}
+{"ts": "2026-03-11T06:32:00.643041Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "threshold_dir_0.05", "decision": "demote", "severity": "moderate", "reasons": ["low_support:n_trades<5"], "health_score": NaN}
+{"ts": "2026-03-11T06:32:00.643048Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "threshold_dir_0.10", "decision": "demote", "severity": "moderate", "reasons": ["low_support:n_trades<5"], "health_score": NaN}
+{"ts": "2026-03-11T06:32:00.643053Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "threshold_dir_0.15", "decision": "demote", "severity": "moderate", "reasons": ["low_support:n_trades<5"], "health_score": NaN}
