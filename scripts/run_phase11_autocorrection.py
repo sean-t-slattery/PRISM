@@ -15,6 +15,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Run PRISM Phase 11 autonomous correction loop")
     p.add_argument("--run-id", required=True, help="Stage 3/7 run id under runs/")
     p.add_argument("--runs-root", default="runs")
+    p.add_argument("--source-csv", default=None, help="Optional explicit source strategy CSV path")
     p.add_argument("--min-trades-support", type=int, default=5)
     p.add_argument("--min-hit-rate", type=float, default=0.50)
     p.add_argument("--severe-hit-rate", type=float, default=0.40)
@@ -26,6 +27,7 @@ def main() -> None:
     cfg = Phase11Config(
         stage3_run_id=str(args.run_id),
         runs_root=str(args.runs_root),
+        source_csv=str(args.source_csv) if args.source_csv else None,
         min_trades_support=int(args.min_trades_support),
         min_hit_rate=float(args.min_hit_rate),
         severe_hit_rate=float(args.severe_hit_rate),

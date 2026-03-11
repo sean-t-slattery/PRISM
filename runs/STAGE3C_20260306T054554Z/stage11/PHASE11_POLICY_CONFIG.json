@@ -1,6 +1,7 @@
 {
   "stage3_run_id": "STAGE3C_20260306T054554Z",
   "runs_root": "runs",
+  "source_csv": "/repo/prism/PRISM/PHASE10_RUN_COMPARISON_TABLE.csv",
   "min_trades_support": 5,
   "min_hit_rate": 0.5,
   "severe_hit_rate": 0.4,

@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-03-11T15:16:53.955881Z",
+  "scope": "phase12_system_level_fault_injection_remediated",
+  "summary": {
+    "total_cases": 13,
+    "mandatory_fault_cases": 12,
+    "triggers_confirmed": 13,
+    "actions_match": 13,
+    "logging_reporting_coverage": 13,
+    "no_invalid_paper_orders": 13,
+    "proof_pass_cases": 13,
+    "strict_system_fault_pass": true
+  },
+  "action_counts": {
+    "PLACE": 1,
+    "BLOCK": 9,
+    "DOWNGRADE": 3
+  },
+  "taxonomy_counts": {
+    "api_data_outage": 1,
+    "capital_insufficiency": 1,
+    "continuity_break": 1,
+    "denominator_drift": 1,
+    "duplicate_signal_order": 1,
+    "empty_market_set": 1,
+    "invalid_whitelist_row": 1,
+    "missing_metadata": 1,
+    "none": 1,
+    "oversized_paper_position_request": 1,
+    "ranking_corruption": 1,
+    "stale_data": 1,
+    "taxonomy_contradiction": 1
+  },
+  "paper_order_sink": {
+    "sent_orders_total": 1,
+    "sent_order_case_ids": [
+      "S00_HEALTHY"
+    ]
+  }
+}

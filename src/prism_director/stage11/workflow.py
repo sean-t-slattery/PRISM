@@ -15,6 +15,7 @@ import pandas as pd
 class Phase11Config:
     stage3_run_id: str
     runs_root: str = "runs"
+    source_csv: str | None = None
     min_trades_support: int = 5
     min_hit_rate: float = 0.50
     severe_hit_rate: float = 0.40
@@ -53,6 +54,28 @@ def _compute_health_score(*, pnl_mean: float, pnl_sum: float, hit_rate: float, n
         hit_rate = 0.0
     support = min(1.0, max(0.0, n_trades / 50.0))
     return 0.50 * pnl_mean + 0.30 * (hit_rate - 0.5) + 0.15 * pnl_sum + 0.05 * support
+
+
+def _normalize_strategy_table(df: pd.DataFrame) -> pd.DataFrame:
+    cols = set(df.columns)
+    required = {"strategy", "n_trades", "pnl_sum", "pnl_mean", "hit_rate"}
+    if required.issubset(cols):
+        return df.copy()
+
+    remap_required = {"strategy_id", "trades_executed", "realized_pnl", "win_rate"}
+    if remap_required.issubset(cols):
+        out = pd.DataFrame()
+        out["strategy"] = df["strategy_id"].astype(str)
+        out["n_trades"] = pd.to_numeric(df["trades_executed"], errors="coerce")
+        out["pnl_sum"] = pd.to_numeric(df["realized_pnl"], errors="coerce")
+        out["pnl_mean"] = out["pnl_sum"] / out["n_trades"].replace(0, pd.NA)
+        out["hit_rate"] = pd.to_numeric(df["win_rate"], errors="coerce")
+        return out
+
+    raise RuntimeError(
+        "Unsupported Phase 11 source schema. Need strategy/n_trades/pnl_sum/pnl_mean/hit_rate "
+        "or strategy_id/trades_executed/realized_pnl/win_rate"
+    )
 
 
 def _assess_strategy(row: Dict[str, Any], cfg: Phase11Config) -> StrategyAssessment:
@@ -135,18 +158,29 @@ def run_phase11_autonomous_correction(cfg: Phase11Config) -> str:
     stage7_research_path = os.path.join(run_root, "stage7_research", "STRATEGY_COMPARISON_TABLES.csv")
     stage7_path = os.path.join(run_root, "stage7", "STRATEGY_COMPARISON_TABLES.csv")
 
-    if os.path.exists(stage7_research_path):
+    if cfg.source_csv:
+        source_path = cfg.source_csv
+    elif os.path.exists(stage7_research_path):
         source_path = stage7_research_path
     elif os.path.exists(stage7_path):
         source_path = stage7_path
     else:
-        raise RuntimeError("Phase 11 requires Stage 7 strategy table")
+        raise RuntimeError("Phase 11 requires Stage 7 strategy table or explicit source_csv")
 
-    source_df = pd.read_csv(source_path)
-    if source_df.empty:
+    source_df_raw = pd.read_csv(source_path)
+    if source_df_raw.empty:
         raise RuntimeError("Phase 11 source strategy table is empty")
 
+    source_df = _normalize_strategy_table(source_df_raw)
     assessments = [_assess_strategy(dict(r), cfg) for _, r in source_df.iterrows()]
+
+    non_nan_rows = int(source_df[["n_trades", "pnl_sum", "pnl_mean", "hit_rate"]].notna().all(axis=1).sum())
+    positive_trade_strategies = int((pd.to_numeric(source_df["n_trades"], errors="coerce").fillna(0) > 0).sum())
+    total_trades = int(pd.to_numeric(source_df["n_trades"], errors="coerce").fillna(0).sum())
+
+    information_bearing = bool(total_trades > 0 and positive_trade_strategies > 0 and non_nan_rows > 0)
+    if not information_bearing:
+        raise RuntimeError("Phase 11 refused: source metrics are not information-bearing")
 
     detection = {
         "created_at": _utc_now_iso(),
@@ -154,6 +188,12 @@ def run_phase11_autonomous_correction(cfg: Phase11Config) -> str:
         "source_path": source_path,
         "policy": asdict(cfg),
         "strategy_count": len(assessments),
+        "evidence": {
+            "total_trades": total_trades,
+            "positive_trade_strategies": positive_trade_strategies,
+            "fully_non_nan_rows": non_nan_rows,
+            "input_information_bearing": information_bearing,
+        },
         "underperforming_count": sum(1 for a in assessments if a.underperforming),
         "quarantine_count": sum(1 for a in assessments if a.action == "quarantine"),
         "demotion_count": sum(1 for a in assessments if a.action == "demote"),

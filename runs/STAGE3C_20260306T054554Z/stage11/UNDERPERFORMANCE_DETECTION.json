@@ -1,10 +1,11 @@
 {
-  "created_at": "2026-03-11T06:32:00.640477Z",
+  "created_at": "2026-03-11T15:16:21.710466Z",
   "run_id": "STAGE3C_20260306T054554Z",
-  "source_path": "runs/STAGE3C_20260306T054554Z/stage7_research/STRATEGY_COMPARISON_TABLES.csv",
+  "source_path": "/repo/prism/PRISM/PHASE10_RUN_COMPARISON_TABLE.csv",
   "policy": {
     "stage3_run_id": "STAGE3C_20260306T054554Z",
     "runs_root": "runs",
+    "source_csv": "/repo/prism/PRISM/PHASE10_RUN_COMPARISON_TABLE.csv",
     "min_trades_support": 5,
     "min_hit_rate": 0.5,
     "severe_hit_rate": 0.4,
@@ -12,66 +13,160 @@
     "severe_pnl_sum": -0.1,
     "min_health_score": 0.0
   },
-  "strategy_count": 4,
-  "underperforming_count": 4,
+  "strategy_count": 12,
+  "evidence": {
+    "total_trades": 516,
+    "positive_trade_strategies": 12,
+    "fully_non_nan_rows": 12,
+    "input_information_bearing": true
+  },
+  "underperforming_count": 0,
   "quarantine_count": 0,
-  "demotion_count": 4,
+  "demotion_count": 0,
   "records": [
     {
-      "strategy": "threshold_dir_0.02",
-      "n_trades": 0,
-      "pnl_sum": 0.0,
-      "pnl_mean": NaN,
-      "hit_rate": NaN,
-      "health_score": NaN,
-      "underperforming": true,
-      "severity": "moderate",
-      "reasons": [
-        "low_support:n_trades<5"
-      ],
-      "action": "demote"
+      "strategy": "ea_usz_z1p2_eps0p04",
+      "n_trades": 42,
+      "pnl_sum": 73.912375,
+      "pnl_mean": 1.7598184523809524,
+      "hit_rate": 0.809524,
+      "health_score": 12.101622676190475,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
     },
     {
-      "strategy": "threshold_dir_0.05",
-      "n_trades": 0,
-      "pnl_sum": 0.0,
-      "pnl_mean": NaN,
-      "hit_rate": NaN,
-      "health_score": NaN,
-      "underperforming": true,
-      "severity": "moderate",
-      "reasons": [
-        "low_support:n_trades<5"
-      ],
-      "action": "demote"
+      "strategy": "meta_blend_sw0p65_c0p6",
+      "n_trades": 42,
+      "pnl_sum": 73.912375,
+      "pnl_mean": 1.7598184523809524,
+      "hit_rate": 0.809524,
+      "health_score": 12.101622676190475,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
     },
     {
-      "strategy": "threshold_dir_0.10",
-      "n_trades": 0,
-      "pnl_sum": 0.0,
-      "pnl_mean": NaN,
-      "hit_rate": NaN,
-      "health_score": NaN,
-      "underperforming": true,
-      "severity": "moderate",
-      "reasons": [
-        "low_support:n_trades<5"
-      ],
-      "action": "demote"
+      "strategy": "ea_usz_z0p6_eps0p02",
+      "n_trades": 43,
+      "pnl_sum": 59.315975,
+      "pnl_mean": 1.3794412790697674,
+      "hit_rate": 0.790698,
+      "health_score": 9.717326289534883,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
     },
     {
-      "strategy": "threshold_dir_0.15",
-      "n_trades": 0,
-      "pnl_sum": 0.0,
-      "pnl_mean": NaN,
-      "hit_rate": NaN,
-      "health_score": NaN,
-      "underperforming": true,
-      "severity": "moderate",
-      "reasons": [
-        "low_support:n_trades<5"
-      ],
-      "action": "demote"
+      "strategy": "ea_usz_z0p9_eps0p02",
+      "n_trades": 43,
+      "pnl_sum": 59.315975,
+      "pnl_mean": 1.3794412790697674,
+      "hit_rate": 0.790698,
+      "health_score": 9.717326289534883,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
+    },
+    {
+      "strategy": "kelly_lite_a1p2_f0p12",
+      "n_trades": 43,
+      "pnl_sum": 59.315975,
+      "pnl_mean": 1.3794412790697674,
+      "hit_rate": 0.790698,
+      "health_score": 9.717326289534883,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
+    },
+    {
+      "strategy": "cts_bag_ag0p75_l2p0",
+      "n_trades": 42,
+      "pnl_sum": 54.557025,
+      "pnl_mean": 1.2989767857142858,
+      "hit_rate": 0.809524,
+      "health_score": 8.967899342857143,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
+    },
+    {
+      "strategy": "lq_gated_w0p18_edge15",
+      "n_trades": 44,
+      "pnl_sum": 40.0979,
+      "pnl_mean": 0.9113159090909092,
+      "hit_rate": 0.772727,
+      "health_score": 6.596161054545454,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
+    },
+    {
+      "strategy": "lq_gated_w0p24_edge25",
+      "n_trades": 44,
+      "pnl_sum": 40.0979,
+      "pnl_mean": 0.9113159090909092,
+      "hit_rate": 0.772727,
+      "health_score": 6.596161054545454,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
+    },
+    {
+      "strategy": "threshold_dir_0p05_baseline",
+      "n_trades": 44,
+      "pnl_sum": 40.0979,
+      "pnl_mean": 0.9113159090909092,
+      "hit_rate": 0.772727,
+      "health_score": 6.596161054545454,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
+    },
+    {
+      "strategy": "kelly_lite_a0p8_f0p08",
+      "n_trades": 43,
+      "pnl_sum": 38.666725,
+      "pnl_mean": 0.8992261627906977,
+      "hit_rate": 0.790698,
+      "health_score": 6.379831231395349,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
+    },
+    {
+      "strategy": "cts_bag_ag0p65_l1p0",
+      "n_trades": 43,
+      "pnl_sum": 37.243025,
+      "pnl_mean": 0.8661168604651164,
+      "hit_rate": 0.790698,
+      "health_score": 6.149721580232558,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
+    },
+    {
+      "strategy": "cts_bag_ag0p55_l0p5",
+      "n_trades": 43,
+      "pnl_sum": 33.383,
+      "pnl_mean": 0.7763488372093024,
+      "hit_rate": 0.790698,
+      "health_score": 5.525833818604652,
+      "underperforming": false,
+      "severity": "none",
+      "reasons": [],
+      "action": "retain"
     }
   ]
 }

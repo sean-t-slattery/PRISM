@@ -1,4 +1,12 @@
-{"ts": "2026-03-11T06:32:00.643024Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "threshold_dir_0.02", "decision": "demote", "severity": "moderate", "reasons": ["low_support:n_trades<5"], "health_score": NaN}
-{"ts": "2026-03-11T06:32:00.643041Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "threshold_dir_0.05", "decision": "demote", "severity": "moderate", "reasons": ["low_support:n_trades<5"], "health_score": NaN}
-{"ts": "2026-03-11T06:32:00.643048Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "threshold_dir_0.10", "decision": "demote", "severity": "moderate", "reasons": ["low_support:n_trades<5"], "health_score": NaN}
-{"ts": "2026-03-11T06:32:00.643053Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "threshold_dir_0.15", "decision": "demote", "severity": "moderate", "reasons": ["low_support:n_trades<5"], "health_score": NaN}
+{"ts": "2026-03-11T15:16:21.717726Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "ea_usz_z1p2_eps0p04", "decision": "retain", "severity": "none", "reasons": [], "health_score": 12.101622676190475}
+{"ts": "2026-03-11T15:16:21.717761Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "meta_blend_sw0p65_c0p6", "decision": "retain", "severity": "none", "reasons": [], "health_score": 12.101622676190475}
+{"ts": "2026-03-11T15:16:21.717769Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "ea_usz_z0p6_eps0p02", "decision": "retain", "severity": "none", "reasons": [], "health_score": 9.717326289534883}
+{"ts": "2026-03-11T15:16:21.717775Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "ea_usz_z0p9_eps0p02", "decision": "retain", "severity": "none", "reasons": [], "health_score": 9.717326289534883}
+{"ts": "2026-03-11T15:16:21.717780Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "kelly_lite_a1p2_f0p12", "decision": "retain", "severity": "none", "reasons": [], "health_score": 9.717326289534883}
+{"ts": "2026-03-11T15:16:21.717788Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "cts_bag_ag0p75_l2p0", "decision": "retain", "severity": "none", "reasons": [], "health_score": 8.967899342857143}
+{"ts": "2026-03-11T15:16:21.717794Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "lq_gated_w0p18_edge15", "decision": "retain", "severity": "none", "reasons": [], "health_score": 6.596161054545454}
+{"ts": "2026-03-11T15:16:21.717799Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "lq_gated_w0p24_edge25", "decision": "retain", "severity": "none", "reasons": [], "health_score": 6.596161054545454}
+{"ts": "2026-03-11T15:16:21.717817Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "threshold_dir_0p05_baseline", "decision": "retain", "severity": "none", "reasons": [], "health_score": 6.596161054545454}
+{"ts": "2026-03-11T15:16:21.717822Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "kelly_lite_a0p8_f0p08", "decision": "retain", "severity": "none", "reasons": [], "health_score": 6.379831231395349}
+{"ts": "2026-03-11T15:16:21.717831Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "cts_bag_ag0p65_l1p0", "decision": "retain", "severity": "none", "reasons": [], "health_score": 6.149721580232558}
+{"ts": "2026-03-11T15:16:21.717856Z", "run_id": "STAGE3C_20260306T054554Z", "strategy": "cts_bag_ag0p55_l0p5", "decision": "retain", "severity": "none", "reasons": [], "health_score": 5.525833818604652}

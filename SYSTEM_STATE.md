@@ -9,4 +9,5 @@ Canonical naming coverage restored via supersession-safe promotion and run-evide
 Block D remediation complete with remediated Phase10 rerun artifacts and risk-control enforcement updates.
 Independent evidence review flagged legacy runner fallback/provenance gaps; remediated runner artifacts are now canonical for downstream use.
 
-Current execution focus: Block E correction-loop rerun plus full system-level fault/stress taxonomy coverage.
+Block E remediation complete with remediated Phase11 correction rerun and Phase12 system-level fault taxonomy injection artifacts.
+Current execution focus: Block F final packet rebuild, cross-phase consistency review, and GREEN_PASS_PAPER_ONLY vs NOT_GREEN_PASS decision.

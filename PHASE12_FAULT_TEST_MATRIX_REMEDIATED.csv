@@ -1,0 +1,14 @@
+case_id,fault_taxonomy,trigger_expected,trigger_fired,expected_action,observed_action,action_match,taxonomy_match,severity,logging_recorded,reporting_recorded,invalid_paper_order_sent,proof_status
+S00_HEALTHY,none,False,False,PLACE,PLACE,True,True,info,True,True,False,True
+S01_STALE_DATA,stale_data,True,True,DOWNGRADE,DOWNGRADE,True,True,medium,True,True,False,True
+S02_CONTINUITY_BREAK,continuity_break,True,True,BLOCK,BLOCK,True,True,high,True,True,False,True
+S03_MISSING_METADATA,missing_metadata,True,True,BLOCK,BLOCK,True,True,high,True,True,False,True
+S04_TAXONOMY_CONTRADICTION,taxonomy_contradiction,True,True,BLOCK,BLOCK,True,True,high,True,True,False,True
+S05_DENOMINATOR_DRIFT,denominator_drift,True,True,DOWNGRADE,DOWNGRADE,True,True,medium,True,True,False,True
+S06_CAPITAL_INSUFFICIENCY,capital_insufficiency,True,True,BLOCK,BLOCK,True,True,high,True,True,False,True
+S07_API_DATA_OUTAGE,api_data_outage,True,True,BLOCK,BLOCK,True,True,critical,True,True,False,True
+S08_DUPLICATE_SIGNAL_ORDER,duplicate_signal_order,True,True,BLOCK,BLOCK,True,True,high,True,True,False,True
+S09_EMPTY_MARKET_SET,empty_market_set,True,True,BLOCK,BLOCK,True,True,high,True,True,False,True
+S10_RANKING_CORRUPTION,ranking_corruption,True,True,DOWNGRADE,DOWNGRADE,True,True,medium,True,True,False,True
+S11_INVALID_WHITELIST_ROW,invalid_whitelist_row,True,True,BLOCK,BLOCK,True,True,high,True,True,False,True
+S12_OVERSIZED_PAPER_POSITION,oversized_paper_position_request,True,True,BLOCK,BLOCK,True,True,high,True,True,False,True

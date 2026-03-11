@@ -1,5 +1,13 @@
 rank,tier,strategy,n_trades,pnl_sum,pnl_mean,hit_rate,health_score,underperforming,severity,reasons,action
-1,watchlist,threshold_dir_0.02,0,0.0,,,,True,moderate,['low_support:n_trades<5'],demote
-2,watchlist,threshold_dir_0.05,0,0.0,,,,True,moderate,['low_support:n_trades<5'],demote
-3,watchlist,threshold_dir_0.10,0,0.0,,,,True,moderate,['low_support:n_trades<5'],demote
-4,watchlist,threshold_dir_0.15,0,0.0,,,,True,moderate,['low_support:n_trades<5'],demote
+1,active,ea_usz_z1p2_eps0p04,42,73.912375,1.7598184523809524,0.809524,12.101622676190475,False,none,[],retain
+2,active,meta_blend_sw0p65_c0p6,42,73.912375,1.7598184523809524,0.809524,12.101622676190475,False,none,[],retain
+3,active,ea_usz_z0p6_eps0p02,43,59.315975,1.3794412790697674,0.790698,9.717326289534883,False,none,[],retain
+4,active,ea_usz_z0p9_eps0p02,43,59.315975,1.3794412790697674,0.790698,9.717326289534883,False,none,[],retain
+5,active,kelly_lite_a1p2_f0p12,43,59.315975,1.3794412790697674,0.790698,9.717326289534883,False,none,[],retain
+6,active,cts_bag_ag0p75_l2p0,42,54.557025,1.2989767857142858,0.809524,8.967899342857143,False,none,[],retain
+7,active,lq_gated_w0p18_edge15,44,40.0979,0.9113159090909092,0.772727,6.596161054545454,False,none,[],retain
+8,active,lq_gated_w0p24_edge25,44,40.0979,0.9113159090909092,0.772727,6.596161054545454,False,none,[],retain
+9,active,threshold_dir_0p05_baseline,44,40.0979,0.9113159090909092,0.772727,6.596161054545454,False,none,[],retain
+10,active,kelly_lite_a0p8_f0p08,43,38.666725,0.8992261627906977,0.790698,6.379831231395349,False,none,[],retain
+11,active,cts_bag_ag0p65_l1p0,43,37.243025,0.8661168604651164,0.790698,6.149721580232558,False,none,[],retain
+12,active,cts_bag_ag0p55_l0p5,43,33.383,0.7763488372093024,0.790698,5.525833818604652,False,none,[],retain

@@ -1,8 +1,8 @@
 # Phase 11 — Autonomous Correction Memo
 
 - run_id: STAGE3C_20260306T054554Z
-- created_at: 2026-03-11T06:32:00.643085Z
-- source_strategy_table: runs/STAGE3C_20260306T054554Z/stage7_research/STRATEGY_COMPARISON_TABLES.csv
+- created_at: 2026-03-11T15:16:21.717955Z
+- source_strategy_table: /repo/prism/PRISM/PHASE10_RUN_COMPARISON_TABLE.csv
 
 ## Objective
 
@@ -10,10 +10,10 @@ Apply a governance-first autonomous correction loop: detect underperformance, qu
 
 ## Decisions
 
-- total_strategies: 4
+- total_strategies: 12
 - quarantined: 0
-- demoted: 4
-- retained_active: 0
+- demoted: 0
+- retained_active: 12
 
 ## Claim-boundary safeguards
 
