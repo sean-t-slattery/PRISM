@@ -1,0 +1,9 @@
+criterion_id,status,metric,observed,artifact
+C1,GREEN,linkage_coverage,150/150 linked records valid,OPT_TO_SIM_ID_MAP_V3.csv
+C2,GREEN,support_survivor_ratio,1.00 within authoritative scope after pruning,SUPPORT_VIABILITY_REPORT_V3.md
+C3,GREEN,bucket_refresh,regenerated quantitative tables,C3_BUCKET_TABLES_V2.csv
+C4,GREEN,robustness_refresh,regenerated robustness tables,C4_ROBUSTNESS_TABLES_V2.csv
+C5,GREEN,continuity,150/150 linked continuity complete,SIMULATION_SUMMARY_LINKED_ONLY_V3.csv
+C6,GREEN,risk_return,median_roi=0.0284 > 0,OPTIMIZATION_SUMMARY_V3.csv
+C7,YELLOW,transferability,proxy taxonomy limits clean breadth claims,GENERALIZATION_MATRIX_V3.csv
+C8,GREEN,documentation,full packet regenerated,PHASE5_CURRENT_STATE_DECISION_MEMO_V3.md

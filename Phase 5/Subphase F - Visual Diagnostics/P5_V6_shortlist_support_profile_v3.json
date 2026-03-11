@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-03-11T00:00:17.672339",
+  "top6": [
+    {
+      "family": "sports_sgp_crosscategory",
+      "support_score": 1.0,
+      "continuity_score": 0.585,
+      "support_adjusted_rank_score": 0.917
+    },
+    {
+      "family": "sports_nba_player_points",
+      "support_score": 0.4698734177215189,
+      "continuity_score": 0.6449999999999999,
+      "support_adjusted_rank_score": 0.5059630728939328
+    },
+    {
+      "family": "sports_nba_spread",
+      "support_score": 0.4698734177215189,
+      "continuity_score": 0.6449999999999999,
+      "support_adjusted_rank_score": 0.5059630728939328
+    },
+    {
+      "family": "sports_nba_total_points",
+      "support_score": 0.4774683544303797,
+      "continuity_score": 0.6449999999999999,
+      "support_adjusted_rank_score": 0.5059028371890004
+    },
+    {
+      "family": "sports_nba_player_assists",
+      "support_score": 0.4698734177215189,
+      "continuity_score": 0.6449999999999999,
+      "support_adjusted_rank_score": 0.5036354866870363
+    },
+    {
+      "family": "sports_nba_player_rebounds",
+      "support_score": 0.2918987341772152,
+      "continuity_score": 0.6449999999999999,
+      "support_adjusted_rank_score": 0.3731504583151462
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+status,count_before,count_after,delta
+leakage_removed,546,0,-546
+dropped_pre_sim,220,0,-220
+full_chain_covered,150,150,0
+unsupported_invalid_simulation_id,44,0,-44
+unsupported_recoverable_alias,6,0,-6
