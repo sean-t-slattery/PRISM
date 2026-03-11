@@ -1,0 +1,18 @@
+assumption_id,parameter,value,units,semantics
+P7_A1,capital_base_usd,300,USD,fixed starting capital
+P7_A2,compounding_mode,none_static_capital,enum,no compounding during evaluation window
+P7_A3,price_domain_min,0.01,probability,minimum executable price
+P7_A4,price_domain_max,0.99,probability,maximum executable price
+P7_A5,soft_price_band_min,0.05,probability,preferred execution lower bound
+P7_A6,soft_price_band_max,0.95,probability,preferred execution upper bound
+P7_A7,base_position_notional_usd,15,USD,default per-position notional target (5% capital)
+P7_A8,max_position_notional_usd,30,USD,hard cap per position (10% capital)
+P7_A9,max_concurrent_positions,4,count,simultaneous open positions allowed
+P7_A10,max_total_deployed_usd,120,USD,absolute deployed capital ceiling
+P7_A11,fee_bps_per_side,10,bps,entry and exit fee cost
+P7_A12,slippage_bps_per_side,15,bps,entry and exit slippage cost
+P7_A13,total_friction_roundtrip_bps,50,bps,fee+slippage combined round-trip drag
+P7_A14,pnl_formula,net_pnl=gross_pnl-(0.005*notional),formula,friction-adjusted PnL
+P7_A15,roi_definition,net_pnl/capital_base,ratio,fixed-capital ROI
+P7_A16,micro_price_size_haircut,0.5,multiplier,apply 50% size in 0.01-0.05 and 0.95-0.99 bands
+P7_A17,reserve_cash_floor_usd,180,USD,minimum undeployed reserve to absorb variance
