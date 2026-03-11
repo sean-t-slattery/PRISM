@@ -1,0 +1,38 @@
+{
+  "phase": 13,
+  "created_at": "2026-03-11T06:36:22.554662Z",
+  "run_id": "STAGE3C_20260306T054554Z",
+  "approval_ready": true,
+  "entries": [
+    {
+      "path": "Phase 13/PHASE13_APPROVAL_PACKET.md",
+      "sha256": "b731241bc0a6c2efabc3544e6c02c1598f9ebc1dc8770e94923eac7187cf76b5",
+      "size_bytes": 418
+    },
+    {
+      "path": "Phase 13/PHASE13_REGISTRY.json",
+      "sha256": "4a33bd17740102ac3bf2fd9022192215956731cad1c486d989fd6828ab365f92",
+      "size_bytes": 967
+    },
+    {
+      "path": "Phase 13/PHASE13_STOP_STATE_CERTIFICATE.md",
+      "sha256": "80db7c5201cb1a5cd735be0ec78db60e7874f5a8084d6293f111377f73f988df",
+      "size_bytes": 459
+    },
+    {
+      "path": "Phase 13/PHASE13_INDEX.md",
+      "sha256": "895a6a5e5da8a1ec07c5a72fd00e6f859d9e6bcc71bae9f9630d5ac2164eea5c",
+      "size_bytes": 248
+    },
+    {
+      "path": "runs/STAGE3C_20260306T054554Z/stage12_stress_fault/STRESS_DASHBOARD.json",
+      "sha256": "1c60276df84876c76bb244aed1a05780548082df03ab45fd54bd21dc604e19f7",
+      "size_bytes": 3263
+    },
+    {
+      "path": "runs/STAGE3C_20260306T054554Z/stage12_stress_fault/AUTOBLOCK_PROOF.json",
+      "sha256": "b00044abb8a379450eb2a0cc3f29beff27302c4b58bf9c13a506a74cb1ebb6d7",
+      "size_bytes": 1927
+    }
+  ]
+}

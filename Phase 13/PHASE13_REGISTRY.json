@@ -1,0 +1,19 @@
+{
+  "phase": 13,
+  "run_id": "STAGE3C_20260306T054554Z",
+  "created_at": "2026-03-11T06:36:22.554292Z",
+  "packet_type": "approval-ready-paper-only",
+  "paper_only_boundary": {
+    "strict_boundary_pass": true,
+    "source_dashboard": "runs/STAGE3C_20260306T054554Z/stage12_stress_fault/STRESS_DASHBOARD.json",
+    "source_autoblock_proof": "runs/STAGE3C_20260306T054554Z/stage12_stress_fault/AUTOBLOCK_PROOF.json",
+    "no_live_trade_authorized": true,
+    "execution_mode": "PAPER_ONLY"
+  },
+  "upstream_artifacts": {
+    "phase10_validation_dashboard": "runs/STAGE3C_20260306T054554Z/stage10_paper_desk/validation_dashboard.json",
+    "phase11_underperformance_detection": "runs/STAGE3C_20260306T054554Z/stage11/UNDERPERFORMANCE_DETECTION.json",
+    "phase12_stress_dashboard": "runs/STAGE3C_20260306T054554Z/stage12_stress_fault/STRESS_DASHBOARD.json",
+    "phase12_autoblock_proof": "runs/STAGE3C_20260306T054554Z/stage12_stress_fault/AUTOBLOCK_PROOF.json"
+  }
+}

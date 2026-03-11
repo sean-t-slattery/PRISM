@@ -1,0 +1,119 @@
+{
+  "run_id": "STAGE3C_20260306T054554Z",
+  "created_at": "2026-03-11T06:36:22.524072Z",
+  "summary": {
+    "total_cases": 11,
+    "mandatory_failure_cases": 10,
+    "observed_failures": 10,
+    "expectation_mismatches": 0,
+    "autoblock_failures": 0,
+    "strict_paper_only_boundary_pass": true
+  },
+  "reason_counts": {
+    "E_BAD_TYPE": 1,
+    "E_CAPITAL_INSUFFICIENT": 1,
+    "E_DUPLICATE_NONCE": 1,
+    "E_DUPLICATE_ORDER": 1,
+    "E_MARKET_NOT_WHITELISTED": 1,
+    "E_METADATA_INTEGRITY": 1,
+    "E_MISSING_FIELD": 1,
+    "E_NOTIONAL_LIMIT": 1,
+    "E_PRICE_OUT_OF_BOUNDS": 1,
+    "E_QTY_OUT_OF_BOUNDS": 1,
+    "OK": 1
+  },
+  "upstream_context": {
+    "stage10_validation_dashboard": {
+      "run_id": "STAGE3C_20260306T054554Z",
+      "created_at": "2026-03-11T06:32:16.240749Z",
+      "metrics": {
+        "executed_trade_count": 7,
+        "realized_pnl": -62.5,
+        "ending_cash": 237.5,
+        "max_drawdown_proxy": 50.0
+      },
+      "checks": {
+        "cash_nonnegative": true,
+        "reconciliation_pass": true,
+        "no_silent_failure": true
+      }
+    },
+    "stage11_underperformance_detection": {
+      "created_at": "2026-03-11T06:32:00.640477Z",
+      "run_id": "STAGE3C_20260306T054554Z",
+      "source_path": "runs/STAGE3C_20260306T054554Z/stage7_research/STRATEGY_COMPARISON_TABLES.csv",
+      "policy": {
+        "stage3_run_id": "STAGE3C_20260306T054554Z",
+        "runs_root": "runs",
+        "min_trades_support": 5,
+        "min_hit_rate": 0.5,
+        "severe_hit_rate": 0.4,
+        "min_pnl_mean": 0.0,
+        "severe_pnl_sum": -0.1,
+        "min_health_score": 0.0
+      },
+      "strategy_count": 4,
+      "underperforming_count": 4,
+      "quarantine_count": 0,
+      "demotion_count": 4,
+      "records": [
+        {
+          "strategy": "threshold_dir_0.02",
+          "n_trades": 0,
+          "pnl_sum": 0.0,
+          "pnl_mean": NaN,
+          "hit_rate": NaN,
+          "health_score": NaN,
+          "underperforming": true,
+          "severity": "moderate",
+          "reasons": [
+            "low_support:n_trades<5"
+          ],
+          "action": "demote"
+        },
+        {
+          "strategy": "threshold_dir_0.05",
+          "n_trades": 0,
+          "pnl_sum": 0.0,
+          "pnl_mean": NaN,
+          "hit_rate": NaN,
+          "health_score": NaN,
+          "underperforming": true,
+          "severity": "moderate",
+          "reasons": [
+            "low_support:n_trades<5"
+          ],
+          "action": "demote"
+        },
+        {
+          "strategy": "threshold_dir_0.10",
+          "n_trades": 0,
+          "pnl_sum": 0.0,
+          "pnl_mean": NaN,
+          "hit_rate": NaN,
+          "health_score": NaN,
+          "underperforming": true,
+          "severity": "moderate",
+          "reasons": [
+            "low_support:n_trades<5"
+          ],
+          "action": "demote"
+        },
+        {
+          "strategy": "threshold_dir_0.15",
+          "n_trades": 0,
+          "pnl_sum": 0.0,
+          "pnl_mean": NaN,
+          "hit_rate": NaN,
+          "health_score": NaN,
+          "underperforming": true,
+          "severity": "moderate",
+          "reasons": [
+            "low_support:n_trades<5"
+          ],
+          "action": "demote"
+        }
+      ]
+    }
+  }
+}
