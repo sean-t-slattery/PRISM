@@ -46,35 +46,9 @@ def _load_backtest(run_root: str) -> pd.DataFrame:
             if not df.empty:
                 return df
 
-    # Fallback: derive a paper backtest stream from stage6 resolved scoring.
-    s6_path = os.path.join(run_root, "stage6", "BENCHMARK_COMPARISON_TABLES.csv")
-    if os.path.exists(s6_path):
-        s6 = pd.read_csv(s6_path)
-        if not s6.empty and {"market_id", "y", "p_final"}.issubset(s6.columns):
-            rows: List[Dict[str, Any]] = []
-            for _, r in s6.iterrows():
-                p = float(r.get("p_final", 0.5))
-                y = int(r.get("y", 0))
-                action = "YES" if p >= 0.5 else "NO"
-                payout = 1.0 if ((action == "YES" and y == 1) or (action == "NO" and y == 0)) else 0.0
-                entry = p if action == "YES" else (1.0 - p if action == "NO" else 0.0)
-                rows.append(
-                    {
-                        "market_id": str(r.get("market_id")),
-                        "y": y,
-                        "p_final": p,
-                        "action": action,
-                        "entry_price_assumed": float(max(0.0, min(1.0, entry))),
-                        "payout": payout,
-                        "fee": 0.0,
-                    }
-                )
-            df = pd.DataFrame(rows)
-            if not df.empty:
-                return df
-
     raise RuntimeError(
-        "Phase10 requires Stage7 backtest or Stage6 scoring to construct paper replay stream"
+        "Phase10 requires Stage7/Stage7_research backtest artifact. "
+        "Fallback to Stage6 is disabled by Phase15 governance."
     )
 
 

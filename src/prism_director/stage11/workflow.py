@@ -136,7 +136,7 @@ def run_phase11_autonomous_correction(cfg: Phase11Config) -> str:
 
     Inputs:
       runs/<run_id>/stage7_research/STRATEGY_COMPARISON_TABLES.csv
-        (fallback: runs/<run_id>/stage7/STRATEGY_COMPARISON_TABLES.csv)
+      or explicit --source-csv (no implicit fallback).
 
     Outputs:
       runs/<run_id>/stage11/
@@ -162,10 +162,11 @@ def run_phase11_autonomous_correction(cfg: Phase11Config) -> str:
         source_path = cfg.source_csv
     elif os.path.exists(stage7_research_path):
         source_path = stage7_research_path
-    elif os.path.exists(stage7_path):
-        source_path = stage7_path
     else:
-        raise RuntimeError("Phase 11 requires Stage 7 strategy table or explicit source_csv")
+        raise RuntimeError(
+            "Phase 11 requires stage7_research strategy table or explicit source_csv. "
+            "Fallback to stage7 is disabled by Phase15 governance."
+        )
 
     source_df_raw = pd.read_csv(source_path)
     if source_df_raw.empty:

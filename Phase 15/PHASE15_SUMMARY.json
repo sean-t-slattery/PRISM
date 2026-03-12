@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-03-12T02:33:57.887233Z",
+  "policy": {
+    "capital_base": 300.0,
+    "reserve_floor": 180.0,
+    "max_deployed_total": 120.0,
+    "max_concurrent_positions": 4,
+    "max_positions_per_family": 2,
+    "base_notional": 15.0,
+    "micro_notional": 7.5,
+    "hard_position_cap": 30.0,
+    "hard_guard_lo": 0.01,
+    "hard_guard_hi": 0.99,
+    "edge_gate_bps": 50.0,
+    "entry_fee_rate": 0.001,
+    "exit_fee_rate": 0.001,
+    "entry_slip_rate": 0.0015,
+    "exit_slip_rate": 0.0015,
+    "daily_loss_stop": 18.0,
+    "require_explicit_timestamp": true,
+    "forbid_fallbacks": true,
+    "split_train_frac": 0.6,
+    "split_valid_frac": 0.2
+  },
+  "provenance": {
+    "candidate_csv": "Remediation/Block C/REMEDIATION_BLOCK_C_CANDIDATE_SET_FOR_RERUN.csv",
+    "candidate_sha256": "421f1840647a023049bdf9bd4a374b855eea5d4ddbd0f8dbc21bd5166d60c525",
+    "market_csv": "runs/BLOCK_B_20260311T071724Z/stage7_remediated_inputs/RESOLVED_MARKET_LABELS_REMEDIATED.csv",
+    "market_sha256": "119580cce74516994b4ca014ea20c02b4be711cf19e1d17f6e0f37c7c9f2a9a7",
+    "econ_csv": "Remediation/Block B/REMEDIATION_BLOCK_B_POSITION_SIZING_AND_EXPOSURE.csv",
+    "econ_sha256": "4f0bc3087d966ba21ea78a65f59c7068f82ece2ddfa582abc2289b0fdd57e52f",
+    "loaded_at": "2026-03-12T02:33:57.698409Z"
+  },
+  "input_issues": [],
+  "split": {
+    "train_end_idx": 27,
+    "valid_end_idx": 36,
+    "test_end_idx": 45,
+    "train_rows": 27,
+    "valid_rows": 9,
+    "test_rows": 9,
+    "sort_column": "close_time",
+    "monotone": true
+  },
+  "leakage_audit": {
+    "train_max_close_time": "2026-03-09T05:02:57+00:00",
+    "validation_min_close_time": "2026-03-09T05:03:17+00:00",
+    "validation_max_close_time": "2026-03-09T05:05:08+00:00",
+    "test_min_close_time": "2026-03-09T05:05:49+00:00",
+    "market_ids_disjoint": true,
+    "strict_temporal_order": true,
+    "passed": true
+  },
+  "fallback_audit": {
+    "legacy_risks": [
+      "stage10 paper_desk historically allowed Stage6 fallback",
+      "stage11 workflow historically allowed stage7 implicit fallback",
+      "stage10 remediated runner path mismatch risk in current repo layout"
+    ],
+    "phase15_controls": [
+      "stage10 fallback hard-disabled (now hard-fail)",
+      "stage11 implicit fallback hard-disabled (now hard-fail)",
+      "single explicit candidate path",
+      "single explicit market path",
+      "single explicit econ path",
+      "csv parse errors raise",
+      "timestamp parse errors raise",
+      "no source fallback branches",
+      "time split deterministic on close_time"
+    ],
+    "passed": true
+  },
+  "selected_validation_winner": {
+    "candidate_id": "C001",
+    "family_id": "F1",
+    "strategy_id": "ea_usz_z0p6_eps0p02",
+    "decision": "promote_candidate",
+    "time_segment": "validation",
+    "markets_seen": 9,
+    "trades_executed": 0,
+    "realized_pnl": 0.0,
+    "win_rate": 0.0,
+    "ending_cash": 300.0
+  },
+  "governance_deliverables_written": [
+    "PHASE15_PROVENANCE_ADJUDICATION.md",
+    "PHASE15_CANONICAL_RUN_LINEAGE_INDEX.csv",
+    "PHASE15_FALLBACK_DISABLE_REPORT.md",
+    "PHASE15_EVALUATION_FRAMEWORK_SPEC.md",
+    "PHASE15_POSTERIOR_LEAKAGE_AND_TIME_SPLIT_POLICY.md",
+    "PHASE15_ALIGNED_MARKET_PULL_REPORT.md",
+    "PHASE15_NONALIGNED_MARKET_PULL_REPORT.md",
+    "PHASE15_TRAINING_EVAL_HORIZON_ALIGNMENT_REPORT.md",
+    "PHASE15_EVALUATION_COHORTS_INDEX.csv",
+    "PHASE15_PROVENANCE_AUTOMATION_SPEC.md",
+    "PHASE15_DELEGATION_LEDGER.md"
+  ]
+}
