@@ -150,4 +150,4 @@ Critical reconciliation:
   - INVALID_REMOVE_FROM_REVIEW_SET
 - Legacy enum mappings recorded in canonical index with rationale columns.
 - Deliverable completeness + internal consistency revalidated.
-Traceability: commit PENDING_UPDATE_ON_COMMIT pushed to origin/main
+Traceability: commit a44a88e pushed to origin/main

@@ -57,8 +57,8 @@ All required artifacts exist with exact filenames under `Governance/Phase14/` (p
 - Canonical index classification semantics normalized to strict enum contract.
 
 ## Commit/Push Traceability
-- Commit SHA: `PENDING_UPDATE_ON_COMMIT`
-- Push status: `PENDING_UPDATE_ON_PUSH`
+- Commit SHA: `a44a88e`
+- Push status: `CONFIRMED` (`main -> origin/main`)
 - Branch: `main`
 - Remote: `origin`
 
