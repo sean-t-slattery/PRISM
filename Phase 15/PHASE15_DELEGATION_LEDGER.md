@@ -1,6 +1,6 @@
 # PHASE15 Delegation Ledger
 
-- generated_at: 2026-03-12T02:33:57.887131Z
+- generated_at: 2026-03-12T02:38:57.796929Z
 - paper_only: true
 - budget_cap_usd: 300
 

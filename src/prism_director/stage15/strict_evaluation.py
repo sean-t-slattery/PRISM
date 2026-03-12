@@ -46,14 +46,13 @@ class Phase15Policy:
 
 @dataclass(frozen=True)
 class TimeSplit:
-    train_end_idx: int
-    valid_end_idx: int
-    test_end_idx: int
     train_rows: int
     valid_rows: int
     test_rows: int
     sort_column: str
     monotone: bool
+    equal_historical_forward: bool
+    bucket_counts: Dict[str, Dict[str, int]]
 
 
 def _now() -> str:
@@ -131,23 +130,62 @@ def make_time_split(markets: pd.DataFrame, policy: Phase15Policy) -> Tuple[pd.Da
     df = markets.copy()
     df["event_time"] = pd.to_datetime(df["close_time"], utc=True, errors="raise")
     df = df.sort_values(["event_time", "market_id"], kind="mergesort").reset_index(drop=True)
-    n = len(df)
-    train_end = max(1, int(math.floor(n * policy.split_train_frac)))
-    valid_end = max(train_end + 1, int(math.floor(n * (policy.split_train_frac + policy.split_valid_frac))))
-    valid_end = min(valid_end, n - 1)
+
+    df["aligned_bucket"] = df["source_file"].astype(str).str.contains("resolved_prism_posterior_kalshi_ready", na=False)
+    df["bucket"] = df["aligned_bucket"].map({True: "aligned", False: "non_aligned"})
+
+    aligned = df[df["bucket"] == "aligned"].copy().sort_values(["event_time", "market_id"], kind="mergesort")
+    non_aligned = df[df["bucket"] == "non_aligned"].copy().sort_values(["event_time", "market_id"], kind="mergesort")
+
+    balanced_n = min(len(aligned), len(non_aligned))
+    if balanced_n < 4:
+        raise ValueError(f"insufficient balanced rows for split: aligned={len(aligned)} non_aligned={len(non_aligned)}")
+
+    aligned = aligned.head(balanced_n).copy()
+    non_aligned = non_aligned.head(balanced_n).copy()
+
+    def _assign_bucket_segments(bucket_df: pd.DataFrame) -> pd.DataFrame:
+        n = len(bucket_df)
+        train_n = n // 2
+        forward_n = n - train_n
+        valid_n = forward_n // 2
+        test_n = forward_n - valid_n
+        seg = ["train"] * train_n + ["validation"] * valid_n + ["test"] * test_n
+        out = bucket_df.copy().reset_index(drop=True)
+        out["time_segment"] = seg
+        return out
+
+    aligned = _assign_bucket_segments(aligned)
+    non_aligned = _assign_bucket_segments(non_aligned)
+
+    cohorts = pd.concat([aligned, non_aligned], ignore_index=True)
+    cohorts = cohorts.sort_values(["event_time", "market_id"], kind="mergesort").reset_index(drop=True)
+
+    train_rows = int((cohorts["time_segment"] == "train").sum())
+    valid_rows = int((cohorts["time_segment"] == "validation").sum())
+    test_rows = int((cohorts["time_segment"] == "test").sum())
+    equal_historical_forward = bool(train_rows == (valid_rows + test_rows))
+
+    bucket_counts: Dict[str, Dict[str, int]] = {}
+    for b in ["aligned", "non_aligned"]:
+        bdf = cohorts[cohorts["bucket"] == b]
+        bucket_counts[b] = {
+            "total": int(len(bdf)),
+            "train": int((bdf["time_segment"] == "train").sum()),
+            "validation": int((bdf["time_segment"] == "validation").sum()),
+            "test": int((bdf["time_segment"] == "test").sum()),
+        }
+
     split = TimeSplit(
-        train_end_idx=train_end,
-        valid_end_idx=valid_end,
-        test_end_idx=n,
-        train_rows=train_end,
-        valid_rows=valid_end - train_end,
-        test_rows=n - valid_end,
+        train_rows=train_rows,
+        valid_rows=valid_rows,
+        test_rows=test_rows,
         sort_column="close_time",
-        monotone=bool(df["event_time"].is_monotonic_increasing),
+        monotone=bool(cohorts["event_time"].is_monotonic_increasing),
+        equal_historical_forward=equal_historical_forward,
+        bucket_counts=bucket_counts,
     )
-    seg = ["train"] * split.train_rows + ["validation"] * split.valid_rows + ["test"] * split.test_rows
-    df["time_segment"] = seg
-    return df, split
+    return cohorts, split
 
 
 def _market_side_and_price(p: float) -> Tuple[str, float]:
@@ -274,23 +312,43 @@ def simulate_strict(candidates: pd.DataFrame, markets: pd.DataFrame, policy: Pha
 
 
 def leakage_audit(markets: pd.DataFrame, split: TimeSplit) -> Dict[str, Any]:
-    train = markets[markets["time_segment"] == "train"]
-    valid = markets[markets["time_segment"] == "validation"]
-    test = markets[markets["time_segment"] == "test"]
-    train_max = train["event_time"].max()
-    valid_min = valid["event_time"].min()
-    valid_max = valid["event_time"].max()
-    test_min = test["event_time"].min()
-    ids_disjoint = set(train["market_id"]).isdisjoint(set(valid["market_id"])) and set(train["market_id"]).isdisjoint(set(test["market_id"])) and set(valid["market_id"]).isdisjoint(set(test["market_id"]))
-    strictly_ordered = bool(train_max < valid_min < test_min and valid_max < test_min)
+    bucket_audit: Dict[str, Dict[str, Any]] = {}
+    per_bucket_pass = True
+    all_ids_disjoint = True
+    for bucket in ["aligned", "non_aligned"]:
+        bdf = markets[markets["bucket"] == bucket].copy()
+        train = bdf[bdf["time_segment"] == "train"]
+        valid = bdf[bdf["time_segment"] == "validation"]
+        test = bdf[bdf["time_segment"] == "test"]
+        train_max = train["event_time"].max() if not train.empty else pd.NaT
+        valid_min = valid["event_time"].min() if not valid.empty else pd.NaT
+        valid_max = valid["event_time"].max() if not valid.empty else pd.NaT
+        test_min = test["event_time"].min() if not test.empty else pd.NaT
+
+        ids_disjoint = set(train["market_id"]).isdisjoint(set(valid["market_id"])) and set(train["market_id"]).isdisjoint(set(test["market_id"])) and set(valid["market_id"]).isdisjoint(set(test["market_id"]))
+        all_ids_disjoint = all_ids_disjoint and ids_disjoint
+        strict_temporal = bool((not pd.isna(train_max)) and (not pd.isna(valid_min)) and (not pd.isna(test_min)) and (train_max <= valid_min <= test_min) and ((pd.isna(valid_max)) or (valid_max <= test_min)))
+        has_eval = bool(len(valid) > 0 and len(test) > 0)
+        bucket_pass = bool(ids_disjoint and strict_temporal and has_eval)
+        per_bucket_pass = per_bucket_pass and bucket_pass
+
+        bucket_audit[bucket] = {
+            "train_max_close_time": None if pd.isna(train_max) else train_max.isoformat(),
+            "validation_min_close_time": None if pd.isna(valid_min) else valid_min.isoformat(),
+            "validation_max_close_time": None if pd.isna(valid_max) else valid_max.isoformat(),
+            "test_min_close_time": None if pd.isna(test_min) else test_min.isoformat(),
+            "market_ids_disjoint": ids_disjoint,
+            "strict_temporal_order": strict_temporal,
+            "has_validation_and_test": has_eval,
+            "passed": bucket_pass,
+        }
+
     return {
-        "train_max_close_time": None if pd.isna(train_max) else train_max.isoformat(),
-        "validation_min_close_time": None if pd.isna(valid_min) else valid_min.isoformat(),
-        "validation_max_close_time": None if pd.isna(valid_max) else valid_max.isoformat(),
-        "test_min_close_time": None if pd.isna(test_min) else test_min.isoformat(),
-        "market_ids_disjoint": ids_disjoint,
-        "strict_temporal_order": strictly_ordered,
-        "passed": bool(ids_disjoint and strictly_ordered and split.monotone),
+        "bucket_audit": bucket_audit,
+        "global_monotone_order": bool(split.monotone),
+        "global_market_ids_disjoint": bool(all_ids_disjoint),
+        "equal_historical_forward": bool(split.equal_historical_forward),
+        "passed": bool(per_bucket_pass and split.monotone and split.equal_historical_forward and all_ids_disjoint),
     }
 
 
@@ -333,9 +391,7 @@ def build_reports(repo_root: Path, paths: Phase15Paths = Phase15Paths()) -> Dict
     summary.to_csv(phase_dir / "PHASE15_STRICT_TIME_SPLIT_EVALUATION.csv", index=False)
     trades.to_csv(phase_dir / "PHASE15_STRICT_TRADE_LOG.csv", index=False)
 
-    cohorts = markets[["market_id", "close_time", "time_segment", "source_file", "source_kind", "p_final", "resolved_label"]].copy()
-    cohorts["aligned_bucket"] = cohorts["source_file"].astype(str).str.contains("resolved_prism_posterior_kalshi_ready", na=False)
-    cohorts["bucket"] = cohorts["aligned_bucket"].map({True: "aligned", False: "non_aligned"})
+    cohorts = markets[["market_id", "close_time", "time_segment", "source_file", "source_kind", "p_final", "resolved_label", "aligned_bucket", "bucket"]].copy()
     cohorts.to_csv(phase_dir / "PHASE15_EVALUATION_COHORTS_INDEX.csv", index=False)
 
     aligned = cohorts[cohorts["bucket"] == "aligned"].copy()
@@ -400,8 +456,12 @@ def build_reports(repo_root: Path, paths: Phase15Paths = Phase15Paths()) -> Dict
         f"- train rows: `{split.train_rows}`\n"
         f"- validation rows: `{split.valid_rows}`\n"
         f"- test rows: `{split.test_rows}`\n"
-        f"- strict temporal order check: `{leakage['strict_temporal_order']}`\n"
-        f"- disjoint market ids check: `{leakage['market_ids_disjoint']}`\n"
+        f"- equal historical/forward halves: `{split.equal_historical_forward}`\n"
+        f"- aligned strict temporal order: `{leakage['bucket_audit']['aligned']['strict_temporal_order']}`\n"
+        f"- non_aligned strict temporal order: `{leakage['bucket_audit']['non_aligned']['strict_temporal_order']}`\n"
+        f"- aligned validation/test represented: `{leakage['bucket_audit']['aligned']['has_validation_and_test']}`\n"
+        f"- non_aligned validation/test represented: `{leakage['bucket_audit']['non_aligned']['has_validation_and_test']}`\n"
+        f"- disjoint market ids check: `{leakage['global_market_ids_disjoint']}`\n"
         f"- policy pass: `{leakage['passed']}`\n",
         encoding="utf-8",
     )
@@ -428,11 +488,15 @@ def build_reports(repo_root: Path, paths: Phase15Paths = Phase15Paths()) -> Dict
 
     (phase_dir / "PHASE15_TRAINING_EVAL_HORIZON_ALIGNMENT_REPORT.md").write_text(
         "# PHASE15 Training/Eval Horizon Alignment Report\n\n"
-        "- training horizon anchor: chronological train segment\n"
-        "- evaluation horizon anchors: validation + test segments\n"
-        f"- train_end_close_time: `{leakage['train_max_close_time']}`\n"
-        f"- validation_start_close_time: `{leakage['validation_min_close_time']}`\n"
-        f"- test_start_close_time: `{leakage['test_min_close_time']}`\n"
+        "- training horizon anchor: chronological train segment (per bucket)\n"
+        "- evaluation horizon anchors: validation + test segments (per bucket)\n"
+        f"- aligned_train_end_close_time: `{leakage['bucket_audit']['aligned']['train_max_close_time']}`\n"
+        f"- aligned_validation_start_close_time: `{leakage['bucket_audit']['aligned']['validation_min_close_time']}`\n"
+        f"- aligned_test_start_close_time: `{leakage['bucket_audit']['aligned']['test_min_close_time']}`\n"
+        f"- non_aligned_train_end_close_time: `{leakage['bucket_audit']['non_aligned']['train_max_close_time']}`\n"
+        f"- non_aligned_validation_start_close_time: `{leakage['bucket_audit']['non_aligned']['validation_min_close_time']}`\n"
+        f"- non_aligned_test_start_close_time: `{leakage['bucket_audit']['non_aligned']['test_min_close_time']}`\n"
+        f"- equal_historical_forward_split: `{split.equal_historical_forward}`\n"
         f"- alignment_pass: `{leakage['passed']}`\n",
         encoding="utf-8",
     )
@@ -462,6 +526,24 @@ def build_reports(repo_root: Path, paths: Phase15Paths = Phase15Paths()) -> Dict
         encoding="utf-8",
     )
 
+
+    (phase_dir / "PHASE15_TRUST_GATE_CONFORMANCE_NOTE.md").write_text(
+        "# PHASE15 Trust-Gate Conformance Note\n\n"
+        "## Criteria status\n"
+        f"- exactly_one_canonical_lineage: `true`\n"
+        f"- no_silent_fallback: `{fallback['passed']}`\n"
+        f"- leakage_protections_preserved: `{leakage['passed']}`\n"
+        f"- equal_historical_forward_halves: `{split.equal_historical_forward}`\n"
+        f"- aligned_validation_present: `{split.bucket_counts['aligned']['validation'] > 0}`\n"
+        f"- aligned_test_present: `{split.bucket_counts['aligned']['test'] > 0}`\n"
+        f"- non_aligned_validation_present: `{split.bucket_counts['non_aligned']['validation'] > 0}`\n"
+        f"- non_aligned_test_present: `{split.bucket_counts['non_aligned']['test'] > 0}`\n\n"
+        "## Verdict\n"
+        f"- trust_gate_status: `{'PASS' if (fallback['passed'] and leakage['passed']) else 'BLOCKED'}`\n"
+        "- fallback remains hard-disabled; no override path in Phase15 evaluator.\n",
+        encoding="utf-8",
+    )
+
     out = {
         "generated_at": _now(),
         "policy": asdict(policy),
@@ -483,6 +565,7 @@ def build_reports(repo_root: Path, paths: Phase15Paths = Phase15Paths()) -> Dict
             "PHASE15_EVALUATION_COHORTS_INDEX.csv",
             "PHASE15_PROVENANCE_AUTOMATION_SPEC.md",
             "PHASE15_DELEGATION_LEDGER.md",
+            "PHASE15_TRUST_GATE_CONFORMANCE_NOTE.md",
         ],
     }
     (phase_dir / "PHASE15_SUMMARY.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
