@@ -1,0 +1,27 @@
+panel,metric_name,definition,source,endpoint,freshness_field,decision_question
+Campaign Overview,n_experiments,Experiment count per campaign,results/*/analysis/global_experiment_table.csv,/api/overview,freshness,Are campaigns stable and sufficiently supported for desk review?
+Campaign Overview,effective_sample_size_avg,Average dependence-adjusted support,results/*/analysis/global_experiment_table.csv,/api/overview,freshness,Are campaigns stable and sufficiently supported for desk review?
+Campaign Overview,posterior_mean_avg,Average posterior mean by campaign,results/*/analysis/global_experiment_table.csv,/api/overview,freshness,Are campaigns stable and sufficiently supported for desk review?
+Current Paper Positions,yes_weight,Current YES probability weight by experiment,results/*/analysis/global_experiment_table.csv,/api/positions,freshness,What are current paper positions by experiment?
+Current Paper Positions,no_weight,Current NO probability weight by experiment,results/*/analysis/global_experiment_table.csv,/api/positions,freshness,What are current paper positions by experiment?
+Simulated Near-Real-Time PnL,cum_pnl,Cumulative simulated paper PnL over posterior points,results/<campaign>/<experiment>/summary.json,/api/pnl,freshness,Is simulated paper PnL improving?
+Simulated Near-Real-Time PnL,step_pnl,Per-step simulated PnL contribution,results/<campaign>/<experiment>/summary.json,/api/pnl,freshness,Is simulated paper PnL improving?
+Realized vs Unrealized,realized,Historical half simulated PnL sum,results/<campaign>/<experiment>/summary.json,/api/pnl,freshness,Are gains front-loaded?
+Realized vs Unrealized,unrealized,Forward half simulated PnL sum,results/<campaign>/<experiment>/summary.json,/api/pnl,freshness,Are gains persistent forward?
+Cohorts,aligned_avg,Average posterior mean where dependence_method=EFFECTIVE_N_STAR,results/*/analysis/global_experiment_table.csv,/api/cohorts,freshness,How do aligned vs non-aligned cohorts perform?
+Cohorts,non_aligned_avg,Average posterior mean where dependence_method!=EFFECTIVE_N_STAR,results/*/analysis/global_experiment_table.csv,/api/cohorts,freshness,How do aligned vs non-aligned cohorts perform?
+YES vs NO Splits,yes_vs_no,Count of experiments with posterior_mean >=/< 0.5,results/*/analysis/global_experiment_table.csv,/api/cohorts,freshness,Is directionality one-sided?
+Contract-Price Buckets,contract_price_buckets,Counts in posterior mean buckets (<0.5,0.5-0.7,0.7-0.9,0.9-1.0),results/*/analysis/global_experiment_table.csv,/api/cohorts,freshness,Which probability regimes dominate?
+Market-family,market_family,Counts by window_length_min family,results/*/analysis/global_experiment_table.csv,/api/cohorts,freshness,Where are opportunities concentrated?
+Small-cap Feasibility,small_cap_feasibility,Feasible if trade_count>=1000,results/*/analysis/global_experiment_table.csv,/api/cohorts,freshness,Are small-cap-like experiments executable?
+Trigger/Monitor Status,trigger_monitor_status,Policy-classified monitor/watch/alert counts,global_experiment_table + threshold policy,/api/observability,freshness,What requires immediate monitoring?
+Correction Events,correction_events,Experiment-specific corrective actions,global_experiment_table + threshold policy,/api/observability,freshness,What corrections are active?
+Failure Modes,failure_mode_attribution,Counts by LOW_ESS/WIDE_CI/HIGH_VARIANCE,global_experiment_table + threshold policy,/api/observability,freshness,What failure pattern dominates?
+Research Queue,FIX_HERE,In-campaign actions for direct remediation,observability correction policy,/api/observability,freshness,What to fix in-place?
+Research Queue,TRY_ELSEWHERE,Actions requiring adjacent strategy experiments,observability correction policy,/api/observability,freshness,What to test elsewhere?
+Research Queue,TRY_SOMETHING_NEW,Actions requiring new hypotheses,observability correction policy,/api/observability,freshness,What requires novel work?
+Orderbook Enrichment,spread_context,Proxy spread buckets from CI-width behavior,global_experiment_table + threshold policy,/api/observability,freshness,Are spreads likely tractable?
+Orderbook Enrichment,slippage_estimate_bps,Proxy slippage from posterior variance scaling,global_experiment_table + proxy policy,/api/observability,freshness,Is expected slippage acceptable?
+Orderbook Enrichment,liquidity_filters,Pass/fail counts from trade_count thresholds,global_experiment_table + threshold policy,/api/observability,freshness,Is liquidity sufficient?
+Orderbook Enrichment,execution_feasibility,Feasible if effective_sample_size >= 3000,global_experiment_table + threshold policy,/api/observability,freshness,Can execution be justified in paper mode?
+Provenance/Freshness,provenance,Repo and paper-only operation tags,governance metadata,/api/observability,freshness,Is dashboard grounded in controlled paper-mode provenance?
