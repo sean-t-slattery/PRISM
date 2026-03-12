@@ -90,7 +90,7 @@ This resolves active ambiguity between required deliverables and supplemental/ge
 
 - Prior Phase14 strict-enum reconciliation reference: `a44a88e`
 - Prior Phase14 closure reference: `727d3ad`
-- Phase14–17 final consolidation closure commit: `3adc7c0c`
+- Phase14–17 final consolidation closure commit: `6b8b7fc9`
 
 ## 5) Final decision
 
