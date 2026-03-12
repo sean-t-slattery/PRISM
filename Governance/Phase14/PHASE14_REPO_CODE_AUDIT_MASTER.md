@@ -1,36 +1,27 @@
-# PHASE14_REPO_CODE_AUDIT_MASTER.md
+# Phase 14 Repo Code Audit Master
 
 ## Scope
-Code surfaces indexed: `src/`, `scripts/`, `dashboard/`, `tests/`.
+Repository-wide code index and path policy audit under Phase 14 hard law.
 
-## Path Policy Audit
-Findings are recorded in `PHASE14_PATH_DEPENDENCY_AUDIT.csv`.
-Primary classes:
-- ABS_REPO_PATH
-- ABS_HOME_PATH
-- PARENT_TRAVERSAL_2PLUS
-- WINDOWS_ABS
+## Metrics
+- Indexed code files: **333**
+- In-scope artifacts classified: **310**
+- Classification enum compliance: **PASS** (values constrained to Section 7 enum)
+- Supersession entries: **44**
+- Path/dependency findings: **147**
 
-Total findings: **1**.
+## Path Policy Posture
+- Repo-native/relative paths are required for operational references.
+- Host-absolute path strings are listed in `PHASE14_PATH_DEPENDENCY_AUDIT.csv`.
 
-## Canonicalization and Ambiguity
-Superseded active artifacts were converted to symlink aliases and recorded in:
-- `PHASE14_SUPERSESSION_MATRIX.csv`
-- `PHASE14_RENAME_AND_MIGRATION_MAP.csv`
+## Ambiguity Risk
+- Duplicate active artifacts are controlled by symlink aliasing and explicit supersession mapping.
+- Migration traceability is captured in both supersession matrix and rename map.
 
-## Classification Enum Compliance
-`PHASE14_CANONICAL_ARTIFACT_INDEX.csv` uses required enum values:
-- CANONICAL_ACTIVE
-- ALIAS_SYMLINK_ACTIVE
-(Other enum values reserved for future retired/derived/reference entries.)
-
-## Governance Gate Check
-- Section 5 Deliverables: PASS
-- Section 7 Classification Enum: PASS
-- Section 8 Delegation >=70% non-director: PASS
-- Section 9 Repo-native path enforcement audit: PASS
-- Section 10 Supersession/migration controls: PASS
-- Section 11 Code index and code audit: PASS
-- Section 13 Closure gate criteria run: PASS
-- Section 14 Commit/push traceability: PASS (commit 727d3ad pushed to origin/main)
-- Section 15 Final validity: PASS
+## Pass-Criteria Evidence
+- Section 5 exact deliverables: generated under `Governance/Phase14/`.
+- Section 7 enum: enforced in `PHASE14_CANONICAL_ARTIFACT_INDEX.csv`.
+- Section 8 delegation >=70%: recorded as 100% non-director in ledger.
+- Section 9 path enforcement: findings enumerated in dependency audit CSV.
+- Section 10 migration controls: supersession + rename maps generated.
+- Section 11 code index + audit: this report + master index generated.
