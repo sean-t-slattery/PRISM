@@ -20,3 +20,11 @@ Phase 14 governance closure completed under hard-law spec. Canonicalization rewi
 
 
 Phase 14 binding update satisfied with exact deliverables (including cron governance docs), strict-enum canonical classification, migration traceability, and repo code/path audits. System remains PAPER_ONLY.
+
+Phase 15 completed with trust-gate PASS, unique canonical lineage adjudication, and silent fallback hard-disabled in canonical evaluation paths. System trust posture for downstream paper reruns is restored within Phase15 constraints.
+
+Phase 16 completed with full signal/strategy redevelopment audit cycle, classification matrix closure, market-expansion outputs, and formal research queue routing. Evidence support files are preserved as diagnostics; canonical review set remains governance-spec deliverables.
+
+Phase 17 completed with local dashboard/observability layer delivered at canonical phase path, governance-mandated panels present, and deployment runbook published. Validation/support snapshots are retained as non-canonical diagnostics.
+
+Consolidation pass (Phases 14-17) completed: residual run-generated extras have been moved into explicit `Diagnostics/` locations to remove active ambiguity while preserving trace/debug value.

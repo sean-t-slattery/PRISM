@@ -1,0 +1,113 @@
+{
+  "health": {
+    "status": "ok",
+    "campaign_count": 2,
+    "hash_status_counts": {
+      "REALDATA_GRID_RUN": {
+        "ok": 50,
+        "missing": 0,
+        "invalid": 0,
+        "mismatch": 0
+      },
+      "REALDATA_EXPANDED_VALIDATION": {
+        "ok": 300,
+        "missing": 0,
+        "invalid": 0,
+        "mismatch": 0
+      }
+    }
+  },
+  "state_summary": {
+    "campaigns": [
+      "REALDATA_GRID_RUN",
+      "REALDATA_EXPANDED_VALIDATION"
+    ],
+    "default_campaign": "REALDATA_GRID_RUN",
+    "realdata_grid_kpis": {
+      "posterior_mean_avg": 0.9998942448038113,
+      "posterior_mean_min": 0.9994410285075461,
+      "posterior_mean_max": 0.9999941036692866,
+      "posterior_variance_avg": 3.116924303920512e-08,
+      "ci90_width_avg": 0.00027967118762846967,
+      "effective_sample_size_avg": 11133.45706530579
+    },
+    "realdata_grid_hash_status_counts": {
+      "ok": 50,
+      "missing": 0,
+      "invalid": 0,
+      "mismatch": 0
+    }
+  },
+  "metric_dictionary": {
+    "posterior_mean": {
+      "definition": "Final posterior mean probability from experiment summary/posterior table.",
+      "formula": "alpha_last / (alpha_last + beta_last)",
+      "range": "[0, 1]"
+    },
+    "posterior_variance": {
+      "definition": "Final posterior variance of probability estimate.",
+      "formula": "(alpha_last*beta_last) / ((alpha_last+beta_last)^2 * (alpha_last+beta_last+1))",
+      "range": "[0, 0.25]"
+    },
+    "ci90_width_normapprox": {
+      "definition": "Approximate 90% credible interval width under normal approximation.",
+      "formula": "2 * 1.645 * sqrt(posterior_variance)",
+      "range": "[0, 2]"
+    },
+    "effective_sample_size": {
+      "definition": "Dependence-adjusted sample size proxy used for stability diagnostics.",
+      "formula": "Adapter-specific ESS estimate (from evidence_statistics/global table)",
+      "range": ">= 0"
+    },
+    "trade_count": {
+      "definition": "Number of reconstructed trade events used by the run.",
+      "formula": "Count of trades in selected window",
+      "range": ">= 0"
+    },
+    "events_processed": {
+      "definition": "Raw event count processed upstream for the experiment.",
+      "formula": "Count of records pre/post filtering in adapter pipeline",
+      "range": ">= 0"
+    }
+  },
+  "selected_experiment_summary": {
+    "experiment_id": "W5m__CAPPED__EFFECTIVE_N_STAR__sequential_update",
+    "global": {
+      "experiment_id": "W5m__CAPPED__EFFECTIVE_N_STAR__sequential_update",
+      "window_length_min": "5",
+      "weighting_method": "CAPPED",
+      "dependence_method": "EFFECTIVE_N_STAR",
+      "posterior_mode": "sequential_update",
+      "posterior_mean": "0.9999416773591508",
+      "posterior_variance": "3.401133686285766e-09",
+      "ci90_width_normapprox": "0.0001542577896916919",
+      "effective_sample_size": "3159.5117064046613",
+      "trade_count": "6304",
+      "events_processed": "14094"
+    },
+    "posterior_metrics": {
+      "experiment_id": "W5m__CAPPED__EFFECTIVE_N_STAR__sequential_update",
+      "alpha_last": "17145.0",
+      "beta_last": "1.0",
+      "p_hat_last": "0.9999416773591508",
+      "posterior_mean": "0.9999416773591508",
+      "posterior_variance": "3.401133686285766e-09",
+      "ci90_width_normapprox": "0.0001542577896916919"
+    },
+    "evidence_statistics": {
+      "experiment_id": "W5m__CAPPED__EFFECTIVE_N_STAR__sequential_update",
+      "window_length_min": "5",
+      "weighting_method": "CAPPED",
+      "dependence_method": "EFFECTIVE_N_STAR",
+      "n_used": "3159.5117064046613",
+      "y_used": "3159.5117064046613",
+      "effective_sample_size": "3159.5117064046613",
+      "trade_count": "6304",
+      "events_processed": "14094"
+    },
+    "hash_check": {
+      "status": "ok"
+    },
+    "posterior_point_count": 295
+  }
+}

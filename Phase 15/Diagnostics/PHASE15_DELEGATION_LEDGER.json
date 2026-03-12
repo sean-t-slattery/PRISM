@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-03-12T02:30:48.835976Z",
+  "budget_cap_usd": 300.0,
+  "paper_only": true,
+  "delegated_workstreams": [
+    "data pulls and input hashing",
+    "lineage adjudication",
+    "deterministic time split implementation",
+    "leakage-safe evaluation rebuild",
+    "fallback elimination audit",
+    "repo-native tests"
+  ]
+}

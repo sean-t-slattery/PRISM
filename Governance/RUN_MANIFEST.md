@@ -151,3 +151,31 @@ Critical reconciliation:
 - Legacy enum mappings recorded in canonical index with rationale columns.
 - Deliverable completeness + internal consistency revalidated.
 Traceability: commit a44a88e pushed to origin/main
+
+## Phase 15 Provenance + Trust-Gate Closure
+Status: COMPLETE
+Mode: paper-only, no-live-trade
+Gate state:
+- Trust gate: PASS (`Phase 15/PHASE15_TRUST_GATE_CONFORMANCE_NOTE.md`)
+- Silent fallback: hard-disabled
+- Canonical lineage: unique and adjudicated
+Canonical deliverables: as specified in `Governance/PHASE15_GOVERNANCE_SPEC.md`
+Additional diagnostics: retained under `Phase 15/Diagnostics/` (superseded for primary review)
+
+## Phase 16 Redevelopment + Market Expansion Closure
+Status: COMPLETE
+Mode: paper-only, no-live-trade
+Gate state:
+- Candidate classification complete (PROMOTE/REVISE/QUARANTINE/RETIRE)
+- Research queue formalized (FIX_HERE / TRY_ELSEWHERE / TRY_SOMETHING_NEW)
+Canonical deliverables: as specified in `Governance/PHASE16_GOVERNANCE_SPEC.md`
+Additional diagnostics/code-support: retained under `Phase 16/Diagnostics/` (non-canonical)
+
+## Phase 17 Dashboard + Observability Closure
+Status: COMPLETE
+Mode: paper-only, no-live-trade
+Gate state:
+- Phase completion: COMPLETE (`Phase 17/PHASE17_COMPLETION_REPORT.md`)
+- Canonical implementation path: `Phase 17/PHASE17_DASHBOARD_IMPLEMENTATION_CODE/`
+Canonical deliverables: as specified in `Governance/PHASE17_GOVERNANCE_SPEC.md`
+Additional diagnostics/validation snapshots: retained under `Phase 17/Diagnostics/` (non-canonical)

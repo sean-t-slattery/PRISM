@@ -1,0 +1,8 @@
+{
+  "budget_usd": 300.0,
+  "fee_per_contract": 0.01,
+  "sample_size_markets": 45,
+  "promotion_count": 0,
+  "holdout_count": 0,
+  "reject_count": 7
+}
