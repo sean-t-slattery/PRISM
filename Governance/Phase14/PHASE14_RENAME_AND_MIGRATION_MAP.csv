@@ -1,0 +1,45 @@
+from_path,to_path,action,backward_compatibility
+Phase 11/PHASE11_AUTONOMOUS_CORRECTION_SPEC.md,Phase 11/01 Spec/PHASE11_AUTONOMOUS_CORRECTION_SPEC.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 11/PHASE11_DELEGATION_LEDGER.md,Phase 11/02 Governance/PHASE11_DELEGATION_LEDGER.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 11/PHASE11_RUNBOOK.md,Phase 11/03 Execution/PHASE11_RUNBOOK.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase A - Gate Redesign/PHASE5_GATE_SPEC.md,Phase 5/PHASE5_GATE_SPEC.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase A - Gate Redesign/PHASE5_GATE_SPEC_V2.md,Phase 5/PHASE5_GATE_SPEC_V2.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase A - Gate Redesign/PHASE5_METRIC_MAP.md,Phase 5/PHASE5_METRIC_MAP.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase A - Gate Redesign/PHASE5_METRIC_MAP_V2.md,Phase 5/PHASE5_METRIC_MAP_V2.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase A - Gate Redesign/PHASE5_VISUAL_DIAGNOSTICS_SPEC.md,Phase 5/PHASE5_VISUAL_DIAGNOSTICS_SPEC.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase A - Gate Redesign/TRADE_PLACEMENT_PHASE5_TEMPLATE.md,Governance/TRADE_PLACEMENT_PHASE5_TEMPLATE.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V10_c7_boundary_map.json,Phase 5/Diagnostics/P5_V10_c7_boundary_map.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V10_c7_boundary_map_v2.json,Phase 5/Diagnostics/P5_V10_c7_boundary_map_v2.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V1_leakage_funnel.json,Phase 5/Diagnostics/P5_V1_leakage_funnel.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V2_support_ecdf.json,Phase 5/Diagnostics/P5_V2_support_ecdf.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V3_resolved_family_category_heatmap.json,Phase 5/Diagnostics/P5_V3_resolved_family_category_heatmap.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V3_resolved_family_category_heatmap_v2.json,Phase 5/Diagnostics/P5_V3_resolved_family_category_heatmap_v2.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V4_resolved_profile_coverage.json,Phase 5/Diagnostics/P5_V4_resolved_profile_coverage.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V4_resolved_profile_coverage_v2.json,Phase 5/Diagnostics/P5_V4_resolved_profile_coverage_v2.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V5_opt_sim_continuity.json,Phase 5/Diagnostics/P5_V5_opt_sim_continuity.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V5_opt_sim_continuity_v3.json,Phase 5/Diagnostics/P5_V5_opt_sim_continuity_v3.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V6_shortlist_support_profile.json,Phase 5/Diagnostics/P5_V6_shortlist_support_profile.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V6_shortlist_support_profile_v2.json,Phase 5/Diagnostics/P5_V6_shortlist_support_profile_v2.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V6_shortlist_support_profile_v3.json,Phase 5/Diagnostics/P5_V6_shortlist_support_profile_v3.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V8_gate_dashboard.json,Phase 5/Diagnostics/P5_V8_gate_dashboard.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V8_gate_dashboard_current_state.json,Phase 5/Diagnostics/P5_V8_gate_dashboard_current_state.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V8_gate_dashboard_current_state_v2.json,Phase 5/Diagnostics/P5_V8_gate_dashboard_current_state_v2.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V8_gate_dashboard_current_state_v3.json,Phase 5/Diagnostics/P5_V8_gate_dashboard_current_state_v3.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V8_gate_dashboard_final.json,Phase 5/Diagnostics/P5_V8_gate_dashboard_final.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V8_gate_dashboard_final_v2.json,Phase 5/Diagnostics/P5_V8_gate_dashboard_final_v2.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V9_scope_sensitivity.json,Phase 5/Diagnostics/P5_V9_scope_sensitivity.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase F - Visual Diagnostics/P5_V9_scope_sensitivity_v2.json,Phase 5/Diagnostics/P5_V9_scope_sensitivity_v2.json,REWIRE_TO_CANONICAL,SYMLINK
+Phase 5/Subphase G - Progress Memos/PHASE5_ARTIFACT_STATUS_LEDGER.md,Phase 5/PHASE5_ARTIFACT_STATUS_LEDGER.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 6/03 Ranking/EXPLORATORY_RESEARCH_RANKINGS_V1.csv,Phase 5/Data Tables/EXPLORATORY_RESEARCH_RANKINGS_V1.csv,REWIRE_TO_CANONICAL,SYMLINK
+Phase 6/Data Tables/C2_SCOPE_COMPARISON_TABLE.csv,Phase 5/Data Tables/C2_SCOPE_COMPARISON_TABLE.csv,REWIRE_TO_CANONICAL,SYMLINK
+Phase 6/Data Tables/C5_CONTINUITY_COMPARISON_TABLE.csv,Phase 5/Data Tables/C5_CONTINUITY_COMPARISON_TABLE.csv,REWIRE_TO_CANONICAL,SYMLINK
+Phase 6/Data Tables/PHASE5_CANONICAL_STATUS_TABLE.csv,Phase 5/Data Tables/PHASE5_CANONICAL_STATUS_TABLE.csv,REWIRE_TO_CANONICAL,SYMLINK
+Phase 6/Data Tables/STRATEGY_SCOPE_WHITELIST.csv,Phase 5/Data Tables/STRATEGY_SCOPE_WHITELIST.csv,REWIRE_TO_CANONICAL,SYMLINK
+Phase 6/Data Tables/TAXONOMY_CONTRADICTION_REPORT.csv,Phase 5/Data Tables/TAXONOMY_CONTRADICTION_REPORT.csv,REWIRE_TO_CANONICAL,SYMLINK
+Phase 6/Data Tables/WHITELIST_STRATEGY_SPEC_MAP.csv,Phase 5/Data Tables/WHITELIST_STRATEGY_SPEC_MAP.csv,REWIRE_TO_CANONICAL,SYMLINK
+Phase 6/Data Tables/WHITELIST_TAXONOMY_AUDIT.csv,Phase 5/Data Tables/WHITELIST_TAXONOMY_AUDIT.csv,REWIRE_TO_CANONICAL,SYMLINK
+Phase 7/PHASE7_FEASIBILITY_REPORT.md,Phase 7/02 Viability/PHASE7_FEASIBILITY_REPORT.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 7/PHASE7_POSITION_SIZING_POLICY.md,Phase 7/01 Economics/PHASE7_POSITION_SIZING_POLICY.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 7/PHASE7_REBASE_DECISION.md,Phase 7/03 Decision/PHASE7_REBASE_DECISION.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 7/PHASE7_RECONCILIATION_MEMO.md,Phase 7/03 Decision/PHASE7_RECONCILIATION_MEMO.md,REWIRE_TO_CANONICAL,SYMLINK
+Phase 7/PHASE7_WHITELIST_VIABILITY_TABLE.csv,Phase 7/02 Viability/PHASE7_WHITELIST_VIABILITY_TABLE.csv,REWIRE_TO_CANONICAL,SYMLINK

@@ -1,4 +1,1 @@
-universe,total,retained,survivor_ratio,leakage_exclusions,support_exclusions,other_exclusions,classification
-broad_research,966,420,0.4348,546,0,0,fragile_broad
-post_filter_candidate,420,150,0.3571,0,220,50,fragile_mid
-authoritative_placement,150,150,1.0000,0,0,0,stable_scope
+../../Phase 5/Data Tables/C2_SCOPE_COMPARISON_TABLE.csv

@@ -1,7 +1,1 @@
-family,signal_id,strategy_spec_id_pattern,deployability,notes
-sports_nba_player_points,SIG::resolved_alpha_dataset,STRAT_NO_t*_u*_v*_pc*,APPROVED_WITHIN_MONITORED_BOUNDARY,linked-only chain
-sports_nba_spread,SIG::resolved_alpha_dataset,STRAT_NO_t*_u*_v*_pc*,APPROVED_WITHIN_MONITORED_BOUNDARY,linked-only chain
-sports_nba_total_points,SIG::resolved_alpha_dataset,STRAT_NO_t*_u*_v*_pc*,APPROVED_WITHIN_MONITORED_BOUNDARY,linked-only chain
-sports_nba_player_assists,SIG::resolved_alpha_dataset,STRAT_NO_t*_u*_v*_pc*,APPROVED_WITHIN_MONITORED_BOUNDARY,linked-only chain
-sports_sgp_crosscategory,N/A,N/A,DISALLOWED_RESEARCH_ONLY,no placement authority
-sports_nba_player_rebounds,N/A,N/A,DISALLOWED_RESEARCH_ONLY,no placement authority
+../../Phase 5/Data Tables/WHITELIST_STRATEGY_SPEC_MAP.csv

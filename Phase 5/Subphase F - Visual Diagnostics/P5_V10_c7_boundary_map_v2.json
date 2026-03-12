@@ -1,10 +1,1 @@
-{
-  "sources": [
-    "WHITELIST_TAXONOMY_AUDIT.csv",
-    "TAXONOMY_CONTRADICTION_REPORT.csv",
-    "STRATEGY_SCOPE_WHITELIST.csv"
-  ],
-  "scope": "whitelist-only transfer boundary",
-  "freshness": "2026-03-10 pass",
-  "decision_question": "Is C7 transfer risk bounded enough for monitored restricted-go?"
-}
+../Diagnostics/P5_V10_c7_boundary_map_v2.json

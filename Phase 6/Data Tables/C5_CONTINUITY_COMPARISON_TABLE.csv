@@ -1,4 +1,1 @@
-scope,sim_total,opt_total,linked,unlinked_or_orphan,coverage_ratio,status
-research_stack_global,200,150,150,50,0.7500,incomplete
-placement_authoritative,150,150,150,0,1.0000,complete
-tested_to_full_chain_reference,966,150,150,816,0.1553,scope_limited
+../../Phase 5/Data Tables/C5_CONTINUITY_COMPARISON_TABLE.csv
