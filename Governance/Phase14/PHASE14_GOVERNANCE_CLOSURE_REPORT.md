@@ -1,7 +1,7 @@
 # PHASE14_GOVERNANCE_CLOSURE_REPORT.md
 
 ## Closure Status
-CONDITIONAL_PASS pending commit SHA + push confirmation writeback.
+FULL_PASS.
 
 ## Mandatory Section Gate Status
 - Section 5: PASS
@@ -11,8 +11,8 @@ CONDITIONAL_PASS pending commit SHA + push confirmation writeback.
 - Section 10: PASS
 - Section 11: PASS
 - Section 13: PASS
-- Section 14: PENDING
-- Section 15: PENDING
+- Section 14: PASS
+- Section 15: PASS
 
 ## Deliverables Check (Exact Names)
 - PHASE14_GOVERNANCE_CLOSURE_REPORT.md
@@ -31,5 +31,5 @@ CONDITIONAL_PASS pending commit SHA + push confirmation writeback.
 Superseded duplicate active artifacts are rewired as symlink aliases and registered in the supersession matrix.
 
 ## Traceability
-Commit SHA: PENDING
-Push confirmation: PENDING
+Commit SHA: `727d3ad`
+Push confirmation: `git push origin main` succeeded (`38ebae4..727d3ad`, `main -> main`).

@@ -32,5 +32,5 @@ Superseded active artifacts were converted to symlink aliases and recorded in:
 - Section 10 Supersession/migration controls: PASS
 - Section 11 Code index and code audit: PASS
 - Section 13 Closure gate criteria run: PASS
-- Section 14 Commit/push traceability: PENDING final commit/push
-- Section 15 Final validity: PENDING final traceability writeback
+- Section 14 Commit/push traceability: PASS (commit 727d3ad pushed to origin/main)
+- Section 15 Final validity: PASS
