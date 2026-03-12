@@ -1,0 +1,10 @@
+family_id,family_name,type,repo_native,materially_distinct_from_threshold_only,small_cap_viable_300usd,status_decision,primary_route,reason_summary,failure_mode_class
+F1,EA-USZ,strategy,yes,yes,yes,PROMOTE,FIX_HERE,Uncertainty-scaled directional edge with explicit support and transfer governance.,Directional+Friction
+F2,LQ-GATED,strategy,yes,yes,yes,PROMOTE,FIX_HERE,Two-stage quality/support gating improves survivability under fees and drift.,Support+Friction
+F3,CTS-BAG,strategy,yes,yes,yes,PROMOTE,TRY_ELSEWHERE,Context-specialist bagging with OOD penalty improves transfer and robustness.,Transfer+Sample
+F4,KELLY-LITE,strategy,yes,yes,borderline,REVISE,FIX_HERE,Dynamic sizing promising but unstable under noisy edge estimation in small samples.,Sizing+Sample
+F5,META-BLEND,strategy,yes,yes,borderline,REVISE,TRY_SOMETHING_NEW,Router complexity overfits in low-N contexts without monotone constraints.,Complexity+Transfer
+F6,MR-SPREAD-FADE,strategy,yes,yes,no,QUARANTINE,TRY_ELSEWHERE,Depends on synthetic microstructure proxies; not acceptable without validated depth feed.,Liquidity+Proxy
+L1,LegacyThresholdSet,strategy,yes,no,no,RETIRE,TRY_SOMETHING_NEW,Threshold-only directional family fails material distinctness and governance needs.,Design+Degeneracy
+S1,TradeDataCompositeSignals,signal,yes,yes,yes,PROMOTE,FIX_HERE,Composite uncertainty/quality/support features remain primary alpha input surface.,Signal+Governance
+S2,OrderbookOnlySignals,signal,yes,yes,no,QUARANTINE,TRY_ELSEWHERE,Orderbook-only route is secondary architecture and not robustly portable in current stack.,Liquidity+Transfer

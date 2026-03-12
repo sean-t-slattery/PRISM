@@ -1,0 +1,14 @@
+family_group,signal_or_strategy,class,auc,mi_bits_median_split,capital_spent_usd,realized_pnl_usd,roi_on_spent,hit_rate,materially_distinct,small_cap_viable_300usd,notes
+old,old_abs_edge,signal,0.3488372093023256,0.047446026008263496,15.153261,-13.153261,-0.8680152080796338,0.044444444444444446,no,no,High MI but severe friction fragility.
+old,old_directional_edge,signal,0.813953488372093,0.044461017148618207,32.22016299999999,1.7798369999999974,0.05523985089709192,0.7555555555555555,no,borderline,Direction-only lacks governance gates.
+old,old_interval_width,signal,0.1744186046511628,0.01250844347089005,0.0,0.0,, ,no,no,Useful as feature not standalone alpha.
+new,new_confidence_efficiency,signal,0.0,0.014676476294076566,2.51296,-1.5129599999999999,-0.6020629058958359,0.05555555555555555,yes,no,Needs integration with support/transfer gates.
+new,new_side_confidence,signal,0.0,0.014676476294076566,2.51296,-1.5129599999999999,-0.6020629058958359,0.05555555555555555,yes,no,Standalone form not viable under friction.
+new,new_center_overlap,signal,0.09883720930232558,0.0013709615820896694,0.0,0.0,, ,yes,yes,Best as ambiguity HOLD filter.
+new,new_lookup_integrity,signal,0.5,0.0,32.22016299999999,1.7798369999999974,0.05523985089709192,0.7555555555555555,yes,yes,Operational gate with positive governance impact.
+new,EA-USZ,strategy,,,,,,,yes,yes,Promoted strategy family.
+new,LQ-GATED,strategy,,,,,,,yes,yes,Promoted strategy family.
+new,CTS-BAG,strategy,,,,,,,yes,yes,Promoted strategy family with transfer objective.
+new,KELLY-LITE,strategy,,,,,,,yes,borderline,Revise before promotion.
+new,META-BLEND,strategy,,,,,,,yes,borderline,Revise before promotion.
+new,MR-SPREAD-FADE,strategy,,,,,,,yes,no,Quarantine pending real depth validation.

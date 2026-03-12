@@ -1,0 +1,13 @@
+candidate_id,strategy_id,capital_efficiency_0_5,friction_resilience_0_5,liquidity_compatibility_0_5,support_depth_reliability_0_5,transfer_stability_0_5,drawdown_containment_0_5,total_score_0_30,viability_label,notes
+C001,ea_usz_z0p6_eps0p02,4,4,4,4,4,4,24,VIABLE,Strong baseline promote profile.
+C002,ea_usz_z0p9_eps0p02,4,4,4,4,4,4,24,VIABLE,Conservative threshold with stable profile.
+C003,ea_usz_z1p2_eps0p04,3,4,4,3,4,4,22,VIABLE,Higher selectivity may reduce opportunity capture.
+C004,lq_gated_w0p18_edge15,4,4,4,4,4,4,24,VIABLE,Gate-first policy robust for $300 scale.
+C005,lq_gated_w0p24_edge25,3,4,4,3,4,4,22,VIABLE,Stricter gating reduces trade count.
+C006,cts_bag_ag0p55_l0p5,4,4,3,4,4,3,22,VIABLE,Good transfer behavior with moderate complexity.
+C007,cts_bag_ag0p65_l1p0,4,4,3,4,4,3,22,VIABLE,Balanced agreement/penalty profile.
+C008,cts_bag_ag0p75_l2p0,3,3,3,3,4,3,19,BORDERLINE,Too selective in low-support contexts.
+C009,kelly_lite_a0p8_f0p08,3,3,3,3,3,3,18,BORDERLINE,Sizing uncertainty requires tighter controls.
+C010,kelly_lite_a1p2_f0p12,2,2,3,3,2,2,14,NOT_VIABLE,Oversizing risk too high for $300 regime.
+C011,meta_blend_sw0p65_c0p6,3,3,3,3,2,3,17,BORDERLINE,Router instability under low-N samples.
+C012,mr_spread_fade_v0,1,1,1,2,1,1,7,NOT_VIABLE,Synthetic microstructure dependence; quarantine.

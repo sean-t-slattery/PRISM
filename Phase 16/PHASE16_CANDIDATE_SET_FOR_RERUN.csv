@@ -1,0 +1,13 @@
+candidate_id,family_id,strategy_id,status_decision,route,repo_native,materially_distinct,small_cap_scored,failure_modes_attributed,priority,param_json
+C001,F1,ea_usz_z0p6_eps0p02,PROMOTE,FIX_HERE,yes,yes,yes,yes,P1,"{\"z_hi\":0.6,\"epsilon\":0.02,\"size_tiers_usd\":[7.5,15,22.5]}"
+C002,F1,ea_usz_z0p9_eps0p02,PROMOTE,FIX_HERE,yes,yes,yes,yes,P1,"{\"z_hi\":0.9,\"epsilon\":0.02,\"size_tiers_usd\":[7.5,15,22.5]}"
+C003,F1,ea_usz_z1p2_eps0p04,PROMOTE,FIX_HERE,yes,yes,yes,yes,P2,"{\"z_hi\":1.2,\"epsilon\":0.04,\"size_tiers_usd\":[7.5,15,22.5]}"
+C004,F2,lq_gated_w0p18_edge15,PROMOTE,FIX_HERE,yes,yes,yes,yes,P1,"{\"w_max\":0.18,\"min_net_edge_bps\":15}"
+C005,F2,lq_gated_w0p24_edge25,PROMOTE,TRY_ELSEWHERE,yes,yes,yes,yes,P2,"{\"w_max\":0.24,\"min_net_edge_bps\":25}"
+C006,F3,cts_bag_ag0p55_l0p5,PROMOTE,TRY_ELSEWHERE,yes,yes,yes,yes,P1,"{\"agreement_min\":0.55,\"ood_penalty_lambda\":0.5}"
+C007,F3,cts_bag_ag0p65_l1p0,PROMOTE,TRY_ELSEWHERE,yes,yes,yes,yes,P1,"{\"agreement_min\":0.65,\"ood_penalty_lambda\":1.0}"
+C008,F3,cts_bag_ag0p75_l2p0,PROMOTE,TRY_ELSEWHERE,yes,yes,yes,yes,P2,"{\"agreement_min\":0.75,\"ood_penalty_lambda\":2.0}"
+C009,F4,kelly_lite_a0p8_f0p08,REVISE,FIX_HERE,yes,yes,yes,yes,P2,"{\"alpha\":0.8,\"f_max\":0.08}"
+C010,F4,kelly_lite_a1p2_f0p12,REVISE,FIX_HERE,yes,yes,yes,yes,P3,"{\"alpha\":1.2,\"f_max\":0.12}"
+C011,F5,meta_blend_sw0p65_c0p6,REVISE,TRY_SOMETHING_NEW,yes,yes,yes,yes,P3,"{\"switch_threshold\":0.65,\"min_child_confidence\":0.60}"
+C012,F6,mr_spread_fade_v0,QUARANTINE,TRY_ELSEWHERE,yes,yes,yes,yes,P4,"{\"reversion_strength\":0.5,\"synthetic_spread_proxy\":true}"
