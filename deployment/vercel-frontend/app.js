@@ -1,0 +1,308 @@
+(() => {
+  const API_BASE = window.__API_BASE__ || localStorage.getItem('PRISM_API_BASE') || 'http://localhost:8000';
+
+  const state = {
+    markets: [],
+    selectedMarket: null,
+    selectedRange: 'day',
+    strategyRegistry: [],
+    strategySummaries: [],
+    selectedStrategy: null,
+    cumulativePnl: [],
+    marketTrades: [],
+    playback: [],
+    leakage: [],
+    orderbook: [],
+  };
+
+  const el = (id) => document.getElementById(id);
+  const setText = (id, text) => {
+    const node = el(id);
+    if (node) node.textContent = text;
+  };
+
+  async function api(path) {
+    const r = await fetch(`${API_BASE}${path}`);
+    if (!r.ok) throw new Error(`${path} -> ${r.status}`);
+    const payload = await r.json();
+    if (payload.ok === false) throw new Error(payload.error?.message || 'API error');
+    return payload.data ?? payload;
+  }
+
+  function drawLineChart(canvas, points, yAccessor, options = {}) {
+    const ctx = canvas.getContext('2d');
+    const W = canvas.width;
+    const H = canvas.height;
+    const pad = { l: 50, r: 20, t: 20, b: 35 };
+
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = '#0f141b';
+    ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = '#30363d';
+    ctx.beginPath();
+    ctx.moveTo(pad.l, pad.t);
+    ctx.lineTo(pad.l, H - pad.b);
+    ctx.lineTo(W - pad.r, H - pad.b);
+    ctx.stroke();
+
+    if (!points || !points.length) {
+      ctx.fillStyle = '#8b949e';
+      ctx.font = '12px sans-serif';
+      ctx.fillText('No data in selected range', 20, 24);
+      return;
+    }
+
+    const xs = points.map((d) => new Date(d.timestamp).getTime());
+    const ys = points.map(yAccessor);
+    const minX = Math.min(...xs), maxX = Math.max(...xs);
+    const minY = Math.min(...ys), maxY = Math.max(...ys);
+    const x = (v) => pad.l + ((v - minX) / ((maxX - minX) || 1)) * (W - pad.l - pad.r);
+    const y = (v) => H - pad.b - ((v - minY) / ((maxY - minY) || 1)) * (H - pad.t - pad.b);
+
+    (options.leakage || []).forEach((w) => {
+      if (!w.start_time || !w.end_time) return;
+      const x1 = x(new Date(w.start_time).getTime());
+      const x2 = x(new Date(w.end_time).getTime());
+      ctx.fillStyle = 'rgba(210, 153, 34, 0.22)';
+      ctx.fillRect(Math.min(x1, x2), pad.t, Math.abs(x2 - x1), H - pad.t - pad.b);
+    });
+
+    ctx.strokeStyle = '#58a6ff';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    points.forEach((p, i) => {
+      const px = x(new Date(p.timestamp).getTime());
+      const py = y(yAccessor(p));
+      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    });
+    ctx.stroke();
+
+    (options.trades || []).forEach((t) => {
+      const px = x(new Date(t.timestamp).getTime());
+      const py = y(options.tradePriceAccessor ? options.tradePriceAccessor(t) : yAccessor(points[points.length - 1]));
+      const buy = String(t.action).toUpperCase() === 'BUY';
+      const yes = String(t.contract_side).toUpperCase() === 'YES';
+      ctx.fillStyle = buy ? '#3fb950' : '#f85149';
+      ctx.beginPath();
+      ctx.arc(px, py, 4, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = yes ? '#9be9a8' : '#ffb3b3';
+      ctx.font = '10px sans-serif';
+      ctx.fillText(`${t.action}/${t.contract_side}`, px + 6, py - 6);
+    });
+
+    ctx.fillStyle = '#8b949e';
+    ctx.font = '11px sans-serif';
+    ctx.fillText(options.yLabel || '', 6, 12);
+    ctx.fillText(options.xLabel || 'time', W - 60, H - 8);
+  }
+
+  function renderStrategySelector() {
+    const select = el('strategySelect');
+    select.innerHTML = '';
+    state.strategyRegistry.forEach((row, idx) => {
+      const strategyId = row.strategy_spec_id || row.strategy_id;
+      const opt = document.createElement('option');
+      opt.value = strategyId;
+      opt.textContent = `${strategyId} · ${row.placement_eligibility || 'UNKNOWN'}`;
+      if (!state.selectedStrategy && idx === 0) state.selectedStrategy = strategyId;
+      select.appendChild(opt);
+    });
+    select.value = state.selectedStrategy || '';
+    select.onchange = async () => {
+      state.selectedStrategy = select.value;
+      renderStrategyOverview();
+      await refreshPnlData();
+      renderStrategyPnlTable();
+      renderPnlChart();
+      await refreshMarketPanels();
+    };
+  }
+
+  function renderStrategyOverview() {
+    const row = state.strategyRegistry.find((r) => (r.strategy_spec_id || r.strategy_id) === state.selectedStrategy) || state.strategyRegistry[0];
+    const summary = state.strategySummaries.find((s) => s.strategy_id === (row?.strategy_spec_id || row?.strategy_id));
+    setText('strategySummary', row ? `${row.strategy_spec_id || row.strategy_id} (${row.placement_eligibility || 'UNKNOWN'})` : 'No strategy loaded');
+    setText('laymanExplanation', summary?.layman_description || 'Layman summary unavailable');
+    setText('strategyContexts', row ? `Allowed market contexts: ${row.allowed_market_event_context || 'not provided'}` : '');
+    setText('overviewSource', 'Source: /api/strategy-registry + /api/strategy-summaries');
+    setText('overviewFreshness', `Freshness: ${new Date().toISOString()}`);
+    setText('overviewScope', 'Scope: operable strategies only');
+  }
+
+  function renderMarketList() {
+    const ul = el('marketList');
+    const select = el('marketSelect');
+    ul.innerHTML = '';
+    select.innerHTML = '';
+
+    state.markets.forEach((m, idx) => {
+      const depth = m.full_depth_available ? 'full' : 'gap';
+      const li = document.createElement('li');
+      li.textContent = `${m.market_id} · ${m.status} · depth:${depth}`;
+      li.className = state.selectedMarket === m.market_id ? 'active' : '';
+      li.onclick = async () => {
+        state.selectedMarket = m.market_id;
+        select.value = m.market_id;
+        await refreshMarketPanels();
+      };
+      ul.appendChild(li);
+
+      const opt = document.createElement('option');
+      opt.value = m.market_id;
+      opt.textContent = m.market_id;
+      if (!state.selectedMarket && idx === 0) state.selectedMarket = m.market_id;
+      select.appendChild(opt);
+    });
+
+    select.value = state.selectedMarket || '';
+    select.onchange = async () => {
+      state.selectedMarket = select.value;
+      await refreshMarketPanels();
+    };
+
+    setText('marketSource', 'Source: /api/markets');
+    setText('marketFreshness', `Freshness: ${new Date().toISOString()}`);
+    setText('marketScope', 'Scope: resolved markets under test');
+  }
+
+  async function refreshPnlData() {
+    const strategyQuery = state.selectedStrategy ? `strategy_id=${encodeURIComponent(state.selectedStrategy)}&` : '';
+    const pnl = await api(`/api/pnl/cumulative?${strategyQuery}range=full`);
+    state.cumulativePnl = pnl.items || pnl || [];
+  }
+
+  function renderStrategyPnlTable() {
+    const body = el('strategyPnlBody');
+    body.innerHTML = '';
+    const grouped = {};
+    state.cumulativePnl.forEach((r) => {
+      grouped[r.strategy_id] = grouped[r.strategy_id] || { trades: 0, pnl: 0, wins: 0 };
+      grouped[r.strategy_id].trades += 1;
+      grouped[r.strategy_id].pnl = Number(r.cumulative_pnl || grouped[r.strategy_id].pnl);
+      if (Number(r.realized_pnl || 0) > 0) grouped[r.strategy_id].wins += 1;
+    });
+
+    Object.entries(grouped).forEach(([sid, g]) => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td>${sid}</td><td>${g.trades}</td><td>${g.pnl.toFixed(4)}</td><td>${((g.wins / Math.max(g.trades, 1)) * 100).toFixed(1)}%</td>`;
+      body.appendChild(tr);
+    });
+
+    setText('strategyPnlSource', 'Source: /api/pnl/cumulative');
+    setText('strategyPnlFreshness', `Freshness: ${new Date().toISOString()}`);
+    setText('strategyPnlScope', `Scope: ${state.selectedStrategy || 'all operable strategies'}`);
+  }
+
+  function renderOrderbookPanel() {
+    const body = el('orderbookBody');
+    body.innerHTML = '';
+    const rows = state.orderbook || [];
+    rows.slice(0, 8).forEach((r) => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td>${r.snapshot_time || '—'}</td><td>${r.depth_type || '—'}</td><td>${r.best_bid ?? '—'}</td><td>${r.best_ask ?? '—'}</td>`;
+      body.appendChild(tr);
+    });
+    const fullDepth = rows.some((r) => r.depth_type === 'FULL_DEPTH_ARCHIVE');
+    const bestOnly = rows.some((r) => r.depth_type === 'BEST_QUOTE_ONLY');
+    setText('orderbookSummary', `Coverage for ${state.selectedMarket}: ${fullDepth ? 'full-depth available' : (bestOnly ? 'best-quote only / full-depth gap' : 'no orderbook rows')}. Rows loaded: ${rows.length}.`);
+    setText('orderbookSource', `Source: /api/market/${state.selectedMarket}/orderbook`);
+    setText('orderbookFreshness', `Freshness: ${new Date().toISOString()}`);
+    setText('orderbookScope', `Scope: ${state.selectedRange}`);
+  }
+
+  async function refreshMarketPanels() {
+    if (!state.selectedMarket) return;
+    state.playback = await api(`/api/market/${encodeURIComponent(state.selectedMarket)}/playback?range=${state.selectedRange}`);
+    state.orderbook = await api(`/api/market/${encodeURIComponent(state.selectedMarket)}/orderbook?range=${state.selectedRange}`);
+    state.marketTrades = await api(`/api/market/${encodeURIComponent(state.selectedMarket)}/trades`);
+    const leak = await api(`/api/leakage-boundaries?market_id=${encodeURIComponent(state.selectedMarket)}`);
+    state.leakage = leak.items || leak;
+
+    const playbackPoints = (state.playback || []).map((p) => ({ ...p, price: Number(p.price ?? 0.5) }));
+    drawLineChart(el('playbackChart'), playbackPoints, (d) => d.price, {
+      yLabel: 'Price',
+      xLabel: 'Timestamp',
+      leakage: state.leakage,
+      trades: state.marketTrades || [],
+      tradePriceAccessor: (t) => Number(t.price ?? 0.5),
+    });
+
+    const contributionRows = state.cumulativePnl.filter((r) => r.market_id === state.selectedMarket);
+    const finalContribution = contributionRows.length ? contributionRows[contributionRows.length - 1].cumulative_pnl : 0;
+    setText('marketContribution', `Selected market ${state.selectedMarket} has ${state.marketTrades.length} canonical trade rows and current filtered cumulative contribution trace ending at ${Number(finalContribution || 0).toFixed(4)}.`);
+
+    setText('playbackSource', `Source: /api/market/${state.selectedMarket}/playback + /api/market/${state.selectedMarket}/trades + /api/leakage-boundaries`);
+    setText('playbackFreshness', `Freshness: ${new Date().toISOString()}`);
+    setText('playbackScope', `Scope: ${state.selectedRange}`);
+
+    renderOrderbookPanel();
+    renderMarketList();
+  }
+
+  function renderPnlChart() {
+    const pts = (state.cumulativePnl || []).map((r) => ({
+      timestamp: r.timestamp,
+      cumulative_pnl: Number(r.cumulative_pnl ?? 0),
+      market_id: r.market_id,
+      strategy_id: r.strategy_id,
+      realized_pnl: Number(r.realized_pnl ?? 0),
+    }));
+    drawLineChart(el('pnlChart'), pts, (d) => d.cumulative_pnl, { yLabel: 'Cumulative PnL', xLabel: 'Timestamp' });
+
+    setText('pnlSource', 'Source: /api/pnl/cumulative');
+    setText('pnlFreshness', `Freshness: ${new Date().toISOString()}`);
+    setText('pnlScope', `Scope: ${state.selectedStrategy || 'all operable strategies'}`);
+
+    el('pnlChart').onclick = (ev) => {
+      if (!pts.length) return;
+      const rect = el('pnlChart').getBoundingClientRect();
+      const x = ev.clientX - rect.left;
+      const idx = Math.max(0, Math.min(pts.length - 1, Math.round((x / rect.width) * (pts.length - 1))));
+      const p = pts[idx];
+      setText('pnlDrilldown', `Trade event @ ${p.timestamp} | market=${p.market_id} | strategy=${p.strategy_id} | realized=${p.realized_pnl.toFixed(4)} | cumulative=${p.cumulative_pnl.toFixed(4)}`);
+      if (state.selectedMarket !== p.market_id) {
+        state.selectedMarket = p.market_id;
+        renderMarketList();
+        refreshMarketPanels();
+      }
+    };
+  }
+
+  async function init() {
+    try {
+      const [markets, registry, summaries] = await Promise.all([
+        api('/api/markets'),
+        api('/api/strategy-registry'),
+        api('/api/strategy-summaries'),
+      ]);
+      state.markets = markets || [];
+      state.strategyRegistry = registry || [];
+      state.strategySummaries = summaries || [];
+
+      renderStrategySelector();
+      renderStrategyOverview();
+      renderMarketList();
+      await refreshPnlData();
+      renderPnlChart();
+      renderStrategyPnlTable();
+      await refreshMarketPanels();
+
+      setText('apiStatus', `API: connected (${API_BASE})`);
+
+      document.querySelectorAll('.range-btn').forEach((b) => {
+        b.onclick = async () => {
+          document.querySelectorAll('.range-btn').forEach((x) => x.classList.remove('active'));
+          b.classList.add('active');
+          state.selectedRange = b.dataset.range;
+          await refreshMarketPanels();
+        };
+      });
+    } catch (err) {
+      console.error(err);
+      setText('apiStatus', `API error: ${err.message}`);
+    }
+  }
+
+  init();
+})();
