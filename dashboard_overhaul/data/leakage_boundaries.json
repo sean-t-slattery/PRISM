@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "filter_name": "price_jump_guardrail",
+      "start_time": "2026-03-06T05:45:55.393510103+00:00",
+      "end_time": "2026-03-06T05:16:28+00:00",
+      "source": "incidents.pause_market",
+      "is_explicit": true
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "filter_name": "price_jump_guardrail",
+      "start_time": "2026-03-06T05:45:55.542353630+00:00",
+      "end_time": "2026-03-06T05:48:58+00:00",
+      "source": "incidents.pause_market",
+      "is_explicit": true
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "filter_name": "price_jump_guardrail",
+      "start_time": "2026-03-06T05:45:54.406029224+00:00",
+      "end_time": "2026-03-06T03:54:46+00:00",
+      "source": "incidents.pause_market",
+      "is_explicit": true
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "filter_name": "price_jump_guardrail",
+      "start_time": "2026-03-06T05:45:54.951467991+00:00",
+      "end_time": "2026-03-06T04:10:37+00:00",
+      "source": "incidents.pause_market",
+      "is_explicit": true
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "filter_name": "price_jump_guardrail",
+      "start_time": "2026-03-06T05:45:54.542600393+00:00",
+      "end_time": "2026-03-06T05:11:27+00:00",
+      "source": "incidents.pause_market",
+      "is_explicit": true
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "filter_name": "price_jump_guardrail",
+      "start_time": "2026-03-06T05:45:55.675663471+00:00",
+      "end_time": "2026-03-06T04:30:18+00:00",
+      "source": "incidents.pause_market",
+      "is_explicit": true
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "filter_name": "price_jump_guardrail",
+      "start_time": "2026-03-06T05:45:54.817749500+00:00",
+      "end_time": "2026-03-06T04:44:53+00:00",
+      "source": "incidents.pause_market",
+      "is_explicit": true
+    }
+  ]
+}

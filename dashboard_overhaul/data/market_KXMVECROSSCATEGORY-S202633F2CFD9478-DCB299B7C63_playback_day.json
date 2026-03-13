@@ -1,0 +1,14 @@
+[
+  {
+    "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+    "timestamp": "2026-03-06T01:48:58+00:00",
+    "price": 0.5,
+    "point_type": "signal"
+  },
+  {
+    "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+    "timestamp": "2026-03-06T05:48:58+00:00",
+    "price": 0.0,
+    "point_type": "resolution"
+  }
+]

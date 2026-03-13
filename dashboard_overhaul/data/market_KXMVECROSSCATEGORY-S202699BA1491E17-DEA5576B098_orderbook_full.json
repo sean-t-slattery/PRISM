@@ -1,0 +1,14 @@
+[
+  {
+    "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+    "event_ticker": NaN,
+    "snapshot_time": NaN,
+    "yes_prices": NaN,
+    "yes_sizes": NaN,
+    "no_prices": NaN,
+    "no_sizes": NaN,
+    "best_bid": null,
+    "best_ask": null,
+    "depth_type": "BEST_QUOTE_ONLY"
+  }
+]
