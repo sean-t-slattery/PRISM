@@ -1,0 +1,10 @@
+dashboard_module,source_artifact,target_surface,deployment_mode,owner_lane,go_live_dependency,status
+Strategy Overview,strategy_registry.json;strategy_summaries.json,Vercel frontend + Render backend,CANONICAL_RUNTIME,Governance + Frontend,Backend/API reachable and canonical data built,IN_PROGRESS
+Market Selector,markets.json,Vercel frontend + Render backend,CANONICAL_RUNTIME,Frontend,Backend/API reachable,IN_PROGRESS
+Market Playback,market_{market_id}_playback_{range}.json,Vercel frontend + Render backend,CANONICAL_RUNTIME,Frontend + Backend,Canonical playback jsons present,IN_PROGRESS
+Orderbook Context,market_{market_id}_orderbook_{range}.json,Vercel frontend + Render backend,CANONICAL_RUNTIME,Data Engineering + Backend,Depth coverage disclosure preserved,IN_PROGRESS
+Trade Markers,market_{market_id}_trades.json,Vercel frontend + Render backend,CANONICAL_RUNTIME,Frontend + PnL/Risk,Canonical trade rows present,IN_PROGRESS
+Cumulative PnL,pnl_cumulative.json,Vercel frontend + Render backend,CANONICAL_RUNTIME,PnL/Risk + Backend,Trade/pnl consistency pass,IN_PROGRESS
+Per-Strategy PnL,pnl_strategy.json,Vercel frontend + Render backend,CANONICAL_RUNTIME,PnL/Risk + Backend,Strategy drilldown data present,IN_PROGRESS
+Leakage Boundaries,leakage_boundaries.json,Vercel frontend + Render backend,CANONICAL_RUNTIME,Data Engineering + Frontend,Explicit boundary intervals or missingness shown,IN_PROGRESS
+Governance/QA Docs,dashboard_overhaul/*.md,Repo + reviewer workflow,DOCUMENTATION,Governance,Human review,IN_PROGRESS

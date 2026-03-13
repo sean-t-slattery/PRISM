@@ -1,0 +1,12 @@
+requirement_id,requirement,artifact,coverage_status,notes
+R1,Use Phase6 canonical deployable registry as truth,DASHBOARD_OVERHAUL_STRATEGY_REGISTRY_OPERABLE.csv,COVERED,Derived from Phase 6 deployable registry
+R2,Mark retired/quarantined/research-only with unknowns explicit,DASHBOARD_OVERHAUL_STRATEGY_REGISTRY_OPERABLE.csv,COVERED_WITH_UNKNOWNS,Unknown flags preserved instead of false defaults
+R3,No external calls,DASHBOARD_OVERHAUL_PAPER_ONLY_BOUNDARY_CHECK.md,COVERED,Local file-backed ETL/backend/frontend only
+R4,Define UI mapping for strategy statuses,DASHBOARD_OVERHAUL_STRATEGY_UI_SPEC.md,COVERED,Badge and fail-closed rules documented
+R5,QA plan and result run,DASHBOARD_OVERHAUL_QA_PLAN.md;DASHBOARD_OVERHAUL_QA_RESULTS.md,COVERED,Initial QA run completed
+R6,Governance delegation traceability,DASHBOARD_OVERHAUL_DELEGATION_LEDGER.md,COVERED,Owner lanes and director share documented
+R7,Per-market playback coverage,market_*_playback_*.json;DASHBOARD_OVERHAUL_MARKET_PLAYBACK_VIEW_REGISTRY.csv,COVERED_WITH_LIMITATION,All 7 resolved markets viewable; sparse playback points
+R8,Trade marker traceability,simulated_strategy_trades.csv;market_*_trades.json;DASHBOARD_OVERHAUL_TRADE_MARKER_SPEC.md,COVERED,Every displayed marker maps to a canonical trade row
+R9,Cumulative pnl linkage,pnl_timeseries.csv;pnl_cumulative.json;DASHBOARD_OVERHAUL_CUMULATIVE_PNL_VALIDATION.md,COVERED,Final cumulative pnl equals realized trade pnl
+R10,Full-depth resolved-market coverage,DASHBOARD_OVERHAUL_ORDERBOOK_GAP_REPORT.csv,GAP,Resolved Stage3C markets currently best-quote only
+R11,Canonical deployment folders,deployment/vercel-frontend;deployment/render-backend;DASHBOARD_OVERHAUL_DEPLOYMENT_INTEGRATION_REPORT.md,COVERED,Both deployment folders created and documented
