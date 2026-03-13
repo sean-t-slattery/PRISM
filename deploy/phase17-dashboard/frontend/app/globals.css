@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-slate-950 text-slate-100; }
+.card { @apply bg-slate-900 border border-slate-700 rounded-xl p-4; }
+.meta { @apply text-xs text-slate-400; }
