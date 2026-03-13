@@ -1,0 +1,91 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+from fastapi import FastAPI, Query, Request
+from fastapi.responses import JSONResponse
+
+from .data_access import DataAccess, DataAccessError
+from .schemas import APIEnvelope, APIError, ErrorEnvelope, HealthResponse
+
+SERVICE_NAME = "prism-dashboard-overhaul-backend"
+SERVICE_VERSION = "0.1.0"
+DATA_ROOT = Path(__file__).resolve().parents[3] / "dashboard_overhaul" / "data"
+
+app = FastAPI(title=SERVICE_NAME, version=SERVICE_VERSION)
+data_access = DataAccess(DATA_ROOT)
+
+
+@app.exception_handler(DataAccessError)
+async def data_access_exception_handler(_: Request, exc: DataAccessError) -> JSONResponse:
+    status_code = 404 if exc.code in {"MISSING_CANONICAL_DATA", "NOT_FOUND"} else 400
+    payload = ErrorEnvelope(error=APIError(code=exc.code, message=exc.message, details=exc.details))
+    return JSONResponse(status_code=status_code, content=payload.model_dump())
+
+
+@app.get("/health", response_model=HealthResponse)
+def health() -> HealthResponse:
+    missing = data_access.missing_canonical_files()
+    return HealthResponse(
+        status="ok",
+        service=SERVICE_NAME,
+        version=SERVICE_VERSION,
+        data_root=str(DATA_ROOT),
+        canonical_files_present=(len(missing) == 0),
+        missing_files=missing,
+    )
+
+
+@app.get("/api/strategy-registry", response_model=APIEnvelope)
+def strategy_registry() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_strategy_registry())
+
+
+@app.get("/api/strategy-summaries", response_model=APIEnvelope)
+def strategy_summaries() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_strategy_summaries())
+
+
+@app.get("/api/markets", response_model=APIEnvelope)
+def markets() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_markets())
+
+
+@app.get("/api/market/{market_id}/playback", response_model=APIEnvelope)
+def market_playback(market_id: str, range: str = Query("day")) -> APIEnvelope:  # noqa: A002
+    return APIEnvelope(data=data_access.get_market_playback(market_id=market_id, range_value=range))
+
+
+@app.get("/api/market/{market_id}/orderbook", response_model=APIEnvelope)
+def market_orderbook(market_id: str, range: str = Query("day")) -> APIEnvelope:  # noqa: A002
+    return APIEnvelope(data=data_access.get_market_orderbook(market_id=market_id, range_value=range))
+
+
+@app.get("/api/market/{market_id}/trades", response_model=APIEnvelope)
+def market_trades(market_id: str) -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_market_trades(market_id=market_id))
+
+
+@app.get("/api/pnl/cumulative", response_model=APIEnvelope)
+def pnl_cumulative(
+    strategy_id: str | None = Query(default=None),
+    market_id: str | None = Query(default=None),
+    range: str | None = Query(default=None),  # noqa: A002
+) -> APIEnvelope:
+    return APIEnvelope(
+        data=data_access.get_pnl_cumulative(
+            strategy_id=strategy_id,
+            market_id=market_id,
+            range_value=range,
+        )
+    )
+
+
+@app.get("/api/pnl/strategy/{strategy_id}", response_model=APIEnvelope)
+def pnl_strategy(strategy_id: str) -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_pnl_strategy(strategy_id=strategy_id))
+
+
+@app.get("/api/leakage-boundaries", response_model=APIEnvelope)
+def leakage_boundaries(market_id: str | None = Query(default=None)) -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_leakage_boundaries(market_id=market_id))

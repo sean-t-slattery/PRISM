@@ -1,0 +1,11 @@
+method,route,query_params,handler,canonical_file(s),notes
+GET,/health,,health,health checks canonical file list,No file read required except existence checks
+GET,/api/strategy-registry,,strategy_registry,strategy_registry.json,
+GET,/api/strategy-summaries,,strategy_summaries,strategy_summaries.json,
+GET,/api/markets,,markets,markets.json,
+GET,/api/market/{market_id}/playback,range=day|week|full,market_playback,market_{market_id}_playback_{range}.json,Range validated
+GET,/api/market/{market_id}/orderbook,range=day|week|full,market_orderbook,market_{market_id}_orderbook_{range}.json,Range validated
+GET,/api/market/{market_id}/trades,,market_trades,market_{market_id}_trades.json,
+GET,/api/pnl/cumulative,"strategy_id,market_id,range",pnl_cumulative,pnl_cumulative.json,Optional filters applied in-memory
+GET,/api/pnl/strategy/{strategy_id},,pnl_strategy,pnl_strategy.json,Returns NOT_FOUND if missing strategy_id
+GET,/api/leakage-boundaries,market_id,leakage_boundaries,leakage_boundaries.json,Optional market filter
