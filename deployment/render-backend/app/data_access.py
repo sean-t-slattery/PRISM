@@ -1,0 +1,163 @@
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any, Iterable, Literal, Optional
+
+RangeParam = Literal["day", "week", "full"]
+VALID_RANGES = {"day", "week", "full"}
+
+
+class DataAccessError(Exception):
+    def __init__(self, code: str, message: str, details: Optional[dict[str, Any]] = None) -> None:
+        super().__init__(message)
+        self.code = code
+        self.message = message
+        self.details = details or {}
+
+
+@dataclass(frozen=True)
+class CanonicalFiles:
+    strategy_registry: str = "strategy_registry.json"
+    strategy_summaries: str = "strategy_summaries.json"
+    markets: str = "markets.json"
+    pnl_cumulative: str = "pnl_cumulative.json"
+    pnl_strategy: str = "pnl_strategy.json"
+    leakage_boundaries: str = "leakage_boundaries.json"
+
+
+class DataAccess:
+    def __init__(self, data_root: Path) -> None:
+        self.data_root = data_root
+        self.files = CanonicalFiles()
+
+    def canonical_files(self) -> list[str]:
+        return [
+            self.files.strategy_registry,
+            self.files.strategy_summaries,
+            self.files.markets,
+            self.files.pnl_cumulative,
+            self.files.pnl_strategy,
+            self.files.leakage_boundaries,
+        ]
+
+    def missing_canonical_files(self) -> list[str]:
+        return [name for name in self.canonical_files() if not (self.data_root / name).exists()]
+
+    def _resolve_required_file(self, filename: str) -> Path:
+        path = self.data_root / filename
+        if not path.exists():
+            raise DataAccessError(
+                code="MISSING_CANONICAL_DATA",
+                message="Required dashboard_overhaul ETL output is missing.",
+                details={"required_file": filename, "data_root": str(self.data_root)},
+            )
+        return path
+
+    def _read_json(self, filename: str) -> Any:
+        path = self._resolve_required_file(filename)
+        try:
+            with path.open("r", encoding="utf-8") as f:
+                return json.load(f)
+        except json.JSONDecodeError as exc:
+            raise DataAccessError(
+                code="INVALID_JSON",
+                message="Canonical ETL output is not valid JSON.",
+                details={"file": filename, "error": str(exc)},
+            ) from exc
+
+    def get_strategy_registry(self) -> Any:
+        return self._read_json(self.files.strategy_registry)
+
+    def get_strategy_summaries(self) -> Any:
+        return self._read_json(self.files.strategy_summaries)
+
+    def get_markets(self) -> Any:
+        return self._read_json(self.files.markets)
+
+    def _validate_range(self, range_value: str) -> None:
+        if range_value not in VALID_RANGES:
+            raise DataAccessError(
+                code="INVALID_RANGE",
+                message="Invalid range. Use one of: day, week, full.",
+                details={"range": range_value, "allowed": sorted(VALID_RANGES)},
+            )
+
+    def _read_market_range_file(self, market_id: str, suffix: str, range_value: str) -> Any:
+        self._validate_range(range_value)
+        filename = f"market_{market_id}_{suffix}_{range_value}.json"
+        return self._read_json(filename)
+
+    def get_market_playback(self, market_id: str, range_value: str) -> Any:
+        return self._read_market_range_file(market_id, "playback", range_value)
+
+    def get_market_orderbook(self, market_id: str, range_value: str) -> Any:
+        return self._read_market_range_file(market_id, "orderbook", range_value)
+
+    def get_market_trades(self, market_id: str) -> Any:
+        return self._read_json(f"market_{market_id}_trades.json")
+
+    def get_pnl_cumulative(
+        self,
+        strategy_id: Optional[str],
+        market_id: Optional[str],
+        range_value: Optional[str],
+    ) -> Any:
+        data = self._read_json(self.files.pnl_cumulative)
+        if isinstance(data, list):
+            items: Iterable[Any] = data
+        else:
+            items = data.get("items", []) if isinstance(data, dict) else []
+
+        if range_value is not None:
+            self._validate_range(range_value)
+
+        filtered = []
+        for row in items:
+            if not isinstance(row, dict):
+                continue
+            if strategy_id is not None and str(row.get("strategy_id")) != strategy_id:
+                continue
+            if market_id is not None and str(row.get("market_id")) != market_id:
+                continue
+            if range_value is not None and str(row.get("range")) != range_value:
+                continue
+            filtered.append(row)
+
+        return {"items": filtered, "count": len(filtered)}
+
+    def get_pnl_strategy(self, strategy_id: str) -> Any:
+        data = self._read_json(self.files.pnl_strategy)
+        if isinstance(data, dict):
+            if strategy_id in data:
+                return data[strategy_id]
+            items = data.get("items")
+            if isinstance(items, list):
+                matches = [x for x in items if isinstance(x, dict) and str(x.get("strategy_id")) == strategy_id]
+                if matches:
+                    return {"items": matches, "count": len(matches)}
+        raise DataAccessError(
+            code="NOT_FOUND",
+            message="No strategy PnL data found for strategy_id.",
+            details={"strategy_id": strategy_id},
+        )
+
+    def get_leakage_boundaries(self, market_id: Optional[str]) -> Any:
+        data = self._read_json(self.files.leakage_boundaries)
+        if market_id is None:
+            return data
+
+        if isinstance(data, dict):
+            if market_id in data:
+                return data[market_id]
+            items = data.get("items")
+            if isinstance(items, list):
+                matches = [x for x in items if isinstance(x, dict) and str(x.get("market_id")) == market_id]
+                return {"items": matches, "count": len(matches)}
+
+        if isinstance(data, list):
+            matches = [x for x in data if isinstance(x, dict) and str(x.get("market_id")) == market_id]
+            return {"items": matches, "count": len(matches)}
+
+        return {"items": [], "count": 0}
