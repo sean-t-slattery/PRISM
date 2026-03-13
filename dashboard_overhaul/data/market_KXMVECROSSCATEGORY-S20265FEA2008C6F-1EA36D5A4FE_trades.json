@@ -1,0 +1,28 @@
+[
+  {
+    "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-ENTRY",
+    "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+    "timestamp": "2026-03-06T02:54:46+00:00",
+    "action": "BUY",
+    "contract_side": "NO",
+    "qty": 1.0,
+    "price": 0.5,
+    "position_effect": "OPEN",
+    "realized_pnl": 0.0,
+    "unrealized_pnl": 0.0
+  },
+  {
+    "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-EXIT",
+    "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+    "timestamp": "2026-03-06T03:54:46+00:00",
+    "action": "SELL",
+    "contract_side": "NO",
+    "qty": 1.0,
+    "price": 1.0,
+    "position_effect": "CLOSE",
+    "realized_pnl": 0.5,
+    "unrealized_pnl": 0.0
+  }
+]

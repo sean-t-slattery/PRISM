@@ -1,0 +1,5 @@
+source_view,interaction,target_view,join_key,notes
+cumulative_pnl_chart,click_point,trade_event_detail,timestamp+market_id+strategy_id,Nearest-point drilldown
+strategy_overview,select_strategy,cumulative_pnl_chart,strategy_id,Filters pnl series
+market_list,select_market,market_playback,market_id,Loads playback/orderbook/trades
+market_playback,selected_market,cumulative_pnl_chart,market_id,Supports market contribution tracing

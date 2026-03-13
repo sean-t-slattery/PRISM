@@ -1,0 +1,28 @@
+[
+  {
+    "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-ENTRY",
+    "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+    "timestamp": "2026-03-06T04:48:58+00:00",
+    "action": "BUY",
+    "contract_side": "NO",
+    "qty": 1.0,
+    "price": 0.5,
+    "position_effect": "OPEN",
+    "realized_pnl": 0.0,
+    "unrealized_pnl": 0.0
+  },
+  {
+    "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-EXIT",
+    "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+    "timestamp": "2026-03-06T05:48:58+00:00",
+    "action": "SELL",
+    "contract_side": "NO",
+    "qty": 1.0,
+    "price": 1.0,
+    "position_effect": "CLOSE",
+    "realized_pnl": 0.5,
+    "unrealized_pnl": 0.0
+  }
+]

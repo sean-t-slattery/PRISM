@@ -1,0 +1,1502 @@
+[
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.2_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.2_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.2_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.2_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.2_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.2_v25_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.3_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.3_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.3_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.3_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.3_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.3_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.4_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.4_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.4_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.4_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.4_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.4_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.5_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.5_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.5_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.5_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.5_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.5_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.65_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.65_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.65_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.65_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.65_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.65_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.8_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.8_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.8_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.8_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.8_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.8_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u0.8_v25_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u1.0_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u1.0_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u1.0_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u1.0_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u1.0_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u1.0_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.01_u1.0_v25_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.2_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.2_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.2_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.2_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.2_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.2_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.3_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.3_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.3_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.3_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.3_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.3_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.4_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.4_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.4_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.4_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.4_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.4_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.5_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.5_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.5_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.5_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.5_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.5_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.65_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.65_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.65_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.65_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.65_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.65_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.8_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.8_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.8_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.8_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.8_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u0.8_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u1.0_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u1.0_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u1.0_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u1.0_v10_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u1.0_v10_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.02_u1.0_v10_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.2_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.2_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.2_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.3_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.3_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.3_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.4_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.4_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.4_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.5_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.5_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.5_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.65_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.65_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.65_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.8_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.8_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u0.8_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u1.0_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u1.0_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.03_u1.0_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.2_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.2_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.2_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.3_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.3_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.3_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.4_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.4_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.4_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.5_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.5_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.5_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.65_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.65_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.65_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.8_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.8_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u0.8_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u1.0_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u1.0_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_NO_t0.0_u1.0_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.2_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.2_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.2_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.3_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.3_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.3_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.4_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.4_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.4_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.5_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.5_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.5_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.65_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.65_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.65_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.8_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u0.8_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u1.0_v0_pc3",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u1.0_v0_pc5",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_spec_id": "STRAT_YES_t0.0_u1.0_v0_pc8",
+    "signal_id": "SIG::resolved_alpha_dataset",
+    "placement_eligibility": "ELIGIBLE_MONITORED_RESTRICTED_GO",
+    "allowed_market_event_context": "sports_nba_player_points|sports_nba_spread|sports_nba_total_points|sports_nba_player_assists",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  }
+]

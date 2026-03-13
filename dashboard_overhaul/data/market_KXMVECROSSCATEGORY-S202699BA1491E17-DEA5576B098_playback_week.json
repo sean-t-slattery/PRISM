@@ -1,0 +1,14 @@
+[
+  {
+    "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+    "timestamp": "2026-03-06T00:10:37+00:00",
+    "price": 0.5,
+    "point_type": "signal"
+  },
+  {
+    "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+    "timestamp": "2026-03-06T04:10:37+00:00",
+    "price": 0.0,
+    "point_type": "resolution"
+  }
+]

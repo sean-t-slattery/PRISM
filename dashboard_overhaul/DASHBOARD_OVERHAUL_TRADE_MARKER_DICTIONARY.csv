@@ -1,0 +1,10 @@
+field,meaning,example
+trade_id,Canonical trade record id,KXMARKET-ENTRY
+market_id,Canonical market identifier,KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D
+strategy_id,Canonical strategy identifier,STRAT_NO_t0.01_u0.2_v0_pc3
+action,Execution direction,BUY
+contract_side,Contract side selected,YES
+qty,Contracts traded,1.0
+price,Execution price in dollars,0.5
+position_effect,Open or close impact,OPEN
+realized_pnl,Realized pnl contribution,0.0

@@ -1,0 +1,3 @@
+view_id,scope,selector,primary_data,secondary_data,range_support,drill_links,coverage_status,notes
+market_playback_main,market,market_id,market_{market_id}_playback_{range}.json,market_{market_id}_trades.json;leakage_boundaries.json,day|week|full,cumulative_pnl;strategy_overview,ACTIVE,Sparse playback until full-depth resolved coverage arrives
+market_orderbook_context,market,market_id,market_{market_id}_orderbook_{range}.json,market_{market_id}_playback_{range}.json,day|week|full,market_playback_main,ACTIVE,Best-quote only for current resolved Stage3C markets

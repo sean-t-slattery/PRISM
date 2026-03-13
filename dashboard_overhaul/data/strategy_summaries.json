@@ -1,0 +1,1352 @@
+[
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.2_v25_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u0.8_v25_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.01_u1.0_v25_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc3",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc5",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  },
+  {
+    "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc8",
+    "technical_description": "Whitelist constrained directional contract strategy",
+    "layman_description": "Makes controlled YES/NO contract calls using bounded rules.",
+    "operable_now": true,
+    "retired_flag": "UNKNOWN",
+    "quarantined_flag": "UNKNOWN",
+    "research_only_flag": false
+  }
+]
