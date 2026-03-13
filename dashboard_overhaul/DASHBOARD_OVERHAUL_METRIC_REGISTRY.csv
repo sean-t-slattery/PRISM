@@ -1,0 +1,7 @@
+metric_id,label,source_file,api_surface,panel,decision_question
+metric_market_price,Playback price,market_{market_id}_playback_{range}.json,/api/market/{market_id}/playback,Market Playback,How did price evolve?
+metric_trade_marker,Trade marker,market_{market_id}_trades.json,/api/market/{market_id}/trades,Market Playback,What trade happened here?
+metric_leakage_window,Leakage boundary,leakage_boundaries.json,/api/leakage-boundaries,Market Playback,Where is leakage filter applied?
+metric_cumulative_pnl,Cumulative PnL,pnl_cumulative.json,/api/pnl/cumulative,Cumulative PnL,Why did total PnL move?
+metric_strategy_pnl,Per-strategy PnL,pnl_strategy.json,/api/pnl/strategy/{strategy_id},Per-Strategy PnL,Which strategy contributed?
+metric_operable_strategy,Operable strategy registry,strategy_registry.json,/api/strategy-registry,Strategy Overview,Which strategies are operable?

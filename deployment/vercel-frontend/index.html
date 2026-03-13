@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRISM Dashboard Overhaul · Workstream 7</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>PRISM Dashboard</h1>
+      <p class="muted">Workstream 7 frontend foundation (Vercel static app)</p>
+    </div>
+    <div class="api-status" id="apiStatus">API: connecting…</div>
+  </header>
+
+  <main class="grid">
+    <section class="card" id="strategyOverviewCard">
+      <h2>Strategy Overview</h2>
+      <label for="strategySelect">Select operable strategy</label>
+      <select id="strategySelect"></select>
+      <p id="strategySummary" class="lead"></p>
+      <h3>In plain English</h3>
+      <p id="laymanExplanation"></p>
+      <p id="strategyContexts" class="small"></p>
+      <div class="meta-row">
+        <span class="tag" id="overviewSource">Source: —</span>
+        <span class="tag" id="overviewFreshness">Freshness: —</span>
+        <span class="tag" id="overviewScope">Scope: —</span>
+      </div>
+    </section>
+
+    <section class="card" id="marketPanel">
+      <h2>Markets</h2>
+      <label for="marketSelect">Select market</label>
+      <select id="marketSelect"></select>
+      <ul id="marketList" class="market-list"></ul>
+      <div class="meta-row">
+        <span class="tag" id="marketSource">Source: —</span>
+        <span class="tag" id="marketFreshness">Freshness: —</span>
+        <span class="tag" id="marketScope">Scope: —</span>
+      </div>
+    </section>
+
+    <section class="card wide" id="playbackPanel">
+      <div class="panel-head">
+        <h2>Market Playback</h2>
+        <div class="toggle-group" role="group" aria-label="Playback range">
+          <button class="range-btn active" data-range="day">Day</button>
+          <button class="range-btn" data-range="week">Week</button>
+          <button class="range-btn" data-range="full">Full</button>
+        </div>
+      </div>
+      <canvas id="playbackChart" width="1100" height="320"></canvas>
+      <p class="small">Includes leakage filter boundaries and trade markers (buy/sell + YES/NO semantics).</p>
+      <div class="legend">
+        <span><i class="line"></i> Price path</span>
+        <span><i class="band"></i> Leakage boundary</span>
+        <span><i class="buy"></i> Buy marker</span>
+        <span><i class="sell"></i> Sell marker</span>
+      </div>
+      <div id="marketContribution" class="drilldown">Market contribution to cumulative PnL will appear here.</div>
+      <div class="meta-row">
+        <span class="tag" id="playbackSource">Source: —</span>
+        <span class="tag" id="playbackFreshness">Freshness: —</span>
+        <span class="tag" id="playbackScope">Scope: —</span>
+      </div>
+    </section>
+
+    <section class="card wide" id="orderbookPanel">
+      <h2>Orderbook Context</h2>
+      <div id="orderbookSummary" class="drilldown">Orderbook coverage summary will appear here.</div>
+      <table>
+        <thead>
+          <tr><th>Snapshot time</th><th>Depth type</th><th>Best bid</th><th>Best ask</th></tr>
+        </thead>
+        <tbody id="orderbookBody"></tbody>
+      </table>
+      <div class="meta-row">
+        <span class="tag" id="orderbookSource">Source: —</span>
+        <span class="tag" id="orderbookFreshness">Freshness: —</span>
+        <span class="tag" id="orderbookScope">Scope: —</span>
+      </div>
+    </section>
+
+    <section class="card wide" id="pnlPanel">
+      <h2>Cumulative PnL</h2>
+      <canvas id="pnlChart" width="1100" height="280"></canvas>
+      <div id="pnlDrilldown" class="drilldown">Click a point in the PnL chart for trade drilldown.</div>
+      <div class="meta-row">
+        <span class="tag" id="pnlSource">Source: —</span>
+        <span class="tag" id="pnlFreshness">Freshness: —</span>
+        <span class="tag" id="pnlScope">Scope: —</span>
+      </div>
+    </section>
+
+    <section class="card" id="strategyPnlPanel">
+      <h2>Per-Strategy PnL</h2>
+      <table>
+        <thead>
+          <tr><th>Strategy</th><th>Trades</th><th>PnL</th><th>Win Rate</th></tr>
+        </thead>
+        <tbody id="strategyPnlBody"></tbody>
+      </table>
+      <div class="meta-row">
+        <span class="tag" id="strategyPnlSource">Source: —</span>
+        <span class="tag" id="strategyPnlFreshness">Freshness: —</span>
+        <span class="tag" id="strategyPnlScope">Scope: —</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
