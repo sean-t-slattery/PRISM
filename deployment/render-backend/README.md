@@ -6,6 +6,10 @@ FastAPI backend for Workstream 8. This service is **paper-only** and serves ETL-
 
 No external API calls are used.
 
+CORS is enabled for local dev and Vercel-hosted frontends via:
+- `ALLOWED_ORIGINS` (optional comma-separated explicit allowlist)
+- `ALLOWED_ORIGIN_REGEX` (default: `https://.*\\.vercel\\.app`)
+
 ## Structure
 
 ```text

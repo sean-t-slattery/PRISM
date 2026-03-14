@@ -1,8 +1,10 @@
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 from fastapi import FastAPI, Query, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from .data_access import DataAccess, DataAccessError
@@ -14,6 +16,24 @@ DATA_ROOT = Path(__file__).resolve().parents[3] / "dashboard_overhaul" / "data"
 
 app = FastAPI(title=SERVICE_NAME, version=SERVICE_VERSION)
 data_access = DataAccess(DATA_ROOT)
+
+DEFAULT_ALLOWED_ORIGINS = [
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
+    "https://prism-tan-pi.vercel.app",
+]
+allowed_origins_env = [x.strip() for x in os.getenv("ALLOWED_ORIGINS", "").split(",") if x.strip()]
+allowed_origins = allowed_origins_env or DEFAULT_ALLOWED_ORIGINS
+allowed_origin_regex = os.getenv("ALLOWED_ORIGIN_REGEX", r"https://.*\.vercel\.app")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=allowed_origins,
+    allow_origin_regex=allowed_origin_regex,
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 
 @app.exception_handler(DataAccessError)

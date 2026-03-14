@@ -1,5 +1,9 @@
 (() => {
-  const API_BASE = window.__API_BASE__ || localStorage.getItem('PRISM_API_BASE') || 'http://localhost:8000';
+  const metaApiBase = document.querySelector('meta[name="prism-api-base"]')?.getAttribute('content')?.trim();
+  const globalApiBase = (typeof window !== 'undefined' && typeof window.__API_BASE__ === 'string')
+    ? window.__API_BASE__.trim()
+    : '';
+  const API_BASE = globalApiBase || metaApiBase || localStorage.getItem('PRISM_API_BASE') || 'http://localhost:8000';
 
   const state = {
     markets: [],
