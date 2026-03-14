@@ -1,0 +1,4982 @@
+[
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-09T21:56:06Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-09T22:56:36Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-10T02:27:17Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-10T02:34:30Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-10T02:51:07Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-10T03:00:45Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-10T03:09:03Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-10T03:14:58Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-10T14:39:04Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-10T18:13:08Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-10T23:53:43Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-11T13:00:02Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-11T13:00:04Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-11-27T17:27:40Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-11T21:04:56Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-11T22:12:24Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-11T22:26:51Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-11T22:34:05Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-11T22:41:17Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-11T22:48:29Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-11T22:55:40Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T00:37:47Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T00:50:17Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T03:17:54Z",
+    "price": 0.18,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T03:17:54Z",
+    "price": 0.25,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T03:17:54Z",
+    "price": 0.24,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T07:37:50Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T07:41:57Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T07:49:49Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T07:49:51Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T07:49:51Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T07:57:46Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T07:57:48Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-12T13:09:02Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-13T23:06:05Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-14T02:45:57Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-16T18:46:43Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-25T23:49:35Z",
+    "price": 0.09,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-26T13:00:02Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-26T13:00:04Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-26T13:04:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-27T02:37:50Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-27T15:12:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2024-12-30T23:56:02Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-01T15:18:12Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-01T15:18:12Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-03T17:33:51Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-04T19:59:04Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-05T02:36:27Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-05T02:36:29Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-05T02:43:10Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-05T04:18:27Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-05T04:18:30Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-05T04:21:52Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-05T04:24:28Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-07T15:19:28Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-07T15:40:37Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-07T15:41:30Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-07T15:41:33Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-07T15:42:01Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-07T15:42:11Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-07T15:42:14Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-10T15:01:00Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-10T15:01:00Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-14T14:59:52Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-14T14:59:52Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-14T14:59:53Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-14T14:59:55Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-14T14:59:58Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-22T15:27:22Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-01-31T18:31:56Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-07T19:35:37Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-07T19:35:37Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-12T19:25:17Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-13T15:40:55Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-13T15:40:55Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-13T15:40:55Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-13T20:49:19Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-15T14:01:48Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-16T14:59:26Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-16T15:04:52Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-02-20T16:14:14Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-04-02T04:38:36Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-04-04T18:50:09Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-04-04T18:50:09Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-06-10T03:14:49Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-06-19T00:46:54Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-06-19T00:47:42Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-06-19T00:47:42Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-06-19T00:47:42Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-06-19T00:47:42Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-06-19T00:47:42Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-07T12:01:10Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-15T05:21:07Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-15T05:21:07Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-15T05:21:07Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-15T05:21:07Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-23T00:30:20Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-24T16:18:05Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-28T06:19:34Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-31T03:44:05Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-31T23:36:52Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-07-31T23:36:52Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-01T12:00:00Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-01T18:15:34Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-03T18:36:12Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-03T18:47:51Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-03T18:47:52Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-04T13:03:37Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-04T20:08:48Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-05T02:39:33Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-05T23:52:36Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-06T02:40:40Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-06T21:05:19Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-06T21:05:19Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-06T21:05:19Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-06T21:05:19Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-07T13:41:46Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-07T13:41:46Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-09T22:12:29Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T00:23:36Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T00:23:38Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T00:23:39Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T00:23:41Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T00:23:52Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T00:24:51Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T00:25:17Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T00:25:19Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T00:30:38Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T03:12:07Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T03:53:55Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T12:00:00Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T12:00:01Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T13:35:32Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-11T22:07:43Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-12T18:37:48Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-12T18:54:33Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-12T20:57:49Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T16:27:26Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T16:28:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T16:28:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T16:28:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T16:28:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T16:28:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T16:28:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T16:28:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T16:29:10Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-13T17:51:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-16T13:18:36Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-16T20:53:48Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-17T00:29:20Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-20T13:02:39Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-20T13:43:05Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-28T02:33:13Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-28T02:33:13Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-08-29T14:47:09Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-05T11:54:57Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-05T11:54:57Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-05T11:54:57Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-05T12:05:09Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-06T06:51:41Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-09T00:36:15Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-09T06:52:01Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-10T06:57:11Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-12T01:10:19Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-15T04:25:53Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-15T18:32:18Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-16T12:34:38Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-20T00:38:46Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-22T15:29:55Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-22T15:30:15Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-22T16:27:59Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-23T12:02:47Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-23T12:33:40Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-23T15:26:54Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-23T15:27:37Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-23T15:27:37Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-24T12:53:55Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T11:59:52Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T12:06:13Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T12:08:03Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T12:14:13Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T12:34:11Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T12:38:39Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T13:43:18Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T13:47:11Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T18:18:00Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T18:39:14Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T18:40:43Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T19:11:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T20:22:57Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T20:22:57Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T20:23:13Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T20:46:48Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T20:51:54Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-26T20:51:54Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-28T17:19:49Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-29T19:09:43Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-30T06:30:58Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-09-30T13:47:30Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-01T01:56:34Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-01T14:10:09Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-01T15:05:05Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-01T22:19:53Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T00:07:30Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:11:08Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:28:07Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:29:20Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:29:20Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:29:24Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:29:43Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:31:23Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:31:41Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:35:41Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:36:16Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T20:50:20Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T22:20:15Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-03T22:27:47Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-04T00:04:19Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-04T06:03:29Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-04T14:17:50Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-05T01:46:36Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-05T01:52:06Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-05T02:35:30Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-05T20:11:06Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-05T23:11:29Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T03:34:25Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T04:55:30Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T04:55:30Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T05:58:46Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T14:15:16Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T16:33:09Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T16:57:54Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T18:10:44Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T18:10:44Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T18:11:14Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T18:11:35Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T18:12:35Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T18:29:13Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T21:40:24Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T21:45:55Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T22:28:05Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-06T23:06:43Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T00:43:40Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T04:13:29Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T04:15:07Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T04:23:05Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T04:36:31Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T19:07:15Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T19:07:27Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T19:07:27Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T20:42:24Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T21:31:48Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-07T21:31:48Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-08T10:33:00Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-08T13:25:06Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-08T13:47:27Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-08T15:14:48Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-08T15:24:02Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-08T22:05:53Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-08T22:06:29Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-09T00:00:17Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-09T12:21:01Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-09T18:34:09Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-10T04:20:25Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-10T13:32:26Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-10T15:02:46Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-10T15:39:09Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-10T16:00:28Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-10T19:55:04Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-10T19:55:04Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-10T19:55:04Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-11T02:26:19Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-11T15:18:28Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-11T23:38:43Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-11T23:38:43Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-12T13:20:45Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-12T13:21:24Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-12T13:21:53Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-12T13:29:30Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-12T14:13:18Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-13T01:34:07Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T03:36:09Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T03:52:58Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T05:44:46Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T11:58:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T11:58:34Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T11:58:34Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T13:49:02Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T13:56:03Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T14:06:47Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T14:09:30Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T16:05:31Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T16:05:31Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T17:34:11Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T18:02:05Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T20:52:34Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T20:52:34Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-14T21:49:23Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-15T04:44:19Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-15T14:40:40Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-15T14:42:45Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-15T14:43:09Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-15T16:07:44Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-15T22:38:19Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-16T16:04:54Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T06:20:25Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T06:20:26Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T10:24:55Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T10:24:57Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T10:25:00Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T12:51:25Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T12:51:46Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T12:51:46Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T17:27:51Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T17:28:21Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-17T17:43:28Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-18T17:35:51Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-18T19:01:16Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-19T21:30:05Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-20T05:08:41Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-20T05:09:13Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-20T17:29:13Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-20T23:30:51Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-21T03:26:43Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-21T23:48:56Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-22T15:50:19Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-23T02:30:01Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-23T02:33:36Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-23T12:44:36Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-23T12:44:57Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-23T12:45:50Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-23T18:01:56Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-23T22:12:38Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-23T22:16:11Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-23T22:16:11Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-24T02:36:25Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-24T13:59:47Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-25T02:20:01Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-25T04:06:05Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-25T04:58:38Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-25T04:58:38Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-25T16:57:11Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-26T01:19:58Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-26T14:48:24Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-26T16:09:13Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-26T17:05:18Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-26T20:33:37Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-26T22:42:32Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-27T05:07:43Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-27T05:36:50Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-27T14:34:03Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-27T16:01:32Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-27T16:09:36Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-27T16:09:47Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-27T17:34:53Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-27T19:02:11Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T00:06:04Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T03:09:07Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T03:09:07Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T12:43:36Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T13:25:10Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T20:08:27Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T20:08:27Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T21:28:19Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T21:28:36Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T21:28:36Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T21:28:51Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T21:29:51Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T22:01:20Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-28T22:03:12Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T00:50:35Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T02:32:54Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T11:59:08Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T13:42:37Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T14:16:48Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T14:16:48Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T14:18:28Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T16:40:17Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T16:40:17Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T18:44:40Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T18:44:40Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T20:23:02Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T21:07:45Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-29T21:39:11Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-30T00:54:53Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-30T03:09:52Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-30T05:43:23Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-30T05:43:51Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-30T14:57:01Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-30T15:44:15Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-30T15:44:15Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-30T16:07:30Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-30T16:07:30Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T00:10:48Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T03:35:11Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T03:38:58Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T03:38:58Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T06:04:31Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T12:14:15Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T12:14:15Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T12:15:10Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T12:31:00Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T12:34:32Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T12:53:05Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T12:54:04Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-10-31T12:54:54Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-01T01:12:45Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-01T01:12:45Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-01T01:12:45Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-01T01:13:42Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-01T12:59:22Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-01T14:35:42Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-01T17:28:15Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-02T03:32:40Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-02T05:57:11Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-02T06:41:57Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-02T18:06:12Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-02T18:06:12Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T02:58:43Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T03:21:05Z",
+    "price": 0.09,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T03:21:05Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T03:21:05Z",
+    "price": 0.09,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T05:36:12Z",
+    "price": 0.09,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T13:13:35Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T14:10:15Z",
+    "price": 0.09,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T14:36:10Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T14:37:13Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T14:37:13Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T14:55:36Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T16:07:00Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T17:39:40Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T17:39:40Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T17:41:05Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T17:41:05Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T17:59:28Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T17:59:28Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T18:57:42Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T18:57:42Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:32:03Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:32:03Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:32:18Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:32:18Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:32:38Z",
+    "price": 0.1,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:32:38Z",
+    "price": 0.1,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:32:48Z",
+    "price": 0.11,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:32:59Z",
+    "price": 0.12,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:32:59Z",
+    "price": 0.12,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:41:30Z",
+    "price": 0.12,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T22:41:40Z",
+    "price": 0.11,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T23:02:56Z",
+    "price": 0.1,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T23:03:16Z",
+    "price": 0.09,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T23:13:25Z",
+    "price": 0.12,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-03T23:16:26Z",
+    "price": 0.1,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T00:54:44Z",
+    "price": 0.1,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T01:22:36Z",
+    "price": 0.12,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T01:22:36Z",
+    "price": 0.12,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T01:22:36Z",
+    "price": 0.12,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T02:16:50Z",
+    "price": 0.11,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T02:29:27Z",
+    "price": 0.12,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T03:35:00Z",
+    "price": 0.13,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T05:09:20Z",
+    "price": 0.11,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T05:25:13Z",
+    "price": 0.1,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T05:25:13Z",
+    "price": 0.1,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T05:25:13Z",
+    "price": 0.1,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:38:44Z",
+    "price": 0.1,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:25Z",
+    "price": 0.09,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:25Z",
+    "price": 0.09,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:44Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:44Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:44Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:57Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:57Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:57Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:57Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:39:57Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:41:23Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:41:23Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T06:41:23Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T07:12:23Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T07:12:23Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T13:01:36Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T13:52:09Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T13:52:09Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T14:40:22Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T14:40:22Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T17:51:25Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T18:20:42Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T18:22:56Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T19:53:27Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T19:53:27Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T20:29:39Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-04T20:50:46Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T01:45:37Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T02:48:36Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T03:28:32Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T04:44:41Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T04:46:18Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T04:46:18Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T14:54:56Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T17:23:37Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T22:31:47Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T22:32:01Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T22:33:08Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-05T22:33:17Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T02:22:46Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T02:33:25Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T02:54:20Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T05:17:03Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T05:17:03Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T05:17:03Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T05:17:03Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T05:17:03Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T05:17:03Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T06:23:59Z",
+    "price": 0.08,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T13:46:20Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T14:24:56Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T14:24:56Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T14:24:56Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T15:50:15Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T15:52:59Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T15:53:01Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T15:53:21Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T15:53:24Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T16:28:09Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T16:28:09Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T16:28:09Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T16:28:09Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T16:28:09Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T16:28:09Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T16:28:09Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T18:39:14Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T21:09:45Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T21:09:45Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T21:09:45Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T21:10:30Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-06T23:01:19Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T06:20:51Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T06:34:39Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T06:34:39Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T06:34:39Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T06:34:39Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T07:55:24Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T07:55:24Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T07:55:24Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T12:57:28Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T12:57:28Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T12:57:28Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T14:55:40Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T14:55:40Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T16:33:33Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T19:45:32Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T19:45:32Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T20:14:54Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T21:12:06Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T21:12:06Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T21:12:27Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T21:12:27Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T21:12:27Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T21:12:54Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T21:12:54Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T21:13:04Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T22:16:54Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T22:16:54Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T22:16:54Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T22:16:54Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-07T22:17:20Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T00:11:16Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T00:11:33Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T00:11:33Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T00:11:33Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T00:11:33Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T00:12:48Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T00:12:48Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T00:12:48Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T16:49:57Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T22:01:26Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-08T23:35:05Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-09T19:32:32Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T11:11:21Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T11:16:57Z",
+    "price": 0.07,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T13:54:33Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T13:54:33Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T14:51:08Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T14:51:08Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T14:56:32Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T14:56:32Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T14:56:32Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T14:56:32Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T16:09:17Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T16:09:17Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T16:09:17Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T16:09:17Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T17:04:00Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T17:04:00Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T17:04:00Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T18:43:09Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T18:43:09Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:12:22Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:12:22Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:12:22Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:12:53Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:12:53Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:12:53Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:12:53Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:12:53Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:12:53Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:16:24Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:16:24Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T21:16:39Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-10T23:57:08Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T00:14:22Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T04:37:06Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T07:12:07Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T22:55:28Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T22:57:10Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T22:58:45Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T23:02:38Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T23:05:02Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T23:05:02Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T23:05:58Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T23:07:20Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T23:09:22Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-11T23:09:22Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T00:05:18Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T00:06:03Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T00:06:35Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T00:06:42Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T00:12:01Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T00:12:01Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T00:20:42Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T01:06:39Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T12:54:56Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T14:45:58Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:43:31Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:43:31Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:43:31Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:43:31Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:43:31Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:43:31Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:43:31Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:58:16Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:58:16Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:58:16Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:58:16Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T15:58:16Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T16:03:50Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T17:43:22Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-12T20:12:44Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T06:12:33Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T14:01:34Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T14:01:34Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T14:01:34Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T14:01:57Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T14:01:57Z",
+    "price": 0.06,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T14:09:46Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T15:47:12Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T16:38:01Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T19:49:36Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T20:32:18Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T20:32:18Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-13T20:32:18Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T01:18:02Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T04:29:00Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T04:29:00Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T04:29:18Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T04:29:18Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T04:29:18Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T05:22:10Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T12:02:48Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T12:03:49Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T15:38:30Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T15:38:30Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T15:38:30Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T15:38:47Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T18:29:49Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-14T18:29:49Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-15T04:18:04Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-15T18:56:16Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-15T18:56:16Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-15T18:56:16Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-15T21:32:15Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-16T01:48:03Z",
+    "price": 0.05,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-17T04:56:46Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-17T04:56:46Z",
+    "price": 0.04,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-17T05:29:25Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-17T05:29:25Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-17T19:21:56Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-17T19:21:56Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-18T12:10:10Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-18T20:02:01Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-18T21:54:50Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-18T21:54:56Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-18T21:55:02Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:04:49Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:04:58Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:05:11Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:05:17Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:05:24Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:05:31Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:05:39Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:05:48Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:05:55Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:06:00Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:06:10Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:06:17Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:06:24Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T08:06:29Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-19T15:12:42Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T17:18:21Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T19:10:10Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T19:10:10Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T19:10:10Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T19:10:10Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T19:10:10Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T19:10:10Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T19:10:10Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T19:10:10Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T20:39:37Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T20:39:37Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T20:39:37Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T23:05:49Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-20T23:05:49Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-21T22:59:51Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-22T01:39:03Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-22T20:00:15Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-24T01:24:03Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-24T01:24:03Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-24T01:24:03Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-24T01:24:03Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-25T07:04:50Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-25T07:04:50Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-25T07:04:50Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-25T16:58:08Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-25T17:54:52Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-25T20:41:00Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-25T20:41:33Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-26T14:53:17Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-26T14:54:02Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-26T15:00:52Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-26T21:24:38Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-27T12:45:16Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-27T21:02:50Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-28T01:56:18Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-28T16:09:33Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-28T16:19:20Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-28T16:19:20Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-28T16:19:20Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-28T16:19:20Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T03:58:17Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T06:47:25Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T06:48:14Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T06:49:03Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T06:53:38Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T06:53:39Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T06:57:14Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T07:55:28Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T12:21:36Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T16:13:12Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T16:13:12Z",
+    "price": 0.03,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T18:40:56Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T19:47:17Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-29T23:08:17Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T00:18:55Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T00:50:35Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T01:06:33Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T01:06:52Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T01:09:00Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T01:09:17Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T01:09:42Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T06:16:41Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T06:16:41Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T09:06:16Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T09:06:19Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T09:06:19Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T09:06:20Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T09:06:49Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T09:13:36Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T09:13:37Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T15:52:46Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T16:01:10Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T16:52:10Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T16:53:51Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T16:53:52Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:04:30Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:04:42Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:05:51Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:07:24Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:07:25Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:08:47Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:10:05Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:28:28Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:36:31Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:40:29Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T17:47:35Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T18:50:42Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T18:50:43Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T18:59:15Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-11-30T18:59:16Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T00:45:10Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T00:46:15Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T01:33:25Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T01:38:30Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T01:38:32Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T02:11:17Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T02:11:18Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T02:11:19Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T02:11:21Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T06:42:54Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T11:40:51Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T12:00:45Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T12:00:46Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T12:01:03Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-01T12:05:23Z",
+    "price": 0.01,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-03T03:10:05Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-04T02:13:27Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-04T04:08:27Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-04T04:28:55Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "timestamp": "2025-12-04T04:28:55Z",
+    "price": 0.02,
+    "point_type": "trade_tape"
+  }
+]

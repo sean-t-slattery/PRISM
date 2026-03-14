@@ -1,72 +1,90 @@
 [
   {
-    "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
-    "status": "finalized",
-    "close_time": "2026-03-06T05:16:28Z",
+    "market_id": "KXINXY-25DEC31-B6100",
+    "status": "ARCHIVE_WINDOW",
+    "close_time": "2025-12-03T17:02:35Z",
     "resolved_label": 0.0,
     "y": 0,
-    "p_final": 0.5,
-    "full_depth_available": false,
-    "full_depth_gap_reason": "NO_MATCHING_FULL_DEPTH_FOR_RESOLVED_MARKET"
+    "p_final": 0.02,
+    "trade_points": 1727,
+    "full_depth_available": true,
+    "full_depth_gap_reason": ""
   },
   {
-    "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
-    "status": "finalized",
-    "close_time": "2026-03-06T05:48:58Z",
+    "market_id": "KXINXY-25DEC31-B6300",
+    "status": "ARCHIVE_WINDOW",
+    "close_time": "2025-12-03T20:10:31Z",
     "resolved_label": 0.0,
     "y": 0,
-    "p_final": 0.5,
-    "full_depth_available": false,
-    "full_depth_gap_reason": "NO_MATCHING_FULL_DEPTH_FOR_RESOLVED_MARKET"
+    "p_final": 0.03,
+    "trade_points": 2207,
+    "full_depth_available": true,
+    "full_depth_gap_reason": ""
   },
   {
-    "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
-    "status": "finalized",
-    "close_time": "2026-03-06T03:54:46Z",
+    "market_id": "KXINXY-25DEC31-B6500",
+    "status": "ARCHIVE_WINDOW",
+    "close_time": "2025-12-04T19:37:30Z",
     "resolved_label": 0.0,
     "y": 0,
-    "p_final": 0.5,
-    "full_depth_available": false,
-    "full_depth_gap_reason": "NO_MATCHING_FULL_DEPTH_FOR_RESOLVED_MARKET"
+    "p_final": 0.05,
+    "trade_points": 3482,
+    "full_depth_available": true,
+    "full_depth_gap_reason": ""
   },
   {
-    "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
-    "status": "finalized",
-    "close_time": "2026-03-06T04:10:37Z",
+    "market_id": "KXINXY-25DEC31-B6700",
+    "status": "ARCHIVE_WINDOW",
+    "close_time": "2025-12-04T20:03:26Z",
     "resolved_label": 0.0,
     "y": 0,
-    "p_final": 0.5,
-    "full_depth_available": false,
-    "full_depth_gap_reason": "NO_MATCHING_FULL_DEPTH_FOR_RESOLVED_MARKET"
+    "p_final": 0.18,
+    "trade_points": 4637,
+    "full_depth_available": true,
+    "full_depth_gap_reason": ""
   },
   {
-    "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
-    "status": "finalized",
-    "close_time": "2026-03-06T05:11:27Z",
+    "market_id": "KXINXY-25DEC31-B6900",
+    "status": "ARCHIVE_WINDOW",
+    "close_time": "2025-12-04T20:10:46Z",
     "resolved_label": 0.0,
     "y": 0,
-    "p_final": 0.5,
-    "full_depth_available": false,
-    "full_depth_gap_reason": "NO_MATCHING_FULL_DEPTH_FOR_RESOLVED_MARKET"
+    "p_final": 0.4,
+    "trade_points": 6772,
+    "full_depth_available": true,
+    "full_depth_gap_reason": ""
   },
   {
-    "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
-    "status": "finalized",
-    "close_time": "2026-03-06T04:30:18Z",
-    "resolved_label": 1.0,
-    "y": 1,
-    "p_final": 0.5,
-    "full_depth_available": false,
-    "full_depth_gap_reason": "NO_MATCHING_FULL_DEPTH_FOR_RESOLVED_MARKET"
-  },
-  {
-    "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
-    "status": "finalized",
-    "close_time": "2026-03-06T04:44:53Z",
+    "market_id": "KXINXY-25DEC31-B7100",
+    "status": "ARCHIVE_WINDOW",
+    "close_time": "2025-12-04T20:11:20Z",
     "resolved_label": 0.0,
     "y": 0,
-    "p_final": 0.5,
-    "full_depth_available": false,
-    "full_depth_gap_reason": "NO_MATCHING_FULL_DEPTH_FOR_RESOLVED_MARKET"
+    "p_final": 0.29,
+    "trade_points": 6401,
+    "full_depth_available": true,
+    "full_depth_gap_reason": ""
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7300",
+    "status": "ARCHIVE_WINDOW",
+    "close_time": "2025-12-04T19:46:00Z",
+    "resolved_label": 0.0,
+    "y": 0,
+    "p_final": 0.06,
+    "trade_points": 1622,
+    "full_depth_available": true,
+    "full_depth_gap_reason": ""
+  },
+  {
+    "market_id": "KXINXY-25DEC31-B7500",
+    "status": "ARCHIVE_WINDOW",
+    "close_time": "2025-12-04T04:28:55Z",
+    "resolved_label": 0.0,
+    "y": 0,
+    "p_final": 0.02,
+    "trade_points": 830,
+    "full_depth_available": true,
+    "full_depth_gap_reason": ""
   }
 ]

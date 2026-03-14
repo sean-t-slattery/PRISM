@@ -2,16 +2,29 @@
 
 ## Scope
 - Input registry: `dashboard_overhaul/data/strategy_registry.json`
-- Input pnl: `dashboard_overhaul/data/pnl_cumulative.json`
+- Input pnl matrix: `dashboard_overhaul/data/strategy_pnl_matrix.json`
 - Input trades: `dashboard_overhaul/data/simulated_strategy_trades.csv`
+- Input playback tape: `dashboard_overhaul/data/market_playback_points.csv`
 
-## Results
+## Coverage checks
 - Total deployed strategies tested: **150**
-- Strategies with canonical PnL rows: **129** (86.00%)
-- Strategies with no canonical rows: **21**
+- Strategies with canonical PnL rows: **150** (100.00%)
+- Strategies with no canonical rows: **0**
 
-## Why some strategies show no data
-Current canonical execution logs for this dashboard window attribute trades to a subset of strategies only. Strategies without canonical trade rows are now explicitly classified as `NO_DATA_IN_CURRENT_CANONICAL_WINDOW`.
+## Trade quality checks
+- Winning close trades present: **True** (count=1201)
+- Losing close trades present: **True** (count=5296)
+- Distinct win-rate values across covered strategies: **12**
+- Win-rate distribution not all identical: **True**
+
+## Capital base checks
+- Expected capital base: **300.0**
+- Matrix capital base uniform at 300: **True** (values=[300.0])
+- JSON-level capital base present and correct: **True**
+
+## Market playback checks
+- Markets in playback tape: **8**
+- Total playback points: **27678**
 
 ## Output table
 See: `dashboard_overhaul/DASHBOARD_OVERHAUL_PNL_ALL_STRATEGIES_TEST.csv`

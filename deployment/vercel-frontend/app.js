@@ -23,10 +23,26 @@
     orderbook: [],
   };
 
+  const chartMeta = {
+    pnl: null,
+    playback: null,
+  };
+
   const el = (id) => document.getElementById(id);
   const setText = (id, text) => {
     const node = el(id);
     if (node) node.textContent = text;
+  };
+
+  const toNum = (v, fallback = 0) => {
+    const n = Number(v);
+    return Number.isFinite(n) ? n : fallback;
+  };
+
+  const formatMoney = (v, digits = 2) => {
+    const n = toNum(v, 0);
+    const sign = n < 0 ? '-' : '';
+    return `${sign}$${Math.abs(n).toFixed(digits)}`;
   };
 
   async function api(path) {
@@ -41,7 +57,7 @@
     const ctx = canvas.getContext('2d');
     const W = canvas.width;
     const H = canvas.height;
-    const pad = { l: 50, r: 20, t: 20, b: 35 };
+    const pad = { l: 56, r: 20, t: 20, b: 35 };
 
     ctx.clearRect(0, 0, W, H);
     ctx.fillStyle = '#0f141b';
@@ -57,15 +73,70 @@
       ctx.fillStyle = '#8b949e';
       ctx.font = '12px sans-serif';
       ctx.fillText('No data in selected range', 20, 24);
-      return;
+      return null;
     }
 
-    const xs = points.map((d) => new Date(d.timestamp).getTime());
-    const ys = points.map(yAccessor);
-    const minX = Math.min(...xs), maxX = Math.max(...xs);
-    const minY = Math.min(...ys), maxY = Math.max(...ys);
+    const chartPoints = points
+      .map((d, i) => ({ d, i, xTs: new Date(d.timestamp).getTime(), yVal: toNum(yAccessor(d), NaN) }))
+      .filter((p) => Number.isFinite(p.xTs) && Number.isFinite(p.yVal))
+      .sort((a, b) => a.xTs - b.xTs);
+
+    if (!chartPoints.length) {
+      ctx.fillStyle = '#8b949e';
+      ctx.font = '12px sans-serif';
+      ctx.fillText('No plottable numeric points', 20, 24);
+      return null;
+    }
+
+    let minX = Math.min(...chartPoints.map((p) => p.xTs));
+    let maxX = Math.max(...chartPoints.map((p) => p.xTs));
+    let minY = Math.min(...chartPoints.map((p) => p.yVal));
+    let maxY = Math.max(...chartPoints.map((p) => p.yVal));
+
+    if (options.forceIncludeZeroY) {
+      minY = Math.min(minY, 0);
+      maxY = Math.max(maxY, 0);
+    }
+
+    if (minY === maxY) {
+      const span = Math.abs(minY || 1) * 0.05 || 0.01;
+      minY -= span;
+      maxY += span;
+    }
+
     const x = (v) => pad.l + ((v - minX) / ((maxX - minX) || 1)) * (W - pad.l - pad.r);
     const y = (v) => H - pad.b - ((v - minY) / ((maxY - minY) || 1)) * (H - pad.t - pad.b);
+
+    const drawYTicks = options.drawYTicks !== false;
+    if (drawYTicks) {
+      const ticks = 4;
+      ctx.font = '11px sans-serif';
+      for (let i = 0; i <= ticks; i += 1) {
+        const t = i / ticks;
+        const yVal = maxY - (maxY - minY) * t;
+        const py = pad.t + (H - pad.t - pad.b) * t;
+        ctx.strokeStyle = 'rgba(139,148,158,0.18)';
+        ctx.beginPath();
+        ctx.moveTo(pad.l, py);
+        ctx.lineTo(W - pad.r, py);
+        ctx.stroke();
+
+        ctx.fillStyle = '#8b949e';
+        const label = options.yFormatter ? options.yFormatter(yVal) : yVal.toFixed(3);
+        ctx.fillText(label, 6, py + 4);
+      }
+    }
+
+    if (minY < 0 && maxY > 0) {
+      const y0 = y(0);
+      ctx.strokeStyle = 'rgba(248,81,73,0.6)';
+      ctx.setLineDash([5, 4]);
+      ctx.beginPath();
+      ctx.moveTo(pad.l, y0);
+      ctx.lineTo(W - pad.r, y0);
+      ctx.stroke();
+      ctx.setLineDash([]);
+    }
 
     (options.leakage || []).forEach((w) => {
       if (!w.start_time || !w.end_time) return;
@@ -75,25 +146,34 @@
       ctx.fillRect(Math.min(x1, x2), pad.t, Math.abs(x2 - x1), H - pad.t - pad.b);
     });
 
-    ctx.strokeStyle = '#58a6ff';
+    const screenPoints = chartPoints.map((p) => ({
+      ...p,
+      px: x(p.xTs),
+      py: y(p.yVal),
+    }));
+
+    ctx.strokeStyle = options.lineColor || '#58a6ff';
     ctx.lineWidth = 2;
     ctx.beginPath();
-    points.forEach((p, i) => {
-      const px = x(new Date(p.timestamp).getTime());
-      const py = y(yAccessor(p));
-      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    screenPoints.forEach((p, i) => {
+      if (i === 0) ctx.moveTo(p.px, p.py); else ctx.lineTo(p.px, p.py);
     });
     ctx.stroke();
 
     (options.trades || []).forEach((t) => {
-      const px = x(new Date(t.timestamp).getTime());
-      const py = y(options.tradePriceAccessor ? options.tradePriceAccessor(t) : yAccessor(points[points.length - 1]));
+      const tTs = new Date(t.timestamp).getTime();
+      if (!Number.isFinite(tTs)) return;
+      const px = x(tTs);
+      const py = y(toNum(options.tradePriceAccessor ? options.tradePriceAccessor(t) : chartPoints[chartPoints.length - 1].yVal, chartPoints[chartPoints.length - 1].yVal));
       const buy = String(t.action).toUpperCase() === 'BUY';
       const yes = String(t.contract_side).toUpperCase() === 'YES';
       ctx.fillStyle = buy ? '#3fb950' : '#f85149';
       ctx.beginPath();
       ctx.arc(px, py, 4, 0, Math.PI * 2);
       ctx.fill();
+      ctx.strokeStyle = '#0d1117';
+      ctx.lineWidth = 1;
+      ctx.stroke();
       ctx.fillStyle = yes ? '#9be9a8' : '#ffb3b3';
       ctx.font = '10px sans-serif';
       ctx.fillText(`${t.action}/${t.contract_side}`, px + 6, py - 6);
@@ -102,7 +182,47 @@
     ctx.fillStyle = '#8b949e';
     ctx.font = '11px sans-serif';
     ctx.fillText(options.yLabel || '', 6, 12);
-    ctx.fillText(options.xLabel || 'time', W - 60, H - 8);
+    ctx.fillText(options.xLabel || 'time', W - 80, H - 8);
+
+    return {
+      pad,
+      minX,
+      maxX,
+      minY,
+      maxY,
+      points: screenPoints,
+      toCanvasX: x,
+      toCanvasY: y,
+    };
+  }
+
+  function nearestChartPoint(meta, mouseX) {
+    if (!meta || !meta.points || !meta.points.length) return null;
+    let lo = 0;
+    let hi = meta.points.length - 1;
+    while (lo < hi) {
+      const mid = Math.floor((lo + hi) / 2);
+      if (meta.points[mid].px < mouseX) lo = mid + 1;
+      else hi = mid;
+    }
+    const idx = lo;
+    const cand = [meta.points[idx - 1], meta.points[idx], meta.points[idx + 1]].filter(Boolean);
+    cand.sort((a, b) => Math.abs(a.px - mouseX) - Math.abs(b.px - mouseX));
+    return cand[0] || null;
+  }
+
+  function wireHover(canvasId, metaKey, onPoint) {
+    const canvas = el(canvasId);
+    if (!canvas) return;
+
+    canvas.onmousemove = (ev) => {
+      const meta = chartMeta[metaKey];
+      if (!meta) return;
+      const rect = canvas.getBoundingClientRect();
+      const x = (ev.clientX - rect.left) * (canvas.width / rect.width);
+      const p = nearestChartPoint(meta, x);
+      if (p) onPoint(p);
+    };
   }
 
   function renderStrategySelector() {
@@ -256,7 +376,7 @@
     } else {
       rows.forEach((r) => {
         const tr = document.createElement('tr');
-        tr.innerHTML = `<td title="Last update: ${r.lastTs || 'n/a'}">${r.sid}</td><td>${r.trades}</td><td>${r.pnl.toFixed(4)}</td><td>${r.winRate.toFixed(1)}%</td><td>${r.status}</td>`;
+        tr.innerHTML = `<td title="Last update: ${r.lastTs || 'n/a'}">${r.sid}</td><td>${r.trades}</td><td>${formatMoney(r.pnl, 4)}</td><td>${r.winRate.toFixed(1)}%</td><td>${r.status}</td>`;
         body.appendChild(tr);
       });
     }
@@ -284,6 +404,22 @@
     setText('orderbookScope', `Scope: ${state.selectedRange}`);
   }
 
+  function nearestPlaybackPriceByTimestamp(tsMs) {
+    const points = (chartMeta.playback && chartMeta.playback.points) || [];
+    if (!points.length || !Number.isFinite(tsMs)) return 0.5;
+    let lo = 0;
+    let hi = points.length - 1;
+    while (lo < hi) {
+      const mid = Math.floor((lo + hi) / 2);
+      if (points[mid].xTs < tsMs) lo = mid + 1;
+      else hi = mid;
+    }
+    const idx = lo;
+    const cands = [points[idx - 1], points[idx], points[idx + 1]].filter(Boolean);
+    cands.sort((a, b) => Math.abs(a.xTs - tsMs) - Math.abs(b.xTs - tsMs));
+    return cands[0] ? cands[0].yVal : 0.5;
+  }
+
   async function refreshMarketPanels() {
     if (!state.selectedMarket) return;
     state.playback = await api(`/api/market/${encodeURIComponent(state.selectedMarket)}/playback?range=${state.selectedRange}`);
@@ -292,18 +428,44 @@
     const leak = await api(`/api/leakage-boundaries?market_id=${encodeURIComponent(state.selectedMarket)}`);
     state.leakage = leak.items || leak;
 
-    const playbackPoints = (state.playback || []).map((p) => ({ ...p, price: Number(p.price ?? 0.5) }));
-    drawLineChart(el('playbackChart'), playbackPoints, (d) => d.price, {
+    const playbackRaw = Array.isArray(state.playback)
+      ? state.playback
+      : (Array.isArray(state.playback?.points) ? state.playback.points : (Array.isArray(state.playback?.items) ? state.playback.items : []));
+
+    const playbackPoints = playbackRaw
+      .map((p, idx) => {
+        const ts = p.timestamp || p.ts || p.time || p.observed_at || p.snapshot_time;
+        const price = toNum(p.price ?? p.mid_price ?? p.last_price ?? p.value ?? p.y, NaN);
+        return {
+          ...p,
+          _idx: idx,
+          timestamp: ts,
+          price,
+        };
+      })
+      .filter((p) => p.timestamp && Number.isFinite(p.price))
+      .sort((a, b) => new Date(a.timestamp).getTime() - new Date(b.timestamp).getTime());
+
+    chartMeta.playback = drawLineChart(el('playbackChart'), playbackPoints, (d) => d.price, {
       yLabel: 'Price',
       xLabel: 'Timestamp',
+      yFormatter: (v) => toNum(v).toFixed(4),
       leakage: state.leakage,
       trades: state.marketTrades || [],
-      tradePriceAccessor: (t) => Number(t.price ?? 0.5),
+      tradePriceAccessor: (t) => {
+        const direct = toNum(t.price ?? t.trade_price ?? t.fill_price ?? t.execution_price ?? t.entry_price ?? t.exit_price, NaN);
+        if (Number.isFinite(direct)) return direct;
+        return nearestPlaybackPriceByTimestamp(new Date(t.timestamp).getTime());
+      },
+    });
+
+    wireHover('playbackChart', 'playback', (p) => {
+      setText('playbackHover', `Hover: ${new Date(p.xTs).toISOString()} · price=${toNum(p.yVal).toFixed(4)}`);
     });
 
     const contributionRows = state.cumulativePnl.filter((r) => r.market_id === state.selectedMarket);
     const finalContribution = contributionRows.length ? contributionRows[contributionRows.length - 1].cumulative_pnl : 0;
-    setText('marketContribution', `Selected market ${state.selectedMarket} has ${state.marketTrades.length} canonical trade rows and current filtered cumulative contribution trace ending at ${Number(finalContribution || 0).toFixed(4)}.`);
+    setText('marketContribution', `Selected market ${state.selectedMarket} has ${state.marketTrades.length} canonical trade rows and current filtered cumulative contribution trace ending at ${formatMoney(finalContribution, 4)}.`);
 
     setText('playbackSource', `Source: /api/market/${state.selectedMarket}/playback + /api/market/${state.selectedMarket}/trades + /api/leakage-boundaries`);
     setText('playbackFreshness', `Freshness: ${new Date().toISOString()}`);
@@ -314,14 +476,31 @@
   }
 
   function renderPnlChart() {
-    const pts = (state.cumulativePnl || []).map((r) => ({
-      timestamp: r.timestamp,
-      cumulative_pnl: Number(r.cumulative_pnl ?? 0),
-      market_id: r.market_id,
-      strategy_id: r.strategy_id,
-      realized_pnl: Number(r.realized_pnl ?? 0),
-    }));
-    drawLineChart(el('pnlChart'), pts, (d) => d.cumulative_pnl, { yLabel: 'Cumulative PnL', xLabel: 'Timestamp' });
+    let running = 0;
+    const pts = (state.cumulativePnl || [])
+      .map((r, idx) => {
+        const realized = toNum(r.realized_pnl ?? r.pnl ?? 0, 0);
+        const cumulativeRaw = r.cumulative_pnl;
+        const cumulative = Number.isFinite(Number(cumulativeRaw)) ? Number(cumulativeRaw) : (running + realized);
+        running = cumulative;
+        return {
+          _idx: idx,
+          timestamp: r.timestamp,
+          cumulative_pnl: cumulative,
+          market_id: r.market_id,
+          strategy_id: r.strategy_id,
+          realized_pnl: realized,
+        };
+      })
+      .filter((p) => p.timestamp)
+      .sort((a, b) => new Date(a.timestamp).getTime() - new Date(b.timestamp).getTime());
+
+    chartMeta.pnl = drawLineChart(el('pnlChart'), pts, (d) => d.cumulative_pnl, {
+      yLabel: 'Cumulative PnL ($)',
+      xLabel: 'Timestamp',
+      yFormatter: (v) => formatMoney(v, 2),
+      forceIncludeZeroY: true,
+    });
 
     setText('pnlSource', 'Source: /api/pnl/cumulative');
     setText('pnlFreshness', `Freshness: ${new Date().toISOString()}`);
@@ -331,15 +510,21 @@
       setText('pnlDrilldown', `No canonical trades are currently attributed to ${state.selectedStrategy || 'this strategy filter'} in the active dataset window.`);
     }
 
+    wireHover('pnlChart', 'pnl', (p) => {
+      const d = p.d;
+      setText('pnlDrilldown', `Hover @ ${new Date(p.xTs).toISOString()} | market=${d.market_id || '—'} | strategy=${d.strategy_id || '—'} | realized=${formatMoney(d.realized_pnl, 4)} | cumulative=${formatMoney(d.cumulative_pnl, 4)}`);
+    });
+
     el('pnlChart').onclick = (ev) => {
-      if (!pts.length) return;
+      if (!chartMeta.pnl || !chartMeta.pnl.points.length) return;
       const rect = el('pnlChart').getBoundingClientRect();
-      const x = ev.clientX - rect.left;
-      const idx = Math.max(0, Math.min(pts.length - 1, Math.round((x / rect.width) * (pts.length - 1))));
-      const p = pts[idx];
-      setText('pnlDrilldown', `Trade event @ ${p.timestamp} | market=${p.market_id} | strategy=${p.strategy_id} | realized=${p.realized_pnl.toFixed(4)} | cumulative=${p.cumulative_pnl.toFixed(4)}`);
-      if (state.selectedMarket !== p.market_id) {
-        state.selectedMarket = p.market_id;
+      const x = (ev.clientX - rect.left) * (el('pnlChart').width / rect.width);
+      const p = nearestChartPoint(chartMeta.pnl, x);
+      if (!p) return;
+      const d = p.d;
+      setText('pnlDrilldown', `Trade event @ ${new Date(p.xTs).toISOString()} | market=${d.market_id} | strategy=${d.strategy_id} | realized=${formatMoney(d.realized_pnl, 4)} | cumulative=${formatMoney(d.cumulative_pnl, 4)}`);
+      if (state.selectedMarket !== d.market_id) {
+        state.selectedMarket = d.market_id;
         renderMarketList();
         refreshMarketPanels();
       }
