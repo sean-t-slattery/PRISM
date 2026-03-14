@@ -1,0 +1,8 @@
+{
+  "selected_strategy": "STRAT_YES_t0.0_u0.8_v0_pc3",
+  "selected_market": "KXINXY-25DEC31-B6100",
+  "date_range": "full",
+  "capital_mode": "shared_300_base",
+  "leakage_mode": "explicit_boundaries",
+  "generated_at": "2026-03-14T09:17:58Z"
+}

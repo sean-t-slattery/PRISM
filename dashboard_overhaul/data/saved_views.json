@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-03-14T09:17:58Z",
+  "items": [
+    {
+      "id": "top_profitable",
+      "label": "Top profitable",
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
+      "range": "full"
+    },
+    {
+      "id": "highest_drawdown",
+      "label": "Highest drawdown",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "range": "full"
+    },
+    {
+      "id": "most_active",
+      "label": "Most active",
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
+      "range": "week"
+    },
+    {
+      "id": "leakage_sensitive",
+      "label": "Leakage sensitive",
+      "market_id": "KXINXY-25DEC31-B6100",
+      "range": "day"
+    }
+  ]
+}

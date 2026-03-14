@@ -17,6 +17,11 @@
     strategyPnlMatrix: [],
     strategyPnlSort: 'pnl_desc',
     strategyPnlProfitableOnly: false,
+    contextSnapshot: null,
+    savedViews: [],
+    analytics: {},
+    compareStrategies: [],
+    linkedBrush: null,
     marketTrades: [],
     playback: [],
     leakage: [],
@@ -88,12 +93,38 @@
     return parts[parts.length - 1] || id;
   }
 
+  function formatMaybe(v) {
+    if (v === null || v === undefined || v === '') return '—';
+    if (typeof v === 'number') return Number.isFinite(v) ? v.toFixed(4) : '—';
+    return String(v);
+  }
+
+  function shortJson(obj) {
+    return JSON.stringify(obj, null, 2);
+  }
+
+  async function copyText(text) {
+    try {
+      await navigator.clipboard.writeText(String(text || ''));
+    } catch (_) {
+      // no-op fallback
+    }
+  }
+
   async function api(path) {
     const r = await fetch(`${API_BASE}${path}`);
     if (!r.ok) throw new Error(`${path} -> ${r.status}`);
     const payload = await r.json();
     if (payload.ok === false) throw new Error(payload.error?.message || 'API error');
     return payload.data ?? payload;
+  }
+
+  async function optionalApi(path, fallback = null) {
+    try {
+      return await api(path);
+    } catch (_) {
+      return fallback;
+    }
   }
 
   function drawLineChart(canvas, points, yAccessor, options = {}) {
@@ -193,6 +224,17 @@
       ctx.fillStyle = '#d29922';
       ctx.font = '11px sans-serif';
       ctx.fillText('No leakage windows for this market/range.', pad.l + 8, pad.t + 14);
+    }
+
+    if (options.highlightTs && Number.isFinite(options.highlightTs)) {
+      const hx = x(options.highlightTs);
+      ctx.strokeStyle = 'rgba(247,120,186,0.9)';
+      ctx.setLineDash([4, 4]);
+      ctx.beginPath();
+      ctx.moveTo(hx, pad.t);
+      ctx.lineTo(hx, H - pad.b);
+      ctx.stroke();
+      ctx.setLineDash([]);
     }
 
     const screenPoints = chartPoints.map((p) => ({
@@ -295,6 +337,8 @@
       state.selectedStrategy = select.value;
       renderStrategyOverview();
       renderSelectedStrategyPnlChart();
+      renderCompareMode();
+      renderContextBar();
       await refreshMarketPanels();
     };
   }
@@ -307,10 +351,12 @@
 
     setText('strategySummary', strategyId ? `${p.side} strategy · threshold ${p.t} · persistence ${p.u} · horizon ${p.v} · cap ${p.pc}` : 'No strategy loaded');
     setText('laymanExplanation', summary?.layman_description || `This strategy looks for ${p.side.replace(' bias','')} opportunities using a threshold of ${p.t}, persistence ${p.u}, horizon ${p.v}, and position cap ${p.pc}. Different strategies exist because we deploy a parameter grid and evaluate which combinations remain robust.`);
-    setText('strategyContexts', row ? `Why many strategies? They are calibration candidates across parameter combinations, not copies. Allowed contexts: ${row.allowed_market_event_context || 'not provided'}` : '');
+    setText('strategyContexts', row ? `Allowed contexts: ${row.allowed_market_event_context || 'not provided'}` : '');
+    setText('strategyDiffExplanation', `Why many strategies? They are calibration candidates across parameter combinations. This one differs by side=${p.side}, threshold=${p.t}, persistence=${p.u}, horizon=${p.v}, cap=${p.pc}.`);
     setText('overviewSource', 'Source: /api/strategy-registry + /api/strategy-summaries');
     setText('overviewFreshness', `Freshness: ${new Date().toISOString()}`);
     setText('overviewScope', 'Scope: operable strategies only');
+    renderNamingCards();
   }
 
   function renderSelectedStrategyPnlChart() {
@@ -356,6 +402,8 @@
     select.value = state.selectedMarket || '';
     select.onchange = async () => {
       state.selectedMarket = select.value;
+      renderNamingCards();
+      renderContextBar();
       await refreshMarketPanels();
     };
   }
@@ -400,6 +448,121 @@
     } catch (_) {
       state.strategyPnlMatrix = buildStrategyMatrixFallback();
     }
+  }
+
+  function renderContextBar() {
+    const ctx = state.contextSnapshot || {};
+    setText('ctxStrategy', state.selectedStrategy || ctx.selected_strategy || '—');
+    setText('ctxMarket', state.selectedMarket || ctx.selected_market || '—');
+    setText('ctxRange', state.selectedRange || ctx.date_range || 'full');
+    setText('ctxCapitalMode', ctx.capital_mode || 'shared_300_base');
+    setText('ctxLeakageMode', ctx.leakage_mode || 'explicit_boundaries');
+  }
+
+  function renderSavedViews() {
+    const select = el('savedViewSelect');
+    if (!select) return;
+    const items = state.savedViews || [];
+    select.innerHTML = '';
+
+    const empty = document.createElement('option');
+    empty.value = '';
+    empty.textContent = items.length ? 'Choose a saved view' : 'Saved views unavailable';
+    select.appendChild(empty);
+
+    items.forEach((v) => {
+      const opt = document.createElement('option');
+      opt.value = v.id || '';
+      opt.textContent = v.label || v.id || 'Unnamed view';
+      select.appendChild(opt);
+    });
+
+    select.onchange = async () => {
+      const chosen = items.find((x) => String(x.id) === String(select.value));
+      if (!chosen) return;
+      if (chosen.strategy_id) state.selectedStrategy = chosen.strategy_id;
+      if (chosen.market_id) state.selectedMarket = chosen.market_id;
+      if (chosen.range) state.selectedRange = chosen.range;
+      renderContextBar();
+      renderStrategySelector();
+      renderStrategyOverview();
+      renderSelectedStrategyPnlChart();
+      renderMarketSelector();
+      await refreshMarketPanels();
+    };
+  }
+
+  function renderNamingCards() {
+    const m = state.markets.find((x) => String(x.market_id) === String(state.selectedMarket)) || {};
+    setText('strategyHumanLabel', parseStrategyId(state.selectedStrategy).side + ` · ${state.selectedStrategy || '—'}`);
+    setText('strategyRawId', state.selectedStrategy || '—');
+    setText('marketHumanLabel', marketDisplayName(m));
+    setText('marketRawId', state.selectedMarket || '—');
+
+    const sBtn = el('copyStrategyIdBtn');
+    if (sBtn) sBtn.onclick = () => copyText(state.selectedStrategy || '');
+    const mBtn = el('copyMarketIdBtn');
+    if (mBtn) mBtn.onclick = () => copyText(state.selectedMarket || '');
+  }
+
+  function renderCompareMode() {
+    const picker = el('comparePicker');
+    const cards = el('compareCards');
+    if (!picker || !cards) return;
+    picker.innerHTML = '';
+    cards.innerHTML = '';
+
+    const topRows = [...(state.strategyPnlMatrix || [])]
+      .sort((a, b) => toNum(b.realized_pnl_usd ?? b.last_cumulative_pnl, 0) - toNum(a.realized_pnl_usd ?? a.last_cumulative_pnl, 0))
+      .slice(0, 12);
+
+    topRows.forEach((row) => {
+      const id = row.strategy_id;
+      const label = document.createElement('label');
+      label.className = 'small';
+      label.innerHTML = `<input type="checkbox" value="${id}" ${state.compareStrategies.includes(id) ? 'checked' : ''}/> ${id}`;
+      picker.appendChild(label);
+    });
+
+    picker.querySelectorAll('input[type="checkbox"]').forEach((box) => {
+      box.onchange = () => {
+        const selected = [...picker.querySelectorAll('input[type="checkbox"]:checked')].map((n) => n.value).slice(0, 4);
+        state.compareStrategies = selected;
+        renderCompareMode();
+      };
+    });
+
+    (state.compareStrategies || []).forEach((sid) => {
+      const row = (state.strategyPnlMatrix || []).find((r) => String(r.strategy_id) === String(sid));
+      if (!row) return;
+      const div = document.createElement('div');
+      div.className = 'compare-card';
+      div.innerHTML = `<div class="small">${sid}</div><div class="lead ${toNum(row.realized_pnl_usd,0)>=0?'positive':'negative'}">${formatMoney(row.realized_pnl_usd ?? row.last_cumulative_pnl, 4)}</div><div class="small">Trades: ${row.count} · Win: ${toNum(row.win_rate_pct,0).toFixed(2)}%</div>`;
+      cards.appendChild(div);
+    });
+  }
+
+  function renderAnalyticsSuite() {
+    const bind = (id, payload, formatter = shortJson) => {
+      const node = el(id);
+      if (!node) return;
+      if (!payload) {
+        node.textContent = 'Unavailable';
+        return;
+      }
+      node.textContent = formatter(payload);
+    };
+
+    bind('analyticsAttribution', state.analytics.attribution, (p) => `Portfolio total: ${formatMoney(p.portfolio_total,4)}\nFees: ${formatMoney(p.fees_total_usd,4)}\nLeakage-window pnl: ${formatMoney(p.leakage_window_pnl_usd,4)}\nTop strategy: ${(p.strategy_contributions||[])[0]?.strategy_id || '—'}`);
+    bind('analyticsRisk', state.analytics.risk, (p) => `Max DD: ${formatMoney(p.portfolio?.max_drawdown_usd,4)}\nExpectancy: ${formatMoney(p.portfolio?.expectancy_usd,4)}\nStrategies: ${(p.by_strategy||[]).length}`);
+    bind('analyticsLeakageCf', state.analytics.leakageCounterfactual, (p) => `With guardrail: ${formatMoney(p.pnl_with_leakage_guardrail,4)}\nWithout guardrail: ${formatMoney(p.pnl_without_leakage_guardrail,4)}\nDelta: ${formatMoney(p.guardrail_delta,4)}`);
+    bind('analyticsStability', state.analytics.stability, (p) => `Rows: ${(p.items||[]).length}\nSample: ${(p.items||[])[0]?.strategy_id || '—'}`);
+    bind('analyticsParameter', state.analytics.parameterHeatmap, (p) => `Cells: ${(p.items||[]).length}\nSurface sample: ${(p.items||[])[0]?.surface || '—'}`);
+    bind('analyticsExecution', state.analytics.executionRealism, (p) => `Avg fee: ${formatMoney(p.avg_fee_usd,4)}\nAvg slippage: ${formatMaybe(p.avg_slippage_bps)} bps\nAvg fill ratio: ${formatMaybe(p.avg_fill_ratio)}`);
+    bind('analyticsCapacity', state.analytics.capacity, (p) => `Utilization: ${formatMaybe(p.utilization_ratio)}\nTop concentration: ${formatMaybe(p.top_strategy_concentration_ratio)}\nGross notional: ${formatMoney(p.gross_notional_usd,4)}`);
+    bind('analyticsWalkforward', state.analytics.walkforward, (p) => shortJson((p.items||[])));
+    bind('analyticsPerf', state.analytics.perf, (p) => `Markets indexed: ${(p.items||[]).length}\nMethod: ${(p.items||[])[0]?.method || '—'}`);
+    bind('analyticsDataQuality', state.analytics.dataQuality, (p) => `Confidence: ${formatMaybe(p.confidence_score)} (${p.confidence_band || '—'})\nMissing depth markets: ${p.checks?.missing_depth_markets ?? '—'}`);
   }
 
   function renderStrategyPnlTable() {
@@ -543,6 +706,7 @@
       yFormatter: (v) => toNum(v).toFixed(4),
       leakage: state.leakage,
       showLeakageEmptyNotice: true,
+      highlightTs: state.linkedBrush?.timestamp || null,
       trades: state.marketTrades || [],
       tradePriceAccessor: (t) => {
         const direct = toNum(t.price ?? t.trade_price ?? t.fill_price ?? t.execution_price ?? t.entry_price ?? t.exit_price, NaN);
@@ -560,6 +724,7 @@
       ? toNum(contributionRows[contributionRows.length - 1].cumulative_pnl_usd ?? contributionRows[contributionRows.length - 1].cumulative_pnl, 0)
       : 0;
     setText('marketContribution', `Selected market ${marketDisplayName(state.markets.find((m) => m.market_id === state.selectedMarket) || { market_id: state.selectedMarket })} (${state.selectedMarket}) has ${state.marketTrades.length} canonical trade rows and all-strategy cumulative contribution ending at ${formatMoney(finalContribution, 4)}.`);
+    setText('linkedBrushStatus', state.linkedBrush ? `Linked brush: ${new Date(state.linkedBrush.timestamp).toISOString()} · strategy=${state.linkedBrush.strategy_id} · market=${state.linkedBrush.market_id}` : 'Linked brush context will appear here.');
 
     const leakageRows = (state.leakage || []).filter((w) => w && w.start_time && w.end_time);
     if (leakageRows.length) {
@@ -697,37 +862,72 @@
       if (!p) return;
       const d = p.d;
       state.selectedStrategy = d.strategy_id;
+      state.linkedBrush = { timestamp: p.xTs, strategy_id: d.strategy_id, market_id: d.market_id };
       const strategySelect = el('strategySelect');
       if (strategySelect) strategySelect.value = d.strategy_id;
       renderStrategyOverview();
       renderSelectedStrategyPnlChart();
+      renderContextBar();
       if (state.selectedMarket !== d.market_id) {
         state.selectedMarket = d.market_id;
         renderMarketSelector();
-        refreshMarketPanels();
       }
+      refreshMarketPanels();
     };
   }
 
   async function init() {
     try {
-      const [markets, registry, summaries] = await Promise.all([
+      const [markets, registry, summaries, context, savedViews, attribution, risk, leakageCf, stability, parameterHeatmap, executionRealism, capacity, walkforward, perf, dataQuality] = await Promise.all([
         api('/api/markets'),
         api('/api/strategy-registry'),
         api('/api/strategy-summaries'),
+        optionalApi('/api/context', null),
+        optionalApi('/api/saved-views', { items: [] }),
+        optionalApi('/api/analytics/attribution', null),
+        optionalApi('/api/analytics/risk', null),
+        optionalApi('/api/analytics/leakage-counterfactual', null),
+        optionalApi('/api/analytics/stability', null),
+        optionalApi('/api/analytics/parameter-heatmap', null),
+        optionalApi('/api/analytics/execution-realism', null),
+        optionalApi('/api/analytics/capacity', null),
+        optionalApi('/api/analytics/walkforward', null),
+        optionalApi('/api/analytics/perf', null),
+        optionalApi('/api/analytics/data-quality', null),
       ]);
       state.markets = markets || [];
       state.strategyRegistry = registry || [];
       state.strategySummaries = summaries || [];
+      state.contextSnapshot = context || null;
+      state.savedViews = savedViews?.items || savedViews || [];
+      state.analytics = {
+        attribution,
+        risk,
+        leakageCounterfactual: leakageCf,
+        stability,
+        parameterHeatmap,
+        executionRealism,
+        capacity,
+        walkforward,
+        perf,
+        dataQuality,
+      };
+      if (!state.selectedStrategy && context?.selected_strategy) state.selectedStrategy = context.selected_strategy;
+      if (!state.selectedMarket && context?.selected_market) state.selectedMarket = context.selected_market;
+      if (context?.date_range) state.selectedRange = context.date_range;
 
       renderStrategySelector();
       renderStrategyOverview();
       renderMarketSelector();
+      renderSavedViews();
       await refreshPnlData();
+      renderContextBar();
       renderPnlChart();
       renderSelectedStrategyPnlChart();
       renderStrategyPnlTable();
       renderPortfolioDiagnostics();
+      renderCompareMode();
+      renderAnalyticsSuite();
       await refreshMarketPanels();
 
       setText('apiStatus', `API: connected (${API_BASE})`);
@@ -755,6 +955,7 @@
           document.querySelectorAll('.range-btn').forEach((x) => x.classList.remove('active'));
           b.classList.add('active');
           state.selectedRange = b.dataset.range;
+          renderContextBar();
           await refreshMarketPanels();
         };
       });

@@ -114,3 +114,63 @@ def pnl_strategy_matrix() -> APIEnvelope:
 @app.get("/api/leakage-boundaries", response_model=APIEnvelope)
 def leakage_boundaries(market_id: str | None = Query(default=None)) -> APIEnvelope:
     return APIEnvelope(data=data_access.get_leakage_boundaries(market_id=market_id))
+
+
+@app.get("/api/context", response_model=APIEnvelope)
+def context_snapshot() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_context())
+
+
+@app.get("/api/saved-views", response_model=APIEnvelope)
+def saved_views() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_saved_views())
+
+
+@app.get("/api/analytics/attribution", response_model=APIEnvelope)
+def analytics_attribution() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_attribution())
+
+
+@app.get("/api/analytics/risk", response_model=APIEnvelope)
+def analytics_risk() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_risk())
+
+
+@app.get("/api/analytics/leakage-counterfactual", response_model=APIEnvelope)
+def analytics_leakage_counterfactual() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_leakage_counterfactual())
+
+
+@app.get("/api/analytics/stability", response_model=APIEnvelope)
+def analytics_stability() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_stability())
+
+
+@app.get("/api/analytics/parameter-heatmap", response_model=APIEnvelope)
+def analytics_parameter_heatmap() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_parameter_heatmap())
+
+
+@app.get("/api/analytics/execution-realism", response_model=APIEnvelope)
+def analytics_execution_realism() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_execution_realism())
+
+
+@app.get("/api/analytics/capacity", response_model=APIEnvelope)
+def analytics_capacity() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_capacity())
+
+
+@app.get("/api/analytics/walkforward", response_model=APIEnvelope)
+def analytics_walkforward() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_walkforward())
+
+
+@app.get("/api/analytics/perf", response_model=APIEnvelope)
+def analytics_perf() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_perf())
+
+
+@app.get("/api/analytics/data-quality", response_model=APIEnvelope)
+def analytics_data_quality() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_analytics_data_quality())

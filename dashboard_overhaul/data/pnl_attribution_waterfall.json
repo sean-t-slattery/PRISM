@@ -1,0 +1,638 @@
+{
+  "generated_at": "2026-03-14T09:17:58Z",
+  "portfolio_total": 310.550496,
+  "fees_total_usd": 41.987319000000014,
+  "leakage_window_pnl_usd": 0.0,
+  "strategy_contributions": [
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc8",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc3",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc3",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc5",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc8",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc5",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc3",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc8",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc3",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc5",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc5",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc8",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc3",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc5",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc8",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc3",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc8",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc5",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc5",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc8",
+      "realized_pnl_usd": 8.863714
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v25_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v25_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v25_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc3",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc5",
+      "realized_pnl_usd": 0.9644379999999999
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc8",
+      "realized_pnl_usd": 0.9644379999999999
+    }
+  ],
+  "market_contributions": [
+    {
+      "market_id": "KXINXY-25DEC31-B7300",
+      "realized_pnl_usd": 121.49999399999999
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6500",
+      "realized_pnl_usd": 101.941476
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B7100",
+      "realized_pnl_usd": 76.545
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6900",
+      "realized_pnl_usd": 42.525
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6100",
+      "realized_pnl_usd": 22.471026
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6300",
+      "realized_pnl_usd": 0.0
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6700",
+      "realized_pnl_usd": -54.432
+    }
+  ]
+}

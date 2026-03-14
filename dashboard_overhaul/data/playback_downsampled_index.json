@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-03-14T09:17:58Z",
+  "items": [
+    {
+      "market_id": "KXINXY-25DEC31-B6100",
+      "points_full": 1727,
+      "recommended_points": 1200,
+      "downsample_ratio": 1.4392,
+      "method": "LTTB_RECOMMENDED"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6300",
+      "points_full": 2207,
+      "recommended_points": 1200,
+      "downsample_ratio": 1.8392,
+      "method": "LTTB_RECOMMENDED"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6500",
+      "points_full": 3482,
+      "recommended_points": 1200,
+      "downsample_ratio": 2.9017,
+      "method": "LTTB_RECOMMENDED"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6700",
+      "points_full": 4637,
+      "recommended_points": 1200,
+      "downsample_ratio": 3.8642,
+      "method": "LTTB_RECOMMENDED"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6900",
+      "points_full": 6772,
+      "recommended_points": 1200,
+      "downsample_ratio": 5.6433,
+      "method": "LTTB_RECOMMENDED"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B7100",
+      "points_full": 6401,
+      "recommended_points": 1200,
+      "downsample_ratio": 5.3342,
+      "method": "LTTB_RECOMMENDED"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B7300",
+      "points_full": 1622,
+      "recommended_points": 1200,
+      "downsample_ratio": 1.3517,
+      "method": "LTTB_RECOMMENDED"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B7500",
+      "points_full": 830,
+      "recommended_points": 830,
+      "downsample_ratio": 1.0,
+      "method": "LTTB_RECOMMENDED"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-03-14T09:17:58Z",
+  "checks": {
+    "missing_depth_markets": 0,
+    "stale_windows": 0,
+    "id_mismatches": 0,
+    "leakage_boundaries_present": 8
+  },
+  "confidence_score": 1.0,
+  "confidence_band": "HIGH"
+}

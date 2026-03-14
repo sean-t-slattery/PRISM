@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-03-14T09:17:58Z",
+  "items": [
+    {
+      "split": "in_sample",
+      "trades": 477,
+      "wins": 321,
+      "losses": 21,
+      "net_pnl_usd": 310.550496,
+      "win_rate_pct": 67.29559748427673
+    },
+    {
+      "split": "oos",
+      "trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "net_pnl_usd": 0.0,
+      "win_rate_pct": 0.0
+    }
+  ]
+}

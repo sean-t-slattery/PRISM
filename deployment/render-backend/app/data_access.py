@@ -26,6 +26,18 @@ class CanonicalFiles:
     pnl_strategy: str = "pnl_strategy.json"
     strategy_pnl_matrix: str = "strategy_pnl_matrix.json"
     leakage_boundaries: str = "leakage_boundaries.json"
+    context_bar_snapshot: str = "context_bar_snapshot.json"
+    saved_views: str = "saved_views.json"
+    pnl_attribution_waterfall: str = "pnl_attribution_waterfall.json"
+    risk_metrics: str = "risk_metrics.json"
+    leakage_counterfactual: str = "leakage_counterfactual.json"
+    strategy_stability_timeseries: str = "strategy_stability_timeseries.json"
+    parameter_surface_heatmap: str = "parameter_surface_heatmap.json"
+    execution_realism_summary: str = "execution_realism_summary.json"
+    capacity_concentration: str = "capacity_concentration.json"
+    walkforward_oos_report: str = "walkforward_oos_report.json"
+    playback_downsampled_index: str = "playback_downsampled_index.json"
+    data_quality_monitor: str = "data_quality_monitor.json"
 
 
 class DataAccess:
@@ -42,6 +54,18 @@ class DataAccess:
             self.files.pnl_strategy,
             self.files.strategy_pnl_matrix,
             self.files.leakage_boundaries,
+            self.files.context_bar_snapshot,
+            self.files.saved_views,
+            self.files.pnl_attribution_waterfall,
+            self.files.risk_metrics,
+            self.files.leakage_counterfactual,
+            self.files.strategy_stability_timeseries,
+            self.files.parameter_surface_heatmap,
+            self.files.execution_realism_summary,
+            self.files.capacity_concentration,
+            self.files.walkforward_oos_report,
+            self.files.playback_downsampled_index,
+            self.files.data_quality_monitor,
         ]
 
     def missing_canonical_files(self) -> list[str]:
@@ -192,3 +216,39 @@ class DataAccess:
             return {"items": matches, "count": len(matches)}
 
         return {"items": [], "count": 0}
+
+    def get_context(self) -> Any:
+        return self._read_json(self.files.context_bar_snapshot)
+
+    def get_saved_views(self) -> Any:
+        return self._read_json(self.files.saved_views)
+
+    def get_analytics_attribution(self) -> Any:
+        return self._read_json(self.files.pnl_attribution_waterfall)
+
+    def get_analytics_risk(self) -> Any:
+        return self._read_json(self.files.risk_metrics)
+
+    def get_analytics_leakage_counterfactual(self) -> Any:
+        return self._read_json(self.files.leakage_counterfactual)
+
+    def get_analytics_stability(self) -> Any:
+        return self._read_json(self.files.strategy_stability_timeseries)
+
+    def get_analytics_parameter_heatmap(self) -> Any:
+        return self._read_json(self.files.parameter_surface_heatmap)
+
+    def get_analytics_execution_realism(self) -> Any:
+        return self._read_json(self.files.execution_realism_summary)
+
+    def get_analytics_capacity(self) -> Any:
+        return self._read_json(self.files.capacity_concentration)
+
+    def get_analytics_walkforward(self) -> Any:
+        return self._read_json(self.files.walkforward_oos_report)
+
+    def get_analytics_perf(self) -> Any:
+        return self._read_json(self.files.playback_downsampled_index)
+
+    def get_analytics_data_quality(self) -> Any:
+        return self._read_json(self.files.data_quality_monitor)

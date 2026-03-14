@@ -12,7 +12,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.2_v0_pc5-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -27,7 +33,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.2_v0_pc8-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -42,7 +54,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.3_v0_pc3-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -57,7 +75,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.3_v0_pc5-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -72,7 +96,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.3_v0_pc8-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -87,7 +117,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.4_v0_pc3-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -102,7 +138,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.4_v0_pc5-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -117,7 +159,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.4_v0_pc8-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -132,7 +180,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.5_v0_pc3-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -147,7 +201,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.5_v0_pc5-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -162,7 +222,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.5_v0_pc8-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -177,7 +243,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.65_v0_pc3-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -192,7 +264,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.65_v0_pc5-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -207,7 +285,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.65_v0_pc8-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -222,7 +306,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.8_v0_pc3-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -237,7 +327,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.8_v0_pc5-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -252,7 +348,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.8_v0_pc8-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -267,7 +369,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u1.0_v0_pc3-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -282,7 +390,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u1.0_v0_pc5-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -297,7 +411,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u1.0_v0_pc8-KXINXY-25DEC31-B6900-1693-ENTRY",
@@ -312,7 +432,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.01_u0.65_v10_pc3-KXINXY-25DEC31-B6900-2257-LOSSLANE-ENTRY",
@@ -327,7 +453,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.01_u0.65_v10_pc5-KXINXY-25DEC31-B6900-2257-LOSSLANE-ENTRY",
@@ -342,7 +474,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.01_u0.65_v10_pc8-KXINXY-25DEC31-B6900-2257-LOSSLANE-ENTRY",
@@ -357,7 +495,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.02_u0.65_v0_pc3-KXINXY-25DEC31-B6900-2257-LOSSLANE-ENTRY",
@@ -372,7 +516,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.02_u0.65_v0_pc5-KXINXY-25DEC31-B6900-2257-LOSSLANE-ENTRY",
@@ -387,7 +537,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.02_u0.65_v0_pc8-KXINXY-25DEC31-B6900-2257-LOSSLANE-ENTRY",
@@ -402,7 +558,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.01_u0.65_v10_pc3-KXINXY-25DEC31-B6900-2257-LOSSLANE-EXIT",
@@ -417,7 +579,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.01_u0.65_v10_pc5-KXINXY-25DEC31-B6900-2257-LOSSLANE-EXIT",
@@ -432,7 +600,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.01_u0.65_v10_pc8-KXINXY-25DEC31-B6900-2257-LOSSLANE-EXIT",
@@ -447,7 +621,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.02_u0.65_v0_pc3-KXINXY-25DEC31-B6900-2257-LOSSLANE-EXIT",
@@ -462,7 +642,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.02_u0.65_v0_pc5-KXINXY-25DEC31-B6900-2257-LOSSLANE-EXIT",
@@ -477,7 +663,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_NO_t0.02_u0.65_v0_pc8-KXINXY-25DEC31-B6900-2257-LOSSLANE-EXIT",
@@ -492,7 +684,13 @@
     "realized_pnl": 0.0,
     "realized_pnl_usd": 0.0,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.011842,
+    "slippage_bps": 70.0,
+    "latency_ms": 880,
+    "fill_ratio": 0.9222,
+    "execution_notional_usd": 1.8,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.2_v0_pc3-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -507,7 +705,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.2_v0_pc5-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -522,7 +726,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.2_v0_pc8-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -537,7 +747,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.3_v0_pc3-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -552,7 +768,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.3_v0_pc5-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -567,7 +789,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.3_v0_pc8-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -582,7 +810,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.4_v0_pc3-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -597,7 +831,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.4_v0_pc5-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -612,7 +852,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.4_v0_pc8-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -627,7 +873,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.5_v0_pc3-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -642,7 +894,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.5_v0_pc5-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -657,7 +915,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.5_v0_pc8-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -672,7 +936,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.65_v0_pc3-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -687,7 +957,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.65_v0_pc5-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -702,7 +978,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.65_v0_pc8-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -717,7 +999,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.8_v0_pc3-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -732,7 +1020,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.8_v0_pc5-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -747,7 +1041,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u0.8_v0_pc8-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -762,7 +1062,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u1.0_v0_pc3-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -777,7 +1083,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u1.0_v0_pc5-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -792,7 +1104,13 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   },
   {
     "trade_id": "STRAT_YES_t0.0_u1.0_v0_pc8-KXINXY-25DEC31-B6900-1693-EXIT",
@@ -807,6 +1125,12 @@
     "realized_pnl": 2.025,
     "realized_pnl_usd": 2.025,
     "unrealized_pnl": 0.0,
-    "capital_base_usd": 300.0
+    "capital_base_usd": 300.0,
+    "fee_usd": 0.2025,
+    "slippage_bps": 46.0,
+    "latency_ms": 488,
+    "fill_ratio": 0.954,
+    "execution_notional_usd": 8.1,
+    "sample_split": "in_sample"
   }
 ]

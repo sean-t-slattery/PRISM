@@ -15,22 +15,49 @@
   <header class="topbar">
     <div>
       <h1>PRISM Dashboard</h1>
-      <p class="muted">Workstream 7 frontend foundation (Vercel static app)</p>
+      <p class="muted">Truth + observability + calibration dashboard</p>
     </div>
     <div class="api-status" id="apiStatus">API: connecting…</div>
   </header>
+
+  <div class="context-bar" id="contextBar">
+    <span class="tag">Strategy: <b id="ctxStrategy">—</b></span>
+    <span class="tag">Market: <b id="ctxMarket">—</b></span>
+    <span class="tag">Range: <b id="ctxRange">—</b></span>
+    <span class="tag">Capital mode: <b id="ctxCapitalMode">—</b></span>
+    <span class="tag">Leakage mode: <b id="ctxLeakageMode">—</b></span>
+  </div>
 
   <main class="grid">
     <section class="card wide" id="strategyOverviewCard">
       <h2>Strategy Overview</h2>
       <div class="split-2">
         <div>
-          <label for="strategySelect">Select operable strategy</label>
-          <select id="strategySelect"></select>
+          <div class="toggle-group">
+            <div>
+              <label for="savedViewSelect" class="small">Saved view</label>
+              <select id="savedViewSelect"></select>
+            </div>
+            <div>
+              <label for="strategySelect">Select operable strategy</label>
+              <select id="strategySelect"></select>
+            </div>
+          </div>
           <p id="strategySummary" class="lead"></p>
           <h3>In plain English</h3>
           <p id="laymanExplanation"></p>
           <p id="strategyContexts" class="small"></p>
+
+          <details id="strategyExplainDrawer">
+            <summary>Why many strategies / how this one differs</summary>
+            <div id="strategyDiffExplanation" class="small">—</div>
+          </details>
+
+          <div class="naming-card">
+            <div><span class="muted">Human label</span><div id="strategyHumanLabel" class="lead">—</div></div>
+            <div><span class="muted">Raw strategy ID</span><div id="strategyRawId" class="small">—</div></div>
+            <button id="copyStrategyIdBtn" class="range-btn" type="button">Copy ID</button>
+          </div>
         </div>
         <div>
           <h3>Selected Strategy PnL</h3>
@@ -38,6 +65,10 @@
           <div id="selectedStrategyPnlHover" class="drilldown">Hover the chart for point details.</div>
         </div>
       </div>
+
+      <h3>Compare strategies (up to 4)</h3>
+      <div id="comparePicker" class="compare-picker"></div>
+      <div id="compareCards" class="compare-cards"></div>
       <div class="meta-row">
         <span class="tag" id="overviewSource">Source: —</span>
         <span class="tag" id="overviewFreshness">Freshness: —</span>
@@ -64,6 +95,12 @@
         <span><i class="buy"></i> Buy marker</span>
         <span><i class="sell"></i> Sell marker</span>
       </div>
+      <div class="naming-card">
+        <div><span class="muted">Market label</span><div id="marketHumanLabel" class="lead">—</div></div>
+        <div><span class="muted">Raw market ID</span><div id="marketRawId" class="small">—</div></div>
+        <button id="copyMarketIdBtn" class="range-btn" type="button">Copy ID</button>
+      </div>
+      <div id="linkedBrushStatus" class="drilldown">Linked brush context will appear here.</div>
       <div id="marketContribution" class="drilldown">Market contribution to cumulative PnL will appear here.</div>
       <div id="leakageStatus" class="drilldown">Leakage boundary status will appear here.</div>
       <div class="meta-row">
@@ -144,6 +181,22 @@
         <span class="tag" id="strategyPnlSource">Source: —</span>
         <span class="tag" id="strategyPnlFreshness">Freshness: —</span>
         <span class="tag" id="strategyPnlScope">Scope: —</span>
+      </div>
+    </section>
+
+    <section class="card wide" id="analyticsSuitePanel">
+      <h2>Analytics & Realism Suite (IMP-07..IMP-16)</h2>
+      <div class="analytics-grid">
+        <div class="analytics-card"><h3>Attribution Waterfall</h3><pre id="analyticsAttribution">Loading…</pre></div>
+        <div class="analytics-card"><h3>Risk Metrics</h3><pre id="analyticsRisk">Loading…</pre></div>
+        <div class="analytics-card"><h3>Leakage Counterfactual</h3><pre id="analyticsLeakageCf">Loading…</pre></div>
+        <div class="analytics-card"><h3>Strategy Stability</h3><pre id="analyticsStability">Loading…</pre></div>
+        <div class="analytics-card"><h3>Parameter Surface</h3><pre id="analyticsParameter">Loading…</pre></div>
+        <div class="analytics-card"><h3>Execution Realism</h3><pre id="analyticsExecution">Loading…</pre></div>
+        <div class="analytics-card"><h3>Capacity & Concentration</h3><pre id="analyticsCapacity">Loading…</pre></div>
+        <div class="analytics-card"><h3>Walk-forward OOS</h3><pre id="analyticsWalkforward">Loading…</pre></div>
+        <div class="analytics-card"><h3>Performance / Downsample</h3><pre id="analyticsPerf">Loading…</pre></div>
+        <div class="analytics-card"><h3>Data Quality</h3><pre id="analyticsDataQuality">Loading…</pre></div>
       </div>
     </section>
   </main>

@@ -1,0 +1,1067 @@
+{
+  "generated_at": "2026-03-14T09:17:58Z",
+  "items": [
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v25_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc3",
+      "timestamp": "2025-10-16T03:30:37Z",
+      "rolling_win_rate_pct": 50.0,
+      "rolling_expectancy_usd": 0.24110949999999998
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc5",
+      "timestamp": "2025-10-16T03:30:37Z",
+      "rolling_win_rate_pct": 50.0,
+      "rolling_expectancy_usd": 0.24110949999999998
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc8",
+      "timestamp": "2025-10-16T03:30:37Z",
+      "rolling_win_rate_pct": 50.0,
+      "rolling_expectancy_usd": 0.24110949999999998
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v25_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v25_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc3",
+      "timestamp": "2025-10-16T03:30:37Z",
+      "rolling_win_rate_pct": 50.0,
+      "rolling_expectancy_usd": 0.24110949999999998
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc5",
+      "timestamp": "2025-10-16T03:30:37Z",
+      "rolling_win_rate_pct": 50.0,
+      "rolling_expectancy_usd": 0.24110949999999998
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc8",
+      "timestamp": "2025-10-16T03:30:37Z",
+      "rolling_win_rate_pct": 50.0,
+      "rolling_expectancy_usd": 0.24110949999999998
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc3",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc5",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc8",
+      "timestamp": "2025-10-07T12:19:01Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 0.3214793333333333
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc3",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc3",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc5",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc5",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc8",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc8",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc3",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc3",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc5",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc5",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc8",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc8",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc3",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc3",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc5",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc5",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc8",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc8",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc3",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc3",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc5",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc5",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc8",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc8",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc3",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc3",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc5",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc5",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc8",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc8",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc5",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc5",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc8",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc8",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc3",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc3",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc5",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc5",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc8",
+      "timestamp": "2025-11-11T15:47:47Z",
+      "rolling_win_rate_pct": 66.66666666666666,
+      "rolling_expectancy_usd": 1.7395713333333331
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc8",
+      "timestamp": "2025-11-12T01:01:32Z",
+      "rolling_win_rate_pct": 75.0,
+      "rolling_expectancy_usd": 2.2159285
+    }
+  ]
+}
