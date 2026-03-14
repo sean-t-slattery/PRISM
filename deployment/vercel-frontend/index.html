@@ -21,14 +21,23 @@
   </header>
 
   <main class="grid">
-    <section class="card" id="strategyOverviewCard">
+    <section class="card wide" id="strategyOverviewCard">
       <h2>Strategy Overview</h2>
-      <label for="strategySelect">Select operable strategy</label>
-      <select id="strategySelect"></select>
-      <p id="strategySummary" class="lead"></p>
-      <h3>In plain English</h3>
-      <p id="laymanExplanation"></p>
-      <p id="strategyContexts" class="small"></p>
+      <div class="split-2">
+        <div>
+          <label for="strategySelect">Select operable strategy</label>
+          <select id="strategySelect"></select>
+          <p id="strategySummary" class="lead"></p>
+          <h3>In plain English</h3>
+          <p id="laymanExplanation"></p>
+          <p id="strategyContexts" class="small"></p>
+        </div>
+        <div>
+          <h3>Selected Strategy PnL</h3>
+          <canvas id="selectedStrategyPnlChart" width="520" height="220"></canvas>
+          <div id="selectedStrategyPnlHover" class="drilldown">Hover the chart for point details.</div>
+        </div>
+      </div>
       <div class="meta-row">
         <span class="tag" id="overviewSource">Source: —</span>
         <span class="tag" id="overviewFreshness">Freshness: —</span>
@@ -36,22 +45,12 @@
       </div>
     </section>
 
-    <section class="card" id="marketPanel">
-      <h2>Markets</h2>
-      <label for="marketSelect">Select market</label>
-      <select id="marketSelect"></select>
-      <ul id="marketList" class="market-list"></ul>
-      <div class="meta-row">
-        <span class="tag" id="marketSource">Source: —</span>
-        <span class="tag" id="marketFreshness">Freshness: —</span>
-        <span class="tag" id="marketScope">Scope: —</span>
-      </div>
-    </section>
-
     <section class="card wide" id="playbackPanel">
       <div class="panel-head">
         <h2>Market Playback</h2>
-        <div class="toggle-group" role="group" aria-label="Playback range">
+        <div class="toggle-group" role="group" aria-label="Market playback controls">
+          <label for="marketSelect" class="small">Market</label>
+          <select id="marketSelect"></select>
           <button class="range-btn active" data-range="day">Day</button>
           <button class="range-btn" data-range="week">Week</button>
           <button class="range-btn" data-range="full">Full</button>
@@ -65,8 +64,8 @@
         <span><i class="buy"></i> Buy marker</span>
         <span><i class="sell"></i> Sell marker</span>
       </div>
-      <div id="playbackHover" class="drilldown">Hover over the playback chart to inspect timestamp and price.</div>
       <div id="marketContribution" class="drilldown">Market contribution to cumulative PnL will appear here.</div>
+      <div id="leakageStatus" class="drilldown">Leakage boundary status will appear here.</div>
       <div class="meta-row">
         <span class="tag" id="playbackSource">Source: —</span>
         <span class="tag" id="playbackFreshness">Freshness: —</span>
@@ -91,7 +90,7 @@
     </section>
 
     <section class="card wide" id="pnlPanel">
-      <h2>Cumulative PnL</h2>
+      <h2>Cumulative PnL (All Strategies)</h2>
       <canvas id="pnlChart" width="1100" height="280"></canvas>
       <div id="pnlDrilldown" class="drilldown">Hover a point in the PnL chart for trade drilldown (click to sync market panel).</div>
       <div class="meta-row">
@@ -149,6 +148,7 @@
     </section>
   </main>
 
+  <div id="chartTooltip" class="chart-tooltip" style="display:none;"></div>
   <script src="./app.js"></script>
 </body>
 </html>

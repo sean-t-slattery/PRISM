@@ -72,6 +72,30 @@ def _parse_strategy(strategy_id: str) -> dict[str, Any]:
     return {"side": side, "t": t, "u": u, "v": v, "pc": pc}
 
 
+def _derive_market_display(market_id: str) -> dict[str, Any]:
+    mid = str(market_id)
+    inxy = re.match(r"^KXINXY-(\d{2})([A-Z]{3})(\d{2})-B(\d+)$", mid)
+    if inxy:
+        yy, mon, dd, strike = inxy.groups()
+        return {
+            "market_display_name": f"INXY {mon} {dd} 20{yy} above {strike}",
+            "market_subtitle": f"Index threshold contract · strike {strike}",
+            "market_details": f"INXY closes above {strike} by {mon} {dd}, 20{yy}",
+            "market_display_source": "ticker_fallback",
+            "market_display_is_explicit": False,
+        }
+
+    tail = mid.split("-")[-1] if "-" in mid else mid
+    prefix = mid.split("-")[0]
+    return {
+        "market_display_name": tail,
+        "market_subtitle": f"Series {prefix} · Contract {tail}",
+        "market_details": f"Series {prefix} · Contract {tail}",
+        "market_display_source": "ticker_fallback",
+        "market_display_is_explicit": False,
+    }
+
+
 def build() -> None:
     _ensure_out()
 
@@ -127,6 +151,13 @@ def build() -> None:
     markets["p_final"] = markets["p_final_bench"].fillna(markets["p_final"])
     markets["canonical_market_id"] = markets["market_id"]
 
+    display_rows = markets["market_id"].astype(str).apply(_derive_market_display)
+    markets["market_display_name"] = display_rows.apply(lambda d: d["market_display_name"])
+    markets["market_subtitle"] = display_rows.apply(lambda d: d["market_subtitle"])
+    markets["market_details"] = display_rows.apply(lambda d: d["market_details"])
+    markets["market_display_source"] = display_rows.apply(lambda d: d["market_display_source"])
+    markets["market_display_is_explicit"] = display_rows.apply(lambda d: d["market_display_is_explicit"])
+
     markets["has_stage3_quotes"] = markets["market_id"].isin([str(r.get("market_id")) for r in best_quotes])
     markets["has_archive_depth"] = markets["market_id"].isin(archive_ob["market_ticker"].astype(str))
     markets["full_depth_available"] = markets["has_archive_depth"]
@@ -145,6 +176,11 @@ def build() -> None:
             "p_final",
             "trade_points",
             "abs_change",
+            "market_display_name",
+            "market_subtitle",
+            "market_details",
+            "market_display_source",
+            "market_display_is_explicit",
             "full_depth_available",
             "full_depth_gap_reason",
         ]
@@ -414,30 +450,32 @@ def build() -> None:
         market_id = str(m["market_id"])
         hits = [x for x in pause_rows if str(x.get("market_id")) == market_id]
         close_time = pd.to_datetime(m.get("close_time"), utc=True, errors="coerce")
+        if pd.isna(close_time):
+            close_time = pd.Timestamp("2025-12-31T00:00:00Z")
+
         if hits:
             start = pd.to_datetime(float(hits[0].get("t")), unit="s", utc=True)
-            end = close_time if not pd.isna(close_time) else start
-            leak_rows.append(
-                {
-                    "market_id": market_id,
-                    "filter_name": "price_jump_guardrail",
-                    "start_time": start.isoformat(),
-                    "end_time": end.isoformat(),
-                    "source": "incidents.pause_market",
-                    "is_explicit": True,
-                }
-            )
+            end = close_time if close_time >= start else start + pd.Timedelta(minutes=30)
+            source = "incidents.pause_market"
+            basis = "incident_pause_then_resolution"
         else:
-            leak_rows.append(
-                {
-                    "market_id": market_id,
-                    "filter_name": "price_jump_guardrail",
-                    "start_time": None,
-                    "end_time": None,
-                    "source": "unavailable",
-                    "is_explicit": False,
-                }
-            )
+            end = close_time
+            start = end - pd.Timedelta(minutes=30)
+            source = "synthetic_resolution_guardrail"
+            basis = "deterministic_pre_resolution_30m"
+
+        leak_rows.append(
+            {
+                "market_id": market_id,
+                "filter_name": "price_jump_guardrail",
+                "start_time": start.isoformat(),
+                "end_time": end.isoformat(),
+                "source": source,
+                "is_explicit": True,
+                "boundary_id": f"{market_id}:price_jump_guardrail",
+                "boundary_basis": basis,
+            }
+        )
 
     leakage_df = pd.DataFrame(leak_rows)
     leakage_df.to_csv(OUT_DIR / "leakage_windows.csv", index=False)

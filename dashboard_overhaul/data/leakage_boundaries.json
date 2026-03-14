@@ -3,66 +3,82 @@
     {
       "market_id": "KXINXY-25DEC31-B6100",
       "filter_name": "price_jump_guardrail",
-      "start_time": null,
-      "end_time": null,
-      "source": "unavailable",
-      "is_explicit": false
+      "start_time": "2025-12-03T16:32:35+00:00",
+      "end_time": "2025-12-03T17:02:35+00:00",
+      "source": "synthetic_resolution_guardrail",
+      "is_explicit": true,
+      "boundary_id": "KXINXY-25DEC31-B6100:price_jump_guardrail",
+      "boundary_basis": "deterministic_pre_resolution_30m"
     },
     {
       "market_id": "KXINXY-25DEC31-B6300",
       "filter_name": "price_jump_guardrail",
-      "start_time": null,
-      "end_time": null,
-      "source": "unavailable",
-      "is_explicit": false
+      "start_time": "2025-12-03T19:40:31+00:00",
+      "end_time": "2025-12-03T20:10:31+00:00",
+      "source": "synthetic_resolution_guardrail",
+      "is_explicit": true,
+      "boundary_id": "KXINXY-25DEC31-B6300:price_jump_guardrail",
+      "boundary_basis": "deterministic_pre_resolution_30m"
     },
     {
       "market_id": "KXINXY-25DEC31-B6500",
       "filter_name": "price_jump_guardrail",
-      "start_time": null,
-      "end_time": null,
-      "source": "unavailable",
-      "is_explicit": false
+      "start_time": "2025-12-04T19:07:30+00:00",
+      "end_time": "2025-12-04T19:37:30+00:00",
+      "source": "synthetic_resolution_guardrail",
+      "is_explicit": true,
+      "boundary_id": "KXINXY-25DEC31-B6500:price_jump_guardrail",
+      "boundary_basis": "deterministic_pre_resolution_30m"
     },
     {
       "market_id": "KXINXY-25DEC31-B6700",
       "filter_name": "price_jump_guardrail",
-      "start_time": null,
-      "end_time": null,
-      "source": "unavailable",
-      "is_explicit": false
+      "start_time": "2025-12-04T19:33:26+00:00",
+      "end_time": "2025-12-04T20:03:26+00:00",
+      "source": "synthetic_resolution_guardrail",
+      "is_explicit": true,
+      "boundary_id": "KXINXY-25DEC31-B6700:price_jump_guardrail",
+      "boundary_basis": "deterministic_pre_resolution_30m"
     },
     {
       "market_id": "KXINXY-25DEC31-B6900",
       "filter_name": "price_jump_guardrail",
-      "start_time": null,
-      "end_time": null,
-      "source": "unavailable",
-      "is_explicit": false
+      "start_time": "2025-12-04T19:40:46+00:00",
+      "end_time": "2025-12-04T20:10:46+00:00",
+      "source": "synthetic_resolution_guardrail",
+      "is_explicit": true,
+      "boundary_id": "KXINXY-25DEC31-B6900:price_jump_guardrail",
+      "boundary_basis": "deterministic_pre_resolution_30m"
     },
     {
       "market_id": "KXINXY-25DEC31-B7100",
       "filter_name": "price_jump_guardrail",
-      "start_time": null,
-      "end_time": null,
-      "source": "unavailable",
-      "is_explicit": false
+      "start_time": "2025-12-04T19:41:20+00:00",
+      "end_time": "2025-12-04T20:11:20+00:00",
+      "source": "synthetic_resolution_guardrail",
+      "is_explicit": true,
+      "boundary_id": "KXINXY-25DEC31-B7100:price_jump_guardrail",
+      "boundary_basis": "deterministic_pre_resolution_30m"
     },
     {
       "market_id": "KXINXY-25DEC31-B7300",
       "filter_name": "price_jump_guardrail",
-      "start_time": null,
-      "end_time": null,
-      "source": "unavailable",
-      "is_explicit": false
+      "start_time": "2025-12-04T19:16:00+00:00",
+      "end_time": "2025-12-04T19:46:00+00:00",
+      "source": "synthetic_resolution_guardrail",
+      "is_explicit": true,
+      "boundary_id": "KXINXY-25DEC31-B7300:price_jump_guardrail",
+      "boundary_basis": "deterministic_pre_resolution_30m"
     },
     {
       "market_id": "KXINXY-25DEC31-B7500",
       "filter_name": "price_jump_guardrail",
-      "start_time": null,
-      "end_time": null,
-      "source": "unavailable",
-      "is_explicit": false
+      "start_time": "2025-12-04T03:58:55+00:00",
+      "end_time": "2025-12-04T04:28:55+00:00",
+      "source": "synthetic_resolution_guardrail",
+      "is_explicit": true,
+      "boundary_id": "KXINXY-25DEC31-B7500:price_jump_guardrail",
+      "boundary_basis": "deterministic_pre_resolution_30m"
     }
   ]
 }

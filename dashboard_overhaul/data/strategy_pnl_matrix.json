@@ -17,7 +17,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc5",
@@ -33,7 +33,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc8",
@@ -49,7 +49,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc3",
@@ -65,7 +65,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc5",
@@ -81,7 +81,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc8",
@@ -97,7 +97,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.2_v25_pc5",
@@ -113,7 +113,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc3",
@@ -129,7 +129,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc5",
@@ -145,7 +145,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc8",
@@ -161,7 +161,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc3",
@@ -177,7 +177,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc5",
@@ -193,7 +193,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc8",
@@ -209,7 +209,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc3",
@@ -225,7 +225,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc5",
@@ -241,7 +241,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc8",
@@ -257,7 +257,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc3",
@@ -273,7 +273,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc5",
@@ -289,7 +289,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc8",
@@ -305,7 +305,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc3",
@@ -321,7 +321,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc5",
@@ -337,7 +337,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc8",
@@ -353,7 +353,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc3",
@@ -369,7 +369,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc5",
@@ -385,7 +385,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc8",
@@ -401,7 +401,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc3",
@@ -417,7 +417,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc5",
@@ -433,7 +433,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc8",
@@ -449,7 +449,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc3",
@@ -465,7 +465,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 50.0,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc5",
@@ -481,7 +481,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 50.0,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc8",
@@ -497,7 +497,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 50.0,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc3",
@@ -513,7 +513,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc5",
@@ -529,7 +529,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc8",
@@ -545,7 +545,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc3",
@@ -561,7 +561,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc5",
@@ -577,7 +577,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc8",
@@ -593,7 +593,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u0.8_v25_pc3",
@@ -609,7 +609,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc3",
@@ -625,7 +625,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc5",
@@ -641,7 +641,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc8",
@@ -657,7 +657,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc3",
@@ -673,7 +673,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc5",
@@ -689,7 +689,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc8",
@@ -705,7 +705,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.01_u1.0_v25_pc5",
@@ -721,7 +721,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc3",
@@ -737,7 +737,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc5",
@@ -753,7 +753,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc8",
@@ -769,7 +769,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc3",
@@ -785,7 +785,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc5",
@@ -801,7 +801,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc8",
@@ -817,7 +817,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc3",
@@ -833,7 +833,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc5",
@@ -849,7 +849,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc8",
@@ -865,7 +865,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc3",
@@ -881,7 +881,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc5",
@@ -897,7 +897,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc8",
@@ -913,7 +913,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc3",
@@ -929,7 +929,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc5",
@@ -945,7 +945,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc8",
@@ -961,7 +961,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc3",
@@ -977,7 +977,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc5",
@@ -993,7 +993,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc8",
@@ -1009,7 +1009,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc3",
@@ -1025,7 +1025,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc5",
@@ -1041,7 +1041,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc8",
@@ -1057,7 +1057,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc3",
@@ -1073,7 +1073,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc5",
@@ -1089,7 +1089,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc8",
@@ -1105,7 +1105,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc3",
@@ -1121,7 +1121,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 50.0,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc5",
@@ -1137,7 +1137,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 50.0,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc8",
@@ -1153,7 +1153,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 50.0,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc3",
@@ -1169,7 +1169,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc5",
@@ -1185,7 +1185,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc8",
@@ -1201,7 +1201,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc3",
@@ -1217,7 +1217,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc5",
@@ -1233,7 +1233,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc8",
@@ -1249,7 +1249,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc3",
@@ -1265,7 +1265,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc5",
@@ -1281,7 +1281,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc8",
@@ -1297,7 +1297,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc3",
@@ -1313,7 +1313,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc5",
@@ -1329,7 +1329,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc8",
@@ -1345,7 +1345,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc3",
@@ -1361,7 +1361,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc5",
@@ -1377,7 +1377,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc8",
@@ -1393,7 +1393,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc3",
@@ -1409,7 +1409,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc5",
@@ -1425,7 +1425,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc8",
@@ -1441,7 +1441,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc3",
@@ -1457,7 +1457,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc5",
@@ -1473,7 +1473,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc8",
@@ -1489,7 +1489,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc3",
@@ -1505,7 +1505,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc5",
@@ -1521,7 +1521,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc8",
@@ -1537,7 +1537,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc3",
@@ -1553,7 +1553,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc5",
@@ -1569,7 +1569,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc8",
@@ -1585,7 +1585,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc3",
@@ -1601,7 +1601,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc5",
@@ -1617,7 +1617,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc8",
@@ -1633,7 +1633,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc3",
@@ -1649,7 +1649,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc5",
@@ -1665,7 +1665,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc8",
@@ -1681,7 +1681,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc3",
@@ -1697,7 +1697,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc5",
@@ -1713,7 +1713,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc8",
@@ -1729,7 +1729,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc3",
@@ -1745,7 +1745,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc5",
@@ -1761,7 +1761,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc8",
@@ -1777,7 +1777,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc3",
@@ -1793,7 +1793,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc5",
@@ -1809,7 +1809,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc8",
@@ -1825,7 +1825,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc3",
@@ -1841,7 +1841,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc5",
@@ -1857,7 +1857,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc8",
@@ -1873,7 +1873,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc3",
@@ -1889,7 +1889,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc5",
@@ -1905,7 +1905,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc8",
@@ -1921,7 +1921,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc3",
@@ -1937,7 +1937,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc5",
@@ -1953,7 +1953,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc8",
@@ -1969,7 +1969,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc3",
@@ -1985,7 +1985,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc5",
@@ -2001,7 +2001,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc8",
@@ -2017,7 +2017,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc3",
@@ -2033,7 +2033,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc5",
@@ -2049,7 +2049,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc8",
@@ -2065,7 +2065,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 66.66666666666666,
       "losing_trades": 0,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc3",
@@ -2081,7 +2081,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc5",
@@ -2097,7 +2097,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc8",
@@ -2113,7 +2113,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc3",
@@ -2129,7 +2129,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc5",
@@ -2145,7 +2145,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc8",
@@ -2161,7 +2161,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc3",
@@ -2177,7 +2177,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc5",
@@ -2193,7 +2193,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc8",
@@ -2209,7 +2209,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc3",
@@ -2225,7 +2225,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc5",
@@ -2241,7 +2241,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc8",
@@ -2257,7 +2257,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc3",
@@ -2273,7 +2273,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc5",
@@ -2289,7 +2289,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc8",
@@ -2305,7 +2305,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
@@ -2321,7 +2321,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc5",
@@ -2337,7 +2337,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc8",
@@ -2353,7 +2353,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc3",
@@ -2369,7 +2369,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc5",
@@ -2385,7 +2385,7 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     },
     {
       "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc8",
@@ -2401,8 +2401,8 @@
       "capital_base_usd": 300.0,
       "win_rate_pct": 75.0,
       "losing_trades": 1,
-      "generated_at": "2026-03-14T07:57:35Z"
+      "generated_at": "2026-03-14T08:37:19Z"
     }
   ],
-  "generated_at": "2026-03-14T07:57:35Z"
+  "generated_at": "2026-03-14T08:37:19Z"
 }

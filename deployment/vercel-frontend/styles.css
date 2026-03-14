@@ -50,13 +50,12 @@ h1 { font-size: 1.3rem; }
 .card.wide { grid-column: span 12; }
 #playbackPanel, #pnlPanel { grid-column: span 12; }
 
-#strategyOverviewCard { grid-column: span 7; }
-#marketPanel { grid-column: span 5; }
+#strategyOverviewCard { grid-column: span 12; }
 #portfolioDiagnosticsPanel { grid-column: span 12; }
 #strategyPnlPanel { grid-column: span 12; }
 
 @media (max-width: 900px) {
-  .card, .card.wide, #strategyOverviewCard, #marketPanel, #strategyPnlPanel, #portfolioDiagnosticsPanel { grid-column: span 12; }
+  .card, .card.wide, #strategyOverviewCard, #strategyPnlPanel, #portfolioDiagnosticsPanel { grid-column: span 12; }
 }
 
 .lead { font-size: 1.05rem; line-height: 1.45; }
@@ -89,8 +88,17 @@ h1 { font-size: 1.3rem; }
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 0.8rem;
 }
-.toggle-group { display: flex; gap: 0.5rem; }
+.toggle-group { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.split-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+@media (max-width: 900px) {
+  .split-2 { grid-template-columns: 1fr; }
+}
 .range-btn {
   border: 1px solid var(--border);
   background: transparent;
@@ -165,13 +173,19 @@ select {
   align-items: center;
 }
 
-#strategyPnlPanel .toggle-group select {
+#strategyPnlPanel .toggle-group select,
+#playbackPanel .toggle-group select {
   width: auto;
   margin: 0;
 }
 
-#strategyPnlPanel .toggle-group label {
+#strategyPnlPanel .toggle-group label,
+#playbackPanel .toggle-group label {
   margin: 0;
+}
+
+#playbackPanel .toggle-group #marketSelect {
+  min-width: 300px;
 }
 
 .diag-grid {
@@ -189,3 +203,17 @@ select {
 
 .positive { color: #3fb950; }
 .negative { color: #f85149; }
+
+.chart-tooltip {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  background: rgba(13, 17, 23, 0.95);
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  color: #d6deeb;
+  padding: 0.45rem 0.6rem;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+}
