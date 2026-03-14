@@ -131,17 +131,34 @@ class DataAccess:
         data = self._read_json(self.files.pnl_strategy)
         if isinstance(data, dict):
             if strategy_id in data:
-                return data[strategy_id]
+                result = data[strategy_id]
+                if isinstance(result, dict):
+                    result.setdefault("strategy_id", strategy_id)
+                    result.setdefault("items", [])
+                    result.setdefault("count", len(result.get("items", [])))
+                    result.setdefault("has_canonical_trades", len(result.get("items", [])) > 0)
+                    if "status" not in result:
+                        result["status"] = (
+                            "HAS_DATA" if result.get("has_canonical_trades") else "NO_DATA_IN_CURRENT_CANONICAL_WINDOW"
+                        )
+                return result
             items = data.get("items")
             if isinstance(items, list):
                 matches = [x for x in items if isinstance(x, dict) and str(x.get("strategy_id")) == strategy_id]
-                if matches:
-                    return {"items": matches, "count": len(matches)}
-        raise DataAccessError(
-            code="NOT_FOUND",
-            message="No strategy PnL data found for strategy_id.",
-            details={"strategy_id": strategy_id},
-        )
+                return {
+                    "strategy_id": strategy_id,
+                    "items": matches,
+                    "count": len(matches),
+                    "has_canonical_trades": len(matches) > 0,
+                    "status": "HAS_DATA" if matches else "NO_DATA_IN_CURRENT_CANONICAL_WINDOW",
+                }
+        return {
+            "strategy_id": strategy_id,
+            "items": [],
+            "count": 0,
+            "has_canonical_trades": False,
+            "status": "NO_DATA_IN_CURRENT_CANONICAL_WINDOW",
+        }
 
     def get_leakage_boundaries(self, market_id: Optional[str]) -> Any:
         data = self._read_json(self.files.leakage_boundaries)

@@ -187,11 +187,18 @@
       if (Number(r.realized_pnl || 0) > 0) grouped[r.strategy_id].wins += 1;
     });
 
-    Object.entries(grouped).forEach(([sid, g]) => {
+    const entries = Object.entries(grouped);
+    if (!entries.length && state.selectedStrategy) {
       const tr = document.createElement('tr');
-      tr.innerHTML = `<td>${sid}</td><td>${g.trades}</td><td>${g.pnl.toFixed(4)}</td><td>${((g.wins / Math.max(g.trades, 1)) * 100).toFixed(1)}%</td>`;
+      tr.innerHTML = `<td>${state.selectedStrategy}</td><td>0</td><td>0.0000</td><td>0.0%</td>`;
       body.appendChild(tr);
-    });
+    } else {
+      entries.forEach(([sid, g]) => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `<td>${sid}</td><td>${g.trades}</td><td>${g.pnl.toFixed(4)}</td><td>${((g.wins / Math.max(g.trades, 1)) * 100).toFixed(1)}%</td>`;
+        body.appendChild(tr);
+      });
+    }
 
     setText('strategyPnlSource', 'Source: /api/pnl/cumulative');
     setText('strategyPnlFreshness', `Freshness: ${new Date().toISOString()}`);
@@ -257,6 +264,10 @@
     setText('pnlSource', 'Source: /api/pnl/cumulative');
     setText('pnlFreshness', `Freshness: ${new Date().toISOString()}`);
     setText('pnlScope', `Scope: ${state.selectedStrategy || 'all operable strategies'}`);
+
+    if (!pts.length) {
+      setText('pnlDrilldown', `No canonical trades are currently attributed to ${state.selectedStrategy || 'this strategy filter'} in the active dataset window.`);
+    }
 
     el('pnlChart').onclick = (ev) => {
       if (!pts.length) return;

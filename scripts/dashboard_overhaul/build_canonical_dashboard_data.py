@@ -320,10 +320,21 @@ def build() -> None:
     (OUT_DIR / "pnl_cumulative.json").write_text(json.dumps({"items": pnl_records}, indent=2), encoding="utf-8")
 
     pnl_by_strategy: dict[str, Any] = {}
-    for sid, g in pnl.groupby("strategy_id"):
-        gg = g.copy()
-        gg["timestamp"] = gg["timestamp"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-        pnl_by_strategy[str(sid)] = {"items": gg.to_dict(orient="records")}
+    all_strategy_ids = sorted({str(x) for x in reg_out["strategy_spec_id"].dropna().astype(str).tolist()})
+    for sid in all_strategy_ids:
+        g = pnl[pnl["strategy_id"].astype(str) == sid].copy()
+        if not g.empty:
+            g["timestamp"] = g["timestamp"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+            items = g.to_dict(orient="records")
+        else:
+            items = []
+        pnl_by_strategy[str(sid)] = {
+            "strategy_id": sid,
+            "items": items,
+            "count": len(items),
+            "has_canonical_trades": len(items) > 0,
+            "status": "HAS_DATA" if len(items) > 0 else "NO_DATA_IN_CURRENT_CANONICAL_WINDOW",
+        }
     (OUT_DIR / "pnl_strategy.json").write_text(json.dumps(pnl_by_strategy, indent=2), encoding="utf-8")
 
     (OUT_DIR / "leakage_boundaries.json").write_text(
