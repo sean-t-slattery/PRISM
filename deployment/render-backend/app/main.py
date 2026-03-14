@@ -106,6 +106,11 @@ def pnl_strategy(strategy_id: str) -> APIEnvelope:
     return APIEnvelope(data=data_access.get_pnl_strategy(strategy_id=strategy_id))
 
 
+@app.get("/api/pnl/strategy-matrix", response_model=APIEnvelope)
+def pnl_strategy_matrix() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_strategy_pnl_matrix())
+
+
 @app.get("/api/leakage-boundaries", response_model=APIEnvelope)
 def leakage_boundaries(market_id: str | None = Query(default=None)) -> APIEnvelope:
     return APIEnvelope(data=data_access.get_leakage_boundaries(market_id=market_id))

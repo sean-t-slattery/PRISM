@@ -57,6 +57,10 @@ Returns `{ items: [...], count: n }`.
 
 ### GET /api/pnl/strategy/{strategy_id}
 Reads `pnl_strategy.json` and returns strategy-specific series/object.
+If strategy has no canonical rows, returns explicit no-data object (`status=NO_DATA_IN_CURRENT_CANONICAL_WINDOW`).
+
+### GET /api/pnl/strategy-matrix
+Reads `strategy_pnl_matrix.json`; returns all deployed strategies with explicit coverage/status fields, including strategies with zero canonical rows.
 
 ### GET /api/leakage-boundaries?market_id=
 Reads `leakage_boundaries.json`; optional `market_id` filter.

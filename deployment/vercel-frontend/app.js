@@ -14,6 +14,7 @@
     selectedStrategy: null,
     cumulativePnl: [],
     cumulativePnlAll: [],
+    strategyPnlMatrix: [],
     strategyPnlSort: 'pnl_desc',
     strategyPnlProfitableOnly: false,
     marketTrades: [],
@@ -174,8 +175,12 @@
   }
 
   async function refreshPnlData() {
-    const pnlAll = await api('/api/pnl/cumulative?range=full');
+    const [pnlAll, matrix] = await Promise.all([
+      api('/api/pnl/cumulative?range=full'),
+      api('/api/pnl/strategy-matrix'),
+    ]);
     state.cumulativePnlAll = pnlAll.items || pnlAll || [];
+    state.strategyPnlMatrix = matrix.items || matrix || [];
 
     const strategyQuery = state.selectedStrategy ? `strategy_id=${encodeURIComponent(state.selectedStrategy)}&` : '';
     const pnlSelected = await api(`/api/pnl/cumulative?${strategyQuery}range=full`);
@@ -186,23 +191,14 @@
     const body = el('strategyPnlBody');
     body.innerHTML = '';
 
-    const grouped = {};
-    state.cumulativePnlAll.forEach((r) => {
-      grouped[r.strategy_id] = grouped[r.strategy_id] || { trades: 0, pnl: 0, wins: 0 };
-      grouped[r.strategy_id].trades += 1;
-      grouped[r.strategy_id].pnl = Number(r.cumulative_pnl || grouped[r.strategy_id].pnl);
-      if (Number(r.realized_pnl || 0) > 0) grouped[r.strategy_id].wins += 1;
-    });
-
-    const strategyIds = (state.strategyRegistry || []).map((r) => (r.strategy_spec_id || r.strategy_id)).filter(Boolean);
-    const dedupedIds = [...new Set(strategyIds)];
-
-    let rows = dedupedIds.map((sid) => {
-      const g = grouped[sid] || { trades: 0, pnl: 0, wins: 0 };
-      const winRate = g.trades ? ((g.wins / g.trades) * 100) : 0;
-      const status = g.trades > 0 ? 'HAS_DATA' : 'NO_DATA';
-      return { sid, trades: g.trades, pnl: Number(g.pnl || 0), winRate, status };
-    });
+    let rows = (state.strategyPnlMatrix || []).map((r) => ({
+      sid: r.strategy_id,
+      trades: Number(r.count || 0),
+      pnl: Number(r.last_cumulative_pnl || 0),
+      winRate: Number(r.win_rate_pct || 0),
+      status: r.status || 'UNKNOWN',
+      lastTs: r.last_timestamp || null,
+    }));
 
     if (state.strategyPnlProfitableOnly) {
       rows = rows.filter((r) => r.pnl > 0);
@@ -228,13 +224,14 @@
     } else {
       rows.forEach((r) => {
         const tr = document.createElement('tr');
-        tr.innerHTML = `<td>${r.sid}</td><td>${r.trades}</td><td>${r.pnl.toFixed(4)}</td><td>${r.winRate.toFixed(1)}%</td><td>${r.status}</td>`;
+        tr.innerHTML = `<td title="Last update: ${r.lastTs || 'n/a'}">${r.sid}</td><td>${r.trades}</td><td>${r.pnl.toFixed(4)}</td><td>${r.winRate.toFixed(1)}%</td><td>${r.status}</td>`;
         body.appendChild(tr);
       });
     }
 
-    setText('strategyPnlSource', 'Source: /api/pnl/cumulative + /api/strategy-registry');
-    setText('strategyPnlFreshness', `Freshness: ${new Date().toISOString()}`);
+    const generatedAt = (state.strategyPnlMatrix[0] && state.strategyPnlMatrix[0].generated_at) || new Date().toISOString();
+    setText('strategyPnlSource', 'Source: /api/pnl/strategy-matrix');
+    setText('strategyPnlFreshness', `Freshness: ${generatedAt}`);
     setText('strategyPnlScope', `Scope: all operable strategies (sorted: ${state.strategyPnlSort})`);
   }
 

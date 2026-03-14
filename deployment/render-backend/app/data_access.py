@@ -24,6 +24,7 @@ class CanonicalFiles:
     markets: str = "markets.json"
     pnl_cumulative: str = "pnl_cumulative.json"
     pnl_strategy: str = "pnl_strategy.json"
+    strategy_pnl_matrix: str = "strategy_pnl_matrix.json"
     leakage_boundaries: str = "leakage_boundaries.json"
 
 
@@ -39,6 +40,7 @@ class DataAccess:
             self.files.markets,
             self.files.pnl_cumulative,
             self.files.pnl_strategy,
+            self.files.strategy_pnl_matrix,
             self.files.leakage_boundaries,
         ]
 
@@ -159,6 +161,9 @@ class DataAccess:
             "has_canonical_trades": False,
             "status": "NO_DATA_IN_CURRENT_CANONICAL_WINDOW",
         }
+
+    def get_strategy_pnl_matrix(self) -> Any:
+        return self._read_json(self.files.strategy_pnl_matrix)
 
     def get_leakage_boundaries(self, market_id: Optional[str]) -> Any:
         data = self._read_json(self.files.leakage_boundaries)

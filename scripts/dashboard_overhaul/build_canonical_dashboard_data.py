@@ -337,6 +337,51 @@ def build() -> None:
         }
     (OUT_DIR / "pnl_strategy.json").write_text(json.dumps(pnl_by_strategy, indent=2), encoding="utf-8")
 
+    # strategy-level matrix so UI can populate all strategies with explicit status
+    matrix_rows: list[dict[str, Any]] = []
+    generated_at = pd.Timestamp.now(tz="UTC").strftime("%Y-%m-%dT%H:%M:%SZ")
+    for sid in all_strategy_ids:
+        detail = pnl_by_strategy.get(sid, {}) if isinstance(pnl_by_strategy, dict) else {}
+        items = detail.get("items", []) if isinstance(detail, dict) else []
+        count = int(detail.get("count", len(items)) if isinstance(detail, dict) else len(items))
+        has_data = bool(detail.get("has_canonical_trades", count > 0)) if isinstance(detail, dict) else (count > 0)
+
+        if items:
+            last_row = items[-1]
+            last_ts = last_row.get("timestamp")
+            final_cum = float(last_row.get("cumulative_pnl", 0.0) or 0.0)
+            realized_sum = float(sum(float(x.get("realized_pnl", 0.0) or 0.0) for x in items if isinstance(x, dict)))
+            win_rate = 100.0 * (
+                sum(1 for x in items if isinstance(x, dict) and float(x.get("realized_pnl", 0.0) or 0.0) > 0.0)
+                / max(count, 1)
+            )
+        else:
+            last_ts = None
+            final_cum = 0.0
+            realized_sum = 0.0
+            win_rate = 0.0
+
+        matrix_rows.append(
+            {
+                "strategy_id": sid,
+                "count": count,
+                "has_canonical_trades": has_data,
+                "status": "HAS_DATA" if has_data else "NO_DATA_IN_CURRENT_CANONICAL_WINDOW",
+                "last_timestamp": last_ts,
+                "realized_pnl_sum": realized_sum,
+                "last_cumulative_pnl": final_cum,
+                "win_rate_pct": win_rate,
+                "generated_at": generated_at,
+            }
+        )
+
+    matrix_df = pd.DataFrame(matrix_rows)
+    matrix_df.to_csv(OUT_DIR / "strategy_pnl_matrix.csv", index=False)
+    (OUT_DIR / "strategy_pnl_matrix.json").write_text(
+        json.dumps({"items": matrix_df.to_dict(orient="records"), "generated_at": generated_at}, indent=2),
+        encoding="utf-8",
+    )
+
     (OUT_DIR / "leakage_boundaries.json").write_text(
         json.dumps({"items": leakage_df.to_dict(orient="records")}, indent=2), encoding="utf-8"
     )

@@ -82,4 +82,5 @@ If any file is missing, the API returns a structured error envelope:
 - `GET /api/market/{market_id}/trades`
 - `GET /api/pnl/cumulative?strategy_id=&market_id=&range=`
 - `GET /api/pnl/strategy/{strategy_id}`
+- `GET /api/pnl/strategy-matrix`
 - `GET /api/leakage-boundaries?market_id=`
