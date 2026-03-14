@@ -125,7 +125,16 @@ class DataAccess:
                 continue
             if range_value is not None and str(row.get("range")) != range_value:
                 continue
-            filtered.append(row)
+            filtered.append(dict(row))
+
+        # If a subset filter is applied, recompute cumulative PnL so views remain internally consistent.
+        if strategy_id is not None or market_id is not None:
+            filtered.sort(key=lambda r: str(r.get("timestamp", "")))
+            running = 0.0
+            for r in filtered:
+                point = float(r.get("realized_pnl", 0.0) or 0.0) + float(r.get("unrealized_pnl", 0.0) or 0.0)
+                running += point
+                r["cumulative_pnl"] = running
 
         return {"items": filtered, "count": len(filtered)}
 

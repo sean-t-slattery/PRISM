@@ -14,13 +14,13 @@ OUT_MD = ROOT / "dashboard_overhaul" / "DASHBOARD_OVERHAUL_PNL_ALL_STRATEGIES_TE
 
 def main() -> None:
     strategy_registry = json.loads((DATA_DIR / "strategy_registry.json").read_text(encoding="utf-8"))
-    pnl_cumulative = json.loads((DATA_DIR / "pnl_cumulative.json").read_text(encoding="utf-8"))
+    strategy_matrix = json.loads((DATA_DIR / "strategy_pnl_matrix.json").read_text(encoding="utf-8"))
     simulated_trades = pd.read_csv(DATA_DIR / "simulated_strategy_trades.csv")
 
-    pnl_items = pnl_cumulative.get("items", []) if isinstance(pnl_cumulative, dict) else pnl_cumulative
-    pnl_df = pd.DataFrame(pnl_items)
-    if pnl_df.empty:
-        pnl_df = pd.DataFrame(columns=["strategy_id", "realized_pnl", "cumulative_pnl", "market_id", "timestamp"])
+    matrix_items = strategy_matrix.get("items", []) if isinstance(strategy_matrix, dict) else strategy_matrix
+    matrix_df = pd.DataFrame(matrix_items)
+    if matrix_df.empty:
+        matrix_df = pd.DataFrame(columns=["strategy_id", "count", "status", "last_cumulative_pnl", "realized_pnl_sum"])
 
     reg_df = pd.DataFrame(strategy_registry)
     reg_df["strategy_id"] = reg_df.get("strategy_spec_id", reg_df.get("strategy_id", "")).astype(str)
@@ -28,19 +28,32 @@ def main() -> None:
     rows = []
     for _, r in reg_df.iterrows():
         sid = str(r["strategy_id"])
-        pnl_rows = pnl_df[pnl_df.get("strategy_id", "").astype(str) == sid]
+        mrow = matrix_df[matrix_df.get("strategy_id", "").astype(str) == sid]
         trade_rows = simulated_trades[simulated_trades.get("strategy_id", "").astype(str) == sid]
 
-        realized_sum = float(trade_rows.get("realized_pnl", pd.Series(dtype=float)).fillna(0.0).sum()) if not trade_rows.empty else 0.0
-        cumulative_last = float(pnl_rows["cumulative_pnl"].iloc[-1]) if (not pnl_rows.empty and "cumulative_pnl" in pnl_rows.columns) else 0.0
-        coverage = "HAS_DATA" if len(pnl_rows) > 0 else "NO_DATA_IN_CURRENT_CANONICAL_WINDOW"
+        realized_sum = (
+            float(mrow["realized_pnl_sum"].iloc[0])
+            if (not mrow.empty and "realized_pnl_sum" in mrow.columns)
+            else (float(trade_rows.get("realized_pnl", pd.Series(dtype=float)).fillna(0.0).sum()) if not trade_rows.empty else 0.0)
+        )
+        cumulative_last = (
+            float(mrow["last_cumulative_pnl"].iloc[0])
+            if (not mrow.empty and "last_cumulative_pnl" in mrow.columns)
+            else realized_sum
+        )
+        pnl_rows_count = int(mrow["count"].iloc[0]) if (not mrow.empty and "count" in mrow.columns) else 0
+        coverage = (
+            str(mrow["status"].iloc[0])
+            if (not mrow.empty and "status" in mrow.columns)
+            else ("HAS_DATA" if pnl_rows_count > 0 else "NO_DATA_IN_CURRENT_CANONICAL_WINDOW")
+        )
 
         rows.append(
             {
                 "strategy_id": sid,
                 "placement_eligibility": r.get("placement_eligibility", ""),
                 "operable_now": bool(r.get("operable_now", False)),
-                "pnl_rows": int(len(pnl_rows)),
+                "pnl_rows": pnl_rows_count,
                 "trade_rows": int(len(trade_rows)),
                 "realized_pnl_sum": realized_sum,
                 "last_cumulative_pnl": cumulative_last,

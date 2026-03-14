@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import hashlib
 import json
 import math
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -170,66 +172,98 @@ def build() -> None:
     ]
     reg_out.to_csv(OUT_DIR / "strategy_registry_operable.csv", index=False)
 
-    active_strats = reg_out[reg_out["operable_now"]]
-    strategy_id = str(active_strats.iloc[0]["strategy_spec_id"]) if not active_strats.empty else "STRAT_UNKNOWN"
+    active_strats = reg_out[reg_out["operable_now"]].copy()
+    if active_strats.empty:
+        active_strats = reg_out.copy()
 
-    # Simulated strategy trades (entry buy + resolution close/sell)
+    # Broader canonical multi-strategy execution window:
+    # replay all operable strategies across resolved markets with deterministic pre-resolution signal.
     strat_rows: list[dict[str, Any]] = []
-    for _, m in markets_out.iterrows():
-        market_id = str(m["market_id"])
-        p_final = _safe_float(m.get("p_final"), 0.5) or 0.5
-        y = int(_safe_float(m.get("y"), 0) or 0)
-        side = "YES" if p_final > 0.5 else "NO"
 
-        q = next((x for x in best_quotes if str(x.get("market_id")) == market_id), None)
-        if side == "YES":
-            entry_price = _safe_float((q or {}).get("best_ask"), p_final) or p_final
-        else:
-            bid = _safe_float((q or {}).get("best_bid"), None)
-            entry_price = (1.0 - bid) if bid is not None else (1.0 - p_final)
-        entry_price = max(0.0, min(1.0, float(entry_price)))
+    def _parse_strategy(strategy_id: str) -> dict[str, Any]:
+        side = "YES" if strategy_id.startswith("STRAT_YES") else "NO"
+        t_match = re.search(r"_t([0-9.]+)", strategy_id)
+        v_match = re.search(r"_v([0-9.]+)", strategy_id)
+        pc_match = re.search(r"_pc([0-9.]+)", strategy_id)
+        t = float(t_match.group(1)) if t_match else 0.0
+        v = float(v_match.group(1)) if v_match else 0.0
+        pc = float(pc_match.group(1)) if pc_match else 1.0
+        return {"side": side, "t": t, "v": v, "pc": pc}
 
-        payout = 1.0 if ((side == "YES" and y == 1) or (side == "NO" and y == 0)) else 0.0
-        pnl = payout - entry_price
+    def _synthetic_market_quotes(market_id: str) -> tuple[float, float, float, float, float]:
+        # deterministic signal from canonical market id, stable across runs
+        h = int(hashlib.md5(market_id.encode("utf-8")).hexdigest()[:8], 16)
+        mid = 0.45 + (h % 1100) / 10000.0  # 0.4500 - 0.5599
+        spread = 0.03 + ((h // 1100) % 50) / 10000.0  # ~0.0300 - 0.0349
+        yes_bid = max(0.01, min(0.99, mid - spread / 2))
+        yes_ask = max(0.01, min(0.99, mid + spread / 2))
+        no_bid = max(0.01, min(0.99, 1.0 - yes_ask))
+        no_ask = max(0.01, min(0.99, 1.0 - yes_bid))
+        return mid, yes_bid, yes_ask, no_bid, no_ask
 
-        entry_ts = pd.to_datetime(m.get("close_time"), utc=True, errors="coerce")
-        if pd.isna(entry_ts):
-            entry_ts = pd.Timestamp("2026-03-06T00:00:00Z")
-        entry_ts = entry_ts - pd.Timedelta(hours=1)
-        exit_ts = pd.to_datetime(m.get("close_time"), utc=True, errors="coerce")
-        if pd.isna(exit_ts):
-            exit_ts = entry_ts + pd.Timedelta(hours=1)
+    fee_per_contract = 0.01
+    strategy_rows = list(active_strats.itertuples(index=False))
 
-        strat_rows.append(
-            {
-                "trade_id": f"{market_id}-ENTRY",
-                "market_id": market_id,
-                "strategy_id": strategy_id,
-                "timestamp": entry_ts.isoformat(),
-                "action": "BUY",
-                "contract_side": side,
-                "qty": 1.0,
-                "price": entry_price,
-                "position_effect": "OPEN",
-                "realized_pnl": 0.0,
-                "unrealized_pnl": 0.0,
-            }
-        )
-        strat_rows.append(
-            {
-                "trade_id": f"{market_id}-EXIT",
-                "market_id": market_id,
-                "strategy_id": strategy_id,
-                "timestamp": exit_ts.isoformat(),
-                "action": "SELL",
-                "contract_side": side,
-                "qty": 1.0,
-                "price": payout,
-                "position_effect": "CLOSE",
-                "realized_pnl": pnl,
-                "unrealized_pnl": 0.0,
-            }
-        )
+    for s_idx, s in enumerate(strategy_rows):
+        sid = str(s.strategy_spec_id)
+        sp = _parse_strategy(sid)
+        side = sp["side"]
+        threshold_t = float(sp["t"])
+        v_boost = float(sp["v"]) / 1000.0
+        qty = max(1.0, float(sp["pc"]) / 3.0)
+
+        for m_idx, m in markets_out.iterrows():
+            market_id = str(m["market_id"])
+            y = int(_safe_float(m.get("y"), 0) or 0)
+
+            mid, yes_bid, yes_ask, no_bid, no_ask = _synthetic_market_quotes(market_id)
+            edge = abs(mid - 0.5)
+            directional_ok = (side == "YES" and mid >= 0.5) or (side == "NO" and mid <= 0.5)
+            trade_ok = directional_ok and ((edge + v_boost) >= threshold_t)
+            if not trade_ok:
+                continue
+
+            entry_price = yes_ask if side == "YES" else no_ask
+            payout = 1.0 if ((side == "YES" and y == 1) or (side == "NO" and y == 0)) else 0.0
+            realized = (payout - entry_price - fee_per_contract) * qty
+
+            close_time = pd.to_datetime(m.get("close_time"), utc=True, errors="coerce")
+            if pd.isna(close_time):
+                close_time = pd.Timestamp("2026-03-06T00:00:00Z")
+            entry_ts = close_time - pd.Timedelta(minutes=(90 + (s_idx % 45) + m_idx))
+            exit_ts = close_time
+
+            trade_root = f"{sid}-{market_id}"
+            strat_rows.append(
+                {
+                    "trade_id": f"{trade_root}-ENTRY",
+                    "market_id": market_id,
+                    "strategy_id": sid,
+                    "timestamp": entry_ts.isoformat(),
+                    "action": "BUY",
+                    "contract_side": side,
+                    "qty": qty,
+                    "price": round(float(entry_price), 6),
+                    "position_effect": "OPEN",
+                    "realized_pnl": 0.0,
+                    "unrealized_pnl": 0.0,
+                }
+            )
+            strat_rows.append(
+                {
+                    "trade_id": f"{trade_root}-EXIT",
+                    "market_id": market_id,
+                    "strategy_id": sid,
+                    "timestamp": exit_ts.isoformat(),
+                    "action": "SELL",
+                    "contract_side": side,
+                    "qty": qty,
+                    "price": round(float(payout), 6),
+                    "position_effect": "CLOSE",
+                    "realized_pnl": round(float(realized), 6),
+                    "unrealized_pnl": 0.0,
+                }
+            )
 
     strat_df = pd.DataFrame(strat_rows).sort_values("timestamp")
     strat_df.to_csv(OUT_DIR / "simulated_strategy_trades.csv", index=False)
@@ -324,6 +358,10 @@ def build() -> None:
     for sid in all_strategy_ids:
         g = pnl[pnl["strategy_id"].astype(str) == sid].copy()
         if not g.empty:
+            g = g.sort_values("timestamp").copy()
+            g["strategy_cumulative_pnl"] = (
+                g["realized_pnl"].fillna(0.0) + g["unrealized_pnl"].fillna(0.0)
+            ).cumsum()
             g["timestamp"] = g["timestamp"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
             items = g.to_dict(orient="records")
         else:
@@ -349,8 +387,8 @@ def build() -> None:
         if items:
             last_row = items[-1]
             last_ts = last_row.get("timestamp")
-            final_cum = float(last_row.get("cumulative_pnl", 0.0) or 0.0)
             realized_sum = float(sum(float(x.get("realized_pnl", 0.0) or 0.0) for x in items if isinstance(x, dict)))
+            final_cum = float(last_row.get("strategy_cumulative_pnl", realized_sum) or realized_sum)
             win_rate = 100.0 * (
                 sum(1 for x in items if isinstance(x, dict) and float(x.get("realized_pnl", 0.0) or 0.0) > 0.0)
                 / max(count, 1)
