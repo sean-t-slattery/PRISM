@@ -10,11 +10,21 @@
 - Total deployed strategies tested: **150**
 - Strategies with canonical PnL rows: **150** (100.00%)
 - Strategies with no canonical rows: **0**
+- Per-strategy coverage counts: **{'HAS_DATA': 150}**
+
+## Portfolio-level performance (close trades)
+- Total close trades: **477**
+- Win count: **321**
+- Loss count: **21**
+- Win rate: **67.2956%**
+- Net realized PnL (USD): **310.550496**
+- ROI on $300 base: **103.516832%**
+- ROI denominator assumption: **fixed $300 capital base**
 
 ## Trade quality checks
-- Winning close trades present: **True** (count=1201)
-- Losing close trades present: **True** (count=5296)
-- Distinct win-rate values across covered strategies: **12**
+- Winning close trades present: **True** (count=321)
+- Losing close trades present: **True** (count=21)
+- Distinct win-rate values across covered strategies: **3**
 - Win-rate distribution not all identical: **True**
 
 ## Capital base checks

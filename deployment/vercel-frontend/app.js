@@ -33,6 +33,10 @@
     const node = el(id);
     if (node) node.textContent = text;
   };
+  const setClass = (id, className) => {
+    const node = el(id);
+    if (node) node.className = className;
+  };
 
   const toNum = (v, fallback = 0) => {
     const n = Number(v);
@@ -242,6 +246,7 @@
       renderStrategyOverview();
       await refreshPnlData();
       renderStrategyPnlTable();
+      renderPortfolioDiagnostics();
       renderPnlChart();
       await refreshMarketPanels();
     };
@@ -387,6 +392,34 @@
     setText('strategyPnlScope', `Scope: all operable strategies (sorted: ${state.strategyPnlSort})`);
   }
 
+  function renderPortfolioDiagnostics() {
+    const matrixRows = state.strategyPnlMatrix || [];
+    const totalEvents = matrixRows.reduce((acc, r) => acc + toNum(r.count, 0), 0);
+    const closeTrades = Math.floor(totalEvents / 2);
+
+    const realized = (state.cumulativePnlAll || []).map((r) => toNum(r.realized_pnl_usd ?? r.realized_pnl, 0));
+    const wins = realized.filter((x) => x > 0).length;
+    const losses = realized.filter((x) => x < 0).length;
+    const net = realized.reduce((a, b) => a + b, 0);
+
+    const capitalBase = toNum(matrixRows[0]?.capital_base_usd, 300);
+    const roiPct = capitalBase > 0 ? (net / capitalBase) * 100.0 : 0;
+    const winRate = closeTrades > 0 ? (wins / closeTrades) * 100.0 : 0;
+
+    setText('diagClosedTrades', `${closeTrades}`);
+    setText('diagWinsLosses', `${wins} / ${losses}`);
+    setText('diagWinRate', `${winRate.toFixed(2)}%`);
+    setText('diagNetPnl', formatMoney(net, 4));
+    setText('diagRoi', `${roiPct.toFixed(4)}%`);
+    setClass('diagNetPnl', `lead ${net >= 0 ? 'positive' : 'negative'}`);
+    setClass('diagRoi', `lead ${roiPct >= 0 ? 'positive' : 'negative'}`);
+
+    setText('diagRoiDenominator', `ROI denominator: shared capital base = ${formatMoney(capitalBase, 2)} (user-specified fixed base).`);
+    setText('diagSource', 'Source: /api/pnl/cumulative + /api/pnl/strategy-matrix');
+    setText('diagFreshness', `Freshness: ${new Date().toISOString()}`);
+    setText('diagScope', 'Scope: all strategies in active canonical window');
+  }
+
   function renderOrderbookPanel() {
     const body = el('orderbookBody');
     body.innerHTML = '';
@@ -464,7 +497,9 @@
     });
 
     const contributionRows = state.cumulativePnl.filter((r) => r.market_id === state.selectedMarket);
-    const finalContribution = contributionRows.length ? contributionRows[contributionRows.length - 1].cumulative_pnl : 0;
+    const finalContribution = contributionRows.length
+      ? toNum(contributionRows[contributionRows.length - 1].cumulative_pnl_usd ?? contributionRows[contributionRows.length - 1].cumulative_pnl, 0)
+      : 0;
     setText('marketContribution', `Selected market ${state.selectedMarket} has ${state.marketTrades.length} canonical trade rows and current filtered cumulative contribution trace ending at ${formatMoney(finalContribution, 4)}.`);
 
     setText('playbackSource', `Source: /api/market/${state.selectedMarket}/playback + /api/market/${state.selectedMarket}/trades + /api/leakage-boundaries`);
@@ -479,8 +514,8 @@
     let running = 0;
     const pts = (state.cumulativePnl || [])
       .map((r, idx) => {
-        const realized = toNum(r.realized_pnl ?? r.pnl ?? 0, 0);
-        const cumulativeRaw = r.cumulative_pnl;
+        const realized = toNum(r.realized_pnl_usd ?? r.realized_pnl ?? r.pnl ?? 0, 0);
+        const cumulativeRaw = r.cumulative_pnl_usd ?? r.cumulative_pnl;
         const cumulative = Number.isFinite(Number(cumulativeRaw)) ? Number(cumulativeRaw) : (running + realized);
         running = cumulative;
         return {
@@ -548,6 +583,7 @@
       await refreshPnlData();
       renderPnlChart();
       renderStrategyPnlTable();
+      renderPortfolioDiagnostics();
       await refreshMarketPanels();
 
       setText('apiStatus', `API: connected (${API_BASE})`);

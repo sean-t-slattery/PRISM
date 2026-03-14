@@ -52,10 +52,11 @@ h1 { font-size: 1.3rem; }
 
 #strategyOverviewCard { grid-column: span 7; }
 #marketPanel { grid-column: span 5; }
+#portfolioDiagnosticsPanel { grid-column: span 12; }
 #strategyPnlPanel { grid-column: span 12; }
 
 @media (max-width: 900px) {
-  .card, .card.wide, #strategyOverviewCard, #marketPanel, #strategyPnlPanel { grid-column: span 12; }
+  .card, .card.wide, #strategyOverviewCard, #marketPanel, #strategyPnlPanel, #portfolioDiagnosticsPanel { grid-column: span 12; }
 }
 
 .lead { font-size: 1.05rem; line-height: 1.45; }
@@ -172,3 +173,19 @@ select {
 #strategyPnlPanel .toggle-group label {
   margin: 0;
 }
+
+.diag-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.7rem;
+}
+
+.diag-grid > div {
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 0.55rem 0.7rem;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.positive { color: #3fb950; }
+.negative { color: #f85149; }

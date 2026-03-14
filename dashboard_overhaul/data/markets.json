@@ -7,6 +7,7 @@
     "y": 0,
     "p_final": 0.02,
     "trade_points": 1727,
+    "abs_change": 0.009258400926998842,
     "full_depth_available": true,
     "full_depth_gap_reason": ""
   },
@@ -18,6 +19,7 @@
     "y": 0,
     "p_final": 0.03,
     "trade_points": 2207,
+    "abs_change": 0.011935630099728015,
     "full_depth_available": true,
     "full_depth_gap_reason": ""
   },
@@ -29,6 +31,7 @@
     "y": 0,
     "p_final": 0.05,
     "trade_points": 3482,
+    "abs_change": 0.008362539500143637,
     "full_depth_available": true,
     "full_depth_gap_reason": ""
   },
@@ -40,6 +43,7 @@
     "y": 0,
     "p_final": 0.18,
     "trade_points": 4637,
+    "abs_change": 0.006697584124245039,
     "full_depth_available": true,
     "full_depth_gap_reason": ""
   },
@@ -51,6 +55,7 @@
     "y": 0,
     "p_final": 0.4,
     "trade_points": 6772,
+    "abs_change": 0.007170285039137498,
     "full_depth_available": true,
     "full_depth_gap_reason": ""
   },
@@ -62,6 +67,7 @@
     "y": 0,
     "p_final": 0.29,
     "trade_points": 6401,
+    "abs_change": 0.00668125,
     "full_depth_available": true,
     "full_depth_gap_reason": ""
   },
@@ -73,6 +79,7 @@
     "y": 0,
     "p_final": 0.06,
     "trade_points": 1622,
+    "abs_change": 0.006804441702652684,
     "full_depth_available": true,
     "full_depth_gap_reason": ""
   },
@@ -84,6 +91,7 @@
     "y": 0,
     "p_final": 0.02,
     "trade_points": 830,
+    "abs_change": 0.0047889022919179736,
     "full_depth_available": true,
     "full_depth_gap_reason": ""
   }

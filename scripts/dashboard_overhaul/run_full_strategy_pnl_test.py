@@ -11,7 +11,6 @@ DATA_DIR = ROOT / "dashboard_overhaul" / "data"
 OUT_CSV = ROOT / "dashboard_overhaul" / "DASHBOARD_OVERHAUL_PNL_ALL_STRATEGIES_TEST.csv"
 OUT_MD = ROOT / "dashboard_overhaul" / "DASHBOARD_OVERHAUL_PNL_ALL_STRATEGIES_TEST.md"
 
-
 CAPITAL_BASE_EXPECTED = 300.0
 
 
@@ -96,16 +95,22 @@ def main() -> None:
     out.to_csv(OUT_CSV, index=False)
 
     total = len(out)
+    coverage_counts = out["coverage_status"].value_counts().to_dict() if total else {}
     has_data = int((out["coverage_status"] == "HAS_DATA").sum()) if total else 0
     no_data = total - has_data
     coverage_pct = (has_data / total * 100.0) if total else 0.0
 
     close_all = simulated_trades[simulated_trades.get("position_effect", "").astype(str) == "CLOSE"].copy()
-    total_losing_trades = int((pd.to_numeric(close_all.get("realized_pnl_usd", 0), errors="coerce").fillna(0.0) < 0.0).sum())
-    total_winning_trades = int((pd.to_numeric(close_all.get("realized_pnl_usd", 0), errors="coerce").fillna(0.0) > 0.0).sum())
+    close_pnl = pd.to_numeric(close_all.get("realized_pnl_usd", 0), errors="coerce").fillna(0.0)
+    total_close = int(len(close_all))
+    win_count = int((close_pnl > 0.0).sum())
+    loss_count = int((close_pnl < 0.0).sum())
+    net_pnl_usd = float(close_pnl.sum())
+    win_rate_pct_portfolio = float((win_count / total_close) * 100.0) if total_close else 0.0
+    roi_pct_on_300 = float((net_pnl_usd / CAPITAL_BASE_EXPECTED) * 100.0)
 
-    has_losses_check = total_losing_trades > 0
-    has_wins_check = total_winning_trades > 0
+    has_losses_check = loss_count > 0
+    has_wins_check = win_count > 0
 
     win_rate_series = out.loc[out["coverage_status"] == "HAS_DATA", "win_rate_pct"].round(6)
     unique_win_rates = int(win_rate_series.nunique()) if not win_rate_series.empty else 0
@@ -130,10 +135,20 @@ def main() -> None:
 - Total deployed strategies tested: **{total}**
 - Strategies with canonical PnL rows: **{has_data}** ({coverage_pct:.2f}%)
 - Strategies with no canonical rows: **{no_data}**
+- Per-strategy coverage counts: **{coverage_counts}**
+
+## Portfolio-level performance (close trades)
+- Total close trades: **{total_close}**
+- Win count: **{win_count}**
+- Loss count: **{loss_count}**
+- Win rate: **{win_rate_pct_portfolio:.4f}%**
+- Net realized PnL (USD): **{net_pnl_usd:.6f}**
+- ROI on $300 base: **{roi_pct_on_300:.6f}%**
+- ROI denominator assumption: **fixed $300 capital base**
 
 ## Trade quality checks
-- Winning close trades present: **{has_wins_check}** (count={total_winning_trades})
-- Losing close trades present: **{has_losses_check}** (count={total_losing_trades})
+- Winning close trades present: **{has_wins_check}** (count={win_count})
+- Losing close trades present: **{has_losses_check}** (count={loss_count})
 - Distinct win-rate values across covered strategies: **{unique_win_rates}**
 - Win-rate distribution not all identical: **{win_rate_distribution_check}**
 
