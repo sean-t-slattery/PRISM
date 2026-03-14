@@ -457,6 +457,9 @@
     setText('ctxRange', state.selectedRange || ctx.date_range || 'full');
     setText('ctxCapitalMode', ctx.capital_mode || 'shared_300_base');
     setText('ctxLeakageMode', ctx.leakage_mode || 'explicit_boundaries');
+
+    const runtime = state.analytics?.provenanceHealth?.runtime_mode || 'PAPER_ONLY · ANALYTICS_ONLY · NOT LIVE';
+    setText('runtimeModeBanner', runtime);
   }
 
   function renderSavedViews() {
@@ -563,6 +566,41 @@
     bind('analyticsWalkforward', state.analytics.walkforward, (p) => shortJson((p.items||[])));
     bind('analyticsPerf', state.analytics.perf, (p) => `Markets indexed: ${(p.items||[]).length}\nMethod: ${(p.items||[])[0]?.method || '—'}`);
     bind('analyticsDataQuality', state.analytics.dataQuality, (p) => `Confidence: ${formatMaybe(p.confidence_score)} (${p.confidence_band || '—'})\nMissing depth markets: ${p.checks?.missing_depth_markets ?? '—'}`);
+
+    bind('analyticsOrderbookEnrichment', state.analytics.orderbookEnrichment, (p) => {
+      const items = p.items || [];
+      const cls = items.reduce((acc, x) => {
+        const k = x.depth_class || 'unknown';
+        acc[k] = (acc[k] || 0) + 1;
+        return acc;
+      }, {});
+      return `Rows: ${items.length}\nDepth class mix: ${JSON.stringify(cls)}\nSpread avg: ${formatMaybe(items.length ? items.reduce((a,b)=>a+toNum(b.spread,0),0)/items.length : 0)}`;
+    });
+    bind('analyticsPlaybackLayers', state.analytics.playbackLayers, (p) => {
+      const first = (p.items || [])[0] || {};
+      return `Markets: ${(p.items||[]).length}\nLeakage label: ${first.leakage_boundary?.label || '—'}\nSplit labels: ${first.historical_forward_split?.historical_label || '—'} / ${first.historical_forward_split?.forward_label || '—'}`;
+    });
+    bind('analyticsFailureModes', state.analytics.failureModes, (p) => {
+      const items = p.items || [];
+      const grp = items.reduce((a,x)=>{const k=x.recommended_action||'UNK';a[k]=(a[k]||0)+1;return a;},{});
+      return `Rows: ${items.length}\nActions: ${JSON.stringify(grp)}`;
+    });
+    const cohorts = state.analytics.cohorts;
+    const align = el('cohortAlignmentSelect')?.value || 'all';
+    const split = el('cohortSplitSelect')?.value || 'all';
+    const side = el('cohortSideSelect')?.value || 'all';
+    bind('analyticsCohorts', cohorts, (p) => {
+      const rows = (p.items || []).filter((r) => (align === 'all' || r.alignment === align) && (split === 'all' || r.split === split) && (side === 'all' || r.side === side));
+      return `Rows: ${rows.length}\nSample: ${rows[0] ? JSON.stringify(rows[0]) : '—'}`;
+    });
+    bind('analyticsCoverage', state.analytics.coverageSummary, (p) => `Operable=${p.counts?.operable ?? '—'} Retired=${p.counts?.retired ?? '—'} Quarantined=${p.counts?.quarantined ?? '—'} Research=${p.counts?.research_only ?? '—'}\nPlayback covered=${p.coverage?.playback ?? '—'} Orderbook covered=${p.coverage?.orderbook ?? '—'} PnL linkage=${p.coverage?.pnl_linkage ?? '—'}`);
+    bind('analyticsLinkageValidation', state.analytics.linkageValidation, (p) => `Validated=${String(p.validated)} Difference=${formatMaybe(p.difference)} Components_sum=${formatMoney(p.components_sum ?? 0,4)} Cumulative_final=${formatMoney(p.cumulative_final ?? 0,4)}`);
+    bind('executionStatePrimitivesPanel', state.analytics.executionStatePrimitives, (p) => `Cash ledger rows=${(p.cash_ledger||[]).length}\nPosition book rows=${(p.position_book||[]).length}\nFill records=${(p.fill_records||[]).length}\nTrade journal=${(p.trade_journal||[]).length}`);
+    bind('provenanceHealthPanel', state.analytics.provenanceHealth, (p) => `Status=${p.overall_status || '—'} Confidence=${formatMaybe(p.confidence_score)}\nWarnings=${(p.warnings||[]).length}\nSources=${(p.sources||[]).join(', ')}`);
+    bind('qaCompletenessPanel', state.analytics.completenessStatus, (p) => {
+      const items = p.components || {};
+      return Object.entries(items).map(([k,v]) => `${k}: ${v}`).join('\n');
+    });
   }
 
   function renderStrategyPnlTable() {
@@ -623,7 +661,7 @@
     const losses = realized.filter((x) => x < 0).length;
     const net = realized.reduce((a, b) => a + b, 0);
 
-    const capitalBase = toNum(matrixRows[0]?.capital_base_usd, 300);
+    const capitalBase = toNum(state.analytics?.capitalAllocator?.capital_base_usd ?? matrixRows[0]?.capital_base_usd, 300);
     const roiPct = capitalBase > 0 ? (net / capitalBase) * 100.0 : 0;
     const winRate = closeTrades > 0 ? (wins / closeTrades) * 100.0 : 0;
 
@@ -635,8 +673,30 @@
     setClass('diagNetPnl', `lead ${net >= 0 ? 'positive' : 'negative'}`);
     setClass('diagRoi', `lead ${roiPct >= 0 ? 'positive' : 'negative'}`);
 
+    const pnlMode = el('pnlModeSelect')?.value || 'cumulative';
+    const capitalMode = el('capitalModeSelect')?.value || 'shared_capital_composite';
+    const calcPath = state.analytics?.pnlModes?.modes?.[pnlMode]?.formula
+      || state.analytics?.pnlModes?.modes?.desk_feasible?.formula
+      || 'cumulative_pnl_usd = Σ realized_pnl_usd';
+    setText('pnlCalcPath', `PnL mode=${pnlMode} · Capital mode=${capitalMode} · Calc path: ${calcPath}`);
+
+    const outcome = state.analytics?.tradeOutcomes;
+    if (outcome) {
+      setText('tradeOutcomeReconciliation', `Outcomes: wins=${outcome.wins}, losses=${outcome.losses}, breakeven=${outcome.breakeven}, canceled=${outcome.canceled}, invalidated=${outcome.invalidated} · reconciled=${String(outcome.reconciled)} (sum=${outcome.sum_of_outcomes}, closed=${outcome.closed_trades})`);
+    } else {
+      setText('tradeOutcomeReconciliation', 'Trade outcome reconciliation unavailable.');
+    }
+
+    const cap = state.analytics?.capitalAllocator;
+    if (cap) {
+      const mode = cap.modes?.[capitalMode] || {};
+      setText('capitalFeasibilityPanel', `Capital base=${formatMoney(cap.capital_base_usd,2)} · deployed=${formatMoney(mode.deployed_usd,2)} · reserved=${formatMoney(mode.reserved_usd,2)} · blocked_trades=${mode.blocked_trades ?? 0} · utilization=${formatMaybe(mode.utilization_ratio)}`);
+    } else {
+      setText('capitalFeasibilityPanel', 'Capital feasibility unavailable.');
+    }
+
     setText('diagRoiDenominator', `ROI denominator: shared capital base = ${formatMoney(capitalBase, 2)} (user-specified fixed base).`);
-    setText('diagSource', 'Source: /api/pnl/cumulative + /api/pnl/strategy-matrix');
+    setText('diagSource', 'Source: /api/pnl/cumulative + /api/pnl/strategy-matrix + /api/pnl/modes + /api/capital/allocator + /api/diagnostics/trade-outcomes');
     setText('diagFreshness', `Freshness: ${new Date().toISOString()}`);
     setText('diagScope', 'Scope: all strategies in active canonical window');
   }
@@ -704,10 +764,10 @@
       yLabel: 'Price',
       xLabel: 'Timestamp',
       yFormatter: (v) => toNum(v).toFixed(4),
-      leakage: state.leakage,
-      showLeakageEmptyNotice: true,
+      leakage: leakageRowsForPlot,
+      showLeakageEmptyNotice: leakageOn,
       highlightTs: state.linkedBrush?.timestamp || null,
-      trades: state.marketTrades || [],
+      trades: tradePathOn ? (state.marketTrades || []) : [],
       tradePriceAccessor: (t) => {
         const direct = toNum(t.price ?? t.trade_price ?? t.fill_price ?? t.execution_price ?? t.entry_price ?? t.exit_price, NaN);
         if (Number.isFinite(direct)) return direct;
@@ -719,6 +779,33 @@
       showTooltip(`${new Date(p.xTs).toISOString()}\nPrice: ${toNum(p.yVal).toFixed(4)}`, ev.clientX, ev.clientY);
     });
 
+    const playbackCanvas = el('playbackChart');
+    playbackCanvas.onclick = (ev) => {
+      const rect = playbackCanvas.getBoundingClientRect();
+      const x = (ev.clientX - rect.left) * (playbackCanvas.width / rect.width);
+      const meta = chartMeta.playback;
+      if (!meta || !meta.points?.length) return;
+      const p = nearestChartPoint(meta, x);
+      if (!p) return;
+      const ts = p.xTs;
+      const trades = (state.marketTrades || []).map((t) => ({
+        ...t,
+        _ts: new Date(t.timestamp).getTime(),
+        _price: toNum(t.price ?? t.trade_price ?? t.fill_price ?? t.execution_price ?? t.entry_price ?? t.exit_price, 0),
+      })).filter((t) => Number.isFinite(t._ts));
+      if (!trades.length) return;
+      trades.sort((a, b) => Math.abs(a._ts - ts) - Math.abs(b._ts - ts));
+      const t = trades[0];
+
+      const pnlRows = (state.cumulativePnlAll || []).filter((r) => String(r.strategy_id) === String(t.strategy_id)).sort((a,b)=>new Date(a.timestamp)-new Date(b.timestamp));
+      const idx = pnlRows.findIndex((r) => String(r.timestamp) === String(t.timestamp));
+      const before = idx > 0 ? toNum(pnlRows[idx - 1].cumulative_pnl_usd ?? pnlRows[idx - 1].cumulative_pnl, 0) : 0;
+      const after = idx >= 0 ? toNum(pnlRows[idx].cumulative_pnl_usd ?? pnlRows[idx].cumulative_pnl, before) : before;
+
+      const detail = `Trade @ ${t.timestamp} | strategy=${t.strategy_id} | market=${t.market_id} | action=${t.action} | side=${t.contract_side} | qty=${formatMaybe(t.qty)} | price=${formatMaybe(t._price)} | fee=${formatMaybe(t.fee_usd)} | slippage_bps=${formatMaybe(t.slippage_bps)} | position=${t.position_effect} | cumulative before=${formatMoney(before,4)} | cumulative after=${formatMoney(after,4)}`;
+      setText('tradeMarkerDetail', detail);
+    };
+
     const contributionRows = state.cumulativePnlAll.filter((r) => r.market_id === state.selectedMarket);
     const finalContribution = contributionRows.length
       ? toNum(contributionRows[contributionRows.length - 1].cumulative_pnl_usd ?? contributionRows[contributionRows.length - 1].cumulative_pnl, 0)
@@ -727,11 +814,15 @@
     setText('linkedBrushStatus', state.linkedBrush ? `Linked brush: ${new Date(state.linkedBrush.timestamp).toISOString()} · strategy=${state.linkedBrush.strategy_id} · market=${state.linkedBrush.market_id}` : 'Linked brush context will appear here.');
 
     const leakageRows = (state.leakage || []).filter((w) => w && w.start_time && w.end_time);
-    if (leakageRows.length) {
+    const splitLabel = splitOn ? 'historical/forward split shown' : 'historical/forward split hidden';
+    const resolutionLabel = resolutionOn ? 'resolution marker shown' : 'resolution marker hidden';
+    if (leakageRows.length && leakageOn) {
       const first = leakageRows[0];
-      setText('leakageStatus', `Leakage boundaries shown (${leakageRows.length}). Source: ${first.source || 'unknown'} · explicit=${String(first.is_explicit)}`);
+      setText('leakageStatus', `Leakage boundary shown (${leakageRows.length}) · label=leakage_cutoff · source=${first.source || 'unknown'} · explicit=${String(first.is_explicit)} · ${splitLabel} · ${resolutionLabel}`);
+    } else if (leakageOn) {
+      setText('leakageStatus', `No leakage windows for this market/range. ${splitLabel} · ${resolutionLabel}`);
     } else {
-      setText('leakageStatus', 'No leakage windows for this market/range.');
+      setText('leakageStatus', `Leakage boundary hidden by toggle. ${splitLabel} · ${resolutionLabel}`);
     }
 
     setText('playbackSource', `Source: /api/market/${state.selectedMarket}/playback + /api/market/${state.selectedMarket}/trades + /api/leakage-boundaries`);
@@ -821,10 +912,22 @@
       byStrategy.get(r.strategy_id).push(r);
     });
 
+    const mode = el('cumulativeViewMode')?.value || 'aggregate_selected';
+    let strategySeries = Array.from(byStrategy.entries());
+    if (mode === 'top_n') {
+      const score = strategySeries.map(([sid, s]) => [sid, s[s.length - 1]?.cumulative_pnl || 0]);
+      const top = score.sort((a, b) => b[1] - a[1]).slice(0, 8).map((x) => x[0]);
+      strategySeries = strategySeries.filter(([sid]) => top.includes(sid));
+    } else if (mode === 'aggregate_only') {
+      strategySeries = [];
+    } else if (mode === 'aggregate_selected') {
+      strategySeries = strategySeries.filter(([sid]) => sid === state.selectedStrategy);
+    }
+
     const palette = ['#58a6ff', '#3fb950', '#d29922', '#a371f7', '#f778ba', '#79c0ff', '#ffa657', '#7ee787'];
     let pIdx = 0;
     const hoverPoints = [];
-    byStrategy.forEach((series, sid) => {
+    strategySeries.forEach(([sid, series]) => {
       const color = palette[pIdx % palette.length];
       pIdx += 1;
       ctx.strokeStyle = color;
@@ -837,6 +940,41 @@
       });
       ctx.stroke();
     });
+
+    // aggregate line always shown
+    const byTs = new Map();
+    rows.forEach((r) => {
+      const k = r.xTs;
+      byTs.set(k, (byTs.get(k) || 0) + r.realized_pnl);
+    });
+    const agg = Array.from(byTs.entries()).sort((a,b)=>a[0]-b[0]).map(([xTs, pnl])=>({xTs,pnl}));
+    let run = 0;
+    const aggPts = agg.map((r) => {
+      run += r.pnl;
+      return { xTs: r.xTs, y: run };
+    });
+    ctx.strokeStyle = '#ffffff';
+    ctx.lineWidth = 3.2;
+    ctx.beginPath();
+    aggPts.forEach((r,i)=>{
+      const px=x(r.xTs), py=y(r.y);
+      if(i===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+    });
+    ctx.stroke();
+
+    if (el('drawdownOverlayToggle')?.checked) {
+      let peak = -1e18;
+      ctx.strokeStyle = 'rgba(248,81,73,0.65)';
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      aggPts.forEach((r,i)=>{
+        peak = Math.max(peak, r.y);
+        const dd = r.y - peak;
+        const px=x(r.xTs), py=y(dd + minY);
+        if(i===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+      });
+      ctx.stroke();
+    }
 
     ctx.fillStyle = '#8b949e';
     ctx.fillText('Cumulative PnL ($) · all strategies concurrently', 6, 12);
@@ -878,7 +1016,7 @@
 
   async function init() {
     try {
-      const [markets, registry, summaries, context, savedViews, attribution, risk, leakageCf, stability, parameterHeatmap, executionRealism, capacity, walkforward, perf, dataQuality] = await Promise.all([
+      const [markets, registry, summaries, context, savedViews, attribution, risk, leakageCf, stability, parameterHeatmap, executionRealism, capacity, walkforward, perf, dataQuality, pnlModes, capitalAllocator, executionStatePrimitives, tradeOutcomes, orderbookEnrichment, playbackLayers, linkageValidation, coverageSummary, failureModes, cohorts, provenanceHealth, completenessStatus] = await Promise.all([
         api('/api/markets'),
         api('/api/strategy-registry'),
         api('/api/strategy-summaries'),
@@ -894,6 +1032,18 @@
         optionalApi('/api/analytics/walkforward', null),
         optionalApi('/api/analytics/perf', null),
         optionalApi('/api/analytics/data-quality', null),
+        optionalApi('/api/pnl/modes', null),
+        optionalApi('/api/capital/allocator', null),
+        optionalApi('/api/execution/state-primitives', null),
+        optionalApi('/api/diagnostics/trade-outcomes', null),
+        optionalApi('/api/orderbook/enrichment', null),
+        optionalApi('/api/playback/layers', null),
+        optionalApi('/api/linkage/validation', null),
+        optionalApi('/api/strategy/coverage-summary', null),
+        optionalApi('/api/failure-modes', null),
+        optionalApi('/api/cohorts/evaluation', null),
+        optionalApi('/api/provenance/health', null),
+        optionalApi('/api/completeness/status', null),
       ]);
       state.markets = markets || [];
       state.strategyRegistry = registry || [];
@@ -911,6 +1061,18 @@
         walkforward,
         perf,
         dataQuality,
+        pnlModes,
+        capitalAllocator,
+        executionStatePrimitives,
+        tradeOutcomes,
+        orderbookEnrichment,
+        playbackLayers,
+        linkageValidation,
+        coverageSummary,
+        failureModes,
+        cohorts,
+        provenanceHealth,
+        completenessStatus,
       };
       if (!state.selectedStrategy && context?.selected_strategy) state.selectedStrategy = context.selected_strategy;
       if (!state.selectedMarket && context?.selected_market) state.selectedMarket = context.selected_market;
@@ -948,6 +1110,34 @@
           state.strategyPnlProfitableOnly = !!profitableOnly.checked;
           renderStrategyPnlTable();
         };
+      }
+
+      const pnlModeSelect = el('pnlModeSelect');
+      if (pnlModeSelect) {
+        pnlModeSelect.onchange = () => renderPortfolioDiagnostics();
+      }
+      const capitalModeSelect = el('capitalModeSelect');
+      if (capitalModeSelect) {
+        capitalModeSelect.onchange = () => renderPortfolioDiagnostics();
+      }
+
+      ['cohortAlignmentSelect','cohortSplitSelect','cohortSideSelect'].forEach((id) => {
+        const n = el(id);
+        if (n) n.onchange = () => renderAnalyticsSuite();
+      });
+
+      ['toggleLayerTradePath','toggleLayerMarkPath','toggleLayerOrderbookOverlay','toggleLayerResolution','toggleLayerLeakage','toggleLayerSplit'].forEach((id) => {
+        const n = el(id);
+        if (n) n.onchange = () => refreshMarketPanels();
+      });
+
+      const cumulativeViewMode = el('cumulativeViewMode');
+      if (cumulativeViewMode) {
+        cumulativeViewMode.onchange = () => renderPnlChart();
+      }
+      const drawdownOverlayToggle = el('drawdownOverlayToggle');
+      if (drawdownOverlayToggle) {
+        drawdownOverlayToggle.onchange = () => renderPnlChart();
       }
 
       document.querySelectorAll('.range-btn').forEach((b) => {

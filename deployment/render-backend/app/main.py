@@ -174,3 +174,63 @@ def analytics_perf() -> APIEnvelope:
 @app.get("/api/analytics/data-quality", response_model=APIEnvelope)
 def analytics_data_quality() -> APIEnvelope:
     return APIEnvelope(data=data_access.get_analytics_data_quality())
+
+
+@app.get("/api/pnl/modes", response_model=APIEnvelope)
+def pnl_modes() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_pnl_modes())
+
+
+@app.get("/api/capital/allocator", response_model=APIEnvelope)
+def capital_allocator() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_capital_allocator())
+
+
+@app.get("/api/execution/state-primitives", response_model=APIEnvelope)
+def execution_state_primitives() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_execution_state_primitives())
+
+
+@app.get("/api/diagnostics/trade-outcomes", response_model=APIEnvelope)
+def diagnostics_trade_outcomes() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_trade_outcome_reconciliation())
+
+
+@app.get("/api/orderbook/enrichment", response_model=APIEnvelope)
+def orderbook_enrichment() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_orderbook_enrichment())
+
+
+@app.get("/api/playback/layers", response_model=APIEnvelope)
+def playback_layers() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_playback_layers())
+
+
+@app.get("/api/linkage/validation", response_model=APIEnvelope)
+def linkage_validation() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_pnl_linkage_validation())
+
+
+@app.get("/api/strategy/coverage-summary", response_model=APIEnvelope)
+def strategy_coverage_summary() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_strategy_coverage_summary())
+
+
+@app.get("/api/failure-modes", response_model=APIEnvelope)
+def failure_modes() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_failure_mode_attribution())
+
+
+@app.get("/api/cohorts/evaluation", response_model=APIEnvelope)
+def cohorts_evaluation() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_cohort_evaluation())
+
+
+@app.get("/api/provenance/health", response_model=APIEnvelope)
+def provenance_health() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_provenance_health())
+
+
+@app.get("/api/completeness/status", response_model=APIEnvelope)
+def completeness_status() -> APIEnvelope:
+    return APIEnvelope(data=data_access.get_dashboard_completeness_status())

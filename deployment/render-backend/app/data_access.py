@@ -38,6 +38,18 @@ class CanonicalFiles:
     walkforward_oos_report: str = "walkforward_oos_report.json"
     playback_downsampled_index: str = "playback_downsampled_index.json"
     data_quality_monitor: str = "data_quality_monitor.json"
+    pnl_modes: str = "pnl_modes.json"
+    capital_allocator: str = "capital_allocator.json"
+    execution_state_primitives: str = "execution_state_primitives.json"
+    trade_outcome_reconciliation: str = "trade_outcome_reconciliation.json"
+    orderbook_enrichment: str = "orderbook_enrichment.json"
+    playback_layers: str = "playback_layers.json"
+    pnl_linkage_validation: str = "pnl_linkage_validation.json"
+    strategy_coverage_summary: str = "strategy_coverage_summary.json"
+    failure_mode_attribution: str = "failure_mode_attribution.json"
+    cohort_evaluation: str = "cohort_evaluation.json"
+    provenance_health: str = "provenance_health.json"
+    dashboard_completeness_status: str = "dashboard_completeness_status.json"
 
 
 class DataAccess:
@@ -66,6 +78,18 @@ class DataAccess:
             self.files.walkforward_oos_report,
             self.files.playback_downsampled_index,
             self.files.data_quality_monitor,
+            self.files.pnl_modes,
+            self.files.capital_allocator,
+            self.files.execution_state_primitives,
+            self.files.trade_outcome_reconciliation,
+            self.files.orderbook_enrichment,
+            self.files.playback_layers,
+            self.files.pnl_linkage_validation,
+            self.files.strategy_coverage_summary,
+            self.files.failure_mode_attribution,
+            self.files.cohort_evaluation,
+            self.files.provenance_health,
+            self.files.dashboard_completeness_status,
         ]
 
     def missing_canonical_files(self) -> list[str]:
@@ -252,3 +276,39 @@ class DataAccess:
 
     def get_analytics_data_quality(self) -> Any:
         return self._read_json(self.files.data_quality_monitor)
+
+    def get_pnl_modes(self) -> Any:
+        return self._read_json(self.files.pnl_modes)
+
+    def get_capital_allocator(self) -> Any:
+        return self._read_json(self.files.capital_allocator)
+
+    def get_execution_state_primitives(self) -> Any:
+        return self._read_json(self.files.execution_state_primitives)
+
+    def get_trade_outcome_reconciliation(self) -> Any:
+        return self._read_json(self.files.trade_outcome_reconciliation)
+
+    def get_orderbook_enrichment(self) -> Any:
+        return self._read_json(self.files.orderbook_enrichment)
+
+    def get_playback_layers(self) -> Any:
+        return self._read_json(self.files.playback_layers)
+
+    def get_pnl_linkage_validation(self) -> Any:
+        return self._read_json(self.files.pnl_linkage_validation)
+
+    def get_strategy_coverage_summary(self) -> Any:
+        return self._read_json(self.files.strategy_coverage_summary)
+
+    def get_failure_mode_attribution(self) -> Any:
+        return self._read_json(self.files.failure_mode_attribution)
+
+    def get_cohort_evaluation(self) -> Any:
+        return self._read_json(self.files.cohort_evaluation)
+
+    def get_provenance_health(self) -> Any:
+        return self._read_json(self.files.provenance_health)
+
+    def get_dashboard_completeness_status(self) -> Any:
+        return self._read_json(self.files.dashboard_completeness_status)

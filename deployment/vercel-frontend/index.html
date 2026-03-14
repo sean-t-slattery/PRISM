@@ -20,6 +20,8 @@
     <div class="api-status" id="apiStatus">API: connecting…</div>
   </header>
 
+  <div class="runtime-banner" id="runtimeModeBanner">PAPER_ONLY · ANALYTICS_ONLY · NOT LIVE</div>
+
   <div class="context-bar" id="contextBar">
     <span class="tag">Strategy: <b id="ctxStrategy">—</b></span>
     <span class="tag">Market: <b id="ctxMarket">—</b></span>
@@ -103,6 +105,7 @@
       <div id="linkedBrushStatus" class="drilldown">Linked brush context will appear here.</div>
       <div id="marketContribution" class="drilldown">Market contribution to cumulative PnL will appear here.</div>
       <div id="leakageStatus" class="drilldown">Leakage boundary status will appear here.</div>
+      <div id="tradeMarkerDetail" class="drilldown">Click a trade marker to inspect full trade details.</div>
       <div class="meta-row">
         <span class="tag" id="playbackSource">Source: —</span>
         <span class="tag" id="playbackFreshness">Freshness: —</span>
@@ -139,6 +142,28 @@
 
     <section class="card" id="portfolioDiagnosticsPanel">
       <h2>Portfolio Diagnostics</h2>
+      <div class="toggle-group">
+        <div>
+          <label for="pnlModeSelect" class="small">PnL semantics mode</label>
+          <select id="pnlModeSelect">
+            <option value="realized">realized</option>
+            <option value="unrealized">unrealized/mark-to-market</option>
+            <option value="cumulative" selected>cumulative</option>
+            <option value="isolated">isolated per-strategy</option>
+            <option value="composite">composite concurrent desk</option>
+            <option value="desk_feasible">capital-feasible desk allocation</option>
+          </select>
+        </div>
+        <div>
+          <label for="capitalModeSelect" class="small">Capital accounting mode</label>
+          <select id="capitalModeSelect">
+            <option value="isolated_strategy_simulation">isolated strategy simulation</option>
+            <option value="shared_capital_composite" selected>shared capital composite</option>
+            <option value="capital_feasible_desk_allocation">capital-feasible desk allocation</option>
+          </select>
+        </div>
+      </div>
+      <div id="pnlCalcPath" class="drilldown">Calculation path will appear here.</div>
       <div class="diag-grid">
         <div><span class="muted">Closed trades</span><div id="diagClosedTrades" class="lead">—</div></div>
         <div><span class="muted">Wins / Losses</span><div id="diagWinsLosses" class="lead">—</div></div>
@@ -147,6 +172,8 @@
         <div><span class="muted">ROI %</span><div id="diagRoi" class="lead">—</div></div>
       </div>
       <div id="diagRoiDenominator" class="drilldown">ROI denominator: shared capital base ($300).</div>
+      <div id="tradeOutcomeReconciliation" class="drilldown">Trade outcomes reconciliation will appear here.</div>
+      <div id="capitalFeasibilityPanel" class="drilldown">Capital feasibility metrics will appear here.</div>
       <div class="meta-row">
         <span class="tag" id="diagSource">Source: —</span>
         <span class="tag" id="diagFreshness">Freshness: —</span>
@@ -185,7 +212,35 @@
     </section>
 
     <section class="card wide" id="analyticsSuitePanel">
-      <h2>Analytics & Realism Suite (IMP-07..IMP-16)</h2>
+      <h2>Analytics & Realism Suite (IMP-07..IMP-19)</h2>
+      <div class="toggle-group">
+        <label class="small"><input type="checkbox" id="toggleLayerTradePath" checked /> trade path</label>
+        <label class="small"><input type="checkbox" id="toggleLayerMarkPath" checked /> mark path</label>
+        <label class="small"><input type="checkbox" id="toggleLayerOrderbookOverlay" checked /> orderbook overlay</label>
+        <label class="small"><input type="checkbox" id="toggleLayerResolution" checked /> resolution marker</label>
+        <label class="small"><input type="checkbox" id="toggleLayerLeakage" checked /> leakage boundary</label>
+        <label class="small"><input type="checkbox" id="toggleLayerSplit" checked /> historical/forward split</label>
+      </div>
+      <div class="toggle-group">
+        <label for="cumulativeViewMode" class="small">Cumulative view mode</label>
+        <select id="cumulativeViewMode">
+          <option value="aggregate_only">aggregate only</option>
+          <option value="aggregate_selected" selected>aggregate + selected strategy</option>
+          <option value="top_n">top N strategies</option>
+          <option value="stacked">stacked contribution mode</option>
+        </select>
+        <label class="small"><input type="checkbox" id="drawdownOverlayToggle" checked /> drawdown overlay</label>
+      </div>
+
+      <div class="toggle-group">
+        <label for="cohortAlignmentSelect" class="small">Alignment cohort</label>
+        <select id="cohortAlignmentSelect"><option value="all">all</option><option value="aligned">aligned</option><option value="non_aligned">non-aligned</option></select>
+        <label for="cohortSplitSelect" class="small">Split cohort</label>
+        <select id="cohortSplitSelect"><option value="all">all</option><option value="historical">historical</option><option value="forward">forward</option></select>
+        <label for="cohortSideSelect" class="small">Side cohort</label>
+        <select id="cohortSideSelect"><option value="all">all</option><option value="YES">YES</option><option value="NO">NO</option></select>
+      </div>
+
       <div class="analytics-grid">
         <div class="analytics-card"><h3>Attribution Waterfall</h3><pre id="analyticsAttribution">Loading…</pre></div>
         <div class="analytics-card"><h3>Risk Metrics</h3><pre id="analyticsRisk">Loading…</pre></div>
@@ -197,6 +252,15 @@
         <div class="analytics-card"><h3>Walk-forward OOS</h3><pre id="analyticsWalkforward">Loading…</pre></div>
         <div class="analytics-card"><h3>Performance / Downsample</h3><pre id="analyticsPerf">Loading…</pre></div>
         <div class="analytics-card"><h3>Data Quality</h3><pre id="analyticsDataQuality">Loading…</pre></div>
+        <div class="analytics-card"><h3>Orderbook Enrichment</h3><pre id="analyticsOrderbookEnrichment">Loading…</pre></div>
+        <div class="analytics-card"><h3>Playback Layers</h3><pre id="analyticsPlaybackLayers">Loading…</pre></div>
+        <div class="analytics-card"><h3>Failure Modes</h3><pre id="analyticsFailureModes">Loading…</pre></div>
+        <div class="analytics-card"><h3>Cohort Evaluation</h3><pre id="analyticsCohorts">Loading…</pre></div>
+        <div class="analytics-card"><h3>Coverage Summary</h3><pre id="analyticsCoverage">Loading…</pre></div>
+        <div class="analytics-card"><h3>PnL Linkage Validation</h3><pre id="analyticsLinkageValidation">Loading…</pre></div>
+        <div class="analytics-card"><h3>Execution State Primitives</h3><pre id="executionStatePrimitivesPanel">Loading…</pre></div>
+        <div class="analytics-card"><h3>Provenance Health</h3><pre id="provenanceHealthPanel">Loading…</pre></div>
+        <div class="analytics-card"><h3>QA / Completeness Status</h3><pre id="qaCompletenessPanel">Loading…</pre></div>
       </div>
     </section>
   </main>
