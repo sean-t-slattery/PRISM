@@ -1,0 +1,11 @@
+blocker_id,blocker_name,severity,trigger_condition,required_action,owner,status
+B24-001,Approval flag missing/false,critical,approval_required != true,Set explicit approval_required=true and rerun gate,governance,open
+B24-002,Unsigned decision,critical,decision_signed != true,Obtain authorized signature,governance,open
+B24-003,Risk cap breach,critical,capital_at_risk_usd > max_usd_cap,Reduce exposure plan and re-approve,risk,open
+B24-004,Daily loss limit breach,critical,daily_loss_limit_usd > approved_daily_loss_limit_usd,Reset limits and re-approve,risk,open
+B24-005,Kill-switch check failed,critical,killswitch_test_passed != true,Remediate kill-switch and retest,ops,open
+B24-006,Monitoring stale,high,monitoring_heartbeat_fresh != true,Restore monitoring heartbeat,ops,open
+B24-007,Active Sev1/Sev2 incidents,critical,open_sev12_incidents > 0,Resolve incidents before retry,sre,open
+B24-008,Data freshness SLA miss,high,data_freshness_sla_met != true,Recover data pipelines,data,open
+B24-009,Paper regression failure,critical,paper_regression_passed != true,Fix regressions and rerun validation,quant,open
+B24-010,Compliance missing,critical,compliance_signoff != true,Complete compliance review,compliance,open

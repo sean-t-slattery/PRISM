@@ -1,0 +1,15 @@
+rule_id,control_area,rule_text,input_key,evaluator,threshold,blocking_on_fail
+R24-001,governance,Approval-required flag explicitly true,approval_required,equals,true,true
+R24-002,governance,Human approver id present,approver_id,non_empty,,true
+R24-003,governance,Decision signed,decision_signed,equals,true,true
+R24-004,mode,Restricted pilot mode enabled,restricted_mode,equals,true,true
+R24-005,risk,Capital-at-risk within approved cap,capital_at_risk_usd,lte_key,max_usd_cap,true
+R24-006,risk,Daily loss limit within approved threshold,daily_loss_limit_usd,lte_key,approved_daily_loss_limit_usd,true
+R24-007,ops,Kill-switch test passed in last 24h,killswitch_test_passed,equals,true,true
+R24-008,ops,Monitoring heartbeat fresh,monitoring_heartbeat_fresh,equals,true,true
+R24-009,resilience,No unresolved Sev1/Sev2 incidents,open_sev12_incidents,equals,0,true
+R24-010,data,Data freshness SLA met,data_freshness_sla_met,equals,true,true
+R24-011,validation,Paper regression passed,paper_regression_passed,equals,true,true
+R24-012,compliance,Compliance signoff present,compliance_signoff,equals,true,true
+R24-013,readiness,Runbook/on-call acknowledgment complete,runbook_acknowledged,equals,true,true
+R24-014,blockers,No active blocking conditions,blocking_conditions_count,equals,0,true

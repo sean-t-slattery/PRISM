@@ -1,0 +1,117 @@
+{
+  "generated_at_utc": "2026-03-14T22:07:25.236229Z",
+  "source": "scripts/phase24/fixtures/input_go.json",
+  "decision": "GO",
+  "fail_closed": true,
+  "authorization_granted": false,
+  "scope": "pre-approval only",
+  "summary": {
+    "rules_total": 14,
+    "rules_failed": 0,
+    "missing_inputs": 0
+  },
+  "reasons": [
+    "all blocking pre-approval rules passed"
+  ],
+  "rule_results": [
+    {
+      "rule_id": "R24-001",
+      "description": "Approval-required banner is explicitly enabled",
+      "status": "PASS",
+      "reason": "value=True expected=True",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-002",
+      "description": "Human approver identity is supplied",
+      "status": "PASS",
+      "reason": "non-empty string required",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-003",
+      "description": "Pre-approval decision is signed",
+      "status": "PASS",
+      "reason": "value=True expected=True",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-004",
+      "description": "Restricted pilot mode remains enabled",
+      "status": "PASS",
+      "reason": "value=True expected=True",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-005",
+      "description": "Capital-at-risk cap is within max_usd_cap",
+      "status": "PASS",
+      "reason": "value=2500.0000 comparator=5000.0000",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-006",
+      "description": "Daily loss limit is within approved threshold",
+      "status": "PASS",
+      "reason": "value=900.0000 comparator=1000.0000",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-007",
+      "description": "Kill-switch test passed in last 24h",
+      "status": "PASS",
+      "reason": "value=True expected=True",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-008",
+      "description": "Monitoring heartbeat is fresh",
+      "status": "PASS",
+      "reason": "value=True expected=True",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-009",
+      "description": "No unresolved Sev-1/Sev-2 incidents",
+      "status": "PASS",
+      "reason": "value=0 expected=0",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-010",
+      "description": "Data freshness SLA is met",
+      "status": "PASS",
+      "reason": "value=True expected=True",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-011",
+      "description": "Paper-trading regression checks passed",
+      "status": "PASS",
+      "reason": "value=True expected=True",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-012",
+      "description": "Legal/compliance signoff present",
+      "status": "PASS",
+      "reason": "value=True expected=True",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-013",
+      "description": "Runbook and on-call ack complete",
+      "status": "PASS",
+      "reason": "value=True expected=True",
+      "blocking": true
+    },
+    {
+      "rule_id": "R24-014",
+      "description": "No blocked conditions listed",
+      "status": "PASS",
+      "reason": "value=0 expected=0",
+      "blocking": true
+    }
+  ],
+  "disclaimer": "Decision output is governance pre-approval signal only and must not be interpreted as live-trading authorization."
+}

@@ -1,0 +1,6 @@
+signoff_id,role,scope,required_for_paper_packet,required_for_live_step,current_state,notes
+S23-001,Packet Compiler,Document assembly and path integrity,Yes,Yes,Pending,"Evidence index paths resolve in-repo (E23-001..E23-012), but no signed packet-compilation attestation artifact exists yet (required: signed completeness check + checksum snapshot)."
+S23-002,Risk Owner,Residual risk acceptance (paper mode),Yes,Yes,Pending,"Residual risks are documented (PHASE23_RESIDUAL_RISK_REGISTER.csv) but explicit Risk Owner acceptance/signoff artifact with named approver+timestamp is missing."
+S23-003,Governance Owner,Boundary and no-overclaim compliance,Yes,Yes,Pending,"Boundary and no-overclaim docs exist (PHASE23_OPERATIONAL_BOUNDARY.md, PHASE23_NO_OVERCLAIM_REVIEW.md) but no Governance Owner signed compliance attestation is present."
+S23-004,Operations Owner,Runbook/control enforceability,Yes,Yes,Pending,"Control/runbook evidence exists (PHASE18_PAPER_DESK_RUNBOOK.md, PHASE18_AUTOMATION_FAILURE_POLICY.md, MONITORED_GO_RUNBOOK.md) but no current-vintage enforceability test record signed by Operations Owner exists."
+S23-005,User (Final Authority),Approval decision,Yes,Yes,Signed-Off,"User signoff recorded in PHASE23_USER_SIGNOFF_RECORD.md (2026-03-14 23:20 UTC). This signoff is for paper-packet progression and does not authorize live trading."

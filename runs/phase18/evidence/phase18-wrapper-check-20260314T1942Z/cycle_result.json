@@ -1,0 +1,29 @@
+{
+  "artifacts": [
+    "runs/phase18/evidence/phase18-wrapper-check-20260314T1942Z/health_precheck.json",
+    "runs/phase20_reliability/phase18-wrapper-check-20260314T1942Z/monitor_input.json",
+    "runs/phase20_reliability/phase18-wrapper-check-20260314T1942Z/decision.json",
+    "runs/phase20_reliability/phase18-wrapper-check-20260314T1942Z/monitor_results.json",
+    "runs/phase21_lifecycle/phase18-wrapper-check-20260314T1942Z/lifecycle_input.json",
+    "runs/phase21_lifecycle/phase18-wrapper-check-20260314T1942Z/lifecycle_summary.json",
+    "runs/phase21_lifecycle/phase18-wrapper-check-20260314T1942Z/lifecycle_transitions.csv",
+    "runs/phase21_lifecycle/phase18-wrapper-check-20260314T1942Z/lifecycle_audit.jsonl",
+    "runs/phase18/evidence/phase18-wrapper-check-20260314T1942Z/phase19_20_21_integration_evidence.md"
+  ],
+  "failure_reason": "health_precheck_failed",
+  "log_checksum_marker": "7e24ef631579292840bbae5bc4f50fca38c5cb823b8ae617681d3f555bd02aa0",
+  "manifest_path": "PAPER_RUN_MANIFEST.json",
+  "paper_only": true,
+  "phase20_global_action": "SAFE_STOP",
+  "phase20_global_severity": "SAFE_STOP",
+  "phase21_transition_count": 1,
+  "required_paths": [
+    "README.md",
+    "PAPER_RUN_MANIFEST.json",
+    "scripts/run_audit_layer.py"
+  ],
+  "run_id": "phase18-wrapper-check-20260314T1942Z",
+  "state_path": "runs/phase18_automation_state.json",
+  "status": "failure",
+  "trigger_source": "manual_test"
+}

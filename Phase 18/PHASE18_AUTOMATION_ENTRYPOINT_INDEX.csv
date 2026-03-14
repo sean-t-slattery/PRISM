@@ -1,0 +1,6 @@
+entrypoint_id,entrypoint_path,entrypoint_type,call_signature,purpose,output_root,structured_log_path
+P18_CYCLE_RUNNER,scripts/run_phase18_paper_desk_cycle.py,canonical_cli,"python scripts/run_phase18_paper_desk_cycle.py [--run-id <id>] [--trigger-source <manual|cron|ci>] [--fail-on-precheck]",Single-cycle orchestrator for Phase 18 automation,Phase 18/daily_runs/<run_id>,runs/phase18_logs/phase18_cycle.jsonl
+P18_CYCLE_MODULE,scripts/phase18/run_paper_desk_cycle.py,module_cli,"python scripts/phase18/run_paper_desk_cycle.py [args]",Direct module-level execution for scheduler integration,Phase 18/daily_runs/<run_id>,runs/phase18_logs/phase18_cycle.jsonl
+P18_HEALTH_PRECHECK,scripts/phase18/health_precheck.py,library_module,"from health_precheck import run_health_precheck",Freshness/integrity precheck utility,NA,NA
+P18_MANIFEST_STATE,scripts/phase18/update_manifests_state.py,library_module,"from update_manifests_state import update_manifests_state",State + paper manifest updater invoked by cycle runner,NA,NA
+P18_STRUCTURED_LOG,scripts/phase18/write_structured_log.py,library_module,"from write_structured_log import write_structured_log",JSONL structured event logger with checksum marker,NA,runs/phase18_logs/phase18_cycle.jsonl

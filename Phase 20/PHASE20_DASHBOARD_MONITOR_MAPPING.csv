@@ -1,0 +1,10 @@
+dashboard_panel,panel_metric_key,monitor_id,monitor_name,severity_surface,operator_action_link
+Reliability Overview,stale_data_seconds,M001,stale_data,badge + incident log,PHASE20_STALE_DATA_POLICY.md
+Reliability Overview,freshness_drift_score,M002,freshness_drift,badge + incident log,PHASE20_DRIFT_DETECTION_SPEC.md
+Lineage Integrity,lineage_contradiction_count,M003,evaluation_lineage_contradiction,badge + incident log,PHASE20_CONTRADICTION_DETECTION_SPEC.md
+Leakage Controls,leakage_boundary_violations,M004,leakage_boundary_violation,badge + incident log,PHASE20_CONTRADICTION_DETECTION_SPEC.md
+Accounting Integrity,pnl_accounting_mismatch_usd,M005,pnl_accounting_inconsistency,badge + incident log,PHASE20_SAFE_STOP_AND_DEGRADE_POLICY.md
+State Integrity,state_integrity_failures,M006,persistent_state_integrity,badge + incident log,PHASE20_KILL_SWITCH_RULES.md
+Execution Realism,execution_feasibility_gap,M007,execution_realism_feasibility,badge + incident log,PHASE20_ALERT_POLICY.md
+Capital Guardrails,capital_reserve_breach_count,M008,capital_usage_reserve_breach,badge + incident log,PHASE20_SAFE_STOP_AND_DEGRADE_POLICY.md
+Dashboard Health,dashboard_freshness_seconds,M009,dashboard_freshness_health,badge + incident log,PHASE20_ALERT_POLICY.md

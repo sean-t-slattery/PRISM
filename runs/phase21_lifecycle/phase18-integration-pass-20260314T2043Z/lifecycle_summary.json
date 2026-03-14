@@ -1,0 +1,13 @@
+{
+  "demote_count": 0,
+  "generated_at": "2026-03-14T20:42:51.202301Z",
+  "promote_count": 0,
+  "quarantine_count": 1,
+  "research_queue_count": 1,
+  "run_dir": "/repo/prism/PRISM/runs/phase21_lifecycle/phase18-integration-pass-20260314T2043Z",
+  "run_label": "phase18-integration-pass-20260314T2043Z",
+  "strategies": [
+    "paper_cycle_phase18-integration-pass-20260314T2043Z"
+  ],
+  "transition_count": 1
+}

@@ -1,0 +1,17 @@
+{
+  "approval_required": false,
+  "approver_id": "",
+  "decision_signed": false,
+  "restricted_mode": true,
+  "capital_at_risk_usd": 6500,
+  "max_usd_cap": 5000,
+  "daily_loss_limit_usd": 1200,
+  "approved_daily_loss_limit_usd": 1000,
+  "killswitch_test_passed": false,
+  "monitoring_heartbeat_fresh": false,
+  "open_sev12_incidents": 2,
+  "data_freshness_sla_met": false,
+  "paper_regression_passed": false,
+  "compliance_signoff": false,
+  "blocking_conditions_count": 3
+}

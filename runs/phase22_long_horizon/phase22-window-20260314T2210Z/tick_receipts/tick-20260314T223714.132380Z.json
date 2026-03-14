@@ -1,0 +1,12 @@
+{
+  "anomaly_count": 0,
+  "anomaly_path": "",
+  "heartbeat_path": "runs/phase22_long_horizon/phase22-window-20260314T2210Z/heartbeat.jsonl",
+  "monitor_path": "runs/phase22_long_horizon/phase22-window-20260314T2210Z/monitor_events.jsonl",
+  "provisional_only": true,
+  "state_path": "runs/phase22_long_horizon/phase22-window-20260314T2210Z/state_snapshots.jsonl",
+  "status": "ok",
+  "tick_ts_utc": "2026-03-14T22:37:14.132380Z",
+  "window_id": "phase22-window-20260314T2210Z",
+  "window_path": "/repo/prism/PRISM/runs/phase22_long_horizon/phase22-window-20260314T2210Z"
+}

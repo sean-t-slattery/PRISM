@@ -1,0 +1,1 @@
+{"fee_usd": 0.1, "fill_id": "fill-abc-123", "idempotency_key": "fill-abc-123", "intent_id": "intent-1", "market_id": "MKT-YES-1", "price": 0.41, "qty": 10, "run_id": "phase19-demo-run", "session_id": "session-001", "side": "BUY", "strategy_id": "strat-A", "ts": "2026-03-14T19:18:41.604087+00:00"}

@@ -1,0 +1,105 @@
+{
+  "authors": [],
+  "file_attribution": [
+    {
+      "commit_count": 0,
+      "earliest_author": "",
+      "earliest_author_date": "",
+      "earliest_author_email": "",
+      "earliest_commit": "",
+      "latest_author": "",
+      "latest_author_date": "",
+      "latest_author_email": "",
+      "latest_commit": "",
+      "path": "scripts/phase19/state_store.py"
+    },
+    {
+      "commit_count": 0,
+      "earliest_author": "",
+      "earliest_author_date": "",
+      "earliest_author_email": "",
+      "earliest_commit": "",
+      "latest_author": "",
+      "latest_author_date": "",
+      "latest_author_email": "",
+      "latest_commit": "",
+      "path": "scripts/phase19/ledger.py"
+    },
+    {
+      "commit_count": 0,
+      "earliest_author": "",
+      "earliest_author_date": "",
+      "earliest_author_email": "",
+      "earliest_commit": "",
+      "latest_author": "",
+      "latest_author_date": "",
+      "latest_author_email": "",
+      "latest_commit": "",
+      "path": "scripts/phase19/position_book.py"
+    },
+    {
+      "commit_count": 0,
+      "earliest_author": "",
+      "earliest_author_date": "",
+      "earliest_author_email": "",
+      "earliest_commit": "",
+      "latest_author": "",
+      "latest_author_date": "",
+      "latest_author_email": "",
+      "latest_commit": "",
+      "path": "scripts/phase19/trade_fill_journal.py"
+    },
+    {
+      "commit_count": 0,
+      "earliest_author": "",
+      "earliest_author_date": "",
+      "earliest_author_email": "",
+      "earliest_commit": "",
+      "latest_author": "",
+      "latest_author_date": "",
+      "latest_author_email": "",
+      "latest_commit": "",
+      "path": "scripts/phase19/restart_resume.py"
+    },
+    {
+      "commit_count": 0,
+      "earliest_author": "",
+      "earliest_author_date": "",
+      "earliest_author_email": "",
+      "earliest_commit": "",
+      "latest_author": "",
+      "latest_author_date": "",
+      "latest_author_email": "",
+      "latest_commit": "",
+      "path": "scripts/phase19/reconcile.py"
+    },
+    {
+      "commit_count": 0,
+      "earliest_author": "",
+      "earliest_author_date": "",
+      "earliest_author_email": "",
+      "earliest_commit": "",
+      "latest_author": "",
+      "latest_author_date": "",
+      "latest_author_email": "",
+      "latest_commit": "",
+      "path": "scripts/phase19/run_phase19_state_reconcile.py"
+    }
+  ],
+  "files_scanned": [
+    "scripts/phase19/state_store.py",
+    "scripts/phase19/ledger.py",
+    "scripts/phase19/position_book.py",
+    "scripts/phase19/trade_fill_journal.py",
+    "scripts/phase19/restart_resume.py",
+    "scripts/phase19/reconcile.py",
+    "scripts/phase19/run_phase19_state_reconcile.py"
+  ],
+  "generated_at_utc": "2026-03-14T19:40:55.813600+00:00",
+  "limits": [
+    "Git history attribution indicates repository commit authorship only.",
+    "No claim of review approval, testing completeness, or production readiness.",
+    "Co-authored changes are represented only as recorded in git author metadata."
+  ],
+  "scope": "phase19_impl_files_git_log_follow"
+}

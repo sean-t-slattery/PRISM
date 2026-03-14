@@ -1,0 +1,11 @@
+rule_id,from_state,to_state,condition,action,audit_reason_code
+R1,REVISE,OPERABLE,sample_size>=30 AND pnl_mean>=0.02 AND drawdown<=0.10 AND hit_rate>=0.55 AND policy_breach=false,promote,PROMOTION_READY
+R2,OPERABLE,WATCH,forward_weakness OR replay_forward_divergence OR repeated_monitor_alerts>=2 OR failure_mode_cluster=true,demote,PERFORMANCE_OR_STABILITY_DECAY
+R3,WATCH,REVISE,stability_degradation OR insufficient_support,revise,REQUIRES_REVISION
+R4,OPERABLE|WATCH|REVISE,QUARANTINED,policy_breach OR drawdown>0.20 OR data_quality=FAIL OR lineage_contradiction_count>0,quarantine,SAFETY_BREACH
+R5,QUARANTINED,RESEARCH_FIX_HERE,research_ticket_open=true AND (policy_breach OR lineage_contradiction_count>0),route_research,FIX_HERE
+R6,QUARANTINED,RESEARCH_TRY_ELSEWHERE,research_ticket_open=true AND (capital_infeasible OR concentration_risk OR execution_feasibility_fail),route_research,TRY_ELSEWHERE
+R7,QUARANTINED,RESEARCH_TRY_SOMETHING_NEW,research_ticket_open=true AND not(FIX_HERE or TRY_ELSEWHERE),route_research,TRY_SOMETHING_NEW
+R8,WATCH,RETIRED,repeated_monitor_alerts>=5 AND sample_size>=30,retire,REPEATED_FAILURE
+R9,RESEARCH_FIX_HERE|RESEARCH_TRY_ELSEWHERE|RESEARCH_TRY_SOMETHING_NEW,REVISE,remediation_complete=true,return_to_revision,RESEARCH_COMPLETE
+R10,*,NO_CHANGE,none of the above,retain,HOLD_STATE

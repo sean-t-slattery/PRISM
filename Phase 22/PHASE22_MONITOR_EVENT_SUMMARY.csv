@@ -1,0 +1,7 @@
+event_ts_utc,scenario,global_severity,global_action,degraded_mode,allow_strategy_output,manual_reset_required,reason_count,source_path,classification
+2026-03-14T19:20:18Z,warn,WARN,DEGRADE,True,True,False,0,runs/phase20_reliability/warn_decision.json,policy_fixture
+2026-03-14T19:20:18Z,alert,ALERT,ALERT,True,True,False,5,runs/phase20_reliability/alert_decision.json,policy_fixture
+2026-03-14T19:20:18Z,safe_stop,SAFE_STOP,SAFE_STOP,True,False,True,9,runs/phase20_reliability/safe_stop_decision.json,policy_fixture
+2026-03-14T22:37:14.132380Z,phase22-window-20260314T2210Z:warn,WARN,DEGRADE,,,,0,runs/phase20_reliability/warn_decision.json,window_tick_snapshot
+2026-03-14T22:37:14.132380Z,phase22-window-20260314T2210Z:alert,ALERT,ALERT,,,,5,runs/phase20_reliability/alert_decision.json,window_tick_snapshot
+2026-03-14T22:37:14.132380Z,phase22-window-20260314T2210Z:safe_stop,SAFE_STOP,SAFE_STOP,,,,9,runs/phase20_reliability/safe_stop_decision.json,window_tick_snapshot

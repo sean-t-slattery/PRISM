@@ -1,0 +1,11 @@
+{
+  "stale_data_seconds": 920,
+  "freshness_drift_score": 0.30,
+  "lineage_contradiction_count": 3,
+  "leakage_boundary_violations": 2,
+  "pnl_accounting_mismatch_usd": 300,
+  "state_integrity_failures": 2,
+  "execution_feasibility_gap": 0.25,
+  "capital_reserve_breach_count": 3,
+  "dashboard_freshness_seconds": 1200
+}

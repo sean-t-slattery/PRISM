@@ -1,0 +1,124 @@
+{
+  "history": [
+    {
+      "artifacts": [
+        "runs/phase18/evidence/phase18-integration-20260314T1937Z/health_precheck.json",
+        "runs/phase20_reliability/phase18-integration-20260314T1937Z/monitor_input.json",
+        "runs/phase20_reliability/phase18-integration-20260314T1937Z/decision.json",
+        "runs/phase20_reliability/phase18-integration-20260314T1937Z/monitor_results.json",
+        "runs/phase21_lifecycle/phase18-integration-20260314T1937Z/lifecycle_input.json",
+        "runs/phase21_lifecycle/phase18-integration-20260314T1937Z/lifecycle_summary.json",
+        "runs/phase21_lifecycle/phase18-integration-20260314T1937Z/lifecycle_transitions.csv",
+        "runs/phase21_lifecycle/phase18-integration-20260314T1937Z/lifecycle_audit.jsonl",
+        "runs/phase18/evidence/phase18-integration-20260314T1937Z/phase19_20_21_integration_evidence.md"
+      ],
+      "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
+      "failure_reason": "health_precheck_failed",
+      "freshness_summary": {
+        "missing_count": 1,
+        "overall_ok": false,
+        "stale_count": 2
+      },
+      "run_id": "phase18-integration-20260314T1937Z",
+      "status": "failure",
+      "trigger_source": "manual_test",
+      "ts_utc": "2026-03-14T19:40:53.041191+00:00"
+    },
+    {
+      "artifacts": [
+        "runs/phase18/evidence/phase18-wrapper-check-20260314T1942Z/health_precheck.json",
+        "runs/phase20_reliability/phase18-wrapper-check-20260314T1942Z/monitor_input.json",
+        "runs/phase20_reliability/phase18-wrapper-check-20260314T1942Z/decision.json",
+        "runs/phase20_reliability/phase18-wrapper-check-20260314T1942Z/monitor_results.json",
+        "runs/phase21_lifecycle/phase18-wrapper-check-20260314T1942Z/lifecycle_input.json",
+        "runs/phase21_lifecycle/phase18-wrapper-check-20260314T1942Z/lifecycle_summary.json",
+        "runs/phase21_lifecycle/phase18-wrapper-check-20260314T1942Z/lifecycle_transitions.csv",
+        "runs/phase21_lifecycle/phase18-wrapper-check-20260314T1942Z/lifecycle_audit.jsonl",
+        "runs/phase18/evidence/phase18-wrapper-check-20260314T1942Z/phase19_20_21_integration_evidence.md"
+      ],
+      "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
+      "failure_reason": "health_precheck_failed",
+      "freshness_summary": {
+        "missing_count": 0,
+        "overall_ok": false,
+        "stale_count": 2
+      },
+      "run_id": "phase18-wrapper-check-20260314T1942Z",
+      "status": "failure",
+      "trigger_source": "manual_test",
+      "ts_utc": "2026-03-14T19:41:38.937957+00:00"
+    },
+    {
+      "artifacts": [
+        "runs/phase18/evidence/phase18-integration-pass-20260314T2043Z/health_precheck.json",
+        "runs/phase20_reliability/phase18-integration-pass-20260314T2043Z/monitor_input.json",
+        "runs/phase20_reliability/phase18-integration-pass-20260314T2043Z/decision.json",
+        "runs/phase20_reliability/phase18-integration-pass-20260314T2043Z/monitor_results.json",
+        "runs/phase21_lifecycle/phase18-integration-pass-20260314T2043Z/lifecycle_input.json",
+        "runs/phase21_lifecycle/phase18-integration-pass-20260314T2043Z/lifecycle_summary.json",
+        "runs/phase21_lifecycle/phase18-integration-pass-20260314T2043Z/lifecycle_transitions.csv",
+        "runs/phase21_lifecycle/phase18-integration-pass-20260314T2043Z/lifecycle_audit.jsonl",
+        "runs/phase18/evidence/phase18-integration-pass-20260314T2043Z/phase19_20_21_integration_evidence.md"
+      ],
+      "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
+      "failure_reason": "",
+      "freshness_summary": {
+        "missing_count": 0,
+        "overall_ok": true,
+        "stale_count": 0
+      },
+      "run_id": "phase18-integration-pass-20260314T2043Z",
+      "status": "success",
+      "trigger_source": "manual_test",
+      "ts_utc": "2026-03-14T20:42:51.269422+00:00"
+    },
+    {
+      "artifacts": [
+        "runs/phase18/evidence/phase18-integration-pass2-20260314T2207Z/health_precheck.json",
+        "runs/phase20_reliability/phase18-integration-pass2-20260314T2207Z/monitor_input.json",
+        "runs/phase20_reliability/phase18-integration-pass2-20260314T2207Z/decision.json",
+        "runs/phase20_reliability/phase18-integration-pass2-20260314T2207Z/monitor_results.json",
+        "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_input.json",
+        "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_summary.json",
+        "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_transitions.csv",
+        "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_audit.jsonl",
+        "runs/phase18/evidence/phase18-integration-pass2-20260314T2207Z/phase19_20_21_integration_evidence.md"
+      ],
+      "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
+      "failure_reason": "",
+      "freshness_summary": {
+        "missing_count": 0,
+        "overall_ok": true,
+        "stale_count": 0
+      },
+      "run_id": "phase18-integration-pass2-20260314T2207Z",
+      "status": "success",
+      "trigger_source": "manual_test",
+      "ts_utc": "2026-03-14T22:06:54.730226+00:00"
+    }
+  ],
+  "last_run": {
+    "artifacts": [
+      "runs/phase18/evidence/phase18-integration-pass2-20260314T2207Z/health_precheck.json",
+      "runs/phase20_reliability/phase18-integration-pass2-20260314T2207Z/monitor_input.json",
+      "runs/phase20_reliability/phase18-integration-pass2-20260314T2207Z/decision.json",
+      "runs/phase20_reliability/phase18-integration-pass2-20260314T2207Z/monitor_results.json",
+      "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_input.json",
+      "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_summary.json",
+      "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_transitions.csv",
+      "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_audit.jsonl",
+      "runs/phase18/evidence/phase18-integration-pass2-20260314T2207Z/phase19_20_21_integration_evidence.md"
+    ],
+    "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
+    "failure_reason": "",
+    "freshness_summary": {
+      "missing_count": 0,
+      "overall_ok": true,
+      "stale_count": 0
+    },
+    "run_id": "phase18-integration-pass2-20260314T2207Z",
+    "status": "success",
+    "trigger_source": "manual_test",
+    "ts_utc": "2026-03-14T22:06:54.730226+00:00"
+  }
+}

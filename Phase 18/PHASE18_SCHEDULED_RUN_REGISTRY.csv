@@ -1,0 +1,4 @@
+schedule_id,job_name,entrypoint_path,trigger_source,frequency,enabled_by_default,required_paths,freshness_sla_seconds,fail_on_precheck,primary_outputs
+P18_DAILY_0600,phase18_daily_cycle,scripts/run_phase18_paper_desk_cycle.py,cron,daily@06:00_local,false,"PAPER_RUN_MANIFEST.json;results/paper_artifacts/claim_table.md",86400,true,"Phase 18/daily_runs/<run_id>/DAILY_RUN_SUMMARY.md;runs/phase18_logs/phase18_cycle.jsonl"
+P18_HOURLY_HEALTH,phase18_hourly_health_cycle,scripts/run_phase18_paper_desk_cycle.py,cron,hourly,false,"PAPER_RUN_MANIFEST.json;results/paper_artifacts/claim_table.md",21600,false,"Phase 18/daily_runs/<run_id>/DAILY_RUN_SUMMARY.md;runs/phase18_logs/phase18_cycle.jsonl"
+P18_CI_POSTMERGE,phase18_ci_postmerge_cycle,scripts/run_phase18_paper_desk_cycle.py,ci,on_merge_to_main,false,"PAPER_RUN_MANIFEST.json;results/paper_artifacts/claim_table.md",172800,false,"Phase 18/daily_runs/<run_id>/DAILY_RUN_SUMMARY.md;runs/phase18_logs/phase18_cycle.jsonl"

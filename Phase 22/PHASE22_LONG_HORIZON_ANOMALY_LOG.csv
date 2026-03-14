@@ -1,0 +1,5 @@
+event_ts_utc,category,severity,status,source,evidence,impact,owner_action,notes
+2026-03-14T19:30:00Z,validation_coverage,MEDIUM,OPEN,phase22_review,"No 28-day continuous paper-run log found under runs/",Cannot claim long-horizon validation,bootstrap_window,Provisional-only reporting enforced
+2026-03-14T19:30:00Z,restart_evidence,MEDIUM,OPEN,phase22_review,"No multi-restart integrity series with hash/replay checks",Restart resilience unproven,add_restart_audit_stream,Fixture-level pass only
+2026-03-14T19:30:00Z,uptime_evidence,MEDIUM,OPEN,phase22_review,"Only point snapshots found for dashboard outputs",Uptime metrics unavailable,add_heartbeat_and_status_logs,No MTTR/MTBF claim made
+2026-03-14T19:30:00Z,monitor_scope,LOW,ACKNOWLEDGED,runs/phase20_reliability,"WARN/ALERT/SAFE_STOP scenarios are fixtures",Control-path validated but not production incidence,retain_as_policy_test,Not treated as live incident history

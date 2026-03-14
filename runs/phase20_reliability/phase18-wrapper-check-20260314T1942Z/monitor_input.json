@@ -1,0 +1,9 @@
+{
+  "contradiction_count": 0,
+  "drift_zscore": 0.0,
+  "error_rate_5m": 0.0,
+  "feed_age_seconds": 835474.8911249638,
+  "heartbeat_gap_seconds": 835474.8911249638,
+  "schema_mismatch_count": 0,
+  "unresolved_critical_alerts": 0
+}

@@ -1,0 +1,2 @@
+ts_utc,strategy_id,from_state,reason_codes,containment,requires_manual_signoff
+2026-03-14T22:06:50.916325Z,strat_quarantine_gamma,OPERABLE,POLICY_BREACH|DRAWDOWN_LIMIT_EXCEEDED|DATA_QUALITY_FAIL|LINEAGE_CONTRADICTION,strategy_paused,true

@@ -1,0 +1,15 @@
+{
+  "evidence_rows": [
+    {
+      "data_quality": "FAIL",
+      "drawdown": 0.25,
+      "hit_rate": 0.4,
+      "pnl_mean": -0.03,
+      "policy_breach": true,
+      "prior_state": "active",
+      "research_ticket_open": false,
+      "sample_size": 30,
+      "strategy_id": "paper_cycle_phase18-wrapper-check-20260314T1942Z"
+    }
+  ]
+}

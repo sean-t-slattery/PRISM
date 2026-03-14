@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-03-14T20:42:51.200128+00:00",
+  "checks": [
+    {
+      "age_seconds": 781442.0524082184,
+      "exists": true,
+      "non_empty": true,
+      "path": "README.md",
+      "status": "ok"
+    },
+    {
+      "age_seconds": 3672.264472961426,
+      "exists": true,
+      "non_empty": true,
+      "path": "PAPER_RUN_MANIFEST.json",
+      "status": "ok"
+    },
+    {
+      "age_seconds": 839147.1572070122,
+      "exists": true,
+      "non_empty": true,
+      "path": "scripts/run_audit_layer.py",
+      "status": "ok"
+    }
+  ],
+  "freshness_sla_seconds": 999999999.0,
+  "missing_count": 0,
+  "overall_ok": true,
+  "stale_count": 0
+}

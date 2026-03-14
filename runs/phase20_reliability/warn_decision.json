@@ -1,0 +1,8 @@
+{
+  "allow_strategy_output": true,
+  "degraded_mode": true,
+  "global_action": "DEGRADE",
+  "global_severity": "WARN",
+  "manual_reset_required": false,
+  "reasons": []
+}

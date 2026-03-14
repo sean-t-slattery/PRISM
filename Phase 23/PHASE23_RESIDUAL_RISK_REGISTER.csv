@@ -1,0 +1,6 @@
+risk_id,risk_title,category,residual_level,trigger,impact,mitigation,current_status,evidence_ref
+RR23-001,Implicit broad-go interpretation,governance,High,"Any statement treating restricted-go as broad live approval",Unauthorized live exposure,"Explicit no-overclaim review + boundary docs",Open,"E23-001|E23-002|E23-006"
+RR23-002,Stale control assumptions,operational,Medium,"Controls not revalidated on current vintage",Control failure during pilot,"Require fresh revalidation before live consideration",Open,"E23-003|E23-010"
+RR23-003,Scope drift beyond whitelist,scope,High,"Use of non-whitelisted families",Model drift and unbounded risk,"Registry lock + manual approval gate",Open,"E23-007|E23-009"
+RR23-004,C7/yellow boundary under stress,model_risk,Medium,"Contradiction/staleness thresholds breached",Degraded decision quality,"Monitored-go trigger scan + auto-block",Open,"E23-008|E23-010"
+RR23-005,Artifact brevity ambiguity,documentation,Low,"High-level boundary file lacks detail",Misinterpretation by operators,"Use richer linked artifacts in evidence index",Open,"E23-012"

@@ -1,0 +1,10 @@
+monitor_id,monitor_name,metric_key,source_path,warn_threshold,alert_threshold,safe_stop_threshold,comparison,severity_class,fail_safe_on_missing,default_action
+M001,stale_data,stale_data_seconds,runs/*/phase18/evidence/*/health_precheck.json,60,180,600,gt,critical,true,DEGRADE
+M002,freshness_drift,freshness_drift_score,runs/*/phase18/evidence/*/health_precheck.json,0.05,0.10,0.25,gt,high,true,ALERT
+M003,evaluation_lineage_contradiction,lineage_contradiction_count,runs/*/audit.json,0,1,2,gt,critical,true,SAFE_STOP
+M004,leakage_boundary_violation,leakage_boundary_violations,dashboard_overhaul/data/leakage_boundaries.json,0,1,2,gt,critical,true,SAFE_STOP
+M005,pnl_accounting_inconsistency,pnl_accounting_mismatch_usd,runs/phase19_state/reconciliation_report.json,25,100,250,gt,critical,true,SAFE_STOP
+M006,persistent_state_integrity,state_integrity_failures,runs/phase19_state/reconciliation_report.json,0,1,2,gt,critical,true,SAFE_STOP
+M007,execution_realism_feasibility,execution_feasibility_gap,runs/*/stage10_paper_desk/validation_dashboard.json,0.05,0.10,0.20,gt,high,true,DEGRADE
+M008,capital_usage_reserve_breach,capital_reserve_breach_count,runs/*/stage10_paper_desk/portfolio_state_log.csv,0,1,2,gt,critical,true,SAFE_STOP
+M009,dashboard_freshness_health,dashboard_freshness_seconds,dashboard_overhaul/data/dashboard_completeness_status.json,120,300,900,gt,high,true,ALERT

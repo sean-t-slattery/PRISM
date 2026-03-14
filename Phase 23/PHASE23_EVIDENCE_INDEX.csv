@@ -1,0 +1,13 @@
+evidence_id,domain,claim_supported,claim_scope,status,canonical_path,notes
+E23-001,boundary,restricted-go posture documented,paper+governance,Supported,/home/node/.openclaw/workspace/prism-director/RESTRICTED_GO_ACTIVATION_DECISION.md,"States ACTIVATION_READY_RESTRICTED_GO, not broad-go."
+E23-002,live_gate,trade placement not approved,live,Supported,/home/node/.openclaw/workspace/prism-director/TRADE_PLACEMENT_GATE_DECISION.md,"Explicit TRADE_PLACEMENT_NOT_APPROVED."
+E23-003,paper_governance,phase 18 runbook + paper-only constraints,paper,Supported,/home/node/.openclaw/workspace/prism-director/PHASE18_PAPER_DESK_RUNBOOK.md,"Defines paper-only operation and step/gate controls."
+E23-004,paper_governance,automation failure policy with hard-fail boundary handling,paper+safety,Supported,/home/node/.openclaw/workspace/prism-director/PHASE18_AUTOMATION_FAILURE_POLICY.md,"Boundary breaches terminate run."
+E23-005,delegation,delegation-first ownership controls,paper+ops,Supported,/home/node/.openclaw/workspace/prism-director/PHASE18_DELEGATION_LEDGER.md,"Non-director implementation share documented."
+E23-006,scope,phase 5 final decision is conditional and bounded,paper+boundary,Supported,/home/node/.openclaw/workspace/prism-director/PHASE5_FINAL_DECISION_MEMO.md,"Conditional GO only within strict boundary."
+E23-007,scope,phase 5 deployment boundary packet,paper+scope,Supported,/home/node/.openclaw/workspace/prism-director/PHASE5_DEPLOYMENT_BOUNDARY_PACKET.md,"Whitelist-only, no proxy-to-global extrapolation."
+E23-008,scope_validation,scope normalization and exclusions documented,paper+audit,Supported,/home/node/.openclaw/workspace/prism-director/PHASE5_SCOPE_VALIDATION_LEDGER.md,"C7 remains yellow; no broad-go claim."
+E23-009,strategy_scope,deployable whitelist and disallowed research-only families,paper+strategy,Supported,/home/node/.openclaw/workspace/prism-director/DEPLOYABLE_STRATEGY_CANONICAL_SET.md,"Whitelist names present; disallowed families listed."
+E23-010,operations,monitored-go runbook checks and auto-block behavior,paper+controls,Supported,/home/node/.openclaw/workspace/prism-director/MONITORED_GO_RUNBOOK.md,"Breach triggers block/downgrade."
+E23-011,handoff,readiness under restricted controls only,paper+handoff,Supported,/home/node/.openclaw/workspace/prism-director/PHASE6_HANDOFF_READINESS.md,"READY_WITH_RESTRICTED_CONTROLS only."
+E23-012,boundary,phase6 boundary note,paper+boundary,Partially-Supported,/home/node/.openclaw/workspace/prism-director/PHASE6_OPERATIONAL_BOUNDARY.md,"Very concise; confirms boundary language but lacks granular controls."
