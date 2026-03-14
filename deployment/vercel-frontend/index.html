@@ -101,10 +101,25 @@
     </section>
 
     <section class="card" id="strategyPnlPanel">
-      <h2>Per-Strategy PnL</h2>
+      <div class="panel-head">
+        <h2>Per-Strategy PnL</h2>
+        <div class="toggle-group">
+          <label for="strategyPnlSort" class="small">Sort</label>
+          <select id="strategyPnlSort">
+            <option value="pnl_desc">PnL (high → low)</option>
+            <option value="pnl_asc">PnL (low → high)</option>
+            <option value="win_desc">Win rate (high → low)</option>
+            <option value="trades_desc">Trades (high → low)</option>
+            <option value="name_asc">Strategy (A → Z)</option>
+          </select>
+        </div>
+      </div>
+      <label class="small" style="display:block;margin:0.4rem 0 0.6rem 0;">
+        <input type="checkbox" id="strategyPnlProfitableOnly" /> Show profitable only
+      </label>
       <table>
         <thead>
-          <tr><th>Strategy</th><th>Trades</th><th>PnL</th><th>Win Rate</th></tr>
+          <tr><th>Strategy</th><th>Trades</th><th>PnL</th><th>Win Rate</th><th>Status</th></tr>
         </thead>
         <tbody id="strategyPnlBody"></tbody>
       </table>

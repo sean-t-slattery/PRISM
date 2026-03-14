@@ -13,6 +13,9 @@
     strategySummaries: [],
     selectedStrategy: null,
     cumulativePnl: [],
+    cumulativePnlAll: [],
+    strategyPnlSort: 'pnl_desc',
+    strategyPnlProfitableOnly: false,
     marketTrades: [],
     playback: [],
     leakage: [],
@@ -171,38 +174,68 @@
   }
 
   async function refreshPnlData() {
+    const pnlAll = await api('/api/pnl/cumulative?range=full');
+    state.cumulativePnlAll = pnlAll.items || pnlAll || [];
+
     const strategyQuery = state.selectedStrategy ? `strategy_id=${encodeURIComponent(state.selectedStrategy)}&` : '';
-    const pnl = await api(`/api/pnl/cumulative?${strategyQuery}range=full`);
-    state.cumulativePnl = pnl.items || pnl || [];
+    const pnlSelected = await api(`/api/pnl/cumulative?${strategyQuery}range=full`);
+    state.cumulativePnl = pnlSelected.items || pnlSelected || [];
   }
 
   function renderStrategyPnlTable() {
     const body = el('strategyPnlBody');
     body.innerHTML = '';
+
     const grouped = {};
-    state.cumulativePnl.forEach((r) => {
+    state.cumulativePnlAll.forEach((r) => {
       grouped[r.strategy_id] = grouped[r.strategy_id] || { trades: 0, pnl: 0, wins: 0 };
       grouped[r.strategy_id].trades += 1;
       grouped[r.strategy_id].pnl = Number(r.cumulative_pnl || grouped[r.strategy_id].pnl);
       if (Number(r.realized_pnl || 0) > 0) grouped[r.strategy_id].wins += 1;
     });
 
-    const entries = Object.entries(grouped);
-    if (!entries.length && state.selectedStrategy) {
+    const strategyIds = (state.strategyRegistry || []).map((r) => (r.strategy_spec_id || r.strategy_id)).filter(Boolean);
+    const dedupedIds = [...new Set(strategyIds)];
+
+    let rows = dedupedIds.map((sid) => {
+      const g = grouped[sid] || { trades: 0, pnl: 0, wins: 0 };
+      const winRate = g.trades ? ((g.wins / g.trades) * 100) : 0;
+      const status = g.trades > 0 ? 'HAS_DATA' : 'NO_DATA';
+      return { sid, trades: g.trades, pnl: Number(g.pnl || 0), winRate, status };
+    });
+
+    if (state.strategyPnlProfitableOnly) {
+      rows = rows.filter((r) => r.pnl > 0);
+    }
+
+    const sortKey = state.strategyPnlSort;
+    rows.sort((a, b) => {
+      switch (sortKey) {
+        case 'pnl_asc': return a.pnl - b.pnl;
+        case 'win_desc': return b.winRate - a.winRate;
+        case 'trades_desc': return b.trades - a.trades;
+        case 'name_asc': return String(a.sid).localeCompare(String(b.sid));
+        case 'pnl_desc':
+        default:
+          return b.pnl - a.pnl;
+      }
+    });
+
+    if (!rows.length) {
       const tr = document.createElement('tr');
-      tr.innerHTML = `<td>${state.selectedStrategy}</td><td>0</td><td>0.0000</td><td>0.0%</td>`;
+      tr.innerHTML = `<td colspan="5">No strategies match the current filter.</td>`;
       body.appendChild(tr);
     } else {
-      entries.forEach(([sid, g]) => {
+      rows.forEach((r) => {
         const tr = document.createElement('tr');
-        tr.innerHTML = `<td>${sid}</td><td>${g.trades}</td><td>${g.pnl.toFixed(4)}</td><td>${((g.wins / Math.max(g.trades, 1)) * 100).toFixed(1)}%</td>`;
+        tr.innerHTML = `<td>${r.sid}</td><td>${r.trades}</td><td>${r.pnl.toFixed(4)}</td><td>${r.winRate.toFixed(1)}%</td><td>${r.status}</td>`;
         body.appendChild(tr);
       });
     }
 
-    setText('strategyPnlSource', 'Source: /api/pnl/cumulative');
+    setText('strategyPnlSource', 'Source: /api/pnl/cumulative + /api/strategy-registry');
     setText('strategyPnlFreshness', `Freshness: ${new Date().toISOString()}`);
-    setText('strategyPnlScope', `Scope: ${state.selectedStrategy || 'all operable strategies'}`);
+    setText('strategyPnlScope', `Scope: all operable strategies (sorted: ${state.strategyPnlSort})`);
   }
 
   function renderOrderbookPanel() {
@@ -304,6 +337,24 @@
       await refreshMarketPanels();
 
       setText('apiStatus', `API: connected (${API_BASE})`);
+
+      const sortSelect = el('strategyPnlSort');
+      if (sortSelect) {
+        sortSelect.value = state.strategyPnlSort;
+        sortSelect.onchange = () => {
+          state.strategyPnlSort = sortSelect.value;
+          renderStrategyPnlTable();
+        };
+      }
+
+      const profitableOnly = el('strategyPnlProfitableOnly');
+      if (profitableOnly) {
+        profitableOnly.checked = state.strategyPnlProfitableOnly;
+        profitableOnly.onchange = () => {
+          state.strategyPnlProfitableOnly = !!profitableOnly.checked;
+          renderStrategyPnlTable();
+        };
+      }
 
       document.querySelectorAll('.range-btn').forEach((b) => {
         b.onclick = async () => {

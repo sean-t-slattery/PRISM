@@ -159,3 +159,16 @@ select {
   color: var(--text);
   background: #0f141b;
 }
+
+#strategyPnlPanel .toggle-group {
+  align-items: center;
+}
+
+#strategyPnlPanel .toggle-group select {
+  width: auto;
+  margin: 0;
+}
+
+#strategyPnlPanel .toggle-group label {
+  margin: 0;
+}
