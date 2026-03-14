@@ -174,13 +174,45 @@
     setText('marketScope', 'Scope: resolved markets under test');
   }
 
+  function buildStrategyMatrixFallback() {
+    const grouped = {};
+    (state.cumulativePnlAll || []).forEach((r) => {
+      grouped[r.strategy_id] = grouped[r.strategy_id] || { count: 0, pnl: 0, wins: 0, lastTs: null };
+      grouped[r.strategy_id].count += 1;
+      grouped[r.strategy_id].pnl = Number(r.cumulative_pnl || grouped[r.strategy_id].pnl || 0);
+      grouped[r.strategy_id].lastTs = r.timestamp || grouped[r.strategy_id].lastTs;
+      if (Number(r.realized_pnl || 0) > 0) grouped[r.strategy_id].wins += 1;
+    });
+
+    const ids = [...new Set((state.strategyRegistry || []).map((r) => (r.strategy_spec_id || r.strategy_id)).filter(Boolean))];
+    const generatedAt = new Date().toISOString();
+    return ids.map((sid) => {
+      const g = grouped[sid] || { count: 0, pnl: 0, wins: 0, lastTs: null };
+      const winRate = g.count ? ((g.wins / g.count) * 100) : 0;
+      return {
+        strategy_id: sid,
+        count: g.count,
+        has_canonical_trades: g.count > 0,
+        status: g.count > 0 ? 'HAS_DATA' : 'NO_DATA_IN_CURRENT_CANONICAL_WINDOW',
+        last_timestamp: g.lastTs,
+        realized_pnl_sum: 0,
+        last_cumulative_pnl: Number(g.pnl || 0),
+        win_rate_pct: winRate,
+        generated_at: generatedAt,
+      };
+    });
+  }
+
   async function refreshPnlData() {
-    const [pnlAll, matrix] = await Promise.all([
-      api('/api/pnl/cumulative?range=full'),
-      api('/api/pnl/strategy-matrix'),
-    ]);
+    const pnlAll = await api('/api/pnl/cumulative?range=full');
     state.cumulativePnlAll = pnlAll.items || pnlAll || [];
-    state.strategyPnlMatrix = matrix.items || matrix || [];
+
+    try {
+      const matrix = await api('/api/pnl/strategy-matrix');
+      state.strategyPnlMatrix = matrix.items || matrix || [];
+    } catch (_) {
+      state.strategyPnlMatrix = buildStrategyMatrixFallback();
+    }
 
     const strategyQuery = state.selectedStrategy ? `strategy_id=${encodeURIComponent(state.selectedStrategy)}&` : '';
     const pnlSelected = await api(`/api/pnl/cumulative?${strategyQuery}range=full`);
