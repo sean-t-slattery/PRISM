@@ -49,6 +49,16 @@
     return Number.isFinite(n) ? n : fallback;
   };
 
+  const asArray = (payload) => {
+    if (Array.isArray(payload)) return payload;
+    if (!payload || typeof payload !== 'object') return [];
+    if (Array.isArray(payload.items)) return payload.items;
+    if (Array.isArray(payload.points)) return payload.points;
+    if (Array.isArray(payload.rows)) return payload.rows;
+    if (Array.isArray(payload.data)) return payload.data;
+    return [];
+  };
+
   const formatMoney = (v, digits = 2) => {
     const n = toNum(v, 0);
     const sign = n < 0 ? '-' : '';
@@ -439,12 +449,12 @@
 
   async function refreshPnlData() {
     const pnlAll = await api('/api/pnl/cumulative?range=full');
-    state.cumulativePnlAll = pnlAll.items || pnlAll || [];
+    state.cumulativePnlAll = asArray(pnlAll);
     state.cumulativePnl = state.cumulativePnlAll;
 
     try {
       const matrix = await api('/api/pnl/strategy-matrix');
-      state.strategyPnlMatrix = matrix.items || matrix || [];
+      state.strategyPnlMatrix = asArray(matrix);
     } catch (_) {
       state.strategyPnlMatrix = buildStrategyMatrixFallback();
     }
@@ -652,7 +662,7 @@
   }
 
   function renderPortfolioDiagnostics() {
-    const matrixRows = state.strategyPnlMatrix || [];
+    const matrixRows = asArray(state.strategyPnlMatrix);
     const totalEvents = matrixRows.reduce((acc, r) => acc + toNum(r.count, 0), 0);
     const closeTrades = Math.floor(totalEvents / 2);
 
@@ -704,7 +714,7 @@
   function renderOrderbookPanel() {
     const body = el('orderbookBody');
     body.innerHTML = '';
-    const rows = state.orderbook || [];
+    const rows = asArray(state.orderbook);
     rows.slice(0, 8).forEach((r) => {
       const tr = document.createElement('tr');
       tr.innerHTML = `<td>${r.snapshot_time || '—'}</td><td>${r.depth_type || '—'}</td><td>${r.best_bid ?? '—'}</td><td>${r.best_ask ?? '—'}</td>`;
@@ -740,11 +750,21 @@
     state.orderbook = await api(`/api/market/${encodeURIComponent(state.selectedMarket)}/orderbook?range=${state.selectedRange}`);
     state.marketTrades = await api(`/api/market/${encodeURIComponent(state.selectedMarket)}/trades`);
     const leak = await api(`/api/leakage-boundaries?market_id=${encodeURIComponent(state.selectedMarket)}`);
-    state.leakage = leak.items || leak;
+    state.leakage = asArray(leak);
 
-    const playbackRaw = Array.isArray(state.playback)
-      ? state.playback
-      : (Array.isArray(state.playback?.points) ? state.playback.points : (Array.isArray(state.playback?.items) ? state.playback.items : []));
+    state.marketTrades = asArray(state.marketTrades);
+    state.orderbook = asArray(state.orderbook);
+
+    const tradePathOn = el('toggleLayerTradePath')?.checked !== false;
+    const leakageOn = el('toggleLayerLeakage')?.checked !== false;
+    const splitOn = el('toggleLayerSplit')?.checked !== false;
+    const resolutionOn = el('toggleLayerResolution')?.checked !== false;
+
+    const leakageRowsForPlot = leakageOn
+      ? asArray(state.leakage).filter((w) => w && w.start_time && w.end_time)
+      : [];
+
+    const playbackRaw = asArray(state.playback);
 
     const playbackPoints = playbackRaw
       .map((p, idx) => {
@@ -912,7 +932,7 @@
       byStrategy.get(r.strategy_id).push(r);
     });
 
-    const mode = el('cumulativeViewMode')?.value || 'aggregate_selected';
+    const mode = el('cumulativeViewMode')?.value || 'top_n';
     let strategySeries = Array.from(byStrategy.entries());
     if (mode === 'top_n') {
       const score = strategySeries.map(([sid, s]) => [sid, s[s.length - 1]?.cumulative_pnl || 0]);
