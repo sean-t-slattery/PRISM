@@ -1,0 +1,74 @@
+{
+  "items": [
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "alignment": "aligned",
+      "sample_split": "in_sample",
+      "decision_yes_no": "NO",
+      "price_bucket": "high",
+      "market_family": "KXMVECROSSCATEGORY",
+      "liquidity_regime": "high"
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "alignment": "aligned",
+      "sample_split": "in_sample",
+      "decision_yes_no": "NO",
+      "price_bucket": "high",
+      "market_family": "KXMVECROSSCATEGORY",
+      "liquidity_regime": "high"
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "alignment": "non-aligned",
+      "sample_split": "oos",
+      "decision_yes_no": "NO",
+      "price_bucket": "low",
+      "market_family": "KXMVECROSSCATEGORY",
+      "liquidity_regime": "low"
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "alignment": "aligned",
+      "sample_split": "in_sample",
+      "decision_yes_no": "NO",
+      "price_bucket": "high",
+      "market_family": "KXMVECROSSCATEGORY",
+      "liquidity_regime": "high"
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "alignment": "aligned",
+      "sample_split": "in_sample",
+      "decision_yes_no": "NO",
+      "price_bucket": "high",
+      "market_family": "KXMVECROSSCATEGORY",
+      "liquidity_regime": "high"
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "alignment": "aligned",
+      "sample_split": "oos",
+      "decision_yes_no": "NO",
+      "price_bucket": "high",
+      "market_family": "KXMVECROSSCATEGORY",
+      "liquidity_regime": "high"
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "alignment": "aligned",
+      "sample_split": "in_sample",
+      "decision_yes_no": "NO",
+      "price_bucket": "high",
+      "market_family": "KXMVECROSSCATEGORY",
+      "liquidity_regime": "high"
+    }
+  ]
+}

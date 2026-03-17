@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-03-16T01:18:43.718862+00:00",
+  "checks": [
+    {
+      "age_seconds": 103.71728587150574,
+      "exists": true,
+      "non_empty": true,
+      "path": "runs/phase18/test_inputs/warn_anchor.txt",
+      "status": "ok"
+    }
+  ],
+  "freshness_sla_seconds": 999999999.0,
+  "missing_count": 0,
+  "overall_ok": true,
+  "stale_count": 0
+}

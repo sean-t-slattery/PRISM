@@ -1,0 +1,21 @@
+{
+  "acceptance_context": "emulation_equivalent_only",
+  "anomaly_event_records": 5,
+  "continuity_after_restart": "pass",
+  "dashboard_stale_events": 2,
+  "end_ts_utc": "2026-02-28T23:55:00Z",
+  "equivalent_days": 28.0,
+  "heartbeat_records": 8064,
+  "horizon_ticks": 8064,
+  "mode": "constraint_aware_historical_emulation",
+  "monitor_records": 8064,
+  "monitor_warn_events": 3,
+  "resolved_markets_count": 45,
+  "restart_drills": 2,
+  "restart_event_records": 4,
+  "run_id": "phase22-emulation-20260316T0118Z",
+  "start_ts_utc": "2026-02-01T00:00:00Z",
+  "state_records": 8064,
+  "tick_minutes": 5,
+  "wall_clock_runtime_claim": "none"
+}

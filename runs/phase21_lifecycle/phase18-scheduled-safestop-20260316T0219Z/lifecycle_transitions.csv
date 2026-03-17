@@ -1,0 +1,2 @@
+ts_utc,strategy_id,prior_state,next_state,action,reason_codes,sample_size,pnl_mean,drawdown,hit_rate,policy_breach,data_quality,repeated_monitor_alerts
+2026-03-16T01:18:55.909626Z,paper_cycle_phase18-scheduled-safestop-20260316T0219Z,OPERABLE,QUARANTINED,quarantine,POLICY_BREACH|DRAWDOWN_LIMIT_EXCEEDED|DATA_QUALITY_FAIL,35,-0.03,0.25,0.4,True,FAIL,4

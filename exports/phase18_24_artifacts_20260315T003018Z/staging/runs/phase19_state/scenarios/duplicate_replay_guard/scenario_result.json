@@ -1,0 +1,68 @@
+{
+  "description": "Replay identical fill across restart boundary; dedupe should skip second apply",
+  "first_resume": {
+    "applied_fills": 1,
+    "fills_total": 1,
+    "ledger": {
+      "as_of_ts": "2026-03-14T22:36:11.226802+00:00",
+      "cash": 996.85,
+      "realized_pnl": 0.0,
+      "reserved": 0.0,
+      "run_id": "phase19-scn-dupe",
+      "session_id": "dupe-session-1",
+      "unrealized_pnl": 0.0
+    },
+    "position_book": {
+      "as_of_ts": "2026-03-14T22:36:11.228526+00:00",
+      "avg_cost_by_market": {
+        "MKT-D-YES": 0.31
+      },
+      "exposure_by_strategy": {
+        "strat-D": 3.1
+      },
+      "inventory_by_market": {
+        "MKT-D-YES": 10.0
+      }
+    },
+    "skipped_duplicates": 0
+  },
+  "reconciliation": {
+    "checked_at": "2026-03-14T22:36:11.230603+00:00",
+    "mismatch_count": 0,
+    "mismatches": [],
+    "status": "PASS",
+    "totals": {
+      "fills": 1,
+      "inventory_markets": 1,
+      "ledger_entries": 1,
+      "strategy_exposures": 1
+    }
+  },
+  "scenario_id": "duplicate_replay_guard",
+  "second_resume": {
+    "applied_fills": 0,
+    "fills_total": 1,
+    "ledger": {
+      "as_of_ts": "2026-03-14T22:36:11.226802+00:00",
+      "cash": 996.85,
+      "realized_pnl": 0.0,
+      "reserved": 0.0,
+      "run_id": "phase19-scn-dupe",
+      "session_id": "dupe-session-1",
+      "unrealized_pnl": 0.0
+    },
+    "position_book": {
+      "as_of_ts": "2026-03-14T22:36:11.228526+00:00",
+      "avg_cost_by_market": {
+        "MKT-D-YES": 0.31
+      },
+      "exposure_by_strategy": {
+        "strat-D": 3.1
+      },
+      "inventory_by_market": {
+        "MKT-D-YES": 10.0
+      }
+    },
+    "skipped_duplicates": 1
+  }
+}

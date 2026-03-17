@@ -1,0 +1,5 @@
+ts_utc,strategy_id,prior_state,next_state,action,reason_codes,sample_size,pnl_mean,drawdown,hit_rate,policy_breach,data_quality
+2026-03-14T19:20:38.906398Z,strat_promote_alpha,candidate,active,promote,PROMOTION_READY,45,0.034,0.08,0.61,False,PASS
+2026-03-14T19:20:38.906398Z,strat_demote_beta,active,watchlist,demote,NEGATIVE_EXPECTANCY|LOW_HIT_RATE,28,-0.012,0.14,0.44,False,PASS
+2026-03-14T19:20:38.906398Z,strat_quarantine_gamma,active,quarantined,quarantine,POLICY_BREACH|DRAWDOWN_LIMIT_EXCEEDED|DATA_QUALITY_FAIL,33,-0.03,0.27,0.39,True,FAIL
+2026-03-14T19:20:38.906398Z,strat_research_delta,quarantined,research,route_research,REMEDIATION_IN_PROGRESS,10,0.005,0.05,0.51,False,PASS

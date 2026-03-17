@@ -1,0 +1,3 @@
+cron_id,cron_expression,timezone,command,working_directory,stdout_target,stderr_target,status
+P18_CRON_DAILY,"0 6 * * *",America/Chicago,"python scripts/run_phase18_paper_desk_cycle.py --trigger-source cron --fail-on-precheck",/repo/prism/PRISM,runs/phase18_logs/cron_daily.out.log,runs/phase18_logs/cron_daily.err.log,proposed
+P18_CRON_HEALTH,"0 * * * *",America/Chicago,"python scripts/run_phase18_paper_desk_cycle.py --trigger-source cron --freshness-sla-seconds 21600",/repo/prism/PRISM,runs/phase18_logs/cron_hourly.out.log,runs/phase18_logs/cron_hourly.err.log,proposed

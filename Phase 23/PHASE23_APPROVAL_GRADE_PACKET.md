@@ -6,6 +6,16 @@
 
 This packet certifies only paper-mode readiness based on existing repository artifacts. It does **not** grant live-trading readiness, broker connectivity, or trade placement authority.
 
+## 1.1) Owner signoff status (Phase 23)
+All required signoff rows are now marked `Signed-Off` in `PHASE23_SIGNOFF_MATRIX.csv` via:
+- `PHASE23_PACKET_COMPILER_SIGNOFF.md` (Approve with caveat)
+- `PHASE23_RISK_OWNER_SIGNOFF.md` (Approve with caveat)
+- `PHASE23_GOVERNANCE_OWNER_SIGNOFF.md` (Approve)
+- `PHASE23_OPERATIONS_OWNER_SIGNOFF.md` (Approve with caveat)
+- `PHASE23_USER_SIGNOFF_RECORD.md` (paper-only user authority record)
+
+These signoffs close packet-governance workflow gaps but do **not** alter live authorization status.
+
 ## 2) Paper-mode achievements (evidence-backed)
 1. Restricted-go boundary is documented and explicitly non-broad-go.
 2. Paper run governance model (steps/gates, failure policy, delegation controls) is documented.
@@ -18,6 +28,11 @@ See `PHASE23_EVIDENCE_INDEX.csv` for canonical artifact mapping.
 - Existing decision artifacts explicitly deny unrestricted live placement.
 - No Phase 23 artifact in this packet provides broker/exchange execution authorization.
 - Any transition to live requires explicit, written user approval and a fresh live-risk signoff cycle.
+
+## 3.1) Active caveats from owner signoffs
+- Documentation/governance caveat: `E23-012` remains `Partially-Supported`; operators should rely on linked detailed artifacts, not abbreviated boundary text alone.
+- Risk caveat: residual risks `RR23-001` and `RR23-003` remain High and Open under paper-only containment.
+- Operations caveat: fresh current-vintage control revalidation remains required before any live-intent review.
 
 ## 4) Explicit prohibition
 - **No live trading authorized under Phase 23.**

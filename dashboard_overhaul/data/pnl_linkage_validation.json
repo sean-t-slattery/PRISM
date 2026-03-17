@@ -1,0 +1,10 @@
+{
+  "components": {
+    "realized_total": 2.5,
+    "unrealized_total": 0.0,
+    "cumulative_last": 2.5
+  },
+  "identity": "cumulative_last == realized_total + unrealized_total",
+  "difference": 0.0,
+  "validated": true
+}

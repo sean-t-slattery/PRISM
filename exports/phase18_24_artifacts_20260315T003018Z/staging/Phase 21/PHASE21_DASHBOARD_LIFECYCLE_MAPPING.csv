@@ -1,0 +1,5 @@
+strategy_id,prior_state,next_state,promoted_flag,demoted_flag,quarantined_flag,research_only_flag,routing_queue
+strat_promote_alpha,REVISE,OPERABLE,true,false,false,false,none
+strat_demote_beta,OPERABLE,WATCH,false,true,false,false,PRISM-research-fix-here
+strat_quarantine_gamma,OPERABLE,QUARANTINED,false,false,true,true,PRISM-research-fix-here
+strat_route_fix_delta,QUARANTINED,RESEARCH_FIX_HERE,false,false,false,true,PRISM-research-fix-here

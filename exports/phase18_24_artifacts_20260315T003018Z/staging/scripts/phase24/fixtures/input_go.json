@@ -1,0 +1,18 @@
+{
+  "approval_required": true,
+  "approver_id": "approver_ops_01",
+  "decision_signed": true,
+  "restricted_mode": true,
+  "capital_at_risk_usd": 2500,
+  "max_usd_cap": 5000,
+  "daily_loss_limit_usd": 900,
+  "approved_daily_loss_limit_usd": 1000,
+  "killswitch_test_passed": true,
+  "monitoring_heartbeat_fresh": true,
+  "open_sev12_incidents": 0,
+  "data_freshness_sla_met": true,
+  "paper_regression_passed": true,
+  "compliance_signoff": true,
+  "runbook_acknowledged": true,
+  "blocking_conditions_count": 0
+}

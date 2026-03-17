@@ -1,0 +1,2 @@
+run_id,mode,wall_clock_runtime_claim,horizon_ticks,tick_minutes,equivalent_days,start_ts_utc,end_ts_utc,resolved_markets_count,heartbeat_records,monitor_records,state_records,restart_event_records,restart_drills,anomaly_event_records,dashboard_stale_events,monitor_warn_events,continuity_after_restart,acceptance_context
+phase22-emulation-20260316T0118Z,constraint_aware_historical_emulation,none,8064,5,28.0,2026-02-01T00:00:00Z,2026-02-28T23:55:00Z,45,8064,8064,8064,4,2,5,2,3,pass,emulation_equivalent_only

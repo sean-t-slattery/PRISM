@@ -1,0 +1,6 @@
+dimension,fixture_source,run_backed_source,fixture_evidence_path,run_backed_evidence_path,match_or_gap,notes
+Execution_mode,offline fixture demo,integrated scheduled-cycle runs,Phase 21/PHASE21_AUTOMATION_EXECUTION_PROOF.md,runs/phase21_lifecycle/phase18-scheduled-*/lifecycle_summary.json,gap,run-backed path uses phase18+20 generated evidence rows
+Coverage_of_transitions,4 mixed transitions in one synthetic packet,1 transition per integrated run,runs/phase21_lifecycle/fixture-demo-v2/lifecycle_transitions.csv,runs/phase21_lifecycle/phase18-scheduled-warn-20260316T0219Z/lifecycle_transitions.csv,gap,fixture has broader transition variety in a single run
+Demotion_behavior,demotion present,demotion present,runs/phase21_lifecycle/fixture-demo-v2/lifecycle_summary.json,runs/phase21_lifecycle/phase18-scheduled-alert-20260316T0219Z/lifecycle_summary.json,match,both show demote lane
+Quarantine_behavior,quarantine present,quarantine present,runs/phase21_lifecycle/fixture-demo-v2/lifecycle_summary.json,runs/phase21_lifecycle/phase18-scheduled-safestop-20260316T0219Z/lifecycle_summary.json,match,both show quarantine lane
+Paper_only_boundary,explicitly paper-only,explicitly paper-only,Phase 21/PHASE21_AUTOMATION_EXECUTION_PROOF.md,Phase 21/PHASE21_RUN_BACKED_LIFECYCLE_EVIDENCE.md,match,no live order flow in either mode

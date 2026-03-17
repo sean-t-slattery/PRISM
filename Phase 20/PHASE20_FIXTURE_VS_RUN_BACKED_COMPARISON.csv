@@ -1,0 +1,6 @@
+dimension,fixture_source,run_backed_source,fixture_evidence_path,run_backed_evidence_path,match_or_gap,notes
+WARN_severity_path,scripts/phase20/fixtures/warn_fixture.json,phase18 integrated run,runs/phase20_reliability/warn_decision.json,runs/phase20_reliability/phase18-scheduled-warn-20260316T0219Z/decision.json,match,both produce WARN with degraded mode
+ALERT_severity_path,scripts/phase20/fixtures/alert_fixture.json,phase18 integrated run,runs/phase20_reliability/alert_decision.json,runs/phase20_reliability/phase18-scheduled-alert-20260316T0219Z/decision.json,match,both produce ALERT
+SAFE_STOP_path,scripts/phase20/fixtures/safe_stop_fixture.json,phase18 integrated run,runs/phase20_reliability/safe_stop_decision.json,runs/phase20_reliability/phase18-scheduled-safestop-20260316T0219Z/decision.json,match,both produce SAFE_STOP and block strategy output
+Input_origin,static fixture JSON,health_precheck-derived monitor input,scripts/phase20/fixtures/*.json,runs/phase20_reliability/phase18-scheduled-*/monitor_input.json,gap,run-backed inputs come from orchestration precheck ages/missingness
+Operational_context,unit-style demo,scheduled-cycle orchestration proof,scripts/phase20/run_phase20_reliability_demo.py,scripts/run_phase18_paper_desk_cycle.py,gap,run-backed evidence includes phase18/21 linkage

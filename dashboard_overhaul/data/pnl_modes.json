@@ -1,0 +1,40 @@
+{
+  "calculation_paths": {
+    "realized": "sum(simulated_strategy_trades.realized_pnl where position_effect=CLOSE)",
+    "unrealized": "sum(simulated_strategy_trades.unrealized_pnl)",
+    "cumulative": "cumsum(realized + unrealized) ordered by timestamp",
+    "isolated": "per-strategy standalone cumulative path",
+    "composite": "sum of isolated strategy curves at each timestamp",
+    "desk_feasible": "composite pnl adjusted by capacity/leakage penalties"
+  },
+  "modes": {
+    "realized": {
+      "enabled": true,
+      "source": "simulated_strategy_trades.csv"
+    },
+    "unrealized": {
+      "enabled": true,
+      "source": "simulated_strategy_trades.csv"
+    },
+    "cumulative": {
+      "enabled": true,
+      "source": "pnl_timeseries.csv"
+    },
+    "isolated": {
+      "enabled": true,
+      "scope": "strategy_id"
+    },
+    "composite": {
+      "enabled": true,
+      "scope": "portfolio"
+    },
+    "desk_feasible": {
+      "enabled": true,
+      "formula": "composite - fees - leakage_guardrail_cost",
+      "inputs": [
+        "pnl_attribution_waterfall.json",
+        "capacity_concentration.json"
+      ]
+    }
+  }
+}

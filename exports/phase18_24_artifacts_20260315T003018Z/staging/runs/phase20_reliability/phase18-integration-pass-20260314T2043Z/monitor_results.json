@@ -1,0 +1,81 @@
+{
+  "monitor_results": [
+    {
+      "default_action": "DEGRADE",
+      "fail_safe_on_missing": true,
+      "metric_key": "feed_age_seconds",
+      "monitor_id": "M001",
+      "monitor_name": "data_staleness",
+      "reason": "value=839147.1572070122 vs warn>30.0/alert>60.0/safe_stop>180.0",
+      "severity": "SAFE_STOP",
+      "source_path": "runs/*/live_kalshi/summary.json",
+      "value": 839147.1572070122
+    },
+    {
+      "default_action": "DEGRADE",
+      "fail_safe_on_missing": true,
+      "metric_key": "error_rate_5m",
+      "monitor_id": "M002",
+      "monitor_name": "error_rate_5m",
+      "reason": "value=0.0 vs warn>0.03/alert>0.05/safe_stop>0.1",
+      "severity": "OK",
+      "source_path": "runs/*/live_kalshi/summary.json",
+      "value": 0.0
+    },
+    {
+      "default_action": "ALERT",
+      "fail_safe_on_missing": true,
+      "metric_key": "schema_mismatch_count",
+      "monitor_id": "M003",
+      "monitor_name": "schema_mismatch",
+      "reason": "value=0.0 vs warn>1.0/alert>3.0/safe_stop>5.0",
+      "severity": "OK",
+      "source_path": "runs/*/live_kalshi/incidents.jsonl",
+      "value": 0.0
+    },
+    {
+      "default_action": "ALERT",
+      "fail_safe_on_missing": false,
+      "metric_key": "drift_zscore",
+      "monitor_id": "M004",
+      "monitor_name": "posterior_drift",
+      "reason": "value=0.0 vs warn>2.0/alert>3.0/safe_stop>4.0",
+      "severity": "OK",
+      "source_path": "runs/*/live_kalshi/markets/*/diagnostics.json",
+      "value": 0.0
+    },
+    {
+      "default_action": "DEGRADE",
+      "fail_safe_on_missing": true,
+      "metric_key": "contradiction_count",
+      "monitor_id": "M005",
+      "monitor_name": "contradiction_rate",
+      "reason": "value=0.0 vs warn>1.0/alert>2.0/safe_stop>3.0",
+      "severity": "OK",
+      "source_path": "runs/*/live_kalshi/incidents.jsonl",
+      "value": 0.0
+    },
+    {
+      "default_action": "ALERT",
+      "fail_safe_on_missing": true,
+      "metric_key": "heartbeat_gap_seconds",
+      "monitor_id": "M006",
+      "monitor_name": "heartbeat_gap",
+      "reason": "value=839147.1572070122 vs warn>15.0/alert>30.0/safe_stop>90.0",
+      "severity": "SAFE_STOP",
+      "source_path": "runs/*/live_kalshi/summary.json",
+      "value": 839147.1572070122
+    },
+    {
+      "default_action": "SAFE_STOP",
+      "fail_safe_on_missing": true,
+      "metric_key": "unresolved_critical_alerts",
+      "monitor_id": "M007",
+      "monitor_name": "unresolved_critical_alerts",
+      "reason": "value=0.0 vs warn>1.0/alert>2.0/safe_stop>3.0",
+      "severity": "OK",
+      "source_path": "runs/*/phase20/monitor_state.json",
+      "value": 0.0
+    }
+  ]
+}

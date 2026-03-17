@@ -1,0 +1,2 @@
+run_id,mode,acceptance_context,start_ts_utc,end_ts_utc,tick_minutes,horizon_ticks,equivalent_days,heartbeat_records,monitor_records,state_records,restart_drills,restart_event_records,anomaly_event_records,continuity_after_restart,wall_clock_runtime_claim,run_path
+phase22-emulation-20260316T0118Z,constraint_aware_historical_emulation,emulation_equivalent_only,2026-02-01T00:00:00Z,2026-02-28T23:55:00Z,5,8064,28.0,8064,8064,8064,2,4,5,pass,none,runs/phase22_long_horizon_emulation/phase22-emulation-20260316T0118Z

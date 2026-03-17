@@ -1,0 +1,11 @@
+# PHASE21_STRATEGY_STATE_MACHINE
+
+```text
+REVISE -> OPERABLE (promotion)
+OPERABLE -> WATCH (demotion)
+WATCH -> REVISE (revision path)
+OPERABLE|WATCH|REVISE -> QUARANTINED (safety breach)
+WATCH -> RETIRED (persistent repeated failure)
+QUARANTINED -> RESEARCH_FIX_HERE | RESEARCH_TRY_ELSEWHERE | RESEARCH_TRY_SOMETHING_NEW
+RESEARCH_* -> REVISE (when remediation_complete=true)
+```

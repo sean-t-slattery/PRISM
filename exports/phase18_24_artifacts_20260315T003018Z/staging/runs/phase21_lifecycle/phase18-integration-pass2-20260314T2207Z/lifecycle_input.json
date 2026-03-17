@@ -1,0 +1,24 @@
+{
+  "evidence_rows": [
+    {
+      "capital_infeasible": false,
+      "concentration_risk": false,
+      "data_quality": "FAIL",
+      "drawdown": 0.25,
+      "failure_mode_cluster": true,
+      "forward_weakness": true,
+      "hit_rate": 0.4,
+      "insufficient_support": false,
+      "pnl_mean": -0.03,
+      "policy_breach": true,
+      "prior_state": "OPERABLE",
+      "remediation_complete": false,
+      "repeated_monitor_alerts": 4,
+      "replay_forward_divergence": true,
+      "research_ticket_open": false,
+      "sample_size": 35,
+      "stability_degradation": true,
+      "strategy_id": "paper_cycle_phase18-integration-pass2-20260314T2207Z"
+    }
+  ]
+}

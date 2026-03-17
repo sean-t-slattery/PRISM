@@ -1,0 +1,20 @@
+{
+  "alert": {
+    "allow_strategy_output": true,
+    "degraded_mode": true,
+    "global_action": "ALERT",
+    "global_severity": "ALERT"
+  },
+  "safe_stop": {
+    "allow_strategy_output": false,
+    "degraded_mode": true,
+    "global_action": "SAFE_STOP",
+    "global_severity": "SAFE_STOP"
+  },
+  "warn": {
+    "allow_strategy_output": true,
+    "degraded_mode": true,
+    "global_action": "DEGRADE",
+    "global_severity": "WARN"
+  }
+}

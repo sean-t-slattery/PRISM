@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "wins": 6,
+    "losses": 1,
+    "breakeven": 0,
+    "canceled": 0,
+    "invalidated": 0,
+    "closed_trades": 7,
+    "sum_of_outcomes": 7
+  },
+  "reconciled": true
+}

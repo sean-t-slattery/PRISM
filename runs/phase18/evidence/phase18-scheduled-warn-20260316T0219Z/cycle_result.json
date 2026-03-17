@@ -1,0 +1,27 @@
+{
+  "artifacts": [
+    "runs/phase18/evidence/phase18-scheduled-warn-20260316T0219Z/health_precheck.json",
+    "runs/phase20_reliability/phase18-scheduled-warn-20260316T0219Z/monitor_input.json",
+    "runs/phase20_reliability/phase18-scheduled-warn-20260316T0219Z/decision.json",
+    "runs/phase20_reliability/phase18-scheduled-warn-20260316T0219Z/monitor_results.json",
+    "runs/phase21_lifecycle/phase18-scheduled-warn-20260316T0219Z/lifecycle_input.json",
+    "runs/phase21_lifecycle/phase18-scheduled-warn-20260316T0219Z/lifecycle_summary.json",
+    "runs/phase21_lifecycle/phase18-scheduled-warn-20260316T0219Z/lifecycle_transitions.csv",
+    "runs/phase21_lifecycle/phase18-scheduled-warn-20260316T0219Z/lifecycle_audit.jsonl",
+    "runs/phase18/evidence/phase18-scheduled-warn-20260316T0219Z/phase19_20_21_integration_evidence.md"
+  ],
+  "failure_reason": "",
+  "log_checksum_marker": "40a0a2a4d53d020c7f96f5eb2416ab2d86fabef90ba328166579ebd62049ad0f",
+  "manifest_path": "PAPER_RUN_MANIFEST.json",
+  "paper_only": true,
+  "phase20_global_action": "DEGRADE",
+  "phase20_global_severity": "WARN",
+  "phase21_transition_count": 1,
+  "required_paths": [
+    "runs/phase18/test_inputs/warn_anchor.txt"
+  ],
+  "run_id": "phase18-scheduled-warn-20260316T0219Z",
+  "state_path": "runs/phase18_automation_state.json",
+  "status": "success",
+  "trigger_source": "scheduled"
+}

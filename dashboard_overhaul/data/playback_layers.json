@@ -1,0 +1,340 @@
+{
+  "items": [
+    {
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "market_trade_path": [],
+      "mark_price_path": [
+        {
+          "timestamp": "2026-03-06T01:16:28+00:00",
+          "price": 0.5
+        },
+        {
+          "timestamp": "2026-03-06T05:16:28+00:00",
+          "price": 0.0
+        }
+      ],
+      "orderbook_overlay": {
+        "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+        "spread_path": [
+          {
+            "timestamp": NaN,
+            "spread": null
+          }
+        ],
+        "imbalance_path": [
+          {
+            "timestamp": NaN,
+            "imbalance": 0.0
+          }
+        ],
+        "depth_at_trade": [],
+        "feasibility_flags": {
+          "has_any_depth": true,
+          "has_full_depth": false
+        },
+        "depth_class": "best-only"
+      },
+      "resolution_marker": {
+        "timestamp": "2026-03-06T05:16:28+00:00",
+        "label": "resolution"
+      },
+      "leakage_boundary": {
+        "cutoff": "2026-03-06T05:45:55.393510103+00:00",
+        "label": "leakage_cutoff"
+      },
+      "historical_forward_split": {
+        "boundary": "2026-03-06T01:16:28+00:00",
+        "historical_label": "historical",
+        "forward_label": "forward"
+      }
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "market_trade_path": [],
+      "mark_price_path": [
+        {
+          "timestamp": "2026-03-06T01:48:58+00:00",
+          "price": 0.5
+        },
+        {
+          "timestamp": "2026-03-06T05:48:58+00:00",
+          "price": 0.0
+        }
+      ],
+      "orderbook_overlay": {
+        "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+        "spread_path": [
+          {
+            "timestamp": NaN,
+            "spread": null
+          }
+        ],
+        "imbalance_path": [
+          {
+            "timestamp": NaN,
+            "imbalance": 0.0
+          }
+        ],
+        "depth_at_trade": [],
+        "feasibility_flags": {
+          "has_any_depth": true,
+          "has_full_depth": false
+        },
+        "depth_class": "best-only"
+      },
+      "resolution_marker": {
+        "timestamp": "2026-03-06T05:48:58+00:00",
+        "label": "resolution"
+      },
+      "leakage_boundary": {
+        "cutoff": "2026-03-06T05:45:55.542353630+00:00",
+        "label": "leakage_cutoff"
+      },
+      "historical_forward_split": {
+        "boundary": "2026-03-06T01:48:58+00:00",
+        "historical_label": "historical",
+        "forward_label": "forward"
+      }
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "market_trade_path": [],
+      "mark_price_path": [
+        {
+          "timestamp": "2026-03-05T23:54:46+00:00",
+          "price": 0.5
+        },
+        {
+          "timestamp": "2026-03-06T03:54:46+00:00",
+          "price": 0.0
+        }
+      ],
+      "orderbook_overlay": {
+        "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+        "spread_path": [
+          {
+            "timestamp": NaN,
+            "spread": null
+          }
+        ],
+        "imbalance_path": [
+          {
+            "timestamp": NaN,
+            "imbalance": 0.0
+          }
+        ],
+        "depth_at_trade": [],
+        "feasibility_flags": {
+          "has_any_depth": true,
+          "has_full_depth": false
+        },
+        "depth_class": "best-only"
+      },
+      "resolution_marker": {
+        "timestamp": "2026-03-06T03:54:46+00:00",
+        "label": "resolution"
+      },
+      "leakage_boundary": {
+        "cutoff": "2026-03-06T05:45:54.406029224+00:00",
+        "label": "leakage_cutoff"
+      },
+      "historical_forward_split": {
+        "boundary": "2026-03-05T23:54:46+00:00",
+        "historical_label": "historical",
+        "forward_label": "forward"
+      }
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "market_trade_path": [],
+      "mark_price_path": [
+        {
+          "timestamp": "2026-03-06T00:10:37+00:00",
+          "price": 0.5
+        },
+        {
+          "timestamp": "2026-03-06T04:10:37+00:00",
+          "price": 0.0
+        }
+      ],
+      "orderbook_overlay": {
+        "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+        "spread_path": [
+          {
+            "timestamp": NaN,
+            "spread": null
+          }
+        ],
+        "imbalance_path": [
+          {
+            "timestamp": NaN,
+            "imbalance": 0.0
+          }
+        ],
+        "depth_at_trade": [],
+        "feasibility_flags": {
+          "has_any_depth": true,
+          "has_full_depth": false
+        },
+        "depth_class": "best-only"
+      },
+      "resolution_marker": {
+        "timestamp": "2026-03-06T04:10:37+00:00",
+        "label": "resolution"
+      },
+      "leakage_boundary": {
+        "cutoff": "2026-03-06T05:45:54.951467991+00:00",
+        "label": "leakage_cutoff"
+      },
+      "historical_forward_split": {
+        "boundary": "2026-03-06T00:10:37+00:00",
+        "historical_label": "historical",
+        "forward_label": "forward"
+      }
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "market_trade_path": [],
+      "mark_price_path": [
+        {
+          "timestamp": "2026-03-06T01:11:27+00:00",
+          "price": 0.5
+        },
+        {
+          "timestamp": "2026-03-06T05:11:27+00:00",
+          "price": 0.0
+        }
+      ],
+      "orderbook_overlay": {
+        "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+        "spread_path": [
+          {
+            "timestamp": NaN,
+            "spread": null
+          }
+        ],
+        "imbalance_path": [
+          {
+            "timestamp": NaN,
+            "imbalance": 0.0
+          }
+        ],
+        "depth_at_trade": [],
+        "feasibility_flags": {
+          "has_any_depth": true,
+          "has_full_depth": false
+        },
+        "depth_class": "best-only"
+      },
+      "resolution_marker": {
+        "timestamp": "2026-03-06T05:11:27+00:00",
+        "label": "resolution"
+      },
+      "leakage_boundary": {
+        "cutoff": "2026-03-06T05:45:54.542600393+00:00",
+        "label": "leakage_cutoff"
+      },
+      "historical_forward_split": {
+        "boundary": "2026-03-06T01:11:27+00:00",
+        "historical_label": "historical",
+        "forward_label": "forward"
+      }
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "market_trade_path": [],
+      "mark_price_path": [
+        {
+          "timestamp": "2026-03-06T00:30:18+00:00",
+          "price": 0.5
+        },
+        {
+          "timestamp": "2026-03-06T04:30:18+00:00",
+          "price": 1.0
+        }
+      ],
+      "orderbook_overlay": {
+        "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+        "spread_path": [
+          {
+            "timestamp": NaN,
+            "spread": null
+          }
+        ],
+        "imbalance_path": [
+          {
+            "timestamp": NaN,
+            "imbalance": 0.0
+          }
+        ],
+        "depth_at_trade": [],
+        "feasibility_flags": {
+          "has_any_depth": true,
+          "has_full_depth": false
+        },
+        "depth_class": "best-only"
+      },
+      "resolution_marker": {
+        "timestamp": "2026-03-06T04:30:18+00:00",
+        "label": "resolution"
+      },
+      "leakage_boundary": {
+        "cutoff": "2026-03-06T05:45:55.675663471+00:00",
+        "label": "leakage_cutoff"
+      },
+      "historical_forward_split": {
+        "boundary": "2026-03-06T00:30:18+00:00",
+        "historical_label": "historical",
+        "forward_label": "forward"
+      }
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "market_trade_path": [],
+      "mark_price_path": [
+        {
+          "timestamp": "2026-03-06T00:44:53+00:00",
+          "price": 0.5
+        },
+        {
+          "timestamp": "2026-03-06T04:44:53+00:00",
+          "price": 0.0
+        }
+      ],
+      "orderbook_overlay": {
+        "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+        "spread_path": [
+          {
+            "timestamp": NaN,
+            "spread": null
+          }
+        ],
+        "imbalance_path": [
+          {
+            "timestamp": NaN,
+            "imbalance": 0.0
+          }
+        ],
+        "depth_at_trade": [],
+        "feasibility_flags": {
+          "has_any_depth": true,
+          "has_full_depth": false
+        },
+        "depth_class": "best-only"
+      },
+      "resolution_marker": {
+        "timestamp": "2026-03-06T04:44:53+00:00",
+        "label": "resolution"
+      },
+      "leakage_boundary": {
+        "cutoff": "2026-03-06T05:45:54.817749500+00:00",
+        "label": "leakage_cutoff"
+      },
+      "historical_forward_split": {
+        "boundary": "2026-03-06T00:44:53+00:00",
+        "historical_label": "historical",
+        "forward_label": "forward"
+      }
+    }
+  ]
+}

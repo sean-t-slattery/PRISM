@@ -1,0 +1,2 @@
+ts_utc,strategy_id,prior_state,next_state,action,reason_codes,sample_size,pnl_mean,drawdown,hit_rate,policy_breach,data_quality,repeated_monitor_alerts
+2026-03-16T01:19:00.591519Z,paper_cycle_phase18-scheduled-failclosed-20260316T0219Z,OPERABLE,WATCH,demote,FORWARD_WEAKNESS|REPEATED_ALERTS,25,-0.01,0.12,0.45,False,PASS,2

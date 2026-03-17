@@ -1,0 +1,12 @@
+{
+  "as_of_ts": "2026-03-14T22:36:11.228526+00:00",
+  "avg_cost_by_market": {
+    "MKT-D-YES": 0.31
+  },
+  "exposure_by_strategy": {
+    "strat-D": 3.1
+  },
+  "inventory_by_market": {
+    "MKT-D-YES": 10.0
+  }
+}

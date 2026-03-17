@@ -1,0 +1,45 @@
+{
+  "modes": {
+    "isolated_strategy_simulation": {
+      "description": "Each strategy evaluated with standalone capital envelope.",
+      "capital_limit_usd": 300.0,
+      "per_strategy": [
+        {
+          "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+          "allocated_usd": 10.45,
+          "deployed_usd": 9.5,
+          "reserved_usd": 0.95,
+          "blocked_trades": 0,
+          "blocked_reasons": [],
+          "utilization_ratio": 0.034833
+        }
+      ]
+    },
+    "shared_capital_composite": {
+      "description": "Strategies share one pooled capital budget.",
+      "allocated_usd": 10.45,
+      "deployed_usd": 9.5,
+      "reserved_usd": 0.95,
+      "blocked_trades": 0,
+      "blocked_reasons": []
+    },
+    "capital_feasible_desk_allocation": {
+      "description": "Desk-level feasible allocation after blocking unavailable capacity.",
+      "capital_limit_usd": 300.0,
+      "allocated_usd": 10.45,
+      "deployed_usd": 9.5,
+      "reserved_usd": 0.95,
+      "utilization_by_strategy": [
+        {
+          "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+          "allocated_usd": 10.45,
+          "deployed_usd": 9.5,
+          "reserved_usd": 0.95,
+          "blocked_trades": 0,
+          "blocked_reasons": [],
+          "utilization_ratio": 0.034833
+        }
+      ]
+    }
+  }
+}

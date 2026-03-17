@@ -1,0 +1,774 @@
+{
+  "items": [
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": [
+        "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+        "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63"
+      ]
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": [
+        "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+        "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE"
+      ]
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": [
+        "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+        "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098"
+      ]
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": [
+        "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+        "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947"
+      ]
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": [
+        "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+        "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD"
+      ]
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": [
+        "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+        "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB"
+      ]
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v25_pc5",
+      "recommended_action": "FIX_HERE",
+      "market_examples": [
+        "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB"
+      ]
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc8",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v25_pc3",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc3",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc5",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc8",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc3",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc5",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc8",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v25_pc5",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc3",
+      "recommended_action": "FIX_HERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc5",
+      "recommended_action": "TRY_ELSEWHERE",
+      "market_examples": []
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc8",
+      "recommended_action": "TRY_SOMETHING_NEW",
+      "market_examples": []
+    }
+  ]
+}

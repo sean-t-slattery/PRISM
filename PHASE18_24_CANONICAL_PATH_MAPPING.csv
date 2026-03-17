@@ -1,0 +1,13 @@
+artifact_id,canonical_path,canonical_class,shadow_or_staging_path,notes
+P18-GOV-SPEC,Governance/PHASE18_GOVERNANCE_SPEC.md,CANONICAL_ACTIVE,,
+P20-GOV-SPEC,Governance/PHASE20_GOVERNANCE_SPEC.md,CANONICAL_ACTIVE,,
+P21-GOV-SPEC,Governance/PHASE21_GOVERNANCE_SPEC.md,CANONICAL_ACTIVE,,
+P22-GOV-SPEC,Governance/PHASE22_GOVERNANCE_SPEC.md,CANONICAL_ACTIVE,,
+P23-GOV-SPEC,Governance/PHASE23_GOVERNANCE_SPEC.md,CANONICAL_ACTIVE,,
+P24-GOV-SPEC,Governance/PHASE24_GOVERNANCE_SPEC.md,CANONICAL_ACTIVE,,
+P18-ARTIFACTS,Phase 18/,CANONICAL_ACTIVE,exports/phase18_24_artifacts_20260315T003018Z/staging/Phase 18/,staging copy non-canonical
+P20-ARTIFACTS,Phase 20/,CANONICAL_ACTIVE,exports/phase18_24_artifacts_20260315T003018Z/staging/Phase 20/,staging copy non-canonical
+P21-ARTIFACTS,Phase 21/,CANONICAL_ACTIVE,exports/phase18_24_artifacts_20260315T003018Z/staging/Phase 21/,staging copy non-canonical
+P22-ARTIFACTS,Phase 22/,CANONICAL_ACTIVE,exports/phase18_24_artifacts_20260315T003018Z/staging/Phase 22/,staging copy non-canonical
+P23-ARTIFACTS,Phase 23/,CANONICAL_ACTIVE,exports/phase18_24_artifacts_20260315T003018Z/staging/Phase 23/,staging copy non-canonical
+P24-ARTIFACTS,Phase 24/,CANONICAL_ACTIVE,exports/phase18_24_artifacts_20260315T003018Z/staging/Phase 24/,staging copy non-canonical

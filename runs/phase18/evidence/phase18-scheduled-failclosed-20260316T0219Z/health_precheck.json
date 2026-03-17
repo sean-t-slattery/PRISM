@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-03-16T01:19:00.590201+00:00",
+  "checks": [
+    {
+      "age_seconds": null,
+      "exists": false,
+      "non_empty": false,
+      "path": "runs/phase18/test_inputs/does_not_exist.txt",
+      "status": "missing"
+    }
+  ],
+  "freshness_sla_seconds": 999999999.0,
+  "missing_count": 1,
+  "overall_ok": false,
+  "stale_count": 0
+}

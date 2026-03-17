@@ -1,0 +1,7 @@
+registry_id,strategy_family,mode,authorization_status,evidence_id,canonical_source,live_allowed,notes
+R23-001,sports_nba_player_points,PAPER_ONLY,Scoped-Eligible,E23-009,/home/node/.openclaw/workspace/prism-director/DEPLOYABLE_STRATEGY_CANONICAL_SET.md,No,"Whitelist family in restricted posture; no live authorization in packet."
+R23-002,sports_nba_spread,PAPER_ONLY,Scoped-Eligible,E23-009,/home/node/.openclaw/workspace/prism-director/DEPLOYABLE_STRATEGY_CANONICAL_SET.md,No,"Whitelist family in restricted posture; no live authorization in packet."
+R23-003,sports_nba_total_points,PAPER_ONLY,Scoped-Eligible,E23-009,/home/node/.openclaw/workspace/prism-director/DEPLOYABLE_STRATEGY_CANONICAL_SET.md,No,"Whitelist family in restricted posture; no live authorization in packet."
+R23-004,sports_nba_player_assists,PAPER_ONLY,Scoped-Eligible,E23-009,/home/node/.openclaw/workspace/prism-director/DEPLOYABLE_STRATEGY_CANONICAL_SET.md,No,"Whitelist family in restricted posture; no live authorization in packet."
+R23-005,sports_sgp_crosscategory,RESEARCH_ONLY,Blocked,E23-009,/home/node/.openclaw/workspace/prism-director/DEPLOYABLE_STRATEGY_CANONICAL_SET.md,No,"Explicitly disallowed for deployable set."
+R23-006,sports_nba_player_rebounds,RESEARCH_ONLY,Blocked,E23-009,/home/node/.openclaw/workspace/prism-director/DEPLOYABLE_STRATEGY_CANONICAL_SET.md,No,"Explicitly disallowed for deployable set."

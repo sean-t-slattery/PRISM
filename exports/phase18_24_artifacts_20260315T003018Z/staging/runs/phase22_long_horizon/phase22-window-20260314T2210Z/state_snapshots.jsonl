@@ -1,0 +1,2 @@
+{"event": "WINDOW_START", "live_trading_actions": "none", "paper_only": true, "state": "initialized", "stream": "state_snapshots", "ts_utc": "2026-03-14T22:08:08.855408Z", "window_id": "phase22-window-20260314T2210Z"}
+{"equity_rows": 0, "event": "WINDOW_TICK", "heartbeat_count": 2, "monitor_event_count": 2, "paper_only": true, "state_integrity_status": "PASS", "state_source_checked_at": "2026-03-14T19:18:41.617499+00:00", "stream": "state_snapshots", "trade_rows": 0, "ts_utc": "2026-03-14T22:37:14.132380Z", "window_id": "phase22-window-20260314T2210Z"}

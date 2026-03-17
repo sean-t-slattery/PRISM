@@ -95,30 +95,126 @@
       "status": "success",
       "trigger_source": "manual_test",
       "ts_utc": "2026-03-14T22:06:54.730226+00:00"
+    },
+    {
+      "artifacts": [
+        "runs/phase18/evidence/phase18-scheduled-warn-20260316T0219Z/health_precheck.json",
+        "runs/phase20_reliability/phase18-scheduled-warn-20260316T0219Z/monitor_input.json",
+        "runs/phase20_reliability/phase18-scheduled-warn-20260316T0219Z/decision.json",
+        "runs/phase20_reliability/phase18-scheduled-warn-20260316T0219Z/monitor_results.json",
+        "runs/phase21_lifecycle/phase18-scheduled-warn-20260316T0219Z/lifecycle_input.json",
+        "runs/phase21_lifecycle/phase18-scheduled-warn-20260316T0219Z/lifecycle_summary.json",
+        "runs/phase21_lifecycle/phase18-scheduled-warn-20260316T0219Z/lifecycle_transitions.csv",
+        "runs/phase21_lifecycle/phase18-scheduled-warn-20260316T0219Z/lifecycle_audit.jsonl",
+        "runs/phase18/evidence/phase18-scheduled-warn-20260316T0219Z/phase19_20_21_integration_evidence.md"
+      ],
+      "commit_sha": "ff6286739176e145bd28f1fc7c79a622a4a1e5d1",
+      "failure_reason": "",
+      "freshness_summary": {
+        "missing_count": 0,
+        "overall_ok": true,
+        "stale_count": 0
+      },
+      "run_id": "phase18-scheduled-warn-20260316T0219Z",
+      "status": "success",
+      "trigger_source": "scheduled",
+      "ts_utc": "2026-03-16T01:18:43.734494+00:00"
+    },
+    {
+      "artifacts": [
+        "runs/phase18/evidence/phase18-scheduled-alert-20260316T0219Z/health_precheck.json",
+        "runs/phase20_reliability/phase18-scheduled-alert-20260316T0219Z/monitor_input.json",
+        "runs/phase20_reliability/phase18-scheduled-alert-20260316T0219Z/decision.json",
+        "runs/phase20_reliability/phase18-scheduled-alert-20260316T0219Z/monitor_results.json",
+        "runs/phase21_lifecycle/phase18-scheduled-alert-20260316T0219Z/lifecycle_input.json",
+        "runs/phase21_lifecycle/phase18-scheduled-alert-20260316T0219Z/lifecycle_summary.json",
+        "runs/phase21_lifecycle/phase18-scheduled-alert-20260316T0219Z/lifecycle_transitions.csv",
+        "runs/phase21_lifecycle/phase18-scheduled-alert-20260316T0219Z/lifecycle_audit.jsonl",
+        "runs/phase18/evidence/phase18-scheduled-alert-20260316T0219Z/phase19_20_21_integration_evidence.md"
+      ],
+      "commit_sha": "ff6286739176e145bd28f1fc7c79a622a4a1e5d1",
+      "failure_reason": "",
+      "freshness_summary": {
+        "missing_count": 0,
+        "overall_ok": true,
+        "stale_count": 0
+      },
+      "run_id": "phase18-scheduled-alert-20260316T0219Z",
+      "status": "success",
+      "trigger_source": "scheduled",
+      "ts_utc": "2026-03-16T01:18:51.835631+00:00"
+    },
+    {
+      "artifacts": [
+        "runs/phase18/evidence/phase18-scheduled-safestop-20260316T0219Z/health_precheck.json",
+        "runs/phase20_reliability/phase18-scheduled-safestop-20260316T0219Z/monitor_input.json",
+        "runs/phase20_reliability/phase18-scheduled-safestop-20260316T0219Z/decision.json",
+        "runs/phase20_reliability/phase18-scheduled-safestop-20260316T0219Z/monitor_results.json",
+        "runs/phase21_lifecycle/phase18-scheduled-safestop-20260316T0219Z/lifecycle_input.json",
+        "runs/phase21_lifecycle/phase18-scheduled-safestop-20260316T0219Z/lifecycle_summary.json",
+        "runs/phase21_lifecycle/phase18-scheduled-safestop-20260316T0219Z/lifecycle_transitions.csv",
+        "runs/phase21_lifecycle/phase18-scheduled-safestop-20260316T0219Z/lifecycle_audit.jsonl",
+        "runs/phase18/evidence/phase18-scheduled-safestop-20260316T0219Z/phase19_20_21_integration_evidence.md"
+      ],
+      "commit_sha": "ff6286739176e145bd28f1fc7c79a622a4a1e5d1",
+      "failure_reason": "",
+      "freshness_summary": {
+        "missing_count": 0,
+        "overall_ok": true,
+        "stale_count": 0
+      },
+      "run_id": "phase18-scheduled-safestop-20260316T0219Z",
+      "status": "success",
+      "trigger_source": "scheduled",
+      "ts_utc": "2026-03-16T01:18:55.912872+00:00"
+    },
+    {
+      "artifacts": [
+        "runs/phase18/evidence/phase18-scheduled-failclosed-20260316T0219Z/health_precheck.json",
+        "runs/phase20_reliability/phase18-scheduled-failclosed-20260316T0219Z/monitor_input.json",
+        "runs/phase20_reliability/phase18-scheduled-failclosed-20260316T0219Z/decision.json",
+        "runs/phase20_reliability/phase18-scheduled-failclosed-20260316T0219Z/monitor_results.json",
+        "runs/phase21_lifecycle/phase18-scheduled-failclosed-20260316T0219Z/lifecycle_input.json",
+        "runs/phase21_lifecycle/phase18-scheduled-failclosed-20260316T0219Z/lifecycle_summary.json",
+        "runs/phase21_lifecycle/phase18-scheduled-failclosed-20260316T0219Z/lifecycle_transitions.csv",
+        "runs/phase21_lifecycle/phase18-scheduled-failclosed-20260316T0219Z/lifecycle_audit.jsonl",
+        "runs/phase18/evidence/phase18-scheduled-failclosed-20260316T0219Z/phase19_20_21_integration_evidence.md"
+      ],
+      "commit_sha": "ff6286739176e145bd28f1fc7c79a622a4a1e5d1",
+      "failure_reason": "health_precheck_failed",
+      "freshness_summary": {
+        "missing_count": 1,
+        "overall_ok": false,
+        "stale_count": 0
+      },
+      "run_id": "phase18-scheduled-failclosed-20260316T0219Z",
+      "status": "failure",
+      "trigger_source": "scheduled",
+      "ts_utc": "2026-03-16T01:19:00.594345+00:00"
     }
   ],
   "last_run": {
     "artifacts": [
-      "runs/phase18/evidence/phase18-integration-pass2-20260314T2207Z/health_precheck.json",
-      "runs/phase20_reliability/phase18-integration-pass2-20260314T2207Z/monitor_input.json",
-      "runs/phase20_reliability/phase18-integration-pass2-20260314T2207Z/decision.json",
-      "runs/phase20_reliability/phase18-integration-pass2-20260314T2207Z/monitor_results.json",
-      "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_input.json",
-      "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_summary.json",
-      "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_transitions.csv",
-      "runs/phase21_lifecycle/phase18-integration-pass2-20260314T2207Z/lifecycle_audit.jsonl",
-      "runs/phase18/evidence/phase18-integration-pass2-20260314T2207Z/phase19_20_21_integration_evidence.md"
+      "runs/phase18/evidence/phase18-scheduled-failclosed-20260316T0219Z/health_precheck.json",
+      "runs/phase20_reliability/phase18-scheduled-failclosed-20260316T0219Z/monitor_input.json",
+      "runs/phase20_reliability/phase18-scheduled-failclosed-20260316T0219Z/decision.json",
+      "runs/phase20_reliability/phase18-scheduled-failclosed-20260316T0219Z/monitor_results.json",
+      "runs/phase21_lifecycle/phase18-scheduled-failclosed-20260316T0219Z/lifecycle_input.json",
+      "runs/phase21_lifecycle/phase18-scheduled-failclosed-20260316T0219Z/lifecycle_summary.json",
+      "runs/phase21_lifecycle/phase18-scheduled-failclosed-20260316T0219Z/lifecycle_transitions.csv",
+      "runs/phase21_lifecycle/phase18-scheduled-failclosed-20260316T0219Z/lifecycle_audit.jsonl",
+      "runs/phase18/evidence/phase18-scheduled-failclosed-20260316T0219Z/phase19_20_21_integration_evidence.md"
     ],
-    "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
-    "failure_reason": "",
+    "commit_sha": "ff6286739176e145bd28f1fc7c79a622a4a1e5d1",
+    "failure_reason": "health_precheck_failed",
     "freshness_summary": {
-      "missing_count": 0,
-      "overall_ok": true,
+      "missing_count": 1,
+      "overall_ok": false,
       "stale_count": 0
     },
-    "run_id": "phase18-integration-pass2-20260314T2207Z",
-    "status": "success",
-    "trigger_source": "manual_test",
-    "ts_utc": "2026-03-14T22:06:54.730226+00:00"
+    "run_id": "phase18-scheduled-failclosed-20260316T0219Z",
+    "status": "failure",
+    "trigger_source": "scheduled",
+    "ts_utc": "2026-03-16T01:19:00.594345+00:00"
   }
 }

@@ -1,0 +1,2 @@
+{"intent_id": "mixed-intent-1", "limit_price": 0.52, "market_id": "MKT-M-YES", "qty": 12, "run_id": "phase19-scn-mixed", "session_id": "mixed-session-1", "side": "BUY", "strategy_id": "strat-M1", "ts": "2026-03-14T22:36:11.232580+00:00"}
+{"intent_id": "mixed-intent-2", "limit_price": 0.58, "market_id": "MKT-M-NO", "qty": 6, "run_id": "phase19-scn-mixed", "session_id": "mixed-session-1", "side": "SELL", "strategy_id": "strat-M2", "ts": "2026-03-14T22:36:11.234203+00:00"}

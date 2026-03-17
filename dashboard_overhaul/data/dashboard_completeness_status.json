@@ -1,0 +1,10 @@
+{
+  "components": {
+    "strategy_registry": "complete",
+    "markets": "complete",
+    "orderbook": "complete",
+    "playback": "complete",
+    "pnl_linkage": "complete",
+    "provenance": "complete"
+  }
+}

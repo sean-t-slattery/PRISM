@@ -1,0 +1,4 @@
+scenario_id,description,status,mismatch_count,fills_total,ledger_entries,scenario_dir,notes
+normal_fill_flow,Straight-through BUY fills without replay duplicates,PASS,0,2,2,/repo/prism/PRISM/runs/phase19_state/scenarios/normal_fill_flow,Baseline restart/resume flow; no duplicate ingestion expected.
+duplicate_replay_guard,Replay identical fill across restart boundary; dedupe should skip second apply,PASS,0,1,1,/repo/prism/PRISM/runs/phase19_state/scenarios/duplicate_replay_guard,second_resume.skipped_duplicates=1
+mixed_buy_sell_exposure_changes,Mixed BUY and SELL fills across two strategies with exposure drift checks,PASS,0,3,4,/repo/prism/PRISM/runs/phase19_state/scenarios/mixed_buy_sell_exposure_changes,Contains both long and short inventory transitions plus mark-to-market ledger event.

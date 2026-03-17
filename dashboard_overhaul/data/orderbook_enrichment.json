@@ -1,0 +1,870 @@
+{
+  "items": [
+    {
+      "market_id": "KXINXY-25DEC31-B6100",
+      "spread_path": [
+        {
+          "timestamp": "2025-12-04T20:26:47.897815Z",
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": "2025-12-04T20:26:47.897815Z",
+          "imbalance": 0.5
+        }
+      ],
+      "depth_at_trade": [
+        {
+          "timestamp": "2025-12-03T17:02:35.304826Z",
+          "price": 0.0002,
+          "qty": 109,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T17:02:35.304826Z",
+          "price": 0.0002,
+          "qty": 1122,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T16:21:23.916733Z",
+          "price": 0.0003,
+          "qty": 1395,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T16:21:23.916733Z",
+          "price": 0.0003,
+          "qty": 105,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T06:17:27.826214Z",
+          "price": 0.0003,
+          "qty": 5,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T05:19:44.319508Z",
+          "price": 0.0002,
+          "qty": 2119,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T02:52:11.251917Z",
+          "price": 0.0002,
+          "qty": 11,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-02T21:12:21.594576Z",
+          "price": 0.0003,
+          "qty": 100,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-02T16:01:49.737128Z",
+          "price": 0.0002,
+          "qty": 4000,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-02T05:19:29.810998Z",
+          "price": 0.0003,
+          "qty": 50,
+          "feasible": true
+        }
+      ],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": true
+      },
+      "depth_class": "full"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6300",
+      "spread_path": [
+        {
+          "timestamp": "2025-12-04T20:26:46.699866Z",
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": "2025-12-04T20:26:46.699866Z",
+          "imbalance": 0.5
+        }
+      ],
+      "depth_at_trade": [
+        {
+          "timestamp": "2025-12-03T20:10:31.72487Z",
+          "price": 0.0003,
+          "qty": 250,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T20:02:00.060052Z",
+          "price": 0.0002,
+          "qty": 3,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T20:02:00.060052Z",
+          "price": 0.0002,
+          "qty": 3997,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T15:12:19.512236Z",
+          "price": 0.0003,
+          "qty": 63,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T15:08:24.438982Z",
+          "price": 0.0003,
+          "qty": 75,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T15:08:24.438982Z",
+          "price": 0.0003,
+          "qty": 803,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T12:16:08.055682Z",
+          "price": 0.0004,
+          "qty": 307,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T10:54:01.138874Z",
+          "price": 0.0003,
+          "qty": 1,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T10:54:01.138874Z",
+          "price": 0.0003,
+          "qty": 5,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T06:18:09.297478Z",
+          "price": 0.0003,
+          "qty": 5,
+          "feasible": true
+        }
+      ],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": true
+      },
+      "depth_class": "full"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6500",
+      "spread_path": [
+        {
+          "timestamp": "2025-12-04T20:26:44.876354Z",
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": "2025-12-04T20:26:44.876354Z",
+          "imbalance": 0.5
+        }
+      ],
+      "depth_at_trade": [
+        {
+          "timestamp": "2025-12-04T19:37:30.486821Z",
+          "price": 0.0005,
+          "qty": 370,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:32:28.779039Z",
+          "price": 0.0005,
+          "qty": 300,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:30:26.403928Z",
+          "price": 0.0005,
+          "qty": 1000,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T17:01:36.483688Z",
+          "price": 0.0005,
+          "qty": 115,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T16:27:55.483306Z",
+          "price": 0.0004,
+          "qty": 1010,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T05:00:54.796608Z",
+          "price": 0.0005,
+          "qty": 68,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T05:00:54.796608Z",
+          "price": 0.0004,
+          "qty": 36,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T04:14:09.890653Z",
+          "price": 0.0004,
+          "qty": 560,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T04:14:09.890653Z",
+          "price": 0.0005,
+          "qty": 1000,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T04:14:09.890653Z",
+          "price": 0.0005,
+          "qty": 42,
+          "feasible": true
+        }
+      ],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": true
+      },
+      "depth_class": "full"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6700",
+      "spread_path": [
+        {
+          "timestamp": "2025-12-04T20:26:42.772070Z",
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": "2025-12-04T20:26:42.772070Z",
+          "imbalance": 0.5
+        }
+      ],
+      "depth_at_trade": [
+        {
+          "timestamp": "2025-12-04T20:03:26.048136Z",
+          "price": 0.0018,
+          "qty": 5,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:30:15.89692Z",
+          "price": 0.0018,
+          "qty": 100,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:28:02.389201Z",
+          "price": 0.0018,
+          "qty": 16,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:26:37.813308Z",
+          "price": 0.0018,
+          "qty": 25,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:19:09.058614Z",
+          "price": 0.0017000000000000001,
+          "qty": 44,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:10:23.035113Z",
+          "price": 0.0016,
+          "qty": 2,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:10:23.035113Z",
+          "price": 0.0016,
+          "qty": 968,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:10:23.035113Z",
+          "price": 0.0016,
+          "qty": 6,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:10:23.035113Z",
+          "price": 0.0016,
+          "qty": 104,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T18:59:51.395916Z",
+          "price": 0.0016,
+          "qty": 6,
+          "feasible": true
+        }
+      ],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": true
+      },
+      "depth_class": "full"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B6900",
+      "spread_path": [
+        {
+          "timestamp": "2025-12-04T20:26:40.303525Z",
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": "2025-12-04T20:26:40.303525Z",
+          "imbalance": 0.5
+        }
+      ],
+      "depth_at_trade": [
+        {
+          "timestamp": "2025-12-04T20:10:46.251678Z",
+          "price": 0.004,
+          "qty": 17,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T20:10:46.251678Z",
+          "price": 0.004,
+          "qty": 7,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T20:10:46.251678Z",
+          "price": 0.004,
+          "qty": 37,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:53:11.567663Z",
+          "price": 0.004,
+          "qty": 3,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:53:11.567663Z",
+          "price": 0.004,
+          "qty": 4,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:45:23.693856Z",
+          "price": 0.0038,
+          "qty": 25,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:31:42.940225Z",
+          "price": 0.0038,
+          "qty": 70,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:25:28.968826Z",
+          "price": 0.0038,
+          "qty": 1,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:25:14.454437Z",
+          "price": 0.0039000000000000003,
+          "qty": 2,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:25:14.454437Z",
+          "price": 0.0039000000000000003,
+          "qty": 2,
+          "feasible": true
+        }
+      ],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": true
+      },
+      "depth_class": "full"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B7100",
+      "spread_path": [
+        {
+          "timestamp": "2025-12-04T20:26:37.861335Z",
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": "2025-12-04T20:26:37.861335Z",
+          "imbalance": 0.5
+        }
+      ],
+      "depth_at_trade": [
+        {
+          "timestamp": "2025-12-04T20:11:20.166686Z",
+          "price": 0.0029,
+          "qty": 58,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T20:11:20.166686Z",
+          "price": 0.0029,
+          "qty": 3,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T20:11:20.166686Z",
+          "price": 0.0029,
+          "qty": 39,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T20:10:49.597401Z",
+          "price": 0.0028000000000000004,
+          "qty": 5,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:36:57.432213Z",
+          "price": 0.0028000000000000004,
+          "qty": 10,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:36:57.432213Z",
+          "price": 0.0028000000000000004,
+          "qty": 10,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:36:39.879988Z",
+          "price": 0.0028000000000000004,
+          "qty": 14,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:36:25.432806Z",
+          "price": 0.0028000000000000004,
+          "qty": 11,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:36:06.673701Z",
+          "price": 0.0028000000000000004,
+          "qty": 8,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:35:51.072559Z",
+          "price": 0.0028000000000000004,
+          "qty": 6,
+          "feasible": true
+        }
+      ],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": true
+      },
+      "depth_class": "full"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B7300",
+      "spread_path": [
+        {
+          "timestamp": "2025-12-04T20:26:37.150884Z",
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": "2025-12-04T20:26:37.150884Z",
+          "imbalance": 0.5
+        }
+      ],
+      "depth_at_trade": [
+        {
+          "timestamp": "2025-12-04T19:46:00.739947Z",
+          "price": 0.0006,
+          "qty": 80,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T19:04:57.515374Z",
+          "price": 0.0005,
+          "qty": 500,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T17:48:45.617623Z",
+          "price": 0.0004,
+          "qty": 1,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T15:16:27.855661Z",
+          "price": 0.0005,
+          "qty": 11,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T15:16:27.855661Z",
+          "price": 0.0005,
+          "qty": 985,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T15:16:27.855661Z",
+          "price": 0.0005,
+          "qty": 4,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T15:01:32.775182Z",
+          "price": 0.0005,
+          "qty": 100,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T12:40:26.005254Z",
+          "price": 0.0004,
+          "qty": 1,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T04:28:38.746562Z",
+          "price": 0.0005,
+          "qty": 96,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T04:07:35.945258Z",
+          "price": 0.0005,
+          "qty": 50,
+          "feasible": true
+        }
+      ],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": true
+      },
+      "depth_class": "full"
+    },
+    {
+      "market_id": "KXINXY-25DEC31-B7500",
+      "spread_path": [
+        {
+          "timestamp": "2025-12-04T20:26:36.726360Z",
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": "2025-12-04T20:26:36.726360Z",
+          "imbalance": 0.5
+        }
+      ],
+      "depth_at_trade": [
+        {
+          "timestamp": "2025-12-04T04:28:55.21574Z",
+          "price": 0.0002,
+          "qty": 200,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T04:28:55.21574Z",
+          "price": 0.0002,
+          "qty": 283,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T04:08:27.139983Z",
+          "price": 0.0002,
+          "qty": 50,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-04T02:13:27.600008Z",
+          "price": 0.0002,
+          "qty": 125,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-03T03:10:05.791139Z",
+          "price": 0.0002,
+          "qty": 300,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-01T12:05:23.105093Z",
+          "price": 0.0001,
+          "qty": 10,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-01T12:01:03.026212Z",
+          "price": 0.0001,
+          "qty": 12,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-01T12:00:46.69541Z",
+          "price": 0.0001,
+          "qty": 7,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-01T12:00:45.436666Z",
+          "price": 0.0001,
+          "qty": 7,
+          "feasible": true
+        },
+        {
+          "timestamp": "2025-12-01T11:40:51.284143Z",
+          "price": 0.0001,
+          "qty": 10,
+          "feasible": true
+        }
+      ],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": true
+      },
+      "depth_class": "full"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026073CA57F42F-FCD5A63F55B",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026A933E70ED96-03B3077607C",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026AC448934107-67C836AD29C",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "spread_path": [
+        {
+          "timestamp": NaN,
+          "spread": null
+        }
+      ],
+      "imbalance_path": [
+        {
+          "timestamp": NaN,
+          "imbalance": 0.0
+        }
+      ],
+      "depth_at_trade": [],
+      "feasibility_flags": {
+        "has_any_depth": true,
+        "has_full_depth": false
+      },
+      "depth_class": "best-only"
+    }
+  ]
+}

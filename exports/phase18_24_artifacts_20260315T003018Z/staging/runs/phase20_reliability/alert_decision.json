@@ -1,0 +1,14 @@
+{
+  "allow_strategy_output": true,
+  "degraded_mode": true,
+  "global_action": "ALERT",
+  "global_severity": "ALERT",
+  "manual_reset_required": false,
+  "reasons": [
+    "M001:value=220.0 vs warn>60.0/alert>180.0/safe_stop>600.0",
+    "M002:value=0.14 vs warn>0.05/alert>0.1/safe_stop>0.25",
+    "M005:value=120.0 vs warn>25.0/alert>100.0/safe_stop>250.0",
+    "M007:value=0.12 vs warn>0.05/alert>0.1/safe_stop>0.2",
+    "M009:value=350.0 vs warn>120.0/alert>300.0/safe_stop>900.0"
+  ]
+}

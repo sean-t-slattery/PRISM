@@ -1,0 +1,3 @@
+ts_utc,strategy_id,state,route,priority,ticket_required,reason_codes,status
+2026-03-14T22:06:50.916325Z,strat_quarantine_gamma,QUARANTINED,PRISM-research-fix-here,P0,True,POLICY_BREACH|DRAWDOWN_LIMIT_EXCEEDED|DATA_QUALITY_FAIL|LINEAGE_CONTRADICTION,queued
+2026-03-14T22:06:50.916325Z,strat_route_fix_delta,RESEARCH_FIX_HERE,PRISM-research-fix-here,P0,True,FIX_HERE,queued

@@ -1,0 +1,12 @@
+{
+  "ending_cash_usd": 237.5,
+  "executed_trade_count": 7,
+  "max_drawdown_abs_usd": 75.0,
+  "max_drawdown_pct_of_peak": 0.26087,
+  "note": "Derived from short stage10 sample; not long-horizon evidence.",
+  "provisional": true,
+  "realized_pnl_total_usd": -62.5,
+  "sample_points": 9,
+  "source_run_id": "STAGE3C_20260306T054554Z",
+  "starting_capital_usd": 300.0
+}

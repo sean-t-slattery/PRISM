@@ -1,0 +1,1060 @@
+{
+  "counts": {
+    "operable": 150,
+    "retired": 0,
+    "quarantined": 0,
+    "research_only": 0
+  },
+  "strategies": [
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": true
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v25_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.3_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.4_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.5_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.65_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u0.8_v25_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.01_u1.0_v25_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.2_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.3_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.4_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.5_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.65_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u0.8_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.02_u1.0_v10_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.2_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.3_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.4_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.5_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.65_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u0.8_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.03_u1.0_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.2_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.3_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.4_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.5_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.65_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u0.8_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_NO_t0.0_u1.0_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.2_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.3_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.4_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.5_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.65_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u0.8_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc3",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc5",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    },
+    {
+      "strategy_id": "STRAT_YES_t0.0_u1.0_v0_pc8",
+      "operable_now": true,
+      "playback_complete": true,
+      "orderbook_complete": true,
+      "pnl_linkage_complete": false
+    }
+  ]
+}

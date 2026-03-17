@@ -2,6 +2,46 @@
   "paper_runs": [
     {
       "artifact_count": 9,
+      "commit_sha": "ff6286739176e145bd28f1fc7c79a622a4a1e5d1",
+      "failure_reason": "health_precheck_failed",
+      "phase": "phase18_automation_cycle",
+      "run_id": "phase18-scheduled-failclosed-20260316T0219Z",
+      "status": "failure",
+      "timestamp": "2026-03-16T01:19:00.594345+00:00",
+      "trigger_source": "scheduled"
+    },
+    {
+      "artifact_count": 9,
+      "commit_sha": "ff6286739176e145bd28f1fc7c79a622a4a1e5d1",
+      "failure_reason": "",
+      "phase": "phase18_automation_cycle",
+      "run_id": "phase18-scheduled-safestop-20260316T0219Z",
+      "status": "success",
+      "timestamp": "2026-03-16T01:18:55.912872+00:00",
+      "trigger_source": "scheduled"
+    },
+    {
+      "artifact_count": 9,
+      "commit_sha": "ff6286739176e145bd28f1fc7c79a622a4a1e5d1",
+      "failure_reason": "",
+      "phase": "phase18_automation_cycle",
+      "run_id": "phase18-scheduled-alert-20260316T0219Z",
+      "status": "success",
+      "timestamp": "2026-03-16T01:18:51.835631+00:00",
+      "trigger_source": "scheduled"
+    },
+    {
+      "artifact_count": 9,
+      "commit_sha": "ff6286739176e145bd28f1fc7c79a622a4a1e5d1",
+      "failure_reason": "",
+      "phase": "phase18_automation_cycle",
+      "run_id": "phase18-scheduled-warn-20260316T0219Z",
+      "status": "success",
+      "timestamp": "2026-03-16T01:18:43.734494+00:00",
+      "trigger_source": "scheduled"
+    },
+    {
+      "artifact_count": 9,
       "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
       "failure_reason": "",
       "phase": "phase18_automation_cycle",
@@ -41,5 +81,5 @@
       "trigger_source": "manual_test"
     }
   ],
-  "updated_at": "2026-03-14T22:06:54.730226+00:00"
+  "updated_at": "2026-03-16T01:19:00.594345+00:00"
 }

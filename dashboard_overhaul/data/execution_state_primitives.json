@@ -1,0 +1,825 @@
+{
+  "cash_ledger": [
+    {
+      "timestamp": "2026-03-06T02:54:46+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -0.5075
+    },
+    {
+      "timestamp": "2026-03-06T03:10:37+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -0.5075
+    },
+    {
+      "timestamp": "2026-03-06T03:30:18+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -0.5075
+    },
+    {
+      "timestamp": "2026-03-06T03:44:53+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -0.5075
+    },
+    {
+      "timestamp": "2026-03-06T03:54:46+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -1.0
+    },
+    {
+      "timestamp": "2026-03-06T04:10:37+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -1.0
+    },
+    {
+      "timestamp": "2026-03-06T04:11:27+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -0.5075
+    },
+    {
+      "timestamp": "2026-03-06T04:16:28+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -0.5075
+    },
+    {
+      "timestamp": "2026-03-06T04:30:18+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -0.0
+    },
+    {
+      "timestamp": "2026-03-06T04:44:53+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -1.0
+    },
+    {
+      "timestamp": "2026-03-06T04:48:58+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -0.5075
+    },
+    {
+      "timestamp": "2026-03-06T05:11:27+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -1.0
+    },
+    {
+      "timestamp": "2026-03-06T05:16:28+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -1.0
+    },
+    {
+      "timestamp": "2026-03-06T05:48:58+00:00",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "delta_cash_usd": -1.0
+    }
+  ],
+  "position_book": [
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T02:54:46+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T03:10:37+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T03:30:18+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T03:44:53+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T03:54:46+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T04:10:37+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T04:11:27+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T04:16:28+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T04:30:18+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T04:44:53+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T04:48:58+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T05:11:27+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T05:16:28+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "contract_side": "NO",
+      "qty": 1.0,
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T05:48:58+00:00"
+    }
+  ],
+  "fill_records": [
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T02:54:46+00:00",
+      "qty": 1.0,
+      "price": 0.5,
+      "fee_usd": 0.0075,
+      "slippage_bps": 10.0,
+      "latency_ms": 170,
+      "fill_ratio": 0.97
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T03:10:37+00:00",
+      "qty": 1.0,
+      "price": 0.5,
+      "fee_usd": 0.0075,
+      "slippage_bps": 12.5,
+      "latency_ms": 195,
+      "fill_ratio": 0.98
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T03:30:18+00:00",
+      "qty": 1.0,
+      "price": 0.5,
+      "fee_usd": 0.0075,
+      "slippage_bps": 5.0,
+      "latency_ms": 245,
+      "fill_ratio": 0.96
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T03:44:53+00:00",
+      "qty": 1.0,
+      "price": 0.5,
+      "fee_usd": 0.0075,
+      "slippage_bps": 7.5,
+      "latency_ms": 270,
+      "fill_ratio": 0.97
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T03:54:46+00:00",
+      "qty": 1.0,
+      "price": 1.0,
+      "fee_usd": 0.0,
+      "slippage_bps": 10.0,
+      "latency_ms": 170,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:10:37+00:00",
+      "qty": 1.0,
+      "price": 1.0,
+      "fee_usd": 0.0,
+      "slippage_bps": 12.5,
+      "latency_ms": 195,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:11:27+00:00",
+      "qty": 1.0,
+      "price": 0.5,
+      "fee_usd": 0.0075,
+      "slippage_bps": 15.0,
+      "latency_ms": 220,
+      "fill_ratio": 0.95
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:16:28+00:00",
+      "qty": 1.0,
+      "price": 0.5,
+      "fee_usd": 0.0075,
+      "slippage_bps": 5.0,
+      "latency_ms": 120,
+      "fill_ratio": 0.95
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:30:18+00:00",
+      "qty": 1.0,
+      "price": 0.0,
+      "fee_usd": 0.0,
+      "slippage_bps": 5.0,
+      "latency_ms": 245,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:44:53+00:00",
+      "qty": 1.0,
+      "price": 1.0,
+      "fee_usd": 0.0,
+      "slippage_bps": 7.5,
+      "latency_ms": 270,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:48:58+00:00",
+      "qty": 1.0,
+      "price": 0.5,
+      "fee_usd": 0.0075,
+      "slippage_bps": 7.5,
+      "latency_ms": 145,
+      "fill_ratio": 0.96
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T05:11:27+00:00",
+      "qty": 1.0,
+      "price": 1.0,
+      "fee_usd": 0.0,
+      "slippage_bps": 15.0,
+      "latency_ms": 220,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T05:16:28+00:00",
+      "qty": 1.0,
+      "price": 1.0,
+      "fee_usd": 0.0,
+      "slippage_bps": 5.0,
+      "latency_ms": 120,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T05:48:58+00:00",
+      "qty": 1.0,
+      "price": 1.0,
+      "fee_usd": 0.0,
+      "slippage_bps": 7.5,
+      "latency_ms": 145,
+      "fill_ratio": 1.0
+    }
+  ],
+  "realized_pnl": [
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T03:54:46+00:00",
+      "realized_pnl": 0.5
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:10:37+00:00",
+      "realized_pnl": 0.5
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:30:18+00:00",
+      "realized_pnl": -0.5
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:44:53+00:00",
+      "realized_pnl": 0.5
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T05:11:27+00:00",
+      "realized_pnl": 0.5
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T05:16:28+00:00",
+      "realized_pnl": 0.5
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T05:48:58+00:00",
+      "realized_pnl": 0.5
+    }
+  ],
+  "unrealized_pnl": [
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T02:54:46+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T03:10:37+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T03:30:18+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T03:44:53+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T03:54:46+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:10:37+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:11:27+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:16:28+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:30:18+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:44:53+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T04:48:58+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T05:11:27+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T05:16:28+00:00",
+      "unrealized_pnl": 0.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "timestamp": "2026-03-06T05:48:58+00:00",
+      "unrealized_pnl": 0.0
+    }
+  ],
+  "inventory_by_market": [
+    {
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "net_qty": 2.0
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "net_qty": 2.0
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "net_qty": 2.0
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "net_qty": 2.0
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "net_qty": 2.0
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "net_qty": 2.0
+    },
+    {
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "net_qty": 2.0
+    }
+  ],
+  "trade_journal": [
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "BUY",
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T02:54:46+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "BUY",
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T03:10:37+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "BUY",
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T03:30:18+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "BUY",
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T03:44:53+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "SELL",
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T03:54:46+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "SELL",
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T04:10:37+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "BUY",
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T04:11:27+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "BUY",
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T04:16:28+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "SELL",
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T04:30:18+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "SELL",
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T04:44:53+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-ENTRY",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "BUY",
+      "position_effect": "OPEN",
+      "timestamp": "2026-03-06T04:48:58+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "SELL",
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T05:11:27+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "SELL",
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T05:16:28+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-EXIT",
+      "market_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63",
+      "strategy_id": "STRAT_NO_t0.01_u0.2_v0_pc3",
+      "action": "SELL",
+      "position_effect": "CLOSE",
+      "timestamp": "2026-03-06T05:48:58+00:00"
+    }
+  ],
+  "execution_timestamps": [
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-ENTRY",
+      "timestamp": "2026-03-06T02:54:46+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-ENTRY",
+      "timestamp": "2026-03-06T03:10:37+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-ENTRY",
+      "timestamp": "2026-03-06T03:30:18+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-ENTRY",
+      "timestamp": "2026-03-06T03:44:53+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-EXIT",
+      "timestamp": "2026-03-06T03:54:46+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-EXIT",
+      "timestamp": "2026-03-06T04:10:37+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-ENTRY",
+      "timestamp": "2026-03-06T04:11:27+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-ENTRY",
+      "timestamp": "2026-03-06T04:16:28+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-EXIT",
+      "timestamp": "2026-03-06T04:30:18+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-EXIT",
+      "timestamp": "2026-03-06T04:44:53+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-ENTRY",
+      "timestamp": "2026-03-06T04:48:58+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-EXIT",
+      "timestamp": "2026-03-06T05:11:27+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-EXIT",
+      "timestamp": "2026-03-06T05:16:28+00:00"
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-EXIT",
+      "timestamp": "2026-03-06T05:48:58+00:00"
+    }
+  ],
+  "fee_slippage_records": [
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-ENTRY",
+      "fee_usd": 0.0075,
+      "slippage_bps": 10.0,
+      "latency_ms": 170,
+      "fill_ratio": 0.97
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-ENTRY",
+      "fee_usd": 0.0075,
+      "slippage_bps": 12.5,
+      "latency_ms": 195,
+      "fill_ratio": 0.98
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-ENTRY",
+      "fee_usd": 0.0075,
+      "slippage_bps": 5.0,
+      "latency_ms": 245,
+      "fill_ratio": 0.96
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-ENTRY",
+      "fee_usd": 0.0075,
+      "slippage_bps": 7.5,
+      "latency_ms": 270,
+      "fill_ratio": 0.97
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20265FEA2008C6F-1EA36D5A4FE-EXIT",
+      "fee_usd": 0.0,
+      "slippage_bps": 10.0,
+      "latency_ms": 170,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202699BA1491E17-DEA5576B098-EXIT",
+      "fee_usd": 0.0,
+      "slippage_bps": 12.5,
+      "latency_ms": 195,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-ENTRY",
+      "fee_usd": 0.0075,
+      "slippage_bps": 15.0,
+      "latency_ms": 220,
+      "fill_ratio": 0.95
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-ENTRY",
+      "fee_usd": 0.0075,
+      "slippage_bps": 5.0,
+      "latency_ms": 120,
+      "fill_ratio": 0.95
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026F117FC3C523-74178F0B0DD-EXIT",
+      "fee_usd": 0.0,
+      "slippage_bps": 5.0,
+      "latency_ms": 245,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026FBED2725836-25177883DAB-EXIT",
+      "fee_usd": 0.0,
+      "slippage_bps": 7.5,
+      "latency_ms": 270,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-ENTRY",
+      "fee_usd": 0.0075,
+      "slippage_bps": 7.5,
+      "latency_ms": 145,
+      "fill_ratio": 0.96
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S2026CD01DF4067F-88BCEC0E947-EXIT",
+      "fee_usd": 0.0,
+      "slippage_bps": 15.0,
+      "latency_ms": 220,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S20261E729DE5F70-DF8A8252A5D-EXIT",
+      "fee_usd": 0.0,
+      "slippage_bps": 5.0,
+      "latency_ms": 120,
+      "fill_ratio": 1.0
+    },
+    {
+      "trade_id": "KXMVECROSSCATEGORY-S202633F2CFD9478-DCB299B7C63-EXIT",
+      "fee_usd": 0.0,
+      "slippage_bps": 7.5,
+      "latency_ms": 145,
+      "fill_ratio": 1.0
+    }
+  ]
+}

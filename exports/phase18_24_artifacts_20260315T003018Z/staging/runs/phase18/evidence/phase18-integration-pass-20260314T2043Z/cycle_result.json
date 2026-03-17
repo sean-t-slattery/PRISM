@@ -1,0 +1,29 @@
+{
+  "artifacts": [
+    "runs/phase18/evidence/phase18-integration-pass-20260314T2043Z/health_precheck.json",
+    "runs/phase20_reliability/phase18-integration-pass-20260314T2043Z/monitor_input.json",
+    "runs/phase20_reliability/phase18-integration-pass-20260314T2043Z/decision.json",
+    "runs/phase20_reliability/phase18-integration-pass-20260314T2043Z/monitor_results.json",
+    "runs/phase21_lifecycle/phase18-integration-pass-20260314T2043Z/lifecycle_input.json",
+    "runs/phase21_lifecycle/phase18-integration-pass-20260314T2043Z/lifecycle_summary.json",
+    "runs/phase21_lifecycle/phase18-integration-pass-20260314T2043Z/lifecycle_transitions.csv",
+    "runs/phase21_lifecycle/phase18-integration-pass-20260314T2043Z/lifecycle_audit.jsonl",
+    "runs/phase18/evidence/phase18-integration-pass-20260314T2043Z/phase19_20_21_integration_evidence.md"
+  ],
+  "failure_reason": "",
+  "log_checksum_marker": "938c2d0df6e8a83b313e8117c3c4e3892d6b87e81be9282f421c3b45ea857aab",
+  "manifest_path": "PAPER_RUN_MANIFEST.json",
+  "paper_only": true,
+  "phase20_global_action": "SAFE_STOP",
+  "phase20_global_severity": "SAFE_STOP",
+  "phase21_transition_count": 1,
+  "required_paths": [
+    "README.md",
+    "PAPER_RUN_MANIFEST.json",
+    "scripts/run_audit_layer.py"
+  ],
+  "run_id": "phase18-integration-pass-20260314T2043Z",
+  "state_path": "runs/phase18_automation_state.json",
+  "status": "success",
+  "trigger_source": "manual_test"
+}

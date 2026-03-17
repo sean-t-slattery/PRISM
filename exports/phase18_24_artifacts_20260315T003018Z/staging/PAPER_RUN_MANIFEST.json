@@ -1,0 +1,45 @@
+{
+  "paper_runs": [
+    {
+      "artifact_count": 9,
+      "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
+      "failure_reason": "",
+      "phase": "phase18_automation_cycle",
+      "run_id": "phase18-integration-pass2-20260314T2207Z",
+      "status": "success",
+      "timestamp": "2026-03-14T22:06:54.730226+00:00",
+      "trigger_source": "manual_test"
+    },
+    {
+      "artifact_count": 9,
+      "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
+      "failure_reason": "",
+      "phase": "phase18_automation_cycle",
+      "run_id": "phase18-integration-pass-20260314T2043Z",
+      "status": "success",
+      "timestamp": "2026-03-14T20:42:51.269422+00:00",
+      "trigger_source": "manual_test"
+    },
+    {
+      "artifact_count": 9,
+      "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
+      "failure_reason": "health_precheck_failed",
+      "phase": "phase18_automation_cycle",
+      "run_id": "phase18-wrapper-check-20260314T1942Z",
+      "status": "failure",
+      "timestamp": "2026-03-14T19:41:38.937957+00:00",
+      "trigger_source": "manual_test"
+    },
+    {
+      "artifact_count": 9,
+      "commit_sha": "cc32fed730778b8a3547eeccf4d9b97812039ee4",
+      "failure_reason": "health_precheck_failed",
+      "phase": "phase18_automation_cycle",
+      "run_id": "phase18-integration-20260314T1937Z",
+      "status": "failure",
+      "timestamp": "2026-03-14T19:40:53.041191+00:00",
+      "trigger_source": "manual_test"
+    }
+  ],
+  "updated_at": "2026-03-14T22:06:54.730226+00:00"
+}
