@@ -1,0 +1,12 @@
+{
+  "auth_verified": true,
+  "base_url": "https://demo-api.kalshi.co/trade-api/v2",
+  "endpoint": "/portfolio/balance",
+  "env": "demo",
+  "response_keys": [
+    "balance",
+    "portfolio_value",
+    "updated_ts"
+  ],
+  "run_id": "kalshi-demo-auth-20260319T2042Z"
+}

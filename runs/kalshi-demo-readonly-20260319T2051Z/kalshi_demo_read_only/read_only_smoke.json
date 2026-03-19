@@ -1,0 +1,32 @@
+{
+  "all_checks_pass": true,
+  "base_url": "https://demo-api.kalshi.co/trade-api/v2",
+  "checks": [
+    {
+      "endpoint": "/portfolio/balance",
+      "name": "portfolio_balance",
+      "ok": true,
+      "response_keys": [
+        "balance",
+        "portfolio_value",
+        "updated_ts"
+      ]
+    },
+    {
+      "endpoint": "/markets",
+      "name": "markets_lookup",
+      "ok": true,
+      "selected_market": "KXNBA1HSPREAD-26MAR19MILUTA-UTA9"
+    },
+    {
+      "endpoint": "/markets/KXNBA1HSPREAD-26MAR19MILUTA-UTA9/orderbook",
+      "name": "orderbook_lookup",
+      "ok": true,
+      "response_keys": [
+        "orderbook_fp"
+      ]
+    }
+  ],
+  "env": "demo",
+  "run_id": "kalshi-demo-readonly-20260319T2051Z"
+}

@@ -203,10 +203,16 @@ class KalshiRestClient:
             except urllib.error.HTTPError as e:
                 last_err = e
                 status = getattr(e, "code", None)
+                body_preview = ""
+                try:
+                    body_preview = e.read().decode("utf-8", errors="ignore")[:300]
+                except Exception:
+                    body_preview = ""
                 if status in (429, 500, 502, 503, 504) and attempt < self.max_retries:
                     time.sleep(self.backoff_s * (2**attempt))
                     continue
-                raise KalshiRestError(f"HTTP error {status} for {method} {path}") from e
+                extra = f" body={body_preview}" if body_preview else ""
+                raise KalshiRestError(f"HTTP error {status} for {method} {path}{extra}") from e
             except Exception as e:
                 last_err = e
                 if attempt < self.max_retries:
@@ -268,6 +274,18 @@ class KalshiRestClient:
     def get_portfolio_balance(self) -> Dict[str, Any]:
         return self._request_json("/portfolio/balance", method="GET")
 
-    # ---- Optional write-capable helper (must be externally gated) ----
+    # ---- Optional write-capable helpers (must be externally gated) ----
     def create_order(self, payload: Dict[str, Any]) -> Dict[str, Any]:
         return self._request_json("/portfolio/orders", method="POST", body=payload)
+
+    def get_orders(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
+        return self._request_json("/portfolio/orders", method="GET", params=params or {})
+
+    def get_order(self, order_id: str) -> Dict[str, Any]:
+        return self._request_json(f"/portfolio/orders/{order_id}", method="GET")
+
+    def cancel_order(self, order_id: str) -> Dict[str, Any]:
+        return self._request_json(f"/portfolio/orders/{order_id}/cancel", method="DELETE")
+
+    def get_fills(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
+        return self._request_json("/portfolio/fills", method="GET", params=params or {})

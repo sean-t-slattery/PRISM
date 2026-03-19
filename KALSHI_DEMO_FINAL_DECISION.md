@@ -1,20 +1,24 @@
 # KALSHI_DEMO_FINAL_DECISION
 
 ## Classification
-`DEMO_INTEGRATION_READY_READ_ONLY`
+`NOT_YET_READY_FOR_GATED_DEMO_WRITE_VALIDATION`
 
 ## Why
-- Active-tree tracked secret blocker was remediated (`docs/CAPOPM.txt` redacted) and tracked-file scans report no private key blocks.
-- Auth root cause was isolated to signing-path canonicalization and fixed.
-- Authenticated demo account-safe endpoint verification now passes (`GET /portfolio/balance` HTTP 200).
-- Read-only market-data checks pass (`/markets`, `/markets/<market>/orderbook`).
-- PRISM workflow coherence in demo live mode is evidenced.
-- Write path remains fail-closed and OFF by default.
+- Preflight safety checks passed (auth, tracked secret scan, demo boundary).
+- Gate integrity checks passed, including negative-path blocking.
+- One bounded gated demo write submission succeeded and returned an acknowledged order payload.
+- However, post-submission lifecycle observation remained incoherent in this pass:
+  - direct order lookup returned 404
+  - cancel endpoint returned 404
+  - orders/fills snapshots returned empty
+
+Given lifecycle/cleanup ambiguity, evidence is insufficient for upgrade to `DEMO_INTEGRATION_READY_WITH_GATED_WRITE_PATH`.
+
+## What remains true
+- Read-only demo integration remains healthy.
+- Write path remains fail-closed and OFF by default outside explicit gated execution.
 
 ## Boundary
-- This is demo read-only readiness only.
-- This is not production readiness.
-- This does not authorize uncontrolled demo or production order execution.
-
-## Residual risk note
-- Repository history may still include legacy secret material from prior commits; history remediation follow-up remains recommended even though active tree is remediated.
+- This is demo-only validation work.
+- Not production readiness.
+- Not unrestricted demo trading permission.
