@@ -1,0 +1,77 @@
+{
+  "buy": {
+    "payload": {
+      "action": "buy",
+      "count": 10,
+      "no_price": 99,
+      "side": "no",
+      "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+      "time_in_force": "good_till_cancelled",
+      "type": "limit",
+      "yes_price": null
+    },
+    "submit": {
+      "error": "HTTP error 400 for POST /portfolio/orders body={\"error\":{\"code\":\"invalid_parameters\",\"message\":\"invalid parameters\",\"details\":\"Key: 'CreateOrderRequest.TimeInForce' Error:Field validation for 'TimeInForce' failed on the 'oneof' tag\"}}",
+      "ok": false
+    }
+  },
+  "buy_notional_cents": 990,
+  "buy_price": 99,
+  "count": 10,
+  "final_state": "buy_submit_failed",
+  "gate_checks": {
+    "bounded_notional": true,
+    "env_demo": true,
+    "execute": true,
+    "token_match": true,
+    "write_enable": true
+  },
+  "polls": [],
+  "pre": {
+    "positions": {
+      "data": {
+        "cursor": "",
+        "event_positions": [
+          {
+            "event_exposure_dollars": "0.000000",
+            "event_ticker": "KXVALORANTGAME-26MAR20BLGJDG",
+            "fees_paid_dollars": "0.000000",
+            "realized_pnl_dollars": "0.000000",
+            "total_cost_dollars": "0.000000",
+            "total_cost_shares_fp": "0.00"
+          }
+        ],
+        "market_positions": [
+          {
+            "fees_paid_dollars": "0.000000",
+            "last_updated_ts": "2026-03-19T20:43:55.917777Z",
+            "market_exposure_dollars": "0.000000",
+            "position_fp": "0.00",
+            "realized_pnl_dollars": "0.000000",
+            "resting_orders_count": 0,
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "total_traded_dollars": "0.000000"
+          }
+        ]
+      },
+      "ok": true
+    },
+    "user_data_timestamp": {
+      "data": {
+        "as_of_time": "2026-03-19T22:30:33.96926Z"
+      },
+      "ok": true
+    }
+  },
+  "run_id": "kalshi-demo-ws-fill-rerun-20260319T2231Z",
+  "sell": {},
+  "sell_price": 1,
+  "side": "no",
+  "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+  "ws_probe": {
+    "attempted": true,
+    "connected": false,
+    "error": "Handshake status 401 Unauthorized -+-+- {'content-type': 'application/json; charset=utf-8', 'content-length': '80', 'connection': 'close', 'date': 'Thu, 19 Mar 2026 22:30:33 GMT', 'content-security-policy': \"default-src 'none';\", 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-content-type-options': 'nosniff', 'x-cache': 'Error from cloudfront', 'via': '1.1 aa0d09de09eddb73eaba0baf7abb2f12.cloudfront.net (CloudFront)', 'x-amz-cf-pop': 'ORD58-P10', 'x-amz-cf-id': 'uqqmsXn2IwaTmtg132VZkG-cJ6kipDqqRkxrGtC9P_zb5A2dzuhezw=='} -+-+- b'{\"code\":\"token_authentication_failure\",\"message\":\"token authentication failure\"}'",
+    "note": "websocket user-event capture unavailable in this harness; fallback to REST+local capture"
+  }
+}

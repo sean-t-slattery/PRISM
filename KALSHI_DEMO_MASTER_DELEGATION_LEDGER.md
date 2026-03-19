@@ -1,11 +1,11 @@
 # KALSHI_DEMO_MASTER_DELEGATION_LEDGER
 
-| workstream | owner | task | inputs | outputs | dependencies | status | stop_condition |
-|---|---|---|---|---|---|---|---|
-| A Baseline freeze + UI evidence registration | PRISM Research / Systems Audit | Register external UI evidence and freeze canonical inputs/hypotheses | prior run artifacts + user-provided UI observation | `KALSHI_DEMO_UI_API_RECONCILIATION_HYPOTHESIS_MATRIX.md`, `KALSHI_DEMO_UI_API_RECONCILIATION_CANONICAL_INPUT_INDEX.md` | none | COMPLETE | if run artifacts and UI times cannot align approximately |
-| B Contract/surface reconciliation | Kalshi Signal / Workflow | Reconcile docs contracts vs UI activity semantics vs PRISM assumptions | openapi + API reference pages + connector behavior | `KALSHI_DEMO_UI_API_SURFACE_RECONCILIATION.md`, `KALSHI_DEMO_UI_API_ENDPOINT_COMPARISON_TABLE.csv` | A | COMPLETE | if docs and implementation diverge materially unresolved |
-| C Identifier/timestamp mapping | PRISM Data Engineering | Match prior order IDs/timestamps to UI entries with confidence levels | prior write artifacts + UI time text | `KALSHI_DEMO_UI_API_ORDER_MATCH_TABLE.csv`, `KALSHI_DEMO_IDENTIFIER_TIMESTAMP_MATCH_NOTE.md` | A,B | COMPLETE | if mapping remains non-inferable |
-| D API/UI lifecycle probe | PRISM Data Engineering + Systems Audit | Probe all relevant read surfaces for matched orders over bounded window | matched order list + auth-enabled read probes | `KALSHI_DEMO_UI_API_LIFECYCLE_PROBE_RESULTS.md`, reconcile probe artifact | C | COMPLETE | if mismatch remains unexplained after bounded probe |
-| E Websocket relevance check | Kalshi Signal / Workflow | Assess necessity of live-event capture for immediate lifecycle evidence | docs guidance + observed lag behavior | `KALSHI_DEMO_WEBSOCKET_RELEVANCE_NOTE.md` | B,D | COMPLETE | if websocket role remains unclear |
-| F Minimal diagnostic action (strictly necessary) | PRISM Backtesting & Risk + Data Engineering | One minimal action on existing order ID to test state coherence | existing known order_id only | `KALSHI_DEMO_UI_API_DIAGNOSTIC_ACTION_RESULTS.md`, diagnostic artifact | D | COMPLETE | if new order would be needed unjustifiably |
-| G Decision rebuild + safe stop | PRISM Documentation / Paper Writing | Rebuild evidence/runbook/boundary/final decision with narrow truthful classification | outputs A-F | updated `KALSHI_DEMO_EVIDENCE_TRACE.md`, `KALSHI_DEMO_OPERATOR_RUNBOOK.md`, `KALSHI_DEMO_BOUNDARY_NOTE.md`, `KALSHI_DEMO_FINAL_DECISION.md` | A-F | COMPLETE | if classification overclaims beyond evidence |
+| workstream | owner | task | outputs | status |
+|---|---|---|---|---|
+| A Preflight safety | PRISM Research / Systems Audit | auth/secret/boundary recheck + blocker freeze | rerun blocker/index files | COMPLETE |
+| B Gate + websocket readiness | PRISM Data Engineering + Backtesting & Risk | gate audit, negative tests, websocket readiness check | gate audit docs + negative test artifact + websocket note | COMPLETE |
+| C Market + bounded plan | Kalshi Signal / Workflow | fill-oriented bounded ~$10 plan | market selection + order plan docs | COMPLETE |
+| D Entry + fill capture | PRISM Data Engineering | one real bounded buy submission with instrumentation | cycle artifact + buy results doc | COMPLETE |
+| E Immediate flatten | Kalshi Signal / Workflow + Risk | immediate sell-if-filled logic | sell results doc | COMPLETE |
+| F Lifecycle/final-state | PRISM Research / Systems Audit | lifecycle + final-position confirmation | lifecycle/final-position docs | COMPLETE |
+| G Decision rebuild | PRISM Documentation / Paper Writing | update runbook/boundary/evidence/decision | updated docs + final decision | COMPLETE |

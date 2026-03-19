@@ -1,29 +1,19 @@
 # KALSHI_DEMO_EVIDENCE_TRACE
 
-## External UI corroboration
-- User-provided Kalshi Demo UI activity evidence (JDG/BLG market) showing multiple "Order Placed" entries on March 19, including latest around 4:25 PM local.
-- Registered in: `KALSHI_DEMO_UI_API_RECONCILIATION_HYPOTHESIS_MATRIX.md`
+## Websocket-assisted fill rerun evidence
+- auth preflight: `runs/kalshi-demo-auth-20260319T2230Z/kalshi_demo_auth/auth_verification.json`
+- gate negative tests: `runs/kalshi-demo-write-gate-neg-20260319T2230Z/kalshi_demo_write_gate_negative/negative_tests.json`
+- main cycle: `runs/kalshi-demo-ws-fill-rerun-20260319T2231Z/kalshi_demo_ws_fill_cycle/cycle.json`
+- default-off gate check: `runs/kalshi-demo-writegate-20260319T2233Z/kalshi_demo_write_gate/write_gate_result.json`
+- post-run read-only smoke: `runs/kalshi-demo-readonly-20260319T2233Z/kalshi_demo_read_only/read_only_smoke.json`
 
-## Contract and endpoint-family reconciliation
-- `KALSHI_DEMO_UI_API_SURFACE_RECONCILIATION.md`
-- `KALSHI_DEMO_UI_API_ENDPOINT_COMPARISON_TABLE.csv`
-- official contract source: `https://docs.kalshi.com/openapi.yaml`
-
-## Order/timestamp matching
-- `KALSHI_DEMO_UI_API_ORDER_MATCH_TABLE.csv`
-- `KALSHI_DEMO_IDENTIFIER_TIMESTAMP_MATCH_NOTE.md`
-
-## API/UI lifecycle probe
-- artifact: `runs/kalshi-demo-ui-api-reconcile-20260319T2218Z/kalshi_demo_ui_api_reconcile/reconcile_probe.json`
-- summary: `KALSHI_DEMO_UI_API_LIFECYCLE_PROBE_RESULTS.md`
-
-## Minimal diagnostic action on existing order id (no new order)
-- artifact: `runs/kalshi-demo-ui-api-diagnostic-20260319T2220Z/kalshi_demo_ui_api_diagnostic/diagnostic.json`
-- summary: `KALSHI_DEMO_UI_API_DIAGNOSTIC_ACTION_RESULTS.md`
-
-## Websocket/event relevance
-- `KALSHI_DEMO_WEBSOCKET_RELEVANCE_NOTE.md`
-
-## Safety controls retained
-- auth and boundary remain intact from prior pass artifacts
-- default-off gate confirmation: `runs/kalshi-demo-writegate-20260319T2222Z/kalshi_demo_write_gate/write_gate_result.json`
+## Supporting docs
+- `KALSHI_DEMO_WEBSOCKET_FILL_RERUN_BLOCKER_MATRIX.md`
+- `KALSHI_DEMO_WEBSOCKET_FILL_RERUN_GATE_AUDIT.md`
+- `KALSHI_DEMO_WEBSOCKET_CAPTURE_READINESS_NOTE.md`
+- `KALSHI_DEMO_WEBSOCKET_FILL_RERUN_ORDER_PLAN.md`
+- `KALSHI_DEMO_WEBSOCKET_FILL_RERUN_BUY_RESULTS.md`
+- `KALSHI_DEMO_WEBSOCKET_FILL_RERUN_SELL_RESULTS.md`
+- `KALSHI_DEMO_WEBSOCKET_FILL_RERUN_LIFECYCLE_RESULTS.md`
+- `KALSHI_DEMO_WEBSOCKET_FILL_RERUN_FINAL_POSITION_NOTE.md`
+- `KALSHI_DEMO_WEBSOCKET_FILL_RERUN_WORKFLOW_REVALIDATION_NOTE.md`
