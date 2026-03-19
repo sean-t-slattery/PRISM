@@ -1,0 +1,4 @@
+blocker_id,description,closure_condition,current_status
+F28-001,"Phase22 evidence remains emulation-equivalent, not wall-clock uptime","Provide controlled wall-clock lane or preserve constrained acceptance in pilot terms",OPEN
+F28-002,"Residual risk caveats remain in phase23","Close RR23-001/RR23-003 or explicitly accept at pilot authorization review",OPEN
+F28-003,"Concurrency contention not fully stress-proven in phase19","Implement and pass multiprocess lock-contention harness",OPEN
