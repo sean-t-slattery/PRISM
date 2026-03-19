@@ -1,0 +1,10 @@
+{
+  "base_url": "https://api.elections.kalshi.com/trade-api/v2",
+  "candidate_count": 0,
+  "candidates": [],
+  "env": "prod",
+  "market_limit": 40,
+  "max_notional_cents": 1000,
+  "run_id": "kalshi-prod-shadow-20260319T2340Z",
+  "writes_executed": false
+}

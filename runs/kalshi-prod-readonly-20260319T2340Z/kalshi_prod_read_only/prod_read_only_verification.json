@@ -1,0 +1,2927 @@
+{
+  "balance": {
+    "data": {
+      "balance": 1000,
+      "portfolio_value": 0,
+      "updated_ts": 1773962814
+    },
+    "ok": true
+  },
+  "base_url": "https://api.elections.kalshi.com/trade-api/v2",
+  "env": "prod",
+  "markets": {
+    "data": {
+      "cursor": "CgwIqIzyzQYQ6KLs0AISOUtYTVZFU1BPUlRTTVVMVElHQU1FRVhURU5ERUQtUzIwMjZGRDlCRTBBNDg4OS1CRDE4MUY5QzI4Rg",
+      "markets": [
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-02T23:00:00Z",
+          "created_time": "2026-03-19T23:26:33.928019Z",
+          "custom_strike": {
+            "Associated Events": "KXNBA3PT-26MAR19DETWAS,KXNBAAST-26MAR19DETWAS,KXNBAPTS-26MAR19DETWAS,KXNBAREB-26MAR19DETWAS,KXNBASPREAD-26MAR19DETWAS",
+            "Associated Market Sides": "yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNBA3PT-26MAR19DETWAS-DETDROBINSON55-3,KXNBAAST-26MAR19DETWAS-DETTHARRIS12-4,KXNBAPTS-26MAR19DETWAS-DETDROBINSON55-15,KXNBAREB-26MAR19DETWAS-DETTHARRIS12-4,KXNBASPREAD-26MAR19DETWAS-DET1",
+            "Multivariate Event Ticker": "KXMVECROSSCATEGORY-R"
+          },
+          "event_ticker": "KXMVECROSSCATEGORY-S202691D1E9B6181",
+          "expected_expiration_time": "2026-03-20T02:00:00Z",
+          "expiration_time": "2026-04-02T23:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-02T23:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVECROSSCATEGORY-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBA3PT-26MAR19DETWAS",
+              "market_ticker": "KXNBA3PT-26MAR19DETWAS-DETDROBINSON55-3",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19DETWAS",
+              "market_ticker": "KXNBAAST-26MAR19DETWAS-DETTHARRIS12-4",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19DETWAS",
+              "market_ticker": "KXNBAPTS-26MAR19DETWAS-DETDROBINSON55-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19DETWAS",
+              "market_ticker": "KXNBAREB-26MAR19DETWAS-DETTHARRIS12-4",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBASPREAD-26MAR19DETWAS",
+              "market_ticker": "KXNBASPREAD-26MAR19DETWAS-DET1",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Duncan Robinson: 3+,yes Tobias Harris: 4+,yes Duncan Robinson: 15+,yes Tobias Harris: 4+,yes Detroit wins by over 1.5 Points",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.907118Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVECROSSCATEGORY-S202691D1E9B6181-CB1E94A54A2",
+          "title": "yes Duncan Robinson: 3+,yes Tobias Harris: 4+,yes Duncan Robinson: 15+,yes Tobias Harris: 4+,yes Detroit wins by over 1.5 Points",
+          "updated_time": "2026-03-19T23:26:33.928227Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Duncan Robinson: 3+,yes Tobias Harris: 4+,yes Duncan Robinson: 15+,yes Tobias Harris: 4+,yes Detroit wins by over 1.5 Points"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-02T23:30:00Z",
+          "created_time": "2026-03-19T23:26:33.916296Z",
+          "custom_strike": {
+            "Associated Events": "KXNHLGAME-26MAR19CHIMIN,KXNHLGAME-26MAR19FLAEDM,KXNHLGAME-26MAR19MTLDET,KXNHLGAME-26MAR19NYIOTT,KXNHLGAME-26MAR19NYRCBJ,KXNHLGAME-26MAR19SEANSH,KXNHLGAME-26MAR19WPGBOS",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNHLGAME-26MAR19CHIMIN-CHI,KXNHLGAME-26MAR19FLAEDM-FLA,KXNHLGAME-26MAR19MTLDET-MTL,KXNHLGAME-26MAR19NYIOTT-OTT,KXNHLGAME-26MAR19NYRCBJ-NYR,KXNHLGAME-26MAR19SEANSH-NSH,KXNHLGAME-26MAR19WPGBOS-WPG",
+            "Multivariate Event Ticker": "KXMVECROSSCATEGORY-R"
+          },
+          "event_ticker": "KXMVECROSSCATEGORY-S2026CCD9F62ED54",
+          "expected_expiration_time": "2026-03-20T04:00:00Z",
+          "expiration_time": "2026-04-02T23:30:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-02T23:30:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVECROSSCATEGORY-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNHLGAME-26MAR19CHIMIN",
+              "market_ticker": "KXNHLGAME-26MAR19CHIMIN-CHI",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNHLGAME-26MAR19FLAEDM",
+              "market_ticker": "KXNHLGAME-26MAR19FLAEDM-FLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNHLGAME-26MAR19MTLDET",
+              "market_ticker": "KXNHLGAME-26MAR19MTLDET-MTL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNHLGAME-26MAR19NYIOTT",
+              "market_ticker": "KXNHLGAME-26MAR19NYIOTT-OTT",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNHLGAME-26MAR19NYRCBJ",
+              "market_ticker": "KXNHLGAME-26MAR19NYRCBJ-NYR",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNHLGAME-26MAR19SEANSH",
+              "market_ticker": "KXNHLGAME-26MAR19SEANSH-NSH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNHLGAME-26MAR19WPGBOS",
+              "market_ticker": "KXNHLGAME-26MAR19WPGBOS-WPG",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes CHI Blackhawks,yes FLA Panthers,yes MTL Canadiens,yes OTT Senators,yes NYR Rangers,yes NSH Predators,yes WPG Jets",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.89558Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVECROSSCATEGORY-S2026CCD9F62ED54-BB8ECDF28E1",
+          "title": "yes CHI Blackhawks,yes FLA Panthers,yes MTL Canadiens,yes OTT Senators,yes NYR Rangers,yes NSH Predators,yes WPG Jets",
+          "updated_time": "2026-03-19T23:26:33.916494Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes CHI Blackhawks,yes FLA Panthers,yes MTL Canadiens,yes OTT Senators,yes NYR Rangers,yes NSH Predators,yes WPG Jets"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-03-31T15:00:00Z",
+          "created_time": "2026-03-19T23:26:33.900639Z",
+          "custom_strike": {
+            "Associated Events": "KXATPMATCH-26MAR17MAJKEC,KXATPMATCH-26MAR17NAVMAC,KXATPMATCH-26MAR17TABCOM,KXATPMATCH-26MAR18HALDRA,KXATPMATCH-26MAR18MICBEL,KXNCAAMBGAME-26MAR19HOWMICH,KXNCAAMBGAME-26MAR19IDHOHOU,KXNCAAMBGAME-26MAR19KENNGONZ,KXNCAAMBGAME-26MAR19PENNILL,KXNCAAMBGAME-26MAR20AKRTTU,KXNCAAMBGAME-26MAR20CBUKU,KXNCAAMBGAME-26MAR20FURCONN,KXNCAAMBGAME-26MAR20HOFALA,KXNCAAMBGAME-26MAR20LIUARIZ,KXNCAAMBGAME-26MAR20MOHTENN,KXNCAAMBGAME-26MAR20PVFLA,KXNCAAMBGAME-26MAR20QUCPUR,KXNCAAMBGAME-26MAR20TNSTISU,KXNCAAMBGAME-26MAR20UNISJU,KXNCAAMBGAME-26MAR20WRSTUVA,KXNCAAMBGAME-26MAR21LIBNEV,KXNCAAMBGAME-26MAR21TCUDUKE,KXNCAAWBGAME-26MAR19AAMUBYU,KXNCAAWBGAME-26MAR19BINGMHU,KXNCAAWBGAME-26MAR19CHATNDSU,KXNCAAWBGAME-26MAR19DREXSBON,KXNCAAWBGAME-26MAR19GASOMIA,KXNCAAWBGAME-26MAR19GTKSU,KXNCAAWBGAME-26MAR19LMUSTAN,KXNCAAWBGAME-26MAR19MCNSTXAM,KXNCAAWBGAME-26MAR19NAVYHARV,KXNCAAWBGAME-26MAR19NJITMRMK,KXNCAAWBGAME-26MAR19SCUCAL,KXNCAAWBGAME-26MAR19SJUCLMB,KXNCAAWBGAME-26MAR19TROYKU,KXNCAAWBGAME-26MAR19UCDPEPP,KXNCAAWBGAME-26MAR19UMBCOHIO,KXNCAAWBGAME-26MAR19UTAHEKY,KXNCAAWBGAME-26MAR20COFCDUKE,KXNCAAWBGAME-26MAR20CSUMSU,KXNCAAWBGAME-26MAR20GBMINN,KXNCAAWBGAME-26MAR20GONZMISS,KXNCAAWBGAME-26MAR20HCMICH,KXNCAAWBGAME-26MAR20IDHOOKLA,KXNCAAWBGAME-26MAR20JACLSU,KXNCAAWBGAME-26MAR20MURRMD,KXNCAAWBGAME-26MAR20UCSDTCU,KXNCAAWBGAME-26MAR20WIUUNC,KXNCAAWBGAME-26MAR21FAIRND,KXNCAAWBGAME-26MAR21FDUIOWA,KXNCAAWBGAME-26MAR21HOWOSU,KXNCAAWBGAME-26MAR21JMUUK,KXNCAAWBGAME-26MAR21MOHWVU,KXNCAAWBGAME-26MAR21URIALA,KXNCAAWBGAME-26MAR21USAALCN,KXNCAAWBGAME-26MAR21USCCLEM,KXNCAAWBGAME-26MAR21UTSACONN,KXNCAAWBGAME-26MAR21UVMLOU,KXWTAMATCH-26MAR17BRASTE,KXWTAMATCH-26MAR17YASKRU,KXWTAMATCH-26MAR18SUNTOW,KXWTAMATCH-26MAR19ANDKES,KXWTAMATCH-26MAR19JACBOU,KXWTAMATCH-26MAR19LINSWI",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXATPMATCH-26MAR17MAJKEC-KEC,KXATPMATCH-26MAR17NAVMAC-MAC,KXATPMATCH-26MAR17TABCOM-TAB,KXATPMATCH-26MAR18HALDRA-HAL,KXATPMATCH-26MAR18MICBEL-MIC,KXNCAAMBGAME-26MAR19HOWMICH-MICH,KXNCAAMBGAME-26MAR19IDHOHOU-HOU,KXNCAAMBGAME-26MAR19KENNGONZ-GONZ,KXNCAAMBGAME-26MAR19PENNILL-ILL,KXNCAAMBGAME-26MAR20AKRTTU-TTU,KXNCAAMBGAME-26MAR20CBUKU-KU,KXNCAAMBGAME-26MAR20FURCONN-CONN,KXNCAAMBGAME-26MAR20HOFALA-ALA,KXNCAAMBGAME-26MAR20LIUARIZ-ARIZ,KXNCAAMBGAME-26MAR20MOHTENN-TENN,KXNCAAMBGAME-26MAR20PVFLA-FLA,KXNCAAMBGAME-26MAR20QUCPUR-PUR,KXNCAAMBGAME-26MAR20TNSTISU-ISU,KXNCAAMBGAME-26MAR20UNISJU-SJU,KXNCAAMBGAME-26MAR20WRSTUVA-UVA,KXNCAAMBGAME-26MAR21LIBNEV-NEV,KXNCAAMBGAME-26MAR21TCUDUKE-DUKE,KXNCAAWBGAME-26MAR19AAMUBYU-BYU,KXNCAAWBGAME-26MAR19BINGMHU-BING,KXNCAAWBGAME-26MAR19CHATNDSU-NDSU,KXNCAAWBGAME-26MAR19DREXSBON-DREX,KXNCAAWBGAME-26MAR19GASOMIA-MIA,KXNCAAWBGAME-26MAR19GTKSU-KSU,KXNCAAWBGAME-26MAR19LMUSTAN-STAN,KXNCAAWBGAME-26MAR19MCNSTXAM-TXAM,KXNCAAWBGAME-26MAR19NAVYHARV-HARV,KXNCAAWBGAME-26MAR19NJITMRMK-MRMK,KXNCAAWBGAME-26MAR19SCUCAL-CAL,KXNCAAWBGAME-26MAR19SJUCLMB-CLMB,KXNCAAWBGAME-26MAR19TROYKU-KU,KXNCAAWBGAME-26MAR19UCDPEPP-PEPP,KXNCAAWBGAME-26MAR19UMBCOHIO-OHIO,KXNCAAWBGAME-26MAR19UTAHEKY-UTAH,KXNCAAWBGAME-26MAR20COFCDUKE-DUKE,KXNCAAWBGAME-26MAR20CSUMSU-MSU,KXNCAAWBGAME-26MAR20GBMINN-MINN,KXNCAAWBGAME-26MAR20GONZMISS-MISS,KXNCAAWBGAME-26MAR20HCMICH-MICH,KXNCAAWBGAME-26MAR20IDHOOKLA-OKLA,KXNCAAWBGAME-26MAR20JACLSU-LSU,KXNCAAWBGAME-26MAR20MURRMD-MD,KXNCAAWBGAME-26MAR20UCSDTCU-TCU,KXNCAAWBGAME-26MAR20WIUUNC-UNC,KXNCAAWBGAME-26MAR21FAIRND-ND,KXNCAAWBGAME-26MAR21FDUIOWA-IOWA,KXNCAAWBGAME-26MAR21HOWOSU-OSU,KXNCAAWBGAME-26MAR21JMUUK-UK,KXNCAAWBGAME-26MAR21MOHWVU-WVU,KXNCAAWBGAME-26MAR21URIALA-ALA,KXNCAAWBGAME-26MAR21USAALCN-USA,KXNCAAWBGAME-26MAR21USCCLEM-USC,KXNCAAWBGAME-26MAR21UTSACONN-CONN,KXNCAAWBGAME-26MAR21UVMLOU-LOU,KXWTAMATCH-26MAR17BRASTE-BRA,KXWTAMATCH-26MAR17YASKRU-KRU,KXWTAMATCH-26MAR18SUNTOW-TOW,KXWTAMATCH-26MAR19ANDKES-AND,KXWTAMATCH-26MAR19JACBOU-BOU,KXWTAMATCH-26MAR19LINSWI-SWI",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026D3E0C27A2A8",
+          "expected_expiration_time": "2026-03-21T23:00:00Z",
+          "expiration_time": "2026-03-31T15:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-03-31T15:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXATPMATCH-26MAR17MAJKEC",
+              "market_ticker": "KXATPMATCH-26MAR17MAJKEC-KEC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXATPMATCH-26MAR17NAVMAC",
+              "market_ticker": "KXATPMATCH-26MAR17NAVMAC-MAC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXATPMATCH-26MAR17TABCOM",
+              "market_ticker": "KXATPMATCH-26MAR17TABCOM-TAB",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXATPMATCH-26MAR18HALDRA",
+              "market_ticker": "KXATPMATCH-26MAR18HALDRA-HAL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXATPMATCH-26MAR18MICBEL",
+              "market_ticker": "KXATPMATCH-26MAR18MICBEL-MIC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19HOWMICH",
+              "market_ticker": "KXNCAAMBGAME-26MAR19HOWMICH-MICH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19IDHOHOU",
+              "market_ticker": "KXNCAAMBGAME-26MAR19IDHOHOU-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19KENNGONZ",
+              "market_ticker": "KXNCAAMBGAME-26MAR19KENNGONZ-GONZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19PENNILL",
+              "market_ticker": "KXNCAAMBGAME-26MAR19PENNILL-ILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20AKRTTU",
+              "market_ticker": "KXNCAAMBGAME-26MAR20AKRTTU-TTU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20CBUKU",
+              "market_ticker": "KXNCAAMBGAME-26MAR20CBUKU-KU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20FURCONN",
+              "market_ticker": "KXNCAAMBGAME-26MAR20FURCONN-CONN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20HOFALA",
+              "market_ticker": "KXNCAAMBGAME-26MAR20HOFALA-ALA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20LIUARIZ",
+              "market_ticker": "KXNCAAMBGAME-26MAR20LIUARIZ-ARIZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20MOHTENN",
+              "market_ticker": "KXNCAAMBGAME-26MAR20MOHTENN-TENN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20PVFLA",
+              "market_ticker": "KXNCAAMBGAME-26MAR20PVFLA-FLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20QUCPUR",
+              "market_ticker": "KXNCAAMBGAME-26MAR20QUCPUR-PUR",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20TNSTISU",
+              "market_ticker": "KXNCAAMBGAME-26MAR20TNSTISU-ISU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20UNISJU",
+              "market_ticker": "KXNCAAMBGAME-26MAR20UNISJU-SJU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20WRSTUVA",
+              "market_ticker": "KXNCAAMBGAME-26MAR20WRSTUVA-UVA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR21LIBNEV",
+              "market_ticker": "KXNCAAMBGAME-26MAR21LIBNEV-NEV",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE",
+              "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-DUKE",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19AAMUBYU",
+              "market_ticker": "KXNCAAWBGAME-26MAR19AAMUBYU-BYU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19BINGMHU",
+              "market_ticker": "KXNCAAWBGAME-26MAR19BINGMHU-BING",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19CHATNDSU",
+              "market_ticker": "KXNCAAWBGAME-26MAR19CHATNDSU-NDSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19DREXSBON",
+              "market_ticker": "KXNCAAWBGAME-26MAR19DREXSBON-DREX",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19GASOMIA",
+              "market_ticker": "KXNCAAWBGAME-26MAR19GASOMIA-MIA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19GTKSU",
+              "market_ticker": "KXNCAAWBGAME-26MAR19GTKSU-KSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19LMUSTAN",
+              "market_ticker": "KXNCAAWBGAME-26MAR19LMUSTAN-STAN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19MCNSTXAM",
+              "market_ticker": "KXNCAAWBGAME-26MAR19MCNSTXAM-TXAM",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19NAVYHARV",
+              "market_ticker": "KXNCAAWBGAME-26MAR19NAVYHARV-HARV",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19NJITMRMK",
+              "market_ticker": "KXNCAAWBGAME-26MAR19NJITMRMK-MRMK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19SCUCAL",
+              "market_ticker": "KXNCAAWBGAME-26MAR19SCUCAL-CAL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19SJUCLMB",
+              "market_ticker": "KXNCAAWBGAME-26MAR19SJUCLMB-CLMB",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19TROYKU",
+              "market_ticker": "KXNCAAWBGAME-26MAR19TROYKU-KU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19UCDPEPP",
+              "market_ticker": "KXNCAAWBGAME-26MAR19UCDPEPP-PEPP",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19UMBCOHIO",
+              "market_ticker": "KXNCAAWBGAME-26MAR19UMBCOHIO-OHIO",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19UTAHEKY",
+              "market_ticker": "KXNCAAWBGAME-26MAR19UTAHEKY-UTAH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20COFCDUKE",
+              "market_ticker": "KXNCAAWBGAME-26MAR20COFCDUKE-DUKE",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20CSUMSU",
+              "market_ticker": "KXNCAAWBGAME-26MAR20CSUMSU-MSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20GBMINN",
+              "market_ticker": "KXNCAAWBGAME-26MAR20GBMINN-MINN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20GONZMISS",
+              "market_ticker": "KXNCAAWBGAME-26MAR20GONZMISS-MISS",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20HCMICH",
+              "market_ticker": "KXNCAAWBGAME-26MAR20HCMICH-MICH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20IDHOOKLA",
+              "market_ticker": "KXNCAAWBGAME-26MAR20IDHOOKLA-OKLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20JACLSU",
+              "market_ticker": "KXNCAAWBGAME-26MAR20JACLSU-LSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20MURRMD",
+              "market_ticker": "KXNCAAWBGAME-26MAR20MURRMD-MD",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20UCSDTCU",
+              "market_ticker": "KXNCAAWBGAME-26MAR20UCSDTCU-TCU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR20WIUUNC",
+              "market_ticker": "KXNCAAWBGAME-26MAR20WIUUNC-UNC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21FAIRND",
+              "market_ticker": "KXNCAAWBGAME-26MAR21FAIRND-ND",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21FDUIOWA",
+              "market_ticker": "KXNCAAWBGAME-26MAR21FDUIOWA-IOWA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21HOWOSU",
+              "market_ticker": "KXNCAAWBGAME-26MAR21HOWOSU-OSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21JMUUK",
+              "market_ticker": "KXNCAAWBGAME-26MAR21JMUUK-UK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21MOHWVU",
+              "market_ticker": "KXNCAAWBGAME-26MAR21MOHWVU-WVU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21URIALA",
+              "market_ticker": "KXNCAAWBGAME-26MAR21URIALA-ALA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21USAALCN",
+              "market_ticker": "KXNCAAWBGAME-26MAR21USAALCN-USA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21USCCLEM",
+              "market_ticker": "KXNCAAWBGAME-26MAR21USCCLEM-USC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21UTSACONN",
+              "market_ticker": "KXNCAAWBGAME-26MAR21UTSACONN-CONN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR21UVMLOU",
+              "market_ticker": "KXNCAAWBGAME-26MAR21UVMLOU-LOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXWTAMATCH-26MAR17BRASTE",
+              "market_ticker": "KXWTAMATCH-26MAR17BRASTE-BRA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXWTAMATCH-26MAR17YASKRU",
+              "market_ticker": "KXWTAMATCH-26MAR17YASKRU-KRU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXWTAMATCH-26MAR18SUNTOW",
+              "market_ticker": "KXWTAMATCH-26MAR18SUNTOW-TOW",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXWTAMATCH-26MAR19ANDKES",
+              "market_ticker": "KXWTAMATCH-26MAR19ANDKES-AND",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXWTAMATCH-26MAR19JACBOU",
+              "market_ticker": "KXWTAMATCH-26MAR19JACBOU-BOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXWTAMATCH-26MAR19LINSWI",
+              "market_ticker": "KXWTAMATCH-26MAR19LINSWI-SWI",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Miomir Kecmanovic,yes Tomas Machac,yes Alejandro Tabilo,yes Quentin Halys,yes Alex Michelsen,yes Michigan,yes Houston,yes Gonzaga,yes Illinois,yes Texas Tech,yes Kansas,yes UConn,yes Alabama,yes Arizona,yes Tennessee,yes Florida,yes Purdue,yes Iowa St.,yes St. John's,yes Virginia,yes Nevada,yes Duke,yes BYU,yes Binghamton,yes North Dakota St.,yes Drexel,yes Miami (FL),yes Kansas St.,yes Stanford,yes Texas A&M,yes Harvard,yes Merrimack,yes California,yes Columbia,yes Kansas,yes Pepperdine,yes Ohio,yes Utah,yes Duke,yes Michigan St.,yes Minnesota,yes Ole Miss,yes Michigan,yes Oklahoma,yes LSU,yes Maryland,yes TCU,yes North Carolina,yes Notre Dame,yes Iowa,yes Ohio St.,yes Kentucky,yes West Virginia,yes Alabama,yes South Alabama,yes USC,yes UConn,yes Louisville,yes Jennifer Brady,yes Ashlyn Krueger,yes Taylor Townsend,yes Mirra Andreeva,yes Marie Bouzkova,yes Iga Swiatek",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.867717Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026D3E0C27A2A8-8549DCFEABF",
+          "title": "yes Miomir Kecmanovic,yes Tomas Machac,yes Alejandro Tabilo,yes Quentin Halys,yes Alex Michelsen,yes Michigan,yes Houston,yes Gonzaga,yes Illinois,yes Texas Tech,yes Kansas,yes UConn,yes Alabama,yes Arizona,yes Tennessee,yes Florida,yes Purdue,yes Iowa St.,yes St. John's,yes Virginia,yes Nevada,yes Duke,yes BYU,yes Binghamton,yes North Dakota St.,yes Drexel,yes Miami (FL),yes Kansas St.,yes Stanford,yes Texas A&M,yes Harvard,yes Merrimack,yes California,yes Columbia,yes Kansas,yes Pepperdine,yes Ohio,yes Utah,yes Duke,yes Michigan St.,yes Minnesota,yes Ole Miss,yes Michigan,yes Oklahoma,yes LSU,yes Maryland,yes TCU,yes North Carolina,yes Notre Dame,yes Iowa,yes Ohio St.,yes Kentucky,yes West Virginia,yes Alabama,yes South Alabama,yes USC,yes UConn,yes Louisville,yes Jennifer Brady,yes Ashlyn Krueger,yes Taylor Townsend,yes Mirra Andreeva,yes Marie Bouzkova,yes Iga Swiatek",
+          "updated_time": "2026-03-19T23:26:33.900934Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Miomir Kecmanovic,yes Tomas Machac,yes Alejandro Tabilo,yes Quentin Halys,yes Alex Michelsen,yes Michigan,yes Houston,yes Gonzaga,yes Illinois,yes Texas Tech,yes Kansas,yes UConn,yes Alabama,yes Arizona,yes Tennessee,yes Florida,yes Purdue,yes Iowa St.,yes St. John's,yes Virginia,yes Nevada,yes Duke,yes BYU,yes Binghamton,yes North Dakota St.,yes Drexel,yes Miami (FL),yes Kansas St.,yes Stanford,yes Texas A&M,yes Harvard,yes Merrimack,yes California,yes Columbia,yes Kansas,yes Pepperdine,yes Ohio,yes Utah,yes Duke,yes Michigan St.,yes Minnesota,yes Ole Miss,yes Michigan,yes Oklahoma,yes LSU,yes Maryland,yes TCU,yes North Carolina,yes Notre Dame,yes Iowa,yes Ohio St.,yes Kentucky,yes West Virginia,yes Alabama,yes South Alabama,yes USC,yes UConn,yes Louisville,yes Jennifer Brady,yes Ashlyn Krueger,yes Taylor Townsend,yes Mirra Andreeva,yes Marie Bouzkova,yes Iga Swiatek"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-02T23:00:00Z",
+          "created_time": "2026-03-19T23:26:33.888572Z",
+          "custom_strike": {
+            "Associated Events": "KXNBAGAME-26MAR19DETWAS,KXNBAGAME-26MAR19ORLCHA,KXNCAAMBGAME-26MAR19VCUUNC,KXNCAAWBGAME-26MAR19BRADGW,KXNCAAWBGAME-26MAR19DREXSBON,KXNCAAWBGAME-26MAR19GASOMIA,KXNCAAWBGAME-26MAR19LEHMONM,KXNCAAWBGAME-26MAR19UTAHEKY,KXNCAAWBGAME-26MAR19UTRGVPEAY",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNBAGAME-26MAR19DETWAS-DET,KXNBAGAME-26MAR19ORLCHA-ORL,KXNCAAMBGAME-26MAR19VCUUNC-UNC,KXNCAAWBGAME-26MAR19BRADGW-BRAD,KXNCAAWBGAME-26MAR19DREXSBON-DREX,KXNCAAWBGAME-26MAR19GASOMIA-MIA,KXNCAAWBGAME-26MAR19LEHMONM-MONM,KXNCAAWBGAME-26MAR19UTAHEKY-UTAH,KXNCAAWBGAME-26MAR19UTRGVPEAY-UTRGV",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S202669FD77F1552",
+          "expected_expiration_time": "2026-03-20T02:00:00Z",
+          "expiration_time": "2026-04-02T23:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-02T23:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBAGAME-26MAR19DETWAS",
+              "market_ticker": "KXNBAGAME-26MAR19DETWAS-DET",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19ORLCHA",
+              "market_ticker": "KXNBAGAME-26MAR19ORLCHA-ORL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19VCUUNC",
+              "market_ticker": "KXNCAAMBGAME-26MAR19VCUUNC-UNC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19BRADGW",
+              "market_ticker": "KXNCAAWBGAME-26MAR19BRADGW-BRAD",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19DREXSBON",
+              "market_ticker": "KXNCAAWBGAME-26MAR19DREXSBON-DREX",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19GASOMIA",
+              "market_ticker": "KXNCAAWBGAME-26MAR19GASOMIA-MIA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19LEHMONM",
+              "market_ticker": "KXNCAAWBGAME-26MAR19LEHMONM-MONM",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19UTAHEKY",
+              "market_ticker": "KXNCAAWBGAME-26MAR19UTAHEKY-UTAH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19UTRGVPEAY",
+              "market_ticker": "KXNCAAWBGAME-26MAR19UTRGVPEAY-UTRGV",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Detroit,yes Orlando,yes North Carolina,yes Bradley,yes Drexel,yes Miami (FL),yes Monmouth,yes Utah,yes UT Rio Grande Valley",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.867892Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S202669FD77F1552-A3E0D0B3502",
+          "title": "yes Detroit,yes Orlando,yes North Carolina,yes Bradley,yes Drexel,yes Miami (FL),yes Monmouth,yes Utah,yes UT Rio Grande Valley",
+          "updated_time": "2026-03-19T23:26:33.888719Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Detroit,yes Orlando,yes North Carolina,yes Bradley,yes Drexel,yes Miami (FL),yes Monmouth,yes Utah,yes UT Rio Grande Valley"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-03T00:00:00Z",
+          "created_time": "2026-03-19T23:26:33.878235Z",
+          "custom_strike": {
+            "Associated Events": "KXNBAGAME-26MAR19CLECHI,KXNBAGAME-26MAR19DETWAS,KXNBAGAME-26MAR19LACNOP,KXNBAGAME-26MAR19PHXSAS,KXNBASPREAD-26MAR19DETWAS,KXNBASPREAD-26MAR19MILUTA,KXNBASPREAD-26MAR19ORLCHA,KXNBASPREAD-26MAR19PHISAC,KXNCAAMBGAME-26MAR19IDHOHOU,KXNCAAMBGAME-26MAR19KENNGONZ,KXNCAAMBGAME-26MAR19PENNILL,KXNCAAMBGAME-26MAR19VCUUNC,KXNCAAMBSPREAD-26MAR19HOWMICH",
+            "Associated Market Sides": "yes,yes,yes,yes,no,no,no,no,yes,yes,yes,yes,no",
+            "Associated Markets": "KXNBAGAME-26MAR19CLECHI-CLE,KXNBAGAME-26MAR19DETWAS-DET,KXNBAGAME-26MAR19LACNOP-NOP,KXNBAGAME-26MAR19PHXSAS-SAS,KXNBASPREAD-26MAR19DETWAS-DET28,KXNBASPREAD-26MAR19MILUTA-MIL16,KXNBASPREAD-26MAR19ORLCHA-CHA17,KXNBASPREAD-26MAR19PHISAC-PHI18,KXNCAAMBGAME-26MAR19IDHOHOU-HOU,KXNCAAMBGAME-26MAR19KENNGONZ-GONZ,KXNCAAMBGAME-26MAR19PENNILL-ILL,KXNCAAMBGAME-26MAR19VCUUNC-UNC,KXNCAAMBSPREAD-26MAR19HOWMICH-MICH40",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026612324F969B",
+          "expected_expiration_time": "2026-03-20T05:00:00Z",
+          "expiration_time": "2026-04-03T00:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-03T00:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBAGAME-26MAR19CLECHI",
+              "market_ticker": "KXNBAGAME-26MAR19CLECHI-CLE",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19DETWAS",
+              "market_ticker": "KXNBAGAME-26MAR19DETWAS-DET",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19LACNOP",
+              "market_ticker": "KXNBAGAME-26MAR19LACNOP-NOP",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19PHXSAS",
+              "market_ticker": "KXNBAGAME-26MAR19PHXSAS-SAS",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBASPREAD-26MAR19DETWAS",
+              "market_ticker": "KXNBASPREAD-26MAR19DETWAS-DET28",
+              "side": "no"
+            },
+            {
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-MIL16",
+              "side": "no"
+            },
+            {
+              "event_ticker": "KXNBASPREAD-26MAR19ORLCHA",
+              "market_ticker": "KXNBASPREAD-26MAR19ORLCHA-CHA17",
+              "side": "no"
+            },
+            {
+              "event_ticker": "KXNBASPREAD-26MAR19PHISAC",
+              "market_ticker": "KXNBASPREAD-26MAR19PHISAC-PHI18",
+              "side": "no"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19IDHOHOU",
+              "market_ticker": "KXNCAAMBGAME-26MAR19IDHOHOU-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19KENNGONZ",
+              "market_ticker": "KXNCAAMBGAME-26MAR19KENNGONZ-GONZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19PENNILL",
+              "market_ticker": "KXNCAAMBGAME-26MAR19PENNILL-ILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19VCUUNC",
+              "market_ticker": "KXNCAAMBGAME-26MAR19VCUUNC-UNC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBSPREAD-26MAR19HOWMICH",
+              "market_ticker": "KXNCAAMBSPREAD-26MAR19HOWMICH-MICH40",
+              "side": "no"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Cleveland,yes Detroit,yes New Orleans,yes San Antonio,no Detroit wins by over 28.5 Points,no Milwaukee wins by over 16.5 Points,no Charlotte wins by over 17.5 Points,no Philadelphia wins by over 18.5 Points,yes Houston,yes Gonzaga,yes Illinois,yes North Carolina,no Michigan wins by over 40.5 Points",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.843894Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026612324F969B-1EC5CE28D4E",
+          "title": "yes Cleveland,yes Detroit,yes New Orleans,yes San Antonio,no Detroit wins by over 28.5 Points,no Milwaukee wins by over 16.5 Points,no Charlotte wins by over 17.5 Points,no Philadelphia wins by over 18.5 Points,yes Houston,yes Gonzaga,yes Illinois,yes North Carolina,no Michigan wins by over 40.5 Points",
+          "updated_time": "2026-03-19T23:26:33.878411Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Cleveland,yes Detroit,yes New Orleans,yes San Antonio,no Detroit wins by over 28.5 Points,no Milwaukee wins by over 16.5 Points,no Charlotte wins by over 17.5 Points,no Philadelphia wins by over 18.5 Points,yes Houston,yes Gonzaga,yes Illinois,yes North Carolina,no Michigan wins by over 40.5 Points"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-12T14:00:00Z",
+          "created_time": "2026-03-19T23:26:33.874535Z",
+          "custom_strike": {
+            "Associated Events": "KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXMARMADROUND-26RO32-ALA,KXMARMADROUND-26RO32-ARIZ,KXMARMADROUND-26RO32-ARK,KXMARMADROUND-26RO32-BYU,KXMARMADROUND-26RO32-CONN,KXMARMADROUND-26RO32-DUKE,KXMARMADROUND-26RO32-FLA,KXMARMADROUND-26RO32-GONZ,KXMARMADROUND-26RO32-HOU,KXMARMADROUND-26RO32-HP,KXMARMADROUND-26RO32-ILL,KXMARMADROUND-26RO32-IOWA,KXMARMADROUND-26RO32-ISU,KXMARMADROUND-26RO32-KU,KXMARMADROUND-26RO32-LOU,KXMARMADROUND-26RO32-MIA,KXMARMADROUND-26RO32-MICH,KXMARMADROUND-26RO32-MSU,KXMARMADROUND-26RO32-PUR,KXMARMADROUND-26RO32-SJU,KXMARMADROUND-26RO32-SMC,KXMARMADROUND-26RO32-TCU,KXMARMADROUND-26RO32-TENN,KXMARMADROUND-26RO32-TTU,KXMARMADROUND-26RO32-UCLA,KXMARMADROUND-26RO32-UGA,KXMARMADROUND-26RO32-UK,KXMARMADROUND-26RO32-USU,KXMARMADROUND-26RO32-UVA,KXMARMADROUND-26RO32-VAN,KXMARMADROUND-26S16-ALA,KXMARMADROUND-26S16-ARIZ,KXMARMADROUND-26S16-ARK,KXMARMADROUND-26S16-CONN,KXMARMADROUND-26S16-FLA,KXMARMADROUND-26S16-GONZ,KXMARMADROUND-26S16-HOU,KXMARMADROUND-26S16-ILL,KXMARMADROUND-26S16-ISU,KXMARMADROUND-26S16-MICH,KXMARMADROUND-26S16-MSU,KXMARMADROUND-26S16-PUR,KXMARMADROUND-26S16-UVA,KXMARMADROUND-26S16-VAN",
+            "Multivariate Event Ticker": "KXMVECBCHAMPIONSHIP-R"
+          },
+          "event_ticker": "KXMVECBCHAMPIONSHIP-S20263DEAD5F719AC303",
+          "expected_expiration_time": "2026-03-29T14:00:00Z",
+          "expiration_time": "2026-04-12T14:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-12T14:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVECBCHAMPIONSHIP-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ALA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ARIZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ARK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-BYU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-CONN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-DUKE",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-FLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-GONZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-HP",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-IOWA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ISU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-KU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-LOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-MIA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-MICH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-MSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-PUR",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-SJU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-SMC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-TCU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-TENN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-TTU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UCLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UGA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-USU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UVA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-VAN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ALA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ARIZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ARK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-CONN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-FLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-GONZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ISU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-MICH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-MSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-PUR",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-UVA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-VAN",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Alabama,yes Arizona,yes Arkansas,yes BYU,yes UConn,yes Duke,yes Florida,yes Gonzaga,yes Houston,yes High Point,yes Illinois,yes Iowa,yes Iowa St.,yes Kansas,yes Louisville,yes Miami (FL),yes Michigan,yes Michigan St.,yes Purdue,yes St. John's,yes Saint Mary's,yes TCU,yes Tennessee,yes Texas Tech,yes UCLA,yes Georgia,yes Kentucky,yes Utah St.,yes Virginia,yes Vanderbilt,yes Alabama,yes Arizona,yes Arkansas,yes UConn,yes Florida,yes Gonzaga,yes Houston,yes Illinois,yes Iowa St.,yes Michigan,yes Michigan St.,yes Purdue,yes Virginia,yes Vanderbilt",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.852356Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVECBCHAMPIONSHIP-S20263DEAD5F719AC303-C3035C1528B",
+          "title": "yes Alabama,yes Arizona,yes Arkansas,yes BYU,yes UConn,yes Duke,yes Florida,yes Gonzaga,yes Houston,yes High Point,yes Illinois,yes Iowa,yes Iowa St.,yes Kansas,yes Louisville,yes Miami (FL),yes Michigan,yes Michigan St.,yes Purdue,yes St. John's,yes Saint Mary's,yes TCU,yes Tennessee,yes Texas Tech,yes UCLA,yes Georgia,yes Kentucky,yes Utah St.,yes Virginia,yes Vanderbilt,yes Alabama,yes Arizona,yes Arkansas,yes UConn,yes Florida,yes Gonzaga,yes Houston,yes Illinois,yes Iowa St.,yes Michigan,yes Michigan St.,yes Purdue,yes Virginia,yes Vanderbilt",
+          "updated_time": "2026-03-19T23:26:33.874801Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Alabama,yes Arizona,yes Arkansas,yes BYU,yes UConn,yes Duke,yes Florida,yes Gonzaga,yes Houston,yes High Point,yes Illinois,yes Iowa,yes Iowa St.,yes Kansas,yes Louisville,yes Miami (FL),yes Michigan,yes Michigan St.,yes Purdue,yes St. John's,yes Saint Mary's,yes TCU,yes Tennessee,yes Texas Tech,yes UCLA,yes Georgia,yes Kentucky,yes Utah St.,yes Virginia,yes Vanderbilt,yes Alabama,yes Arizona,yes Arkansas,yes UConn,yes Florida,yes Gonzaga,yes Houston,yes Illinois,yes Iowa St.,yes Michigan,yes Michigan St.,yes Purdue,yes Virginia,yes Vanderbilt"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-03T00:00:00Z",
+          "created_time": "2026-03-19T23:26:33.841553Z",
+          "custom_strike": {
+            "Associated Events": "KXNBAPTS-26MAR19CLECHI,KXNBAPTS-26MAR19LACNOP,KXNBAPTS-26MAR19LALMIA,KXNBAPTS-26MAR19LALMIA,KXNBAPTS-26MAR19PHXSAS,KXNBAPTS-26MAR19PHXSAS,KXNBAREB-26MAR19LALMIA",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNBAPTS-26MAR19CLECHI-CLEJHARDEN1-15,KXNBAPTS-26MAR19LACNOP-NOPTMURPHY25-15,KXNBAPTS-26MAR19LALMIA-LALLDONCIC77-25,KXNBAPTS-26MAR19LALMIA-MIABADEBAYO13-15,KXNBAPTS-26MAR19PHXSAS-PHXDBOOKER1-25,KXNBAPTS-26MAR19PHXSAS-SASVWEMBANYAMA1-20,KXNBAREB-26MAR19LALMIA-LALLDONCIC77-6",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026952B4D04B99",
+          "expected_expiration_time": "2026-03-20T03:00:00Z",
+          "expiration_time": "2026-04-03T00:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-03T00:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBAPTS-26MAR19CLECHI",
+              "market_ticker": "KXNBAPTS-26MAR19CLECHI-CLEJHARDEN1-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LACNOP",
+              "market_ticker": "KXNBAPTS-26MAR19LACNOP-NOPTMURPHY25-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LALMIA",
+              "market_ticker": "KXNBAPTS-26MAR19LALMIA-LALLDONCIC77-25",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LALMIA",
+              "market_ticker": "KXNBAPTS-26MAR19LALMIA-MIABADEBAYO13-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19PHXSAS",
+              "market_ticker": "KXNBAPTS-26MAR19PHXSAS-PHXDBOOKER1-25",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19PHXSAS",
+              "market_ticker": "KXNBAPTS-26MAR19PHXSAS-SASVWEMBANYAMA1-20",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19LALMIA",
+              "market_ticker": "KXNBAREB-26MAR19LALMIA-LALLDONCIC77-6",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes James Harden: 15+,yes Trey Murphy III: 15+,yes Luka Don\u010di\u0107: 25+,yes Bam Adebayo: 15+,yes Devin Booker: 25+,yes Victor Wembanyama: 20+,yes Luka Don\u010di\u0107: 6+",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.808597Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026952B4D04B99-BE546536127",
+          "title": "yes James Harden: 15+,yes Trey Murphy III: 15+,yes Luka Don\u010di\u0107: 25+,yes Bam Adebayo: 15+,yes Devin Booker: 25+,yes Victor Wembanyama: 20+,yes Luka Don\u010di\u0107: 6+",
+          "updated_time": "2026-03-19T23:26:33.841775Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes James Harden: 15+,yes Trey Murphy III: 15+,yes Luka Don\u010di\u0107: 25+,yes Bam Adebayo: 15+,yes Devin Booker: 25+,yes Victor Wembanyama: 20+,yes Luka Don\u010di\u0107: 6+"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-02T17:00:00Z",
+          "created_time": "2026-03-19T23:26:33.765195Z",
+          "custom_strike": {
+            "Associated Events": "KXNCAAWBGAME-26MAR19CHATNDSU,KXNCAAWBGAME-26MAR19DREXSBON,KXNCAAWBGAME-26MAR19GASOMIA,KXNCAAWBGAME-26MAR19LEHMONM,KXNCAAWBGAME-26MAR19NJITMRMK,KXNCAAWBGAME-26MAR19SHSUPORT,KXNCAAWBGAME-26MAR19SJUCLMB,KXNCAAWBGAME-26MAR19TROYKU,KXNCAAWBGAME-26MAR19UTAHEKY",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNCAAWBGAME-26MAR19CHATNDSU-NDSU,KXNCAAWBGAME-26MAR19DREXSBON-DREX,KXNCAAWBGAME-26MAR19GASOMIA-MIA,KXNCAAWBGAME-26MAR19LEHMONM-MONM,KXNCAAWBGAME-26MAR19NJITMRMK-MRMK,KXNCAAWBGAME-26MAR19SHSUPORT-PORT,KXNCAAWBGAME-26MAR19SJUCLMB-CLMB,KXNCAAWBGAME-26MAR19TROYKU-KU,KXNCAAWBGAME-26MAR19UTAHEKY-UTAH",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026722A48F9879",
+          "expected_expiration_time": "2026-03-20T04:00:00Z",
+          "expiration_time": "2026-04-02T17:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-02T17:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19CHATNDSU",
+              "market_ticker": "KXNCAAWBGAME-26MAR19CHATNDSU-NDSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19DREXSBON",
+              "market_ticker": "KXNCAAWBGAME-26MAR19DREXSBON-DREX",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19GASOMIA",
+              "market_ticker": "KXNCAAWBGAME-26MAR19GASOMIA-MIA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19LEHMONM",
+              "market_ticker": "KXNCAAWBGAME-26MAR19LEHMONM-MONM",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19NJITMRMK",
+              "market_ticker": "KXNCAAWBGAME-26MAR19NJITMRMK-MRMK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19SHSUPORT",
+              "market_ticker": "KXNCAAWBGAME-26MAR19SHSUPORT-PORT",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19SJUCLMB",
+              "market_ticker": "KXNCAAWBGAME-26MAR19SJUCLMB-CLMB",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19TROYKU",
+              "market_ticker": "KXNCAAWBGAME-26MAR19TROYKU-KU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19UTAHEKY",
+              "market_ticker": "KXNCAAWBGAME-26MAR19UTAHEKY-UTAH",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes North Dakota St.,yes Drexel,yes Miami (FL),yes Monmouth,yes Merrimack,yes Portland,yes Columbia,yes Kansas,yes Utah",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.744493Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026722A48F9879-C2387496D2B",
+          "title": "yes North Dakota St.,yes Drexel,yes Miami (FL),yes Monmouth,yes Merrimack,yes Portland,yes Columbia,yes Kansas,yes Utah",
+          "updated_time": "2026-03-19T23:26:33.765425Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes North Dakota St.,yes Drexel,yes Miami (FL),yes Monmouth,yes Merrimack,yes Portland,yes Columbia,yes Kansas,yes Utah"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-03T00:00:00Z",
+          "created_time": "2026-03-19T23:26:33.52443Z",
+          "custom_strike": {
+            "Associated Events": "KXNBAGAME-26MAR19CLECHI,KXNBAGAME-26MAR19DETWAS,KXNBAGAME-26MAR19LACNOP,KXNBAGAME-26MAR19MILUTA,KXNBAGAME-26MAR19PHXSAS,KXNBASPREAD-26MAR19DETWAS,KXNBASPREAD-26MAR19MILUTA,KXNBASPREAD-26MAR19ORLCHA,KXNBASPREAD-26MAR19PHISAC,KXNCAAMBGAME-26MAR19IDHOHOU,KXNCAAMBGAME-26MAR19KENNGONZ,KXNCAAMBGAME-26MAR19PENNILL,KXNCAAMBGAME-26MAR19VCUUNC,KXNCAAMBSPREAD-26MAR19HOWMICH",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,no,no,no,no,yes,yes,yes,yes,no",
+            "Associated Markets": "KXNBAGAME-26MAR19CLECHI-CLE,KXNBAGAME-26MAR19DETWAS-DET,KXNBAGAME-26MAR19LACNOP-NOP,KXNBAGAME-26MAR19MILUTA-MIL,KXNBAGAME-26MAR19PHXSAS-SAS,KXNBASPREAD-26MAR19DETWAS-DET28,KXNBASPREAD-26MAR19MILUTA-MIL16,KXNBASPREAD-26MAR19ORLCHA-CHA17,KXNBASPREAD-26MAR19PHISAC-PHI18,KXNCAAMBGAME-26MAR19IDHOHOU-HOU,KXNCAAMBGAME-26MAR19KENNGONZ-GONZ,KXNCAAMBGAME-26MAR19PENNILL-ILL,KXNCAAMBGAME-26MAR19VCUUNC-UNC,KXNCAAMBSPREAD-26MAR19HOWMICH-MICH40",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S20269BD8EE22770",
+          "expected_expiration_time": "2026-03-20T05:00:00Z",
+          "expiration_time": "2026-04-03T00:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-03T00:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBAGAME-26MAR19CLECHI",
+              "market_ticker": "KXNBAGAME-26MAR19CLECHI-CLE",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19DETWAS",
+              "market_ticker": "KXNBAGAME-26MAR19DETWAS-DET",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19LACNOP",
+              "market_ticker": "KXNBAGAME-26MAR19LACNOP-NOP",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19MILUTA",
+              "market_ticker": "KXNBAGAME-26MAR19MILUTA-MIL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19PHXSAS",
+              "market_ticker": "KXNBAGAME-26MAR19PHXSAS-SAS",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBASPREAD-26MAR19DETWAS",
+              "market_ticker": "KXNBASPREAD-26MAR19DETWAS-DET28",
+              "side": "no"
+            },
+            {
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-MIL16",
+              "side": "no"
+            },
+            {
+              "event_ticker": "KXNBASPREAD-26MAR19ORLCHA",
+              "market_ticker": "KXNBASPREAD-26MAR19ORLCHA-CHA17",
+              "side": "no"
+            },
+            {
+              "event_ticker": "KXNBASPREAD-26MAR19PHISAC",
+              "market_ticker": "KXNBASPREAD-26MAR19PHISAC-PHI18",
+              "side": "no"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19IDHOHOU",
+              "market_ticker": "KXNCAAMBGAME-26MAR19IDHOHOU-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19KENNGONZ",
+              "market_ticker": "KXNCAAMBGAME-26MAR19KENNGONZ-GONZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19PENNILL",
+              "market_ticker": "KXNCAAMBGAME-26MAR19PENNILL-ILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19VCUUNC",
+              "market_ticker": "KXNCAAMBGAME-26MAR19VCUUNC-UNC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBSPREAD-26MAR19HOWMICH",
+              "market_ticker": "KXNCAAMBSPREAD-26MAR19HOWMICH-MICH40",
+              "side": "no"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Cleveland,yes Detroit,yes New Orleans,yes Milwaukee,yes San Antonio,no Detroit wins by over 28.5 Points,no Milwaukee wins by over 16.5 Points,no Charlotte wins by over 17.5 Points,no Philadelphia wins by over 18.5 Points,yes Houston,yes Gonzaga,yes Illinois,yes North Carolina,no Michigan wins by over 40.5 Points",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.492102Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S20269BD8EE22770-B0765AE91FD",
+          "title": "yes Cleveland,yes Detroit,yes New Orleans,yes Milwaukee,yes San Antonio,no Detroit wins by over 28.5 Points,no Milwaukee wins by over 16.5 Points,no Charlotte wins by over 17.5 Points,no Philadelphia wins by over 18.5 Points,yes Houston,yes Gonzaga,yes Illinois,yes North Carolina,no Michigan wins by over 40.5 Points",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Cleveland,yes Detroit,yes New Orleans,yes Milwaukee,yes San Antonio,no Detroit wins by over 28.5 Points,no Milwaukee wins by over 16.5 Points,no Charlotte wins by over 17.5 Points,no Philadelphia wins by over 18.5 Points,yes Houston,yes Gonzaga,yes Illinois,yes North Carolina,no Michigan wins by over 40.5 Points"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-02T23:00:00Z",
+          "created_time": "2026-03-19T23:26:33.410609Z",
+          "custom_strike": {
+            "Associated Events": "KXNBAGAME-26MAR19DETWAS,KXNBAPTS-26MAR19LALMIA,KXNBAPTS-26MAR19LALMIA",
+            "Associated Market Sides": "yes,yes,yes",
+            "Associated Markets": "KXNBAGAME-26MAR19DETWAS-DET,KXNBAPTS-26MAR19LALMIA-LALAREAVES15-25,KXNBAPTS-26MAR19LALMIA-MIATHERRO14-20",
+            "Multivariate Event Ticker": "KXMVECROSSCATEGORY-R"
+          },
+          "event_ticker": "KXMVECROSSCATEGORY-S2026D7010F3CDD9",
+          "expected_expiration_time": "2026-03-20T03:00:00Z",
+          "expiration_time": "2026-04-02T23:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-02T23:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVECROSSCATEGORY-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBAGAME-26MAR19DETWAS",
+              "market_ticker": "KXNBAGAME-26MAR19DETWAS-DET",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LALMIA",
+              "market_ticker": "KXNBAPTS-26MAR19LALMIA-LALAREAVES15-25",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LALMIA",
+              "market_ticker": "KXNBAPTS-26MAR19LALMIA-MIATHERRO14-20",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Detroit,yes Austin Reaves: 25+,yes Tyler Herro: 20+",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.388156Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVECROSSCATEGORY-S2026D7010F3CDD9-9DB9F242EA5",
+          "title": "yes Detroit,yes Austin Reaves: 25+,yes Tyler Herro: 20+",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Detroit,yes Austin Reaves: 25+,yes Tyler Herro: 20+"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-12T14:00:00Z",
+          "created_time": "2026-03-19T23:26:33.332254Z",
+          "custom_strike": {
+            "Associated Events": "KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXMARMADROUND-26RO32-ALA,KXMARMADROUND-26RO32-ARIZ,KXMARMADROUND-26RO32-ARK,KXMARMADROUND-26RO32-BYU,KXMARMADROUND-26RO32-CONN,KXMARMADROUND-26RO32-DUKE,KXMARMADROUND-26RO32-FLA,KXMARMADROUND-26RO32-GONZ,KXMARMADROUND-26RO32-HOU,KXMARMADROUND-26RO32-HP,KXMARMADROUND-26RO32-ILL,KXMARMADROUND-26RO32-IOWA,KXMARMADROUND-26RO32-ISU,KXMARMADROUND-26RO32-KU,KXMARMADROUND-26RO32-LOU,KXMARMADROUND-26RO32-MIA,KXMARMADROUND-26RO32-MICH,KXMARMADROUND-26RO32-MSU,KXMARMADROUND-26RO32-PUR,KXMARMADROUND-26RO32-SJU,KXMARMADROUND-26RO32-SMC,KXMARMADROUND-26RO32-TCU,KXMARMADROUND-26RO32-TENN,KXMARMADROUND-26RO32-TTU,KXMARMADROUND-26RO32-UCLA,KXMARMADROUND-26RO32-UGA,KXMARMADROUND-26RO32-UK,KXMARMADROUND-26RO32-USU,KXMARMADROUND-26RO32-UVA,KXMARMADROUND-26RO32-VAN,KXMARMADROUND-26S16-ALA,KXMARMADROUND-26S16-ARIZ,KXMARMADROUND-26S16-ARK,KXMARMADROUND-26S16-CONN,KXMARMADROUND-26S16-FLA,KXMARMADROUND-26S16-GONZ,KXMARMADROUND-26S16-HOU,KXMARMADROUND-26S16-ILL,KXMARMADROUND-26S16-ISU,KXMARMADROUND-26S16-MICH,KXMARMADROUND-26S16-PUR,KXMARMADROUND-26S16-UVA,KXMARMADROUND-26S16-VAN",
+            "Multivariate Event Ticker": "KXMVECBCHAMPIONSHIP-R"
+          },
+          "event_ticker": "KXMVECBCHAMPIONSHIP-S2026435F049D8896779",
+          "expected_expiration_time": "2026-03-29T14:00:00Z",
+          "expiration_time": "2026-04-12T14:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-12T14:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVECBCHAMPIONSHIP-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ALA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ARIZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ARK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-BYU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-CONN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-DUKE",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-FLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-GONZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-HP",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-IOWA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ISU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-KU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-LOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-MIA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-MICH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-MSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-PUR",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-SJU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-SMC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-TCU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-TENN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-TTU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UCLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UGA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-USU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UVA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-VAN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ALA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ARIZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ARK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-CONN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-FLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-GONZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ISU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-MICH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-PUR",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-UVA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-VAN",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Alabama,yes Arizona,yes Arkansas,yes BYU,yes UConn,yes Duke,yes Florida,yes Gonzaga,yes Houston,yes High Point,yes Illinois,yes Iowa,yes Iowa St.,yes Kansas,yes Louisville,yes Miami (FL),yes Michigan,yes Michigan St.,yes Purdue,yes St. John's,yes Saint Mary's,yes TCU,yes Tennessee,yes Texas Tech,yes UCLA,yes Georgia,yes Kentucky,yes Utah St.,yes Virginia,yes Vanderbilt,yes Alabama,yes Arizona,yes Arkansas,yes UConn,yes Florida,yes Gonzaga,yes Houston,yes Illinois,yes Iowa St.,yes Michigan,yes Purdue,yes Virginia,yes Vanderbilt",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.296708Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVECBCHAMPIONSHIP-S2026435F049D8896779-677965542C1",
+          "title": "yes Alabama,yes Arizona,yes Arkansas,yes BYU,yes UConn,yes Duke,yes Florida,yes Gonzaga,yes Houston,yes High Point,yes Illinois,yes Iowa,yes Iowa St.,yes Kansas,yes Louisville,yes Miami (FL),yes Michigan,yes Michigan St.,yes Purdue,yes St. John's,yes Saint Mary's,yes TCU,yes Tennessee,yes Texas Tech,yes UCLA,yes Georgia,yes Kentucky,yes Utah St.,yes Virginia,yes Vanderbilt,yes Alabama,yes Arizona,yes Arkansas,yes UConn,yes Florida,yes Gonzaga,yes Houston,yes Illinois,yes Iowa St.,yes Michigan,yes Purdue,yes Virginia,yes Vanderbilt",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Alabama,yes Arizona,yes Arkansas,yes BYU,yes UConn,yes Duke,yes Florida,yes Gonzaga,yes Houston,yes High Point,yes Illinois,yes Iowa,yes Iowa St.,yes Kansas,yes Louisville,yes Miami (FL),yes Michigan,yes Michigan St.,yes Purdue,yes St. John's,yes Saint Mary's,yes TCU,yes Tennessee,yes Texas Tech,yes UCLA,yes Georgia,yes Kentucky,yes Utah St.,yes Virginia,yes Vanderbilt,yes Alabama,yes Arizona,yes Arkansas,yes UConn,yes Florida,yes Gonzaga,yes Houston,yes Illinois,yes Iowa St.,yes Michigan,yes Purdue,yes Virginia,yes Vanderbilt"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-03T00:00:00Z",
+          "created_time": "2026-03-19T23:26:33.262623Z",
+          "custom_strike": {
+            "Associated Events": "KXNBAPTS-26MAR19CLECHI,KXNBAPTS-26MAR19CLECHI,KXNBAPTS-26MAR19CLECHI,KXNBAPTS-26MAR19CLECHI,KXNBAPTS-26MAR19LALMIA,KXNBAPTS-26MAR19LALMIA,KXNBAPTS-26MAR19PHXSAS,KXNBAPTS-26MAR19PHXSAS,KXNBAPTS-26MAR19PHXSAS",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNBAPTS-26MAR19CLECHI-CHIJGIDDEY3-20,KXNBAPTS-26MAR19CLECHI-CLEDMITCHELL45-25,KXNBAPTS-26MAR19CLECHI-CLEEMOBLEY4-15,KXNBAPTS-26MAR19CLECHI-CLEJHARDEN1-25,KXNBAPTS-26MAR19LALMIA-MIANPOWELL24-20,KXNBAPTS-26MAR19LALMIA-MIATHERRO14-20,KXNBAPTS-26MAR19PHXSAS-PHXDBOOKER1-30,KXNBAPTS-26MAR19PHXSAS-SASDFOX4-20,KXNBAPTS-26MAR19PHXSAS-SASVWEMBANYAMA1-25",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S20267F450303737",
+          "expected_expiration_time": "2026-03-20T03:00:00Z",
+          "expiration_time": "2026-04-03T00:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-03T00:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBAPTS-26MAR19CLECHI",
+              "market_ticker": "KXNBAPTS-26MAR19CLECHI-CHIJGIDDEY3-20",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19CLECHI",
+              "market_ticker": "KXNBAPTS-26MAR19CLECHI-CLEDMITCHELL45-25",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19CLECHI",
+              "market_ticker": "KXNBAPTS-26MAR19CLECHI-CLEEMOBLEY4-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19CLECHI",
+              "market_ticker": "KXNBAPTS-26MAR19CLECHI-CLEJHARDEN1-25",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LALMIA",
+              "market_ticker": "KXNBAPTS-26MAR19LALMIA-MIANPOWELL24-20",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LALMIA",
+              "market_ticker": "KXNBAPTS-26MAR19LALMIA-MIATHERRO14-20",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19PHXSAS",
+              "market_ticker": "KXNBAPTS-26MAR19PHXSAS-PHXDBOOKER1-30",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19PHXSAS",
+              "market_ticker": "KXNBAPTS-26MAR19PHXSAS-SASDFOX4-20",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19PHXSAS",
+              "market_ticker": "KXNBAPTS-26MAR19PHXSAS-SASVWEMBANYAMA1-25",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Josh Giddey: 20+,yes Donovan Mitchell: 25+,yes Evan Mobley: 15+,yes James Harden: 25+,yes Norman Powell: 20+,yes Tyler Herro: 20+,yes Devin Booker: 30+,yes De'Aaron Fox: 20+,yes Victor Wembanyama: 25+",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.240302Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S20267F450303737-33EEAD455A3",
+          "title": "yes Josh Giddey: 20+,yes Donovan Mitchell: 25+,yes Evan Mobley: 15+,yes James Harden: 25+,yes Norman Powell: 20+,yes Tyler Herro: 20+,yes Devin Booker: 30+,yes De'Aaron Fox: 20+,yes Victor Wembanyama: 25+",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Josh Giddey: 20+,yes Donovan Mitchell: 25+,yes Evan Mobley: 15+,yes James Harden: 25+,yes Norman Powell: 20+,yes Tyler Herro: 20+,yes Devin Booker: 30+,yes De'Aaron Fox: 20+,yes Victor Wembanyama: 25+"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-02T23:00:00Z",
+          "created_time": "2026-03-19T23:26:33.231134Z",
+          "custom_strike": {
+            "Associated Events": "KXNBAGAME-26MAR19ORLCHA,KXNCAAMBGAME-26MAR19VCUUNC,KXNCAAWBGAME-26MAR19BRADGW,KXNCAAWBGAME-26MAR19QUINGMU,KXNCAAWBGAME-26MAR19UMESWAKE,KXNCAAWBGAME-26MAR19UTRGVPEAY",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNBAGAME-26MAR19ORLCHA-CHA,KXNCAAMBGAME-26MAR19VCUUNC-UNC,KXNCAAWBGAME-26MAR19BRADGW-GW,KXNCAAWBGAME-26MAR19QUINGMU-QUIN,KXNCAAWBGAME-26MAR19UMESWAKE-UMES,KXNCAAWBGAME-26MAR19UTRGVPEAY-UTRGV",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026CBBDDA8CE3E",
+          "expected_expiration_time": "2026-03-20T02:00:00Z",
+          "expiration_time": "2026-04-02T23:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-02T23:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBAGAME-26MAR19ORLCHA",
+              "market_ticker": "KXNBAGAME-26MAR19ORLCHA-CHA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19VCUUNC",
+              "market_ticker": "KXNCAAMBGAME-26MAR19VCUUNC-UNC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19BRADGW",
+              "market_ticker": "KXNCAAWBGAME-26MAR19BRADGW-GW",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19QUINGMU",
+              "market_ticker": "KXNCAAWBGAME-26MAR19QUINGMU-QUIN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19UMESWAKE",
+              "market_ticker": "KXNCAAWBGAME-26MAR19UMESWAKE-UMES",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAWBGAME-26MAR19UTRGVPEAY",
+              "market_ticker": "KXNCAAWBGAME-26MAR19UTRGVPEAY-UTRGV",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Charlotte,yes North Carolina,yes George Washington,yes Quinnipiac,yes Maryland-Eastern Shore,yes UT Rio Grande Valley",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.197592Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026CBBDDA8CE3E-4D7AF7F0F9A",
+          "title": "yes Charlotte,yes North Carolina,yes George Washington,yes Quinnipiac,yes Maryland-Eastern Shore,yes UT Rio Grande Valley",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Charlotte,yes North Carolina,yes George Washington,yes Quinnipiac,yes Maryland-Eastern Shore,yes UT Rio Grande Valley"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-03T00:00:00Z",
+          "created_time": "2026-03-19T23:26:33.177879Z",
+          "custom_strike": {
+            "Associated Events": "KXNBA3PT-26MAR19CLECHI,KXNBA3PT-26MAR19LACNOP,KXNBA3PT-26MAR19LACNOP,KXNBA3PT-26MAR19LALMIA,KXNBA3PT-26MAR19LALMIA,KXNBA3PT-26MAR19LALMIA,KXNBA3PT-26MAR19LALMIA,KXNBA3PT-26MAR19LALMIA,KXNBA3PT-26MAR19ORLCHA,KXNBA3PT-26MAR19PHXSAS,KXNBA3PT-26MAR19PHXSAS,KXNBAAST-26MAR19CLECHI,KXNBAAST-26MAR19CLECHI,KXNBAAST-26MAR19LALMIA,KXNBAAST-26MAR19LALMIA,KXNBAAST-26MAR19LALMIA,KXNBAAST-26MAR19ORLCHA,KXNBAAST-26MAR19ORLCHA,KXNBAAST-26MAR19PHXSAS,KXNBAGAME-26MAR19LALMIA,KXNBAGAME-26MAR19PHXSAS,KXNBAPTS-26MAR19CLECHI,KXNBAPTS-26MAR19CLECHI,KXNBAPTS-26MAR19LACNOP,KXNBAPTS-26MAR19LALMIA,KXNBAPTS-26MAR19ORLCHA,KXNBAPTS-26MAR19ORLCHA,KXNBAPTS-26MAR19PHXSAS,KXNBAREB-26MAR19CLECHI,KXNBAREB-26MAR19LACNOP,KXNBAREB-26MAR19LACNOP,KXNBAREB-26MAR19LALMIA,KXNBAREB-26MAR19PHXSAS",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNBA3PT-26MAR19CLECHI-CLEJHARDEN1-1,KXNBA3PT-26MAR19LACNOP-LACKLEONARD2-1,KXNBA3PT-26MAR19LACNOP-NOPTMURPHY25-4,KXNBA3PT-26MAR19LALMIA-LALAREAVES15-1,KXNBA3PT-26MAR19LALMIA-LALLDONCIC77-2,KXNBA3PT-26MAR19LALMIA-LALLJAMES23-1,KXNBA3PT-26MAR19LALMIA-MIANPOWELL24-1,KXNBA3PT-26MAR19LALMIA-MIATHERRO14-1,KXNBA3PT-26MAR19ORLCHA-CHALBALL1-2,KXNBA3PT-26MAR19PHXSAS-PHXDBOOKER1-1,KXNBA3PT-26MAR19PHXSAS-SASVWEMBANYAMA1-1,KXNBAAST-26MAR19CLECHI-CLEDMITCHELL45-2,KXNBAAST-26MAR19CLECHI-CLEJHARDEN1-4,KXNBAAST-26MAR19LALMIA-LALLDONCIC77-6,KXNBAAST-26MAR19LALMIA-LALLJAMES23-2,KXNBAAST-26MAR19LALMIA-MIATHERRO14-2,KXNBAAST-26MAR19ORLCHA-ORLJSUGGS4-2,KXNBAAST-26MAR19ORLCHA-ORLPBANCHERO5-2,KXNBAAST-26MAR19PHXSAS-SASDFOX4-2,KXNBAGAME-26MAR19LALMIA-LAL,KXNBAGAME-26MAR19PHXSAS-SAS,KXNBAPTS-26MAR19CLECHI-CLEDMITCHELL45-15,KXNBAPTS-26MAR19CLECHI-CLEEMOBLEY4-10,KXNBAPTS-26MAR19LACNOP-NOPZWILLIAMSON1-15,KXNBAPTS-26MAR19LALMIA-LALLDONCIC77-25,KXNBAPTS-26MAR19ORLCHA-CHALBALL1-10,KXNBAPTS-26MAR19ORLCHA-ORLDBANE3-10,KXNBAPTS-26MAR19PHXSAS-SASVWEMBANYAMA1-20,KXNBAREB-26MAR19CLECHI-CLEEMOBLEY4-6,KXNBAREB-26MAR19LACNOP-NOPTMURPHY25-2,KXNBAREB-26MAR19LACNOP-NOPZWILLIAMSON1-2,KXNBAREB-26MAR19LALMIA-LALLDONCIC77-6,KXNBAREB-26MAR19PHXSAS-SASVWEMBANYAMA1-8",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026CD193A03D1E",
+          "expected_expiration_time": "2026-03-20T03:00:00Z",
+          "expiration_time": "2026-04-03T00:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-03T00:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBA3PT-26MAR19CLECHI",
+              "market_ticker": "KXNBA3PT-26MAR19CLECHI-CLEJHARDEN1-1",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19LACNOP",
+              "market_ticker": "KXNBA3PT-26MAR19LACNOP-LACKLEONARD2-1",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19LACNOP",
+              "market_ticker": "KXNBA3PT-26MAR19LACNOP-NOPTMURPHY25-4",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19LALMIA",
+              "market_ticker": "KXNBA3PT-26MAR19LALMIA-LALAREAVES15-1",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19LALMIA",
+              "market_ticker": "KXNBA3PT-26MAR19LALMIA-LALLDONCIC77-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19LALMIA",
+              "market_ticker": "KXNBA3PT-26MAR19LALMIA-LALLJAMES23-1",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19LALMIA",
+              "market_ticker": "KXNBA3PT-26MAR19LALMIA-MIANPOWELL24-1",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19LALMIA",
+              "market_ticker": "KXNBA3PT-26MAR19LALMIA-MIATHERRO14-1",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19ORLCHA",
+              "market_ticker": "KXNBA3PT-26MAR19ORLCHA-CHALBALL1-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19PHXSAS",
+              "market_ticker": "KXNBA3PT-26MAR19PHXSAS-PHXDBOOKER1-1",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBA3PT-26MAR19PHXSAS",
+              "market_ticker": "KXNBA3PT-26MAR19PHXSAS-SASVWEMBANYAMA1-1",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19CLECHI",
+              "market_ticker": "KXNBAAST-26MAR19CLECHI-CLEDMITCHELL45-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19CLECHI",
+              "market_ticker": "KXNBAAST-26MAR19CLECHI-CLEJHARDEN1-4",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19LALMIA",
+              "market_ticker": "KXNBAAST-26MAR19LALMIA-LALLDONCIC77-6",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19LALMIA",
+              "market_ticker": "KXNBAAST-26MAR19LALMIA-LALLJAMES23-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19LALMIA",
+              "market_ticker": "KXNBAAST-26MAR19LALMIA-MIATHERRO14-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19ORLCHA",
+              "market_ticker": "KXNBAAST-26MAR19ORLCHA-ORLJSUGGS4-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19ORLCHA",
+              "market_ticker": "KXNBAAST-26MAR19ORLCHA-ORLPBANCHERO5-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19PHXSAS",
+              "market_ticker": "KXNBAAST-26MAR19PHXSAS-SASDFOX4-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19LALMIA",
+              "market_ticker": "KXNBAGAME-26MAR19LALMIA-LAL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19PHXSAS",
+              "market_ticker": "KXNBAGAME-26MAR19PHXSAS-SAS",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19CLECHI",
+              "market_ticker": "KXNBAPTS-26MAR19CLECHI-CLEDMITCHELL45-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19CLECHI",
+              "market_ticker": "KXNBAPTS-26MAR19CLECHI-CLEEMOBLEY4-10",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LACNOP",
+              "market_ticker": "KXNBAPTS-26MAR19LACNOP-NOPZWILLIAMSON1-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LALMIA",
+              "market_ticker": "KXNBAPTS-26MAR19LALMIA-LALLDONCIC77-25",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19ORLCHA",
+              "market_ticker": "KXNBAPTS-26MAR19ORLCHA-CHALBALL1-10",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19ORLCHA",
+              "market_ticker": "KXNBAPTS-26MAR19ORLCHA-ORLDBANE3-10",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19PHXSAS",
+              "market_ticker": "KXNBAPTS-26MAR19PHXSAS-SASVWEMBANYAMA1-20",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19CLECHI",
+              "market_ticker": "KXNBAREB-26MAR19CLECHI-CLEEMOBLEY4-6",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19LACNOP",
+              "market_ticker": "KXNBAREB-26MAR19LACNOP-NOPTMURPHY25-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19LACNOP",
+              "market_ticker": "KXNBAREB-26MAR19LACNOP-NOPZWILLIAMSON1-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19LALMIA",
+              "market_ticker": "KXNBAREB-26MAR19LALMIA-LALLDONCIC77-6",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19PHXSAS",
+              "market_ticker": "KXNBAREB-26MAR19PHXSAS-SASVWEMBANYAMA1-8",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes James Harden: 1+,yes Kawhi Leonard: 1+,yes Trey Murphy III: 4+,yes Austin Reaves: 1+,yes Luka Don\u010di\u0107: 2+,yes LeBron James: 1+,yes Norman Powell: 1+,yes Tyler Herro: 1+,yes LaMelo Ball: 2+,yes Devin Booker: 1+,yes Victor Wembanyama: 1+,yes Donovan Mitchell: 2+,yes James Harden: 4+,yes Luka Don\u010di\u0107: 6+,yes LeBron James: 2+,yes Tyler Herro: 2+,yes Jalen Suggs: 2+,yes Paolo Banchero: 2+,yes De'Aaron Fox: 2+,yes Los Angeles L,yes San Antonio,yes Donovan Mitchell: 15+,yes Evan Mobley: 10+,yes Zion Williamson: 15+,yes Luka Don\u010di\u0107: 25+,yes LaMelo Ball: 10+,yes Desmond Bane: 10+,yes Victor Wembanyama: 20+,yes Evan Mobley: 6+,yes Trey Murphy III: 2+,yes Zion Williamson: 2+,yes Luka Don\u010di\u0107: 6+,yes Victor Wembanyama: 8+",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.144967Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026CD193A03D1E-A2CD1FA2E55",
+          "title": "yes James Harden: 1+,yes Kawhi Leonard: 1+,yes Trey Murphy III: 4+,yes Austin Reaves: 1+,yes Luka Don\u010di\u0107: 2+,yes LeBron James: 1+,yes Norman Powell: 1+,yes Tyler Herro: 1+,yes LaMelo Ball: 2+,yes Devin Booker: 1+,yes Victor Wembanyama: 1+,yes Donovan Mitchell: 2+,yes James Harden: 4+,yes Luka Don\u010di\u0107: 6+,yes LeBron James: 2+,yes Tyler Herro: 2+,yes Jalen Suggs: 2+,yes Paolo Banchero: 2+,yes De'Aaron Fox: 2+,yes Los Angeles L,yes San Antonio,yes Donovan Mitchell: 15+,yes Evan Mobley: 10+,yes Zion Williamson: 15+,yes Luka Don\u010di\u0107: 25+,yes LaMelo Ball: 10+,yes Desmond Bane: 10+,yes Victor Wembanyama: 20+,yes Evan Mobley: 6+,yes Trey Murphy III: 2+,yes Zion Williamson: 2+,yes Luka Don\u010di\u0107: 6+,yes Victor Wembanyama: 8+",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes James Harden: 1+,yes Kawhi Leonard: 1+,yes Trey Murphy III: 4+,yes Austin Reaves: 1+,yes Luka Don\u010di\u0107: 2+,yes LeBron James: 1+,yes Norman Powell: 1+,yes Tyler Herro: 1+,yes LaMelo Ball: 2+,yes Devin Booker: 1+,yes Victor Wembanyama: 1+,yes Donovan Mitchell: 2+,yes James Harden: 4+,yes Luka Don\u010di\u0107: 6+,yes LeBron James: 2+,yes Tyler Herro: 2+,yes Jalen Suggs: 2+,yes Paolo Banchero: 2+,yes De'Aaron Fox: 2+,yes Los Angeles L,yes San Antonio,yes Donovan Mitchell: 15+,yes Evan Mobley: 10+,yes Zion Williamson: 15+,yes Luka Don\u010di\u0107: 25+,yes LaMelo Ball: 10+,yes Desmond Bane: 10+,yes Victor Wembanyama: 20+,yes Evan Mobley: 6+,yes Trey Murphy III: 2+,yes Zion Williamson: 2+,yes Luka Don\u010di\u0107: 6+,yes Victor Wembanyama: 8+"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-02T17:00:00Z",
+          "created_time": "2026-03-19T23:26:33.173791Z",
+          "custom_strike": {
+            "Associated Events": "KXNCAAMBGAME-26MAR19IDHOHOU,KXNCAAMBGAME-26MAR20SCUUK,KXNCAAMBGAME-26MAR20UNISJU,KXNCAAMBTOTAL-26MAR19PENNILL",
+            "Associated Market Sides": "yes,yes,yes,yes",
+            "Associated Markets": "KXNCAAMBGAME-26MAR19IDHOHOU-HOU,KXNCAAMBGAME-26MAR20SCUUK-UK,KXNCAAMBGAME-26MAR20UNISJU-SJU,KXNCAAMBTOTAL-26MAR19PENNILL-149",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026095605B8993",
+          "expected_expiration_time": "2026-03-20T20:00:00Z",
+          "expiration_time": "2026-04-02T17:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-02T17:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR19IDHOHOU",
+              "market_ticker": "KXNCAAMBGAME-26MAR19IDHOHOU-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20SCUUK",
+              "market_ticker": "KXNCAAMBGAME-26MAR20SCUUK-UK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBGAME-26MAR20UNISJU",
+              "market_ticker": "KXNCAAMBGAME-26MAR20UNISJU-SJU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNCAAMBTOTAL-26MAR19PENNILL",
+              "market_ticker": "KXNCAAMBTOTAL-26MAR19PENNILL-149",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Houston,yes Kentucky,yes St. John's,yes Over 149.5 points scored",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.154713Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026095605B8993-5E95398316F",
+          "title": "yes Houston,yes Kentucky,yes St. John's,yes Over 149.5 points scored",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Houston,yes Kentucky,yes St. John's,yes Over 149.5 points scored"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-02T23:00:00Z",
+          "created_time": "2026-03-19T23:26:33.114598Z",
+          "custom_strike": {
+            "Associated Events": "KXNBAPTS-26MAR19ORLCHA,KXNBAPTS-26MAR19ORLCHA,KXNBAPTS-26MAR19ORLCHA",
+            "Associated Market Sides": "yes,yes,yes",
+            "Associated Markets": "KXNBAPTS-26MAR19ORLCHA-CHACWHITE3-10,KXNBAPTS-26MAR19ORLCHA-CHALBALL1-30,KXNBAPTS-26MAR19ORLCHA-ORLDBANE3-10",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S202619A21F9FDE3",
+          "expected_expiration_time": "2026-03-20T02:00:00Z",
+          "expiration_time": "2026-04-02T23:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-02T23:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBAPTS-26MAR19ORLCHA",
+              "market_ticker": "KXNBAPTS-26MAR19ORLCHA-CHACWHITE3-10",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19ORLCHA",
+              "market_ticker": "KXNBAPTS-26MAR19ORLCHA-CHALBALL1-30",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19ORLCHA",
+              "market_ticker": "KXNBAPTS-26MAR19ORLCHA-ORLDBANE3-10",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Coby White: 10+,yes LaMelo Ball: 30+,yes Desmond Bane: 10+",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.093757Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S202619A21F9FDE3-C1A36C33E20",
+          "title": "yes Coby White: 10+,yes LaMelo Ball: 30+,yes Desmond Bane: 10+",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Coby White: 10+,yes LaMelo Ball: 30+,yes Desmond Bane: 10+"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-02T23:10:00Z",
+          "created_time": "2026-03-19T23:26:33.058458Z",
+          "custom_strike": {
+            "Associated Events": "KXNCAAMBSPREAD-26MAR19HOWMICH,KXNCAAMBTOTAL-26MAR19HOWMICH",
+            "Associated Market Sides": "no,yes",
+            "Associated Markets": "KXNCAAMBSPREAD-26MAR19HOWMICH-MICH46,KXNCAAMBTOTAL-26MAR19HOWMICH-139",
+            "Multivariate Event Ticker": "KXMVECROSSCATEGORY-R"
+          },
+          "event_ticker": "KXMVECROSSCATEGORY-S202672DFAB4ECBA",
+          "expected_expiration_time": "2026-03-20T02:10:00Z",
+          "expiration_time": "2026-04-02T23:10:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-02T23:10:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVECROSSCATEGORY-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNCAAMBSPREAD-26MAR19HOWMICH",
+              "market_ticker": "KXNCAAMBSPREAD-26MAR19HOWMICH-MICH46",
+              "side": "no"
+            },
+            {
+              "event_ticker": "KXNCAAMBTOTAL-26MAR19HOWMICH",
+              "market_ticker": "KXNCAAMBTOTAL-26MAR19HOWMICH-139",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "no Michigan wins by over 46.5 Points,yes Over 139.5 points scored",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:33.038137Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVECROSSCATEGORY-S202672DFAB4ECBA-F8D4A1BC27F",
+          "title": "no Michigan wins by over 46.5 Points,yes Over 139.5 points scored",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "no Michigan wins by over 46.5 Points,yes Over 139.5 points scored"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-12T14:00:00Z",
+          "created_time": "2026-03-19T23:26:32.954791Z",
+          "custom_strike": {
+            "Associated Events": "KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26RO32,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16,KXMARMADROUND-26S16",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXMARMADROUND-26RO32-ALA,KXMARMADROUND-26RO32-ARIZ,KXMARMADROUND-26RO32-ARK,KXMARMADROUND-26RO32-BYU,KXMARMADROUND-26RO32-CONN,KXMARMADROUND-26RO32-DUKE,KXMARMADROUND-26RO32-FLA,KXMARMADROUND-26RO32-GONZ,KXMARMADROUND-26RO32-HOU,KXMARMADROUND-26RO32-HP,KXMARMADROUND-26RO32-ILL,KXMARMADROUND-26RO32-IOWA,KXMARMADROUND-26RO32-ISU,KXMARMADROUND-26RO32-KU,KXMARMADROUND-26RO32-LOU,KXMARMADROUND-26RO32-MIA,KXMARMADROUND-26RO32-MICH,KXMARMADROUND-26RO32-MSU,KXMARMADROUND-26RO32-PUR,KXMARMADROUND-26RO32-SJU,KXMARMADROUND-26RO32-SMC,KXMARMADROUND-26RO32-TCU,KXMARMADROUND-26RO32-TENN,KXMARMADROUND-26RO32-TTU,KXMARMADROUND-26RO32-UCLA,KXMARMADROUND-26RO32-UGA,KXMARMADROUND-26RO32-UK,KXMARMADROUND-26RO32-UVA,KXMARMADROUND-26RO32-VAN,KXMARMADROUND-26RO32-VILL,KXMARMADROUND-26S16-ALA,KXMARMADROUND-26S16-ARIZ,KXMARMADROUND-26S16-ARK,KXMARMADROUND-26S16-CONN,KXMARMADROUND-26S16-FLA,KXMARMADROUND-26S16-GONZ,KXMARMADROUND-26S16-HOU,KXMARMADROUND-26S16-ILL,KXMARMADROUND-26S16-ISU,KXMARMADROUND-26S16-MICH,KXMARMADROUND-26S16-MSU,KXMARMADROUND-26S16-PUR,KXMARMADROUND-26S16-UVA,KXMARMADROUND-26S16-VAN",
+            "Multivariate Event Ticker": "KXMVECBCHAMPIONSHIP-R"
+          },
+          "event_ticker": "KXMVECBCHAMPIONSHIP-S20263DEAD5F719AD666",
+          "expected_expiration_time": "2026-03-29T14:00:00Z",
+          "expiration_time": "2026-04-12T14:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-12T14:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVECBCHAMPIONSHIP-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ALA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ARIZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ARK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-BYU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-CONN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-DUKE",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-FLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-GONZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-HP",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-IOWA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-ISU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-KU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-LOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-MIA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-MICH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-MSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-PUR",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-SJU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-SMC",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-TCU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-TENN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-TTU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UCLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UGA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-UVA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-VAN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26RO32",
+              "market_ticker": "KXMARMADROUND-26RO32-VILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ALA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ARIZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ARK",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-CONN",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-FLA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-GONZ",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-HOU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ILL",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-ISU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-MICH",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-MSU",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-PUR",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-UVA",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXMARMADROUND-26S16",
+              "market_ticker": "KXMARMADROUND-26S16-VAN",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Alabama,yes Arizona,yes Arkansas,yes BYU,yes UConn,yes Duke,yes Florida,yes Gonzaga,yes Houston,yes High Point,yes Illinois,yes Iowa,yes Iowa St.,yes Kansas,yes Louisville,yes Miami (FL),yes Michigan,yes Michigan St.,yes Purdue,yes St. John's,yes Saint Mary's,yes TCU,yes Tennessee,yes Texas Tech,yes UCLA,yes Georgia,yes Kentucky,yes Virginia,yes Vanderbilt,yes Villanova,yes Alabama,yes Arizona,yes Arkansas,yes UConn,yes Florida,yes Gonzaga,yes Houston,yes Illinois,yes Iowa St.,yes Michigan,yes Michigan St.,yes Purdue,yes Virginia,yes Vanderbilt",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:32.933052Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVECBCHAMPIONSHIP-S20263DEAD5F719AD666-D666492FFD8",
+          "title": "yes Alabama,yes Arizona,yes Arkansas,yes BYU,yes UConn,yes Duke,yes Florida,yes Gonzaga,yes Houston,yes High Point,yes Illinois,yes Iowa,yes Iowa St.,yes Kansas,yes Louisville,yes Miami (FL),yes Michigan,yes Michigan St.,yes Purdue,yes St. John's,yes Saint Mary's,yes TCU,yes Tennessee,yes Texas Tech,yes UCLA,yes Georgia,yes Kentucky,yes Virginia,yes Vanderbilt,yes Villanova,yes Alabama,yes Arizona,yes Arkansas,yes UConn,yes Florida,yes Gonzaga,yes Houston,yes Illinois,yes Iowa St.,yes Michigan,yes Michigan St.,yes Purdue,yes Virginia,yes Vanderbilt",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Alabama,yes Arizona,yes Arkansas,yes BYU,yes UConn,yes Duke,yes Florida,yes Gonzaga,yes Houston,yes High Point,yes Illinois,yes Iowa,yes Iowa St.,yes Kansas,yes Louisville,yes Miami (FL),yes Michigan,yes Michigan St.,yes Purdue,yes St. John's,yes Saint Mary's,yes TCU,yes Tennessee,yes Texas Tech,yes UCLA,yes Georgia,yes Kentucky,yes Virginia,yes Vanderbilt,yes Villanova,yes Alabama,yes Arizona,yes Arkansas,yes UConn,yes Florida,yes Gonzaga,yes Houston,yes Illinois,yes Iowa St.,yes Michigan,yes Michigan St.,yes Purdue,yes Virginia,yes Vanderbilt"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-03T00:00:00Z",
+          "created_time": "2026-03-19T23:26:32.756742Z",
+          "custom_strike": {
+            "Associated Events": "KXNBAAST-26MAR19LALMIA,KXNBAPTS-26MAR19CLECHI,KXNBAPTS-26MAR19LACNOP,KXNBAPTS-26MAR19LALMIA,KXNBAPTS-26MAR19PHXSAS,KXNBAREB-26MAR19CLECHI,KXNBAREB-26MAR19LACNOP",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNBAAST-26MAR19LALMIA-LALAREAVES15-2,KXNBAPTS-26MAR19CLECHI-CLEDMITCHELL45-15,KXNBAPTS-26MAR19LACNOP-NOPZWILLIAMSON1-15,KXNBAPTS-26MAR19LALMIA-MIABADEBAYO13-20,KXNBAPTS-26MAR19PHXSAS-PHXDBOOKER1-25,KXNBAREB-26MAR19CLECHI-CLEEMOBLEY4-6,KXNBAREB-26MAR19LACNOP-NOPZWILLIAMSON1-2",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026D5653937D5B",
+          "expected_expiration_time": "2026-03-20T03:00:00Z",
+          "expiration_time": "2026-04-03T00:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-03T00:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBAAST-26MAR19LALMIA",
+              "market_ticker": "KXNBAAST-26MAR19LALMIA-LALAREAVES15-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19CLECHI",
+              "market_ticker": "KXNBAPTS-26MAR19CLECHI-CLEDMITCHELL45-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LACNOP",
+              "market_ticker": "KXNBAPTS-26MAR19LACNOP-NOPZWILLIAMSON1-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19LALMIA",
+              "market_ticker": "KXNBAPTS-26MAR19LALMIA-MIABADEBAYO13-20",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19PHXSAS",
+              "market_ticker": "KXNBAPTS-26MAR19PHXSAS-PHXDBOOKER1-25",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19CLECHI",
+              "market_ticker": "KXNBAREB-26MAR19CLECHI-CLEEMOBLEY4-6",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19LACNOP",
+              "market_ticker": "KXNBAREB-26MAR19LACNOP-NOPZWILLIAMSON1-2",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Austin Reaves: 2+,yes Donovan Mitchell: 15+,yes Zion Williamson: 15+,yes Bam Adebayo: 20+,yes Devin Booker: 25+,yes Evan Mobley: 6+,yes Zion Williamson: 2+",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:32.723619Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026D5653937D5B-E4BA70E3B80",
+          "title": "yes Austin Reaves: 2+,yes Donovan Mitchell: 15+,yes Zion Williamson: 15+,yes Bam Adebayo: 20+,yes Devin Booker: 25+,yes Evan Mobley: 6+,yes Zion Williamson: 2+",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Austin Reaves: 2+,yes Donovan Mitchell: 15+,yes Zion Williamson: 15+,yes Bam Adebayo: 20+,yes Devin Booker: 25+,yes Evan Mobley: 6+,yes Zion Williamson: 2+"
+        },
+        {
+          "can_close_early": true,
+          "close_time": "2026-04-03T00:00:00Z",
+          "created_time": "2026-03-19T23:26:32.706417Z",
+          "custom_strike": {
+            "Associated Events": "KXNBA3PT-26MAR19PHXSAS,KXNBAAST-26MAR19PHXSAS,KXNBAAST-26MAR19PHXSAS,KXNBAAST-26MAR19PHXSAS,KXNBAAST-26MAR19PHXSAS,KXNBABLK-26MAR19PHXSAS,KXNBAGAME-26MAR19PHXSAS,KXNBAPTS-26MAR19PHXSAS,KXNBAREB-26MAR19PHXSAS",
+            "Associated Market Sides": "yes,yes,yes,yes,yes,yes,yes,yes,yes",
+            "Associated Markets": "KXNBA3PT-26MAR19PHXSAS-SASVWEMBANYAMA1-2,KXNBAAST-26MAR19PHXSAS-PHXDBOOKER1-4,KXNBAAST-26MAR19PHXSAS-SASDFOX4-6,KXNBAAST-26MAR19PHXSAS-SASSCASTLE5-6,KXNBAAST-26MAR19PHXSAS-SASVWEMBANYAMA1-2,KXNBABLK-26MAR19PHXSAS-SASVWEMBANYAMA1-4,KXNBAGAME-26MAR19PHXSAS-SAS,KXNBAPTS-26MAR19PHXSAS-SASSCASTLE5-15,KXNBAREB-26MAR19PHXSAS-SASVWEMBANYAMA1-12",
+            "Multivariate Event Ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R"
+          },
+          "event_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026FD9BE0A4889",
+          "expected_expiration_time": "2026-03-20T03:00:00Z",
+          "expiration_time": "2026-04-03T00:00:00Z",
+          "expiration_value": "",
+          "fractional_trading_enabled": false,
+          "is_provisional": true,
+          "last_price_dollars": "0.0000",
+          "latest_expiration_time": "2026-04-03T00:00:00Z",
+          "liquidity_dollars": "0.0000",
+          "market_type": "binary",
+          "mve_collection_ticker": "KXMVESPORTSMULTIGAMEEXTENDED-R",
+          "mve_selected_legs": [
+            {
+              "event_ticker": "KXNBA3PT-26MAR19PHXSAS",
+              "market_ticker": "KXNBA3PT-26MAR19PHXSAS-SASVWEMBANYAMA1-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19PHXSAS",
+              "market_ticker": "KXNBAAST-26MAR19PHXSAS-PHXDBOOKER1-4",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19PHXSAS",
+              "market_ticker": "KXNBAAST-26MAR19PHXSAS-SASDFOX4-6",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19PHXSAS",
+              "market_ticker": "KXNBAAST-26MAR19PHXSAS-SASSCASTLE5-6",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAAST-26MAR19PHXSAS",
+              "market_ticker": "KXNBAAST-26MAR19PHXSAS-SASVWEMBANYAMA1-2",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBABLK-26MAR19PHXSAS",
+              "market_ticker": "KXNBABLK-26MAR19PHXSAS-SASVWEMBANYAMA1-4",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAGAME-26MAR19PHXSAS",
+              "market_ticker": "KXNBAGAME-26MAR19PHXSAS-SAS",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAPTS-26MAR19PHXSAS",
+              "market_ticker": "KXNBAPTS-26MAR19PHXSAS-SASSCASTLE5-15",
+              "side": "yes"
+            },
+            {
+              "event_ticker": "KXNBAREB-26MAR19PHXSAS",
+              "market_ticker": "KXNBAREB-26MAR19PHXSAS-SASVWEMBANYAMA1-12",
+              "side": "yes"
+            }
+          ],
+          "no_ask_dollars": "1.0000",
+          "no_bid_dollars": "1.0000",
+          "no_sub_title": "yes Victor Wembanyama: 2+,yes Devin Booker: 4+,yes De'Aaron Fox: 6+,yes Stephon Castle: 6+,yes Victor Wembanyama: 2+,yes Victor Wembanyama: 4+,yes San Antonio,yes Stephon Castle: 15+,yes Victor Wembanyama: 12+",
+          "notional_value_dollars": "1.0000",
+          "open_interest_fp": "0.00",
+          "open_time": "2026-03-19T23:26:32.677534Z",
+          "previous_price_dollars": "0.0000",
+          "previous_yes_ask_dollars": "0.0000",
+          "previous_yes_bid_dollars": "0.0000",
+          "price_level_structure": "deci_cent",
+          "price_ranges": [
+            {
+              "end": "1.0000",
+              "start": "0.0000",
+              "step": "0.0010"
+            }
+          ],
+          "response_price_units": "usd_cent",
+          "result": "",
+          "rules_primary": "",
+          "rules_secondary": "",
+          "settlement_timer_seconds": 5,
+          "status": "active",
+          "strike_type": "custom",
+          "subtitle": "",
+          "tick_size": 1,
+          "ticker": "KXMVESPORTSMULTIGAMEEXTENDED-S2026FD9BE0A4889-BD181F9C28F",
+          "title": "yes Victor Wembanyama: 2+,yes Devin Booker: 4+,yes De'Aaron Fox: 6+,yes Stephon Castle: 6+,yes Victor Wembanyama: 2+,yes Victor Wembanyama: 4+,yes San Antonio,yes Stephon Castle: 15+,yes Victor Wembanyama: 12+",
+          "updated_time": "2026-03-19T23:26:33.714571Z",
+          "volume_24h_fp": "0.00",
+          "volume_fp": "0.00",
+          "yes_ask_dollars": "0.0000",
+          "yes_ask_size_fp": "0.00",
+          "yes_bid_dollars": "0.0000",
+          "yes_bid_size_fp": "0.00",
+          "yes_sub_title": "yes Victor Wembanyama: 2+,yes Devin Booker: 4+,yes De'Aaron Fox: 6+,yes Stephon Castle: 6+,yes Victor Wembanyama: 2+,yes Victor Wembanyama: 4+,yes San Antonio,yes Stephon Castle: 15+,yes Victor Wembanyama: 12+"
+        }
+      ]
+    },
+    "ok": true
+  },
+  "orderbook": {
+    "data": {
+      "orderbook_fp": {
+        "no_dollars": [],
+        "yes_dollars": []
+      }
+    },
+    "ok": true
+  },
+  "orders": {
+    "data": {
+      "cursor": "",
+      "orders": []
+    },
+    "ok": true
+  },
+  "positions": {
+    "data": {
+      "cursor": "",
+      "event_positions": [],
+      "market_positions": []
+    },
+    "ok": true
+  },
+  "run_id": "kalshi-prod-readonly-20260319T2340Z",
+  "selected_market": "KXMVECROSSCATEGORY-S202691D1E9B6181-CB1E94A54A2",
+  "user_data_timestamp": {
+    "data": {
+      "as_of_time": "2026-03-19T23:26:55.313287Z"
+    },
+    "ok": true
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "all_pass": false,
+  "allowlist": [
+    "KXNCAAMBGAME-26MAR21VANNEB-VAN",
+    "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+    "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+    "KXNCAAMBGAME-26MAR21TCUDUKE-DUKE",
+    "KXNBASPREAD-26MAR19MILUTA-UTA20"
+  ],
+  "cycles": [
+    {
+      "candidate": {
+        "buy_price": 21,
+        "count": 47,
+        "score": [
+          8,
+          -47
+        ],
+        "sell_price": 13,
+        "side": "yes",
+        "spread_cents": 8,
+        "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+      },
+      "cycle": 1,
+      "ok": true,
+      "result": {
+        "buy_filled": 47,
+        "final_state": "flat_or_zero_position",
+        "flat_post": true,
+        "sell_filled": 47,
+        "ws_connected": false
+      },
+      "returncode": 0,
+      "run_id": "kalshi-demo-restricted-campaign-20260319T2325Z-c1"
+    },
+    {
+      "candidate": {
+        "buy_price": 48,
+        "count": 20,
+        "score": [
+          8,
+          -20
+        ],
+        "sell_price": 40,
+        "side": "yes",
+        "spread_cents": 8,
+        "ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB"
+      },
+      "cycle": 2,
+      "ok": true,
+      "result": {
+        "buy_filled": 20,
+        "final_state": "flat_or_zero_position",
+        "flat_post": true,
+        "sell_filled": 20,
+        "ws_connected": false
+      },
+      "returncode": 0,
+      "run_id": "kalshi-demo-restricted-campaign-20260319T2325Z-c2"
+    },
+    {
+      "cycle": 3,
+      "ok": false,
+      "reason": "no_fillable_candidate"
+    }
+  ],
+  "cycles_completed": 3,
+  "cycles_target": 3,
+  "max_notional_cents": 1000,
+  "run_id": "kalshi-demo-restricted-campaign-20260319T2325Z"
+}
