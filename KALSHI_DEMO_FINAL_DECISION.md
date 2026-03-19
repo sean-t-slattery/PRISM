@@ -1,24 +1,22 @@
 # KALSHI_DEMO_FINAL_DECISION
 
 ## Classification
-`NOT_YET_READY_FOR_GATED_DEMO_WRITE_VALIDATION`
+`LIFECYCLE_RECONCILED_NOT_YET_FILLED_WRITE_READY`
 
 ## Why
-A corrected bounded rerun was executed under full gating controls and produced one real bounded buy submission (~$9.90 target notional), but:
-- buy fill_count remained zero (`immediate_or_cancel` order canceled unfilled)
-- no position was acquired
-- immediate sell-to-flatten could not be exercised because there was nothing to flatten
-
-Given the objective of this pass (entry + confirmed fill/position + immediate sell-to-flatten + coherent post-trade state), evidence remains insufficient for upgrade to `DEMO_INTEGRATION_READY_WITH_GATED_WRITE_PATH`.
+This pass materially reconciled the UI/API mismatch:
+- External UI activity evidence corroborates that PRISM-generated order-placement events occurred on venue.
+- Prior order IDs were mapped to run artifacts and local timestamps with medium/high confidence.
+- API probes showed mixed surface behavior (some order IDs resolvable, others missing/lagged), consistent with observed query-surface lag/fragmentation rather than fake submissions.
+- A minimal diagnostic action on an existing order ID confirmed actionable lifecycle state transitions despite inconsistent list/history visibility.
 
 ## What is now proven
-- Demo auth still works.
-- Gate remains fail-closed and default-off.
-- One real bounded demo buy submission can be executed through gated path.
-- End state in this rerun was safely de-risked (no confirmed open position).
+- The blocker is not order-placement existence.
+- The blocker is not unresolved identifier semantics for known IDs.
+- The blocker is a cross-surface coherence issue (UI/activity + write/cancel acknowledgments vs lagging/incomplete query/list/history surfaces).
 
-## What is not yet proven
-- Coherent filled entry plus immediate sell-to-flatten lifecycle in one bounded cycle.
+## What is still not proven
+- A clean filled-entry + immediate flatten lifecycle in one bounded run with fully coherent post-trade observability.
 
 ## Boundary
 - This does not imply production readiness.

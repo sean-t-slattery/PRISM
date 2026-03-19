@@ -1,0 +1,965 @@
+{
+  "now_utc": "2026-03-19T22:14:40.148838Z",
+  "order_refs": [
+    {
+      "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+      "label": "write_2045",
+      "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+      "submitted_at_utc": "2026-03-19T20:45:00Z",
+      "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG"
+    },
+    {
+      "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+      "label": "write_2050",
+      "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+      "submitted_at_utc": "2026-03-19T20:50:00Z",
+      "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG"
+    },
+    {
+      "client_order_id": "ca06e84f-a5f9-430c-91e6-fd7f17cb1834",
+      "label": "corrected_2126",
+      "order_id": "0b6a4d0a-e5b8-43ea-9d3d-88d4391f47ca",
+      "submitted_at_utc": "2026-03-19T21:26:00Z",
+      "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG"
+    }
+  ],
+  "polls": [
+    {
+      "fills_all": {
+        "cursor": "",
+        "fills": []
+      },
+      "historical_orders": {
+        "cursor": "",
+        "orders": []
+      },
+      "idx": 0,
+      "orders_canceled": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "buy",
+            "client_order_id": "d40be0e5-8e1b-4368-a838-009eaa15c9e4",
+            "created_time": "2026-03-19T21:25:19.773802Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "10.00",
+            "last_update_time": "2026-03-19T21:25:19.773802Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9900",
+            "order_group_id": null,
+            "order_id": "f6bbf6ba-37a3-477a-943a-03dfad6206a0",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0100"
+          },
+          {
+            "action": "buy",
+            "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+            "created_time": "2026-03-19T20:45:20.963899Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T21:04:01.285095Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.5000",
+            "order_group_id": null,
+            "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.5000"
+          }
+        ]
+      },
+      "orders_executed": {
+        "cursor": "",
+        "orders": []
+      },
+      "orders_resting": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "buy",
+            "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+            "created_time": "2026-03-19T20:43:55.917649Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T20:43:55.917649Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.5000",
+            "order_group_id": null,
+            "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+            "remaining_count_fp": "1.00",
+            "side": "no",
+            "status": "resting",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.5000"
+          }
+        ]
+      },
+      "per_order": [
+        {
+          "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "order": {
+              "action": "buy",
+              "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+              "created_time": "2026-03-19T20:43:55.917649Z",
+              "expiration_time": null,
+              "fill_count_fp": "0.00",
+              "initial_count_fp": "1.00",
+              "last_update_time": "2026-03-19T20:43:55.917649Z",
+              "maker_fees_dollars": "0.000000",
+              "maker_fill_cost_dollars": "0.000000",
+              "no_price_dollars": "0.5000",
+              "order_group_id": null,
+              "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+              "remaining_count_fp": "1.00",
+              "side": "no",
+              "status": "resting",
+              "subaccount_number": 0,
+              "taker_fees_dollars": "0.000000",
+              "taker_fill_cost_dollars": "0.000000",
+              "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+              "type": "limit",
+              "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+              "yes_price_dollars": "0.5000"
+            }
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "write_2045",
+          "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef"
+        },
+        {
+          "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "order": {
+              "action": "buy",
+              "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+              "created_time": "2026-03-19T20:45:20.963899Z",
+              "expiration_time": null,
+              "fill_count_fp": "0.00",
+              "initial_count_fp": "1.00",
+              "last_update_time": "2026-03-19T21:04:01.285095Z",
+              "maker_fees_dollars": "0.000000",
+              "maker_fill_cost_dollars": "0.000000",
+              "no_price_dollars": "0.5000",
+              "order_group_id": null,
+              "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+              "remaining_count_fp": "0.00",
+              "side": "no",
+              "status": "canceled",
+              "subaccount_number": 0,
+              "taker_fees_dollars": "0.000000",
+              "taker_fill_cost_dollars": "0.000000",
+              "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+              "type": "limit",
+              "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+              "yes_price_dollars": "0.5000"
+            }
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "write_2050",
+          "order_id": "152b0094-c4ec-4c73-984e-d155134694d5"
+        },
+        {
+          "client_order_id": "ca06e84f-a5f9-430c-91e6-fd7f17cb1834",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "error": "HTTP error 404 for GET /portfolio/orders/0b6a4d0a-e5b8-43ea-9d3d-88d4391f47ca body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "corrected_2126",
+          "order_id": "0b6a4d0a-e5b8-43ea-9d3d-88d4391f47ca"
+        }
+      ],
+      "positions_ticker": {
+        "cursor": "",
+        "event_positions": [
+          {
+            "event_exposure_dollars": "0.000000",
+            "event_ticker": "KXVALORANTGAME-26MAR20BLGJDG",
+            "fees_paid_dollars": "0.000000",
+            "realized_pnl_dollars": "0.000000",
+            "total_cost_dollars": "0.000000",
+            "total_cost_shares_fp": "0.00"
+          }
+        ],
+        "market_positions": [
+          {
+            "fees_paid_dollars": "0.000000",
+            "last_updated_ts": "2026-03-19T20:43:55.917777Z",
+            "market_exposure_dollars": "0.000000",
+            "position_fp": "0.00",
+            "realized_pnl_dollars": "0.000000",
+            "resting_orders_count": 0,
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "total_traded_dollars": "0.000000"
+          }
+        ]
+      },
+      "ts_utc": "2026-03-19T22:14:40.148863Z",
+      "user_data_timestamp": {
+        "as_of_time": "2026-03-19T22:14:40.383476Z"
+      }
+    },
+    {
+      "fills_all": {
+        "cursor": "",
+        "fills": []
+      },
+      "historical_orders": {
+        "cursor": "",
+        "orders": []
+      },
+      "idx": 1,
+      "orders_canceled": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "buy",
+            "client_order_id": "d40be0e5-8e1b-4368-a838-009eaa15c9e4",
+            "created_time": "2026-03-19T21:25:19.773802Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "10.00",
+            "last_update_time": "2026-03-19T21:25:19.773802Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9900",
+            "order_group_id": null,
+            "order_id": "f6bbf6ba-37a3-477a-943a-03dfad6206a0",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0100"
+          },
+          {
+            "action": "buy",
+            "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+            "created_time": "2026-03-19T20:45:20.963899Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T21:04:01.285095Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.5000",
+            "order_group_id": null,
+            "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.5000"
+          }
+        ]
+      },
+      "orders_executed": {
+        "cursor": "",
+        "orders": []
+      },
+      "orders_resting": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "buy",
+            "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+            "created_time": "2026-03-19T20:43:55.917649Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T20:43:55.917649Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.5000",
+            "order_group_id": null,
+            "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+            "remaining_count_fp": "1.00",
+            "side": "no",
+            "status": "resting",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.5000"
+          }
+        ]
+      },
+      "per_order": [
+        {
+          "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "order": {
+              "action": "buy",
+              "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+              "created_time": "2026-03-19T20:43:55.917649Z",
+              "expiration_time": null,
+              "fill_count_fp": "0.00",
+              "initial_count_fp": "1.00",
+              "last_update_time": "2026-03-19T20:43:55.917649Z",
+              "maker_fees_dollars": "0.000000",
+              "maker_fill_cost_dollars": "0.000000",
+              "no_price_dollars": "0.5000",
+              "order_group_id": null,
+              "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+              "remaining_count_fp": "1.00",
+              "side": "no",
+              "status": "resting",
+              "subaccount_number": 0,
+              "taker_fees_dollars": "0.000000",
+              "taker_fill_cost_dollars": "0.000000",
+              "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+              "type": "limit",
+              "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+              "yes_price_dollars": "0.5000"
+            }
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "write_2045",
+          "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef"
+        },
+        {
+          "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "order": {
+              "action": "buy",
+              "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+              "created_time": "2026-03-19T20:45:20.963899Z",
+              "expiration_time": null,
+              "fill_count_fp": "0.00",
+              "initial_count_fp": "1.00",
+              "last_update_time": "2026-03-19T21:04:01.285095Z",
+              "maker_fees_dollars": "0.000000",
+              "maker_fill_cost_dollars": "0.000000",
+              "no_price_dollars": "0.5000",
+              "order_group_id": null,
+              "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+              "remaining_count_fp": "0.00",
+              "side": "no",
+              "status": "canceled",
+              "subaccount_number": 0,
+              "taker_fees_dollars": "0.000000",
+              "taker_fill_cost_dollars": "0.000000",
+              "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+              "type": "limit",
+              "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+              "yes_price_dollars": "0.5000"
+            }
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "write_2050",
+          "order_id": "152b0094-c4ec-4c73-984e-d155134694d5"
+        },
+        {
+          "client_order_id": "ca06e84f-a5f9-430c-91e6-fd7f17cb1834",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "error": "HTTP error 404 for GET /portfolio/orders/0b6a4d0a-e5b8-43ea-9d3d-88d4391f47ca body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "corrected_2126",
+          "order_id": "0b6a4d0a-e5b8-43ea-9d3d-88d4391f47ca"
+        }
+      ],
+      "positions_ticker": {
+        "cursor": "",
+        "event_positions": [
+          {
+            "event_exposure_dollars": "0.000000",
+            "event_ticker": "KXVALORANTGAME-26MAR20BLGJDG",
+            "fees_paid_dollars": "0.000000",
+            "realized_pnl_dollars": "0.000000",
+            "total_cost_dollars": "0.000000",
+            "total_cost_shares_fp": "0.00"
+          }
+        ],
+        "market_positions": [
+          {
+            "fees_paid_dollars": "0.000000",
+            "last_updated_ts": "2026-03-19T20:43:55.917777Z",
+            "market_exposure_dollars": "0.000000",
+            "position_fp": "0.00",
+            "realized_pnl_dollars": "0.000000",
+            "resting_orders_count": 0,
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "total_traded_dollars": "0.000000"
+          }
+        ]
+      },
+      "ts_utc": "2026-03-19T22:14:45.540045Z",
+      "user_data_timestamp": {
+        "as_of_time": "2026-03-19T22:14:45.587448Z"
+      }
+    },
+    {
+      "fills_all": {
+        "cursor": "",
+        "fills": []
+      },
+      "historical_orders": {
+        "cursor": "",
+        "orders": []
+      },
+      "idx": 2,
+      "orders_canceled": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "buy",
+            "client_order_id": "d40be0e5-8e1b-4368-a838-009eaa15c9e4",
+            "created_time": "2026-03-19T21:25:19.773802Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "10.00",
+            "last_update_time": "2026-03-19T21:25:19.773802Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9900",
+            "order_group_id": null,
+            "order_id": "f6bbf6ba-37a3-477a-943a-03dfad6206a0",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0100"
+          },
+          {
+            "action": "buy",
+            "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+            "created_time": "2026-03-19T20:45:20.963899Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T21:04:01.285095Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.5000",
+            "order_group_id": null,
+            "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.5000"
+          }
+        ]
+      },
+      "orders_executed": {
+        "cursor": "",
+        "orders": []
+      },
+      "orders_resting": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "buy",
+            "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+            "created_time": "2026-03-19T20:43:55.917649Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T20:43:55.917649Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.5000",
+            "order_group_id": null,
+            "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+            "remaining_count_fp": "1.00",
+            "side": "no",
+            "status": "resting",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.5000"
+          }
+        ]
+      },
+      "per_order": [
+        {
+          "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "order": {
+              "action": "buy",
+              "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+              "created_time": "2026-03-19T20:43:55.917649Z",
+              "expiration_time": null,
+              "fill_count_fp": "0.00",
+              "initial_count_fp": "1.00",
+              "last_update_time": "2026-03-19T20:43:55.917649Z",
+              "maker_fees_dollars": "0.000000",
+              "maker_fill_cost_dollars": "0.000000",
+              "no_price_dollars": "0.5000",
+              "order_group_id": null,
+              "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+              "remaining_count_fp": "1.00",
+              "side": "no",
+              "status": "resting",
+              "subaccount_number": 0,
+              "taker_fees_dollars": "0.000000",
+              "taker_fill_cost_dollars": "0.000000",
+              "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+              "type": "limit",
+              "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+              "yes_price_dollars": "0.5000"
+            }
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "write_2045",
+          "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef"
+        },
+        {
+          "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "order": {
+              "action": "buy",
+              "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+              "created_time": "2026-03-19T20:45:20.963899Z",
+              "expiration_time": null,
+              "fill_count_fp": "0.00",
+              "initial_count_fp": "1.00",
+              "last_update_time": "2026-03-19T21:04:01.285095Z",
+              "maker_fees_dollars": "0.000000",
+              "maker_fill_cost_dollars": "0.000000",
+              "no_price_dollars": "0.5000",
+              "order_group_id": null,
+              "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+              "remaining_count_fp": "0.00",
+              "side": "no",
+              "status": "canceled",
+              "subaccount_number": 0,
+              "taker_fees_dollars": "0.000000",
+              "taker_fill_cost_dollars": "0.000000",
+              "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+              "type": "limit",
+              "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+              "yes_price_dollars": "0.5000"
+            }
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "write_2050",
+          "order_id": "152b0094-c4ec-4c73-984e-d155134694d5"
+        },
+        {
+          "client_order_id": "ca06e84f-a5f9-430c-91e6-fd7f17cb1834",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "error": "HTTP error 404 for GET /portfolio/orders/0b6a4d0a-e5b8-43ea-9d3d-88d4391f47ca body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "corrected_2126",
+          "order_id": "0b6a4d0a-e5b8-43ea-9d3d-88d4391f47ca"
+        }
+      ],
+      "positions_ticker": {
+        "cursor": "",
+        "event_positions": [
+          {
+            "event_exposure_dollars": "0.000000",
+            "event_ticker": "KXVALORANTGAME-26MAR20BLGJDG",
+            "fees_paid_dollars": "0.000000",
+            "realized_pnl_dollars": "0.000000",
+            "total_cost_dollars": "0.000000",
+            "total_cost_shares_fp": "0.00"
+          }
+        ],
+        "market_positions": [
+          {
+            "fees_paid_dollars": "0.000000",
+            "last_updated_ts": "2026-03-19T20:43:55.917777Z",
+            "market_exposure_dollars": "0.000000",
+            "position_fp": "0.00",
+            "realized_pnl_dollars": "0.000000",
+            "resting_orders_count": 0,
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "total_traded_dollars": "0.000000"
+          }
+        ]
+      },
+      "ts_utc": "2026-03-19T22:14:50.488989Z",
+      "user_data_timestamp": {
+        "as_of_time": "2026-03-19T22:14:50.684073Z"
+      }
+    },
+    {
+      "fills_all": {
+        "cursor": "",
+        "fills": []
+      },
+      "historical_orders": {
+        "cursor": "",
+        "orders": []
+      },
+      "idx": 3,
+      "orders_canceled": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "buy",
+            "client_order_id": "d40be0e5-8e1b-4368-a838-009eaa15c9e4",
+            "created_time": "2026-03-19T21:25:19.773802Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "10.00",
+            "last_update_time": "2026-03-19T21:25:19.773802Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9900",
+            "order_group_id": null,
+            "order_id": "f6bbf6ba-37a3-477a-943a-03dfad6206a0",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0100"
+          },
+          {
+            "action": "buy",
+            "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+            "created_time": "2026-03-19T20:45:20.963899Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T21:04:01.285095Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.5000",
+            "order_group_id": null,
+            "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.5000"
+          }
+        ]
+      },
+      "orders_executed": {
+        "cursor": "",
+        "orders": []
+      },
+      "orders_resting": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "buy",
+            "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+            "created_time": "2026-03-19T20:43:55.917649Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T20:43:55.917649Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.5000",
+            "order_group_id": null,
+            "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+            "remaining_count_fp": "1.00",
+            "side": "no",
+            "status": "resting",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.5000"
+          }
+        ]
+      },
+      "per_order": [
+        {
+          "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "order": {
+              "action": "buy",
+              "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+              "created_time": "2026-03-19T20:43:55.917649Z",
+              "expiration_time": null,
+              "fill_count_fp": "0.00",
+              "initial_count_fp": "1.00",
+              "last_update_time": "2026-03-19T20:43:55.917649Z",
+              "maker_fees_dollars": "0.000000",
+              "maker_fill_cost_dollars": "0.000000",
+              "no_price_dollars": "0.5000",
+              "order_group_id": null,
+              "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+              "remaining_count_fp": "1.00",
+              "side": "no",
+              "status": "resting",
+              "subaccount_number": 0,
+              "taker_fees_dollars": "0.000000",
+              "taker_fill_cost_dollars": "0.000000",
+              "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+              "type": "limit",
+              "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+              "yes_price_dollars": "0.5000"
+            }
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "write_2045",
+          "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef"
+        },
+        {
+          "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "order": {
+              "action": "buy",
+              "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+              "created_time": "2026-03-19T20:45:20.963899Z",
+              "expiration_time": null,
+              "fill_count_fp": "0.00",
+              "initial_count_fp": "1.00",
+              "last_update_time": "2026-03-19T21:04:01.285095Z",
+              "maker_fees_dollars": "0.000000",
+              "maker_fill_cost_dollars": "0.000000",
+              "no_price_dollars": "0.5000",
+              "order_group_id": null,
+              "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+              "remaining_count_fp": "0.00",
+              "side": "no",
+              "status": "canceled",
+              "subaccount_number": 0,
+              "taker_fees_dollars": "0.000000",
+              "taker_fill_cost_dollars": "0.000000",
+              "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+              "type": "limit",
+              "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+              "yes_price_dollars": "0.5000"
+            }
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "write_2050",
+          "order_id": "152b0094-c4ec-4c73-984e-d155134694d5"
+        },
+        {
+          "client_order_id": "ca06e84f-a5f9-430c-91e6-fd7f17cb1834",
+          "fills_by_order": {
+            "cursor": "",
+            "fills": []
+          },
+          "get_order": {
+            "error": "HTTP error 404 for GET /portfolio/orders/0b6a4d0a-e5b8-43ea-9d3d-88d4391f47ca body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+          },
+          "hist_by_client": {
+            "cursor": "",
+            "orders": []
+          },
+          "hist_by_ticker": {
+            "cursor": "",
+            "orders": []
+          },
+          "label": "corrected_2126",
+          "order_id": "0b6a4d0a-e5b8-43ea-9d3d-88d4391f47ca"
+        }
+      ],
+      "positions_ticker": {
+        "cursor": "",
+        "event_positions": [
+          {
+            "event_exposure_dollars": "0.000000",
+            "event_ticker": "KXVALORANTGAME-26MAR20BLGJDG",
+            "fees_paid_dollars": "0.000000",
+            "realized_pnl_dollars": "0.000000",
+            "total_cost_dollars": "0.000000",
+            "total_cost_shares_fp": "0.00"
+          }
+        ],
+        "market_positions": [
+          {
+            "fees_paid_dollars": "0.000000",
+            "last_updated_ts": "2026-03-19T20:43:55.917777Z",
+            "market_exposure_dollars": "0.000000",
+            "position_fp": "0.00",
+            "realized_pnl_dollars": "0.000000",
+            "resting_orders_count": 0,
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "total_traded_dollars": "0.000000"
+          }
+        ]
+      },
+      "ts_utc": "2026-03-19T22:14:55.628832Z",
+      "user_data_timestamp": {
+        "as_of_time": "2026-03-19T22:14:55.784866Z"
+      }
+    }
+  ],
+  "run_id": "kalshi-demo-ui-api-reconcile-20260319T2218Z"
+}

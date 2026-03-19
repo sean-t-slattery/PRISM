@@ -3,11 +3,16 @@
 ## Scope
 Kalshi DEMO integration operations for PRISM. Not production authorization.
 
-## Current status after corrected bounded rerun
+## Current state
 - Read-only demo integration: ready.
-- Corrected bounded write rerun executed with one real bounded buy submission.
-- Buy did not fill; therefore immediate sell-to-flatten was not executed.
-- Write-path readiness remains not yet upgraded.
+- UI/API reconciliation: substantially resolved for order-placement event mapping.
+- Filled entry + immediate flatten proof: still pending a future bounded rerun.
+
+## Key reconciliation takeaways
+1. UI "Order Placed" corroborates that prior PRISM submissions created real venue activity.
+2. REST query/list/historical/fills surfaces can lag or behave inconsistently relative to write/cancel acknowledgments.
+3. Corrected cancel contract remains `DELETE /portfolio/orders/{order_id}`.
+4. For strongest immediate lifecycle evidence in future write validation, include websocket/live-event capture.
 
 ## Required environment (local only)
 - `KALSHI_ENV=demo`
@@ -15,30 +20,12 @@ Kalshi DEMO integration operations for PRISM. Not production authorization.
 - `KALSHI_DEMO_API_KEY_ID=<demo key id>`
 - `KALSHI_DEMO_PRIVATE_KEY_PATH=<local untracked pem path>`
 
-## Write gate requirements
-Any write-capable action requires all:
+## Write gate requirements (any write-capable action)
 - `KALSHI_ENV=demo`
 - `KALSHI_DEMO_WRITE_ENABLE=1`
 - explicit `--execute`
 - approval token match
 - bounded order constraints
-
-## Corrected lifecycle contracts
-- Create order: `POST /portfolio/orders`
-- Get order: `GET /portfolio/orders/{order_id}`
-- Get orders: `GET /portfolio/orders`
-- Historical orders: `GET /historical/orders`
-- Fills: `GET /portfolio/fills`
-- Cancel order: `DELETE /portfolio/orders/{order_id}`
-- Decrease order: `POST /portfolio/orders/{order_id}/decrease`
-
-## Corrected rerun command (single cycle)
-```bash
-python3 scripts/kalshi/run_demo_corrected_trade_cycle.py \
-  --run-id <RUN_ID> --ticker <TICKER> --side no \
-  --buy-count 10 --buy-price 99 --sell-price 1 \
-  --execute --approval-token <TOKEN>
-```
 
 ## Boundary
 - Demo readiness is not production readiness.

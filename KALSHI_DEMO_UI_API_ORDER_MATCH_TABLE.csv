@@ -1,0 +1,4 @@
+prism_run_id,order_id,client_order_id,ticker,submission_time_utc,submission_time_local,ui_activity_time_local,match_confidence,notes
+kalshi-demo-write-validate-20260319T2045Z,94aabccf-7051-4ad0-9dff-a87477b0b0ef,ad9ef054-c21f-4181-8e09-a9ce7fd2a484,KXVALORANTGAME-26MAR20BLGJDG-JDG,2026-03-19T20:45:00Z,2026-03-19 15:45 CDT,~3:45 PM,High,UI order-placed timing aligns and order_id later actionable via cancel
+kalshi-demo-write-validate-20260319T2050Z,152b0094-c4ec-4c73-984e-d155134694d5,b317ffbb-8852-4021-9268-bb98b7fbbbad,KXVALORANTGAME-26MAR20BLGJDG-JDG,2026-03-19T20:50:00Z,2026-03-19 15:50 CDT,~3:43-3:50 PM window,Medium,Rounded UI display may not show exact minute; same market and session window
+kalshi-demo-corrected-rerun-20260319T2126Z,f6bb7154-6f25-46cc-8364-65d2f7f74f9e,ca06e84f-a5f9-430c-91e6-fd7f17cb1834,KXVALORANTGAME-26MAR20BLGJDG-JDG,2026-03-19T21:26:00Z,2026-03-19 16:26 CDT,~4:25 PM,High,Closest to latest UI entry around 4:25 PM

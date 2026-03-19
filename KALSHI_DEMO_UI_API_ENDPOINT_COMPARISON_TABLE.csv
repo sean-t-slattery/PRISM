@@ -1,0 +1,10 @@
+surface_family,purpose,official_endpoint,prior_behavior_observed,this_pass_reconciliation
+write_ack,order placement,POST /portfolio/orders,returns order object/order_id,authoritative for placement acknowledgment
+single_order_lookup,order state lookup,GET /portfolio/orders/{order_id},sometimes 404 on query-exchange despite known order_id,susceptible to lag/surface split
+current_orders,open/canceled/executed lists,GET /portfolio/orders,often empty for known submitted ids at probe time,not sufficient alone for recent-placement proof
+historical_orders,non-current order history,GET /historical/orders,often empty during probe windows,may lag or omit very recent entries
+fills,execution fills,GET /portfolio/fills,empty for investigated IDs,does not refute placement-only events
+positions,current exposure,GET /portfolio/positions,empty for investigated ticker in probes,consistent with unfilled/canceled events
+user_data_timestamp,query freshness marker,GET /exchange/user_data_timestamp,as_of_time lagged wall-clock by large margin,strong indicator of read-surface lag
+cancel,cleanup action,DELETE /portfolio/orders/{order_id},worked on known order_id even when lookup/list were inconsistent,confirms order_id reality and contract correctness
+decrease,size reduction action,POST /portfolio/orders/{order_id}/decrease,not_found after cancellation,valid but state-dependent cleanup path

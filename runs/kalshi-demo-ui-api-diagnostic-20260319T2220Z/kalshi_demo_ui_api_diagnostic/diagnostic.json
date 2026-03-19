@@ -1,0 +1,172 @@
+{
+  "actions": [
+    {
+      "label": "pre_get",
+      "method": "GET",
+      "ok": true,
+      "path": "/portfolio/orders/94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+      "response": {
+        "order": {
+          "action": "buy",
+          "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+          "created_time": "2026-03-19T20:43:55.917649Z",
+          "expiration_time": null,
+          "fill_count_fp": "0.00",
+          "initial_count_fp": "1.00",
+          "last_update_time": "2026-03-19T20:43:55.917649Z",
+          "maker_fees_dollars": "0.000000",
+          "maker_fill_cost_dollars": "0.000000",
+          "no_price_dollars": "0.5000",
+          "order_group_id": null,
+          "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+          "remaining_count_fp": "1.00",
+          "side": "no",
+          "status": "resting",
+          "subaccount_number": 0,
+          "taker_fees_dollars": "0.000000",
+          "taker_fill_cost_dollars": "0.000000",
+          "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+          "type": "limit",
+          "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+          "yes_price_dollars": "0.5000"
+        }
+      }
+    },
+    {
+      "label": "cancel",
+      "method": "DELETE",
+      "ok": true,
+      "path": "/portfolio/orders/94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+      "response": {
+        "order": {
+          "action": "buy",
+          "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+          "created_time": "2026-03-19T20:43:55.917649Z",
+          "expiration_time": null,
+          "fill_count_fp": "0.00",
+          "initial_count_fp": "1.00",
+          "last_update_time": "2026-03-19T22:16:12.855657Z",
+          "maker_fees_dollars": "0.000000",
+          "maker_fill_cost_dollars": "0.000000",
+          "no_price_dollars": "0.5000",
+          "order_group_id": null,
+          "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+          "remaining_count_fp": "0.00",
+          "side": "no",
+          "status": "canceled",
+          "subaccount_number": 0,
+          "taker_fees_dollars": "0.000000",
+          "taker_fill_cost_dollars": "0.000000",
+          "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+          "type": "limit",
+          "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+          "yes_price_dollars": "0.5000"
+        },
+        "reduced_by_fp": "1.00"
+      }
+    },
+    {
+      "label": "post_get",
+      "method": "GET",
+      "ok": true,
+      "path": "/portfolio/orders/94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+      "response": {
+        "order": {
+          "action": "buy",
+          "client_order_id": "ad9ef054-c21f-4181-8e09-a9ce7fd2a484",
+          "created_time": "2026-03-19T20:43:55.917649Z",
+          "expiration_time": null,
+          "fill_count_fp": "0.00",
+          "initial_count_fp": "1.00",
+          "last_update_time": "2026-03-19T20:43:55.917649Z",
+          "maker_fees_dollars": "0.000000",
+          "maker_fill_cost_dollars": "0.000000",
+          "no_price_dollars": "0.5000",
+          "order_group_id": null,
+          "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+          "remaining_count_fp": "1.00",
+          "side": "no",
+          "status": "resting",
+          "subaccount_number": 0,
+          "taker_fees_dollars": "0.000000",
+          "taker_fill_cost_dollars": "0.000000",
+          "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+          "type": "limit",
+          "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+          "yes_price_dollars": "0.5000"
+        }
+      }
+    },
+    {
+      "label": "orders_canceled",
+      "method": "GET",
+      "ok": true,
+      "path": "/portfolio/orders",
+      "response": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "buy",
+            "client_order_id": "d40be0e5-8e1b-4368-a838-009eaa15c9e4",
+            "created_time": "2026-03-19T21:25:19.773802Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "10.00",
+            "last_update_time": "2026-03-19T21:25:19.773802Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9900",
+            "order_group_id": null,
+            "order_id": "f6bbf6ba-37a3-477a-943a-03dfad6206a0",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0100"
+          },
+          {
+            "action": "buy",
+            "client_order_id": "b317ffbb-8852-4021-9268-bb98b7fbbbad",
+            "created_time": "2026-03-19T20:45:20.963899Z",
+            "expiration_time": null,
+            "fill_count_fp": "0.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T21:04:01.285095Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.5000",
+            "order_group_id": null,
+            "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+            "remaining_count_fp": "0.00",
+            "side": "no",
+            "status": "canceled",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.000000",
+            "taker_fill_cost_dollars": "0.000000",
+            "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.5000"
+          }
+        ]
+      }
+    },
+    {
+      "label": "historical",
+      "method": "GET",
+      "ok": true,
+      "path": "/historical/orders",
+      "response": {
+        "cursor": "",
+        "orders": []
+      }
+    }
+  ],
+  "order_id": "94aabccf-7051-4ad0-9dff-a87477b0b0ef",
+  "run_id": "kalshi-demo-ui-api-diagnostic-20260319T2220Z"
+}
