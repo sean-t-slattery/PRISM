@@ -1,0 +1,8 @@
+dashboard_panel,state_signal,canonical_source_path,mode,notes
+scheduled_cycle_health,phase18_run_status,PAPER_RUN_MANIFEST.json,run-backed,"success/failure and trigger source"
+monitor_state,phase20_global_action,runs/phase20_reliability/*/decision.json,run-backed,"WARN/ALERT/SAFE_STOP/DEGRADE"
+lifecycle_transitions,phase21_transition_events,runs/phase21_lifecycle/*/lifecycle_transitions.csv,run-backed,"demote/quarantine transitions"
+validation_window_status,phase22_acceptance_mode,Phase 22/PHASE22_ACCEPTANCE_REVIEW.md,document-backed,"accepted under constraint-aware emulation-equivalent mode"
+signoff_state,phase23_signoff_matrix,Phase 23/PHASE23_SIGNOFF_MATRIX.csv,document-backed,"all signoffs explicit with caveats retained"
+preapproval_gate_state,phase24_gate_semantics,Phase 24/PHASE24_PREAPPROVAL_GATE_SPEC.md,document-backed,"GO bounded to preapproval-only"
+paper_only_boundary,boundary_banner,Phase 24/PHASE24_APPROVAL_REQUIRED_BANNER_SPEC.md,policy-backed,"always visible in operator brief panel"

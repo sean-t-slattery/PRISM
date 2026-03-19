@@ -4,9 +4,11 @@
 Cross-phase conformance check for Phase 18 and 20–24 governance + core phase artifacts.
 
 ## Missing items (hard findings)
-1. `Phase 22/PHASE22_CONSTRAINT_AWARE_ACCEPTANCE_AMENDMENT.md` — **MISSING**
-   - Impact: authoritative adaptation reference required by Phase 22 governance spec cannot be satisfied yet.
-   - Governance effect: Phase 22 should remain conservative/provisional for final-acceptance interpretation.
+- None in canonical Phase 18/20/21/22/23/24 governance-spec deliverable paths as of this refresh.
+
+## Resolved previously stale finding
+- `Phase 22/PHASE22_CONSTRAINT_AWARE_ACCEPTANCE_AMENDMENT.md` is present and now treated as canonical.
+- Canonical interpretation source: `PHASE22_CANONICAL_INTERPRETATION_NOTE.md`.
 
 ## Relocated or duplicate-staging observations (non-blocking)
 - Export staging mirrors exist under `exports/phase18_24_artifacts_*/staging/...`.

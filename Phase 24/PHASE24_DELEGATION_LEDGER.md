@@ -12,3 +12,9 @@
 | Ops readiness verification | PRISM-ops | kill-switch proof, heartbeat status, runbook ack | P0 | pending |
 | Compliance checkpoint | PRISM-compliance | compliance signoff record | P0 | pending |
 | Monitoring review | PRISM-sre | incident count evidence, freshness attestations | P1 | pending |
+
+## 2026-03-19 semantic hardening refresh
+| workstream | delegated_to | required_artifacts | priority | status |
+|---|---|---|---|---|
+| GO semantics hardening | PRISM-governance | `PHASE24_SEMANTIC_HARDENING_NOTE.md`, updated gate spec/template | P0 | complete |
+| Operator boundary visibility | PRISM-dashboard | `PHASE17_24_OPERATOR_BRIEF_PANEL_SPEC.md` | P1 | complete |

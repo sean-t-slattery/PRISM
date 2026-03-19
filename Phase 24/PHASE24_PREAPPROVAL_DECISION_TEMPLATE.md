@@ -8,6 +8,8 @@
 - decision: GO | NO-GO
 - scope: pre-approval only
 - authorization_granted: false
+- go_means_preapproval_only: true
+- explicit_user_live_approval_received: false
 
 ## Rule Evaluation Summary
 - rules_total:

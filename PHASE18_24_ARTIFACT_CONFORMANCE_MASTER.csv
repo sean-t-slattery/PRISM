@@ -30,7 +30,7 @@ phase,artifact_path,artifact_type,required_by,status,notes
 21,Phase 21/PHASE21_AUTOMATION_EXECUTION_PROOF.md,phase_artifact,phase21_contract,PRESENT,
 21,Phase 21/PHASE21_DELEGATION_LEDGER.md,phase_artifact,phase21_contract,PRESENT,
 22,Governance/PHASE22_GOVERNANCE_SPEC.md,governance_spec,phase22_contract,PRESENT,Created to complete governance lane
-22,Phase 22/PHASE22_CONSTRAINT_AWARE_ACCEPTANCE_AMENDMENT.md,authoritative_adaptation,phase22_contract,MISSING,Required as authoritative adaptation reference
+22,Phase 22/PHASE22_CONSTRAINT_AWARE_ACCEPTANCE_AMENDMENT.md,authoritative_adaptation,phase22_contract,PRESENT,Authoritative adaptation present and referenced by PHASE22_CANONICAL_INTERPRETATION_NOTE.md
 22,Phase 22/PHASE22_VALIDATION_WINDOW_SPEC.md,phase_artifact,phase22_contract,PRESENT,
 22,Phase 22/PHASE22_LONG_HORIZON_RUN_LOG.csv,phase_artifact,phase22_contract,PRESENT,
 22,Phase 22/PHASE22_LONG_HORIZON_PNL_REPORT.md,phase_artifact,phase22_contract,PRESENT,

@@ -32,3 +32,10 @@ Define a fail-closed governance gate for **restricted live-pilot pre-approval on
 - Blocking register: `PHASE24_BLOCKING_CONDITIONS_REGISTER.csv`
 - Checker: `scripts/phase24/check_preapproval_gate.py`
 - Demo outputs: `runs/phase24_preapproval/fixture-demo/`
+
+
+## GO semantics bound
+- `GO` means only that the **pre-approval package** is complete for restricted pilot review.
+- `GO` does **not** grant live routing/trade authorization.
+- Explicit user approval is still required before any live action.
+- Interpretation reference: `PHASE22_CANONICAL_INTERPRETATION_NOTE.md` and `Phase 23/PHASE23_SIGNOFF_INTERPRETATION_NOTE.md`.

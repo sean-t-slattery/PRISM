@@ -1,7 +1,7 @@
 {
   "description": "Straight-through BUY fills without replay duplicates",
   "reconciliation": {
-    "checked_at": "2026-03-14T22:36:11.217881+00:00",
+    "checked_at": "2026-03-19T13:06:41.208580+00:00",
     "mismatch_count": 0,
     "mismatches": [],
     "status": "PASS",
@@ -16,7 +16,7 @@
     "applied_fills": 2,
     "fills_total": 2,
     "ledger": {
-      "as_of_ts": "2026-03-14T22:36:11.213894+00:00",
+      "as_of_ts": "2026-03-19T13:06:41.204515+00:00",
       "cash": 997.78,
       "realized_pnl": 0.0,
       "reserved": 0.0,
@@ -25,7 +25,7 @@
       "unrealized_pnl": 0.0
     },
     "position_book": {
-      "as_of_ts": "2026-03-14T22:36:11.215736+00:00",
+      "as_of_ts": "2026-03-19T13:06:41.206408+00:00",
       "avg_cost_by_market": {
         "MKT-N-YES": 0.434
       },

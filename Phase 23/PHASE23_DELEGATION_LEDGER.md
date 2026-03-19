@@ -20,3 +20,7 @@ Track who may perform Phase 23 paper-packet actions and who must approve higher-
 
 ## Delegation guardrail
 Delegation in Phase 23 is **paper-operations only**. Delegates may prepare, validate, and recommend; they may not authorize live execution.
+
+## 2026-03-19 interpretation addendum
+- Added explicit interpretation authority artifact: `PHASE23_SIGNOFF_INTERPRETATION_NOTE.md`.
+- Signoff matrix notes updated to preserve caveat semantics and prevent live-authorization misread.

@@ -7,6 +7,8 @@
 This packet certifies only paper-mode readiness based on existing repository artifacts. It does **not** grant live-trading readiness, broker connectivity, or trade placement authority.
 
 ## 1.1) Owner signoff status (Phase 23)
+Interpretation reference: `PHASE23_SIGNOFF_INTERPRETATION_NOTE.md`
+
 All required signoff rows are now marked `Signed-Off` in `PHASE23_SIGNOFF_MATRIX.csv` via:
 - `PHASE23_PACKET_COMPILER_SIGNOFF.md` (Approve with caveat)
 - `PHASE23_RISK_OWNER_SIGNOFF.md` (Approve with caveat)

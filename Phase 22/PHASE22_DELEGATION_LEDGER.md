@@ -29,3 +29,9 @@ python scripts/phase22/compute_stage10_pnl_drawdown.py
 
 ## Risk Posture
 Conservative and non-overclaiming: all long-horizon conclusions marked provisional pending true multi-week paper evidence.
+
+## 2026-03-19 interpretation hardening addendum
+- Added canonical interpretation harmonization references:
+  - `PHASE22_CANONICAL_INTERPRETATION_NOTE.md`
+  - `PHASE22_ACCEPTANCE_REFERENCE_INDEX.csv`
+- Prior stale missing-artifact statements superseded via `PHASE18_24_STALE_REPORT_SUPERSESSION_TABLE.csv`.

@@ -1,0 +1,4 @@
+stale_artifact_path,stale_claim,authoritative_replacement_path,supercession_action,superceded_at_utc,notes
+PHASE18_24_ARTIFACT_CONFORMANCE_MASTER.csv,"Phase 22 amendment marked MISSING",PHASE18_24_ARTIFACT_CONFORMANCE_MASTER.csv,"Row corrected to PRESENT with verification note",2026-03-19T13:00:00Z,Canonical conformance corrected
+PHASE18_24_MISSING_OR_RELOCATED_ITEMS_REPORT.md,"Phase 22 amendment listed as hard missing",PHASE18_24_MISSING_OR_RELOCATED_ITEMS_REPORT.md,"Missing section replaced with no-hard-missing statement",2026-03-19T13:00:00Z,Now references canonical interpretation note
+PHASE18_24_CLOSURE_BUNDLE_INDEX.md,"Known blocker says Phase22 amendment missing",PHASE18_24_CLOSURE_BUNDLE_INDEX.md,"Gate note updated to resolved + interpretation pointer",2026-03-19T13:00:00Z,Removes stale blocker ambiguity
