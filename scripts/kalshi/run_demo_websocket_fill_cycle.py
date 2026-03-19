@@ -68,6 +68,8 @@ def main() -> None:
     p.add_argument("--ticker", required=True)
     p.add_argument("--side", default="no", choices=["yes", "no"])
     p.add_argument("--count", type=int, default=10)
+    p.add_argument("--buy-type", default="limit", choices=["limit", "market"])
+    p.add_argument("--sell-type", default="limit", choices=["limit", "market"])
     p.add_argument("--buy-price", type=int, default=99)
     p.add_argument("--sell-price", type=int, default=1)
     p.add_argument("--execute", action="store_true")
@@ -78,12 +80,13 @@ def main() -> None:
     run_dir = Path(args.out_root) / args.run_id / "kalshi_demo_ws_fill_cycle"
     run_dir.mkdir(parents=True, exist_ok=True)
 
+    approx_notional = args.count * args.buy_price if args.buy_type == "limit" else 1000
     checks = {
         "env_demo": os.environ.get("KALSHI_ENV", "").strip().lower() == "demo",
         "write_enable": os.environ.get("KALSHI_DEMO_WRITE_ENABLE", "0") == "1",
         "execute": bool(args.execute),
         "token_match": bool(os.environ.get("KALSHI_DEMO_WRITE_APPROVAL_TOKEN", "")) and args.approval_token == os.environ.get("KALSHI_DEMO_WRITE_APPROVAL_TOKEN", ""),
-        "bounded_notional": args.count * args.buy_price <= 1000,
+        "bounded_notional": approx_notional <= 1000,
     }
 
     out: Dict[str, Any] = {
@@ -91,9 +94,11 @@ def main() -> None:
         "ticker": args.ticker,
         "side": args.side,
         "count": args.count,
+        "buy_type": args.buy_type,
+        "sell_type": args.sell_type,
         "buy_price": args.buy_price,
         "sell_price": args.sell_price,
-        "buy_notional_cents": args.count * args.buy_price,
+        "buy_notional_cents": (args.count * args.buy_price) if args.buy_type == "limit" else 1000,
         "gate_checks": checks,
         "ws_probe": ws_probe(args.ticker),
         "pre": {},
@@ -117,15 +122,16 @@ def main() -> None:
     buy_payload = {
         "ticker": args.ticker,
         "client_order_id": str(uuid.uuid4()),
-        "type": "limit",
-        "time_in_force": "good_till_cancelled",
+        "type": args.buy_type,
+        "time_in_force": "good_till_cancelled" if args.buy_type == "limit" else "fill_or_kill",
         "action": "buy",
         "side": args.side,
-        "count": args.count,
-        "yes_price": args.buy_price if args.side == "yes" else None,
-        "no_price": args.buy_price if args.side == "no" else None,
+        "count": args.count if args.buy_type == "limit" else None,
+        "yes_price": args.buy_price if (args.side == "yes" and args.buy_type == "limit") else None,
+        "no_price": args.buy_price if (args.side == "no" and args.buy_type == "limit") else None,
+        "buy_max_cost": 1000 if args.buy_type == "market" else None,
     }
-    out["buy"]["payload"] = {k: v for k, v in buy_payload.items() if k != "client_order_id"}
+    out["buy"]["payload"] = {k: v for k, v in buy_payload.items() if k != "client_order_id" and v is not None}
     out["buy"]["submit"] = safe(c.create_order, buy_payload)
     if not out["buy"]["submit"]["ok"]:
         out["final_state"] = "buy_submit_failed"
@@ -180,15 +186,15 @@ def main() -> None:
     sell_payload = {
         "ticker": args.ticker,
         "client_order_id": str(uuid.uuid4()),
-        "type": "limit",
-        "time_in_force": "immediate_or_cancel",
+        "type": args.sell_type,
+        "time_in_force": "immediate_or_cancel" if args.sell_type == "limit" else "fill_or_kill",
         "action": "sell",
         "side": args.side,
         "count": int(buy_filled),
-        "yes_price": args.sell_price if args.side == "yes" else None,
-        "no_price": args.sell_price if args.side == "no" else None,
+        "yes_price": args.sell_price if (args.side == "yes" and args.sell_type == "limit") else None,
+        "no_price": args.sell_price if (args.side == "no" and args.sell_type == "limit") else None,
     }
-    out["sell"]["payload"] = {k: v for k, v in sell_payload.items() if k != "client_order_id"}
+    out["sell"]["payload"] = {k: v for k, v in sell_payload.items() if k != "client_order_id" and v is not None}
     out["sell"]["submit"] = safe(c.create_order, sell_payload)
     if out["sell"]["submit"].get("ok"):
         s_order = (out["sell"]["submit"]["data"] or {}).get("order") or {}

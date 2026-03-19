@@ -3,12 +3,11 @@
 ## Classification
 `NOT_YET_READY_FOR_GATED_DEMO_WRITE_VALIDATION`
 
-## Basis
+## Basis snapshot
 - buy submission acknowledged: `False`
 - buy filled count observed: `0`
 - sell submission attempted: `False`
-- final state: `buy_submit_failed`
-- websocket probe connected: `False`
+- sell fill observed: `0`
+- final cycle state: `buy_submit_failed`
 
-## Boundary
-This does not imply production readiness or unrestricted demo trading permission.
+This classification is bounded to the observed evidence chain only.

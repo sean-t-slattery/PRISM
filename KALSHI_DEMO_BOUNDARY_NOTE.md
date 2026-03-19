@@ -1,6 +1,6 @@
 # KALSHI_DEMO_BOUNDARY_NOTE
 
-This pass executes one bounded websocket-assisted demo cycle only.
-No production authorization is implied.
-No unrestricted demo trading permission is implied.
-Write gate remains default-off outside controlled execution.
+This pass validates one websocket-assisted bounded demo cycle only.
+No production authorization implied.
+No unrestricted demo trading implied.
+Write gate remains default-off outside controlled runs.

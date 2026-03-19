@@ -1,12 +1,10 @@
 # KALSHI_DEMO_WEBSOCKET_FILL_RERUN_LIFECYCLE_RESULTS
 
-Lifecycle surfaces captured in artifact:
-- order acks
-- order lookups
-- fills
-- positions
-- user_data_timestamp
-- websocket probe metadata
+Cycle final_state field: `buy_submit_failed`
+Observed final position interpretation: `flat`
 
-Final state indicator from cycle artifact: `buy_submit_failed`
-Observed final position state: `flat`
+Lifecycle evidence captured from:
+- write acknowledgments
+- REST order/fill/positions/user_data_timestamp surfaces
+- websocket probe metadata
+- local cycle artifact capture
