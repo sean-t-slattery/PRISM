@@ -3,9 +3,13 @@ from __future__ import annotations
 import json
 import os
 import tempfile
+import time
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, Iterator, List
+
+import fcntl
 
 
 class StateStore:
@@ -67,3 +71,22 @@ class StateStore:
                     continue
                 out.append(json.loads(s))
         return out
+
+    @contextmanager
+    def interprocess_lock(self, lock_name: str = "phase19_state.lock", timeout_s: float = 5.0, poll_s: float = 0.01) -> Iterator[None]:
+        lock_path = self.path(lock_name)
+        lock_path.touch(exist_ok=True)
+        start = time.monotonic()
+        with lock_path.open("r+", encoding="utf-8") as fh:
+            while True:
+                try:
+                    fcntl.flock(fh.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    break
+                except BlockingIOError:
+                    if time.monotonic() - start >= timeout_s:
+                        raise TimeoutError(f"phase19 lock timeout for {lock_name} after {timeout_s}s")
+                    time.sleep(poll_s)
+            try:
+                yield
+            finally:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)

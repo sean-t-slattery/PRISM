@@ -1,0 +1,27 @@
+{
+  "artifacts": [
+    "runs/phase18/evidence/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed/health_precheck.json",
+    "runs/phase20_reliability/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed/monitor_input.json",
+    "runs/phase20_reliability/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed/decision.json",
+    "runs/phase20_reliability/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed/monitor_results.json",
+    "runs/phase21_lifecycle/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed/lifecycle_input.json",
+    "runs/phase21_lifecycle/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed/lifecycle_summary.json",
+    "runs/phase21_lifecycle/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed/lifecycle_transitions.csv",
+    "runs/phase21_lifecycle/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed/lifecycle_audit.jsonl",
+    "runs/phase18/evidence/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed/phase19_20_21_integration_evidence.md"
+  ],
+  "failure_reason": "health_precheck_failed",
+  "log_checksum_marker": "48f8dfd70697f6edacb7dd190c459f9243a429a1e193251fcc2183514d90e1fc",
+  "manifest_path": "PAPER_RUN_MANIFEST.json",
+  "paper_only": true,
+  "phase20_global_action": "DEGRADE",
+  "phase20_global_severity": "WARN",
+  "phase21_transition_count": 1,
+  "required_paths": [
+    "runs/phase18/test_inputs/does_not_exist.txt"
+  ],
+  "run_id": "phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed",
+  "state_path": "runs/phase18_automation_state.json",
+  "status": "failure",
+  "trigger_source": "scheduled"
+}

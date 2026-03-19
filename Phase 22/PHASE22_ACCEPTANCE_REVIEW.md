@@ -28,3 +28,11 @@
 
 ## Conservative wording guardrail
 All findings are emulation-equivalent only. No statement in this package should be interpreted as proof of real-time, 24/7 wall-clock runtime uptime.
+
+
+## Bounded wall-clock addendum (pre-demo scope)
+- Additional real elapsed-time lane evidence now available:
+  - `Phase 22/PHASE22_BOUNDED_WALL_CLOCK_EVIDENCE_PLAN.md`
+  - `Phase 22/PHASE22_BOUNDED_WALL_CLOCK_RESULTS.md`
+  - `runs/phase22_wall_clock/phase22-wallclock-20260319T1823Z/lane_result.json`
+- This addendum supports pre-demo runtime continuity claims only and does not upgrade to full 24/7 proof.

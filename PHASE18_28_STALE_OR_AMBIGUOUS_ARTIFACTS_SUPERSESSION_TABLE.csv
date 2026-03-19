@@ -1,0 +1,5 @@
+artifact_path,issue_type,issue_summary,superceded_by,action,status
+PAPER_RUN_MANIFEST.json,scope-ambiguity,Manifest primarily tracks phase18 automation cycles and may be misread as complete latest readiness evidence,PHASE18_28_SUPERSESSION_AND_BOUNDARY_NOTE.md,boundary-marked,ACTIVE_WITH_BOUNDARY
+PHASE17_24_DASHBOARD_STATE_MAPPING.csv,scope-drift,Mapping did not include stage-28 provenance and warning semantics,PHASE17_28_DASHBOARD_FIELD_PROVENANCE_MATRIX.csv,expanded_and_superseded,SUPERSEDED_FOR_PRE_DEMO
+Phase 28/PHASE28_FINAL_READINESS_DECISION.md,state-staleness,Prior decision anchored before blocker closeout pass,Phase 28/PHASE28_FINAL_PRE_DEMO_DECISION.md,superseded_by_new_decision,SUPERSEDED
+Phase 28/PHASE28_FINAL_BLOCKERS_AND_CLOSURE_CONDITIONS.csv,state-staleness,Prior blocker statuses predated this closure pass,Phase 28/PHASE28_FINAL_BLOCKERS_AND_CLOSURE_CONDITIONS.csv,refreshed_in_place,REFRESHED

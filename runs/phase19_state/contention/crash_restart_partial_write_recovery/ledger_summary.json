@@ -1,0 +1,9 @@
+{
+  "as_of_ts": "2026-03-19T18:22:33.799074+00:00",
+  "cash": 999.346,
+  "realized_pnl": 0.0,
+  "reserved": 0.0,
+  "run_id": "phase19-contention-crash_restart_partial_write_recovery",
+  "session_id": "crasher-precrash",
+  "unrealized_pnl": 0.0
+}

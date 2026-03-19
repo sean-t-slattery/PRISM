@@ -1,0 +1,11 @@
+panel_or_field,provenance_class,canonical_source,status,risk_if_misread,required_label_or_action
+scheduled_cycle_health,run-backed canonical primitive,PAPER_RUN_MANIFEST.json,CANONICAL,"May be read as fully current readiness evidence","Label as phase18 cycle history only"
+monitor_state,run-backed canonical primitive,runs/phase20_reliability/*/decision.json,CANONICAL,"Could be interpreted as strategy quality signal","Label as control-state only"
+lifecycle_state,run-backed canonical primitive,runs/phase21_lifecycle/*/lifecycle_summary.json,CANONICAL,"Could be interpreted as authorization status","Label as governance routing only"
+phase22_validation_status,policy/spec-derived,Phase 22/PHASE22_ACCEPTANCE_REVIEW.md,CANONICAL,"Emulation may be misread as runtime proof","Always show emulation-vs-wallclock distinction"
+phase22_bounded_wallclock,run-backed canonical primitive,runs/phase22_wall_clock/*/lane_result.json,CANONICAL,"Bounded lane may be overgeneralized","Display bounded-scope warning"
+phase23_signoff_state,policy/spec-derived,Phase 23/PHASE23_SIGNOFF_MATRIX.csv,CANONICAL,"Signoff may be misread as authorization","Show 'paper-only signoff' badge"
+phase24_preapproval_state,policy/spec-derived,Phase 24/PHASE24_PREAPPROVAL_GATE_SPEC.md,CANONICAL,"GO may be misread as permission to trade","Hardcode GO!=authorization label"
+cash_positions_pnl_demo_view,reconstructed/analytical,dashboard_overhaul/data/execution_state_primitives.json,STALE_STAGE_BOUND,"May be interpreted as current desk truth","Mark non-canonical historical demo data"
+readiness_checker_state,run-backed canonical primitive,runs/phase27_readiness/*/readiness_result.json,CANONICAL,"PASS may be interpreted as operational proof","Label as structural completeness only"
+final_pre_demo_decision,policy/spec-derived,Phase 28/PHASE28_FINAL_PRE_DEMO_DECISION.md,CANONICAL,"Could be confused with live authorization","Include explicit non-authorization banner"

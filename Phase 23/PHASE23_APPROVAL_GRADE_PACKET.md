@@ -32,6 +32,8 @@ See `PHASE23_EVIDENCE_INDEX.csv` for canonical artifact mapping.
 - Any transition to live requires explicit, written user approval and a fresh live-risk signoff cycle.
 
 ## 3.1) Active caveats from owner signoffs
+Residual-risk disposition reference: `PHASE23_RESIDUAL_RISK_DISPOSITION_NOTE.md`
+
 - Documentation/governance caveat: `E23-012` remains `Partially-Supported`; operators should rely on linked detailed artifacts, not abbreviated boundary text alone.
 - Risk caveat: residual risks `RR23-001` and `RR23-003` remain High and Open under paper-only containment.
 - Operations caveat: fresh current-vintage control revalidation remains required before any live-intent review.

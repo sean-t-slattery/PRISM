@@ -16,3 +16,8 @@ Eliminate any interpretation that Phase 24 GO could mean live-trading permission
 
 ## Boundary
 Paper-only boundary preserved.
+
+
+## Residual-risk linkage
+- RR23-001 and RR23-003 are treated as pre-demo acceptable only under bounded controls.
+- See `Phase 23/PHASE23_RESIDUAL_RISK_DISPOSITION_NOTE.md`.

@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-03-19T18:22:33.806981+00:00",
+  "mismatch_count": 0,
+  "mismatches": [],
+  "status": "PASS",
+  "totals": {
+    "fills": 3,
+    "inventory_markets": 2,
+    "ledger_entries": 3,
+    "strategy_exposures": 2
+  }
+}

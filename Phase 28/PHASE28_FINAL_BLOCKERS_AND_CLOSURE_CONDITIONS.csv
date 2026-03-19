@@ -1,4 +1,4 @@
-blocker_id,description,closure_condition,current_status
-F28-001,"Phase22 evidence remains emulation-equivalent, not wall-clock uptime","Provide controlled wall-clock lane or preserve constrained acceptance in pilot terms",OPEN
-F28-002,"Residual risk caveats remain in phase23","Close RR23-001/RR23-003 or explicitly accept at pilot authorization review",OPEN
-F28-003,"Concurrency contention not fully stress-proven in phase19","Implement and pass multiprocess lock-contention harness",OPEN
+blocker_id,description,closure_condition,current_status,scope_note,evidence
+F28-001,"Phase22 gap between emulation-equivalent evidence and real elapsed-time runtime lane","Bounded real wall-clock lane executed with scheduler/monitor/lifecycle continuity and fail-closed path",CLOSED,"Closed for pre-demo scope only; does not claim full 24/7 uptime","Phase 22/PHASE22_BOUNDED_WALL_CLOCK_RESULTS.md|runs/phase22_wall_clock/phase22-wallclock-20260319T1823Z/lane_result.json"
+F28-002,"Residual risk ambiguity for RR23-001 and RR23-003","Explicit per-risk disposition and cross-artifact semantic consistency",CLOSED,"Closed for pre-demo semantic integrity; risks remain carried beyond bounded demo scope","Phase 23/PHASE23_RESIDUAL_RISK_DISPOSITION_NOTE.md|Phase 23/PHASE23_RESIDUAL_RISK_REGISTER.csv|Phase 28/F28_002_DISPOSITION_APPENDIX.md"
+F28-003,"No true multiprocess lock-contention proof for phase19 persistence","Multiprocess contention harness with invariant/reconciliation pass",CLOSED,"Closed for single-host multiprocess scope; not a distributed multi-host proof","Phase 19/PHASE19_MULTIPROCESS_CONTENTION_RESULTS.csv|runs/phase19_state/contention/summary.json"

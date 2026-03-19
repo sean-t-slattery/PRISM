@@ -1,0 +1,24 @@
+{
+  "evidence_rows": [
+    {
+      "capital_infeasible": false,
+      "concentration_risk": false,
+      "data_quality": "PASS",
+      "drawdown": 0.12,
+      "failure_mode_cluster": false,
+      "forward_weakness": true,
+      "hit_rate": 0.45,
+      "insufficient_support": false,
+      "pnl_mean": -0.01,
+      "policy_breach": false,
+      "prior_state": "OPERABLE",
+      "remediation_complete": false,
+      "repeated_monitor_alerts": 2,
+      "replay_forward_divergence": false,
+      "research_ticket_open": false,
+      "sample_size": 25,
+      "stability_degradation": false,
+      "strategy_id": "paper_cycle_phase22-wallclock-phase22-wallclock-20260319T1823Z-tick04-failclosed"
+    }
+  ]
+}

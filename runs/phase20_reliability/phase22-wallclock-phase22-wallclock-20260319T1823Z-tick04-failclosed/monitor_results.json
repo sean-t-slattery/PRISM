@@ -1,0 +1,103 @@
+{
+  "monitor_results": [
+    {
+      "default_action": "DEGRADE",
+      "fail_safe_on_missing": true,
+      "metric_key": "stale_data_seconds",
+      "monitor_id": "M001",
+      "monitor_name": "stale_data",
+      "reason": "value=0.0 vs warn>60.0/alert>180.0/safe_stop>600.0",
+      "severity": "OK",
+      "source_path": "runs/*/phase18/evidence/*/health_precheck.json",
+      "value": 0.0
+    },
+    {
+      "default_action": "ALERT",
+      "fail_safe_on_missing": true,
+      "metric_key": "freshness_drift_score",
+      "monitor_id": "M002",
+      "monitor_name": "freshness_drift",
+      "reason": "value=0.0 vs warn>0.05/alert>0.1/safe_stop>0.25",
+      "severity": "OK",
+      "source_path": "runs/*/phase18/evidence/*/health_precheck.json",
+      "value": 0.0
+    },
+    {
+      "default_action": "SAFE_STOP",
+      "fail_safe_on_missing": true,
+      "metric_key": "lineage_contradiction_count",
+      "monitor_id": "M003",
+      "monitor_name": "evaluation_lineage_contradiction",
+      "reason": "value=1.0 vs warn>0.0/alert>1.0/safe_stop>2.0",
+      "severity": "WARN",
+      "source_path": "runs/*/audit.json",
+      "value": 1.0
+    },
+    {
+      "default_action": "SAFE_STOP",
+      "fail_safe_on_missing": true,
+      "metric_key": "leakage_boundary_violations",
+      "monitor_id": "M004",
+      "monitor_name": "leakage_boundary_violation",
+      "reason": "value=0.0 vs warn>0.0/alert>1.0/safe_stop>2.0",
+      "severity": "OK",
+      "source_path": "dashboard_overhaul/data/leakage_boundaries.json",
+      "value": 0.0
+    },
+    {
+      "default_action": "SAFE_STOP",
+      "fail_safe_on_missing": true,
+      "metric_key": "pnl_accounting_mismatch_usd",
+      "monitor_id": "M005",
+      "monitor_name": "pnl_accounting_inconsistency",
+      "reason": "value=0.0 vs warn>25.0/alert>100.0/safe_stop>250.0",
+      "severity": "OK",
+      "source_path": "runs/phase19_state/reconciliation_report.json",
+      "value": 0.0
+    },
+    {
+      "default_action": "SAFE_STOP",
+      "fail_safe_on_missing": true,
+      "metric_key": "state_integrity_failures",
+      "monitor_id": "M006",
+      "monitor_name": "persistent_state_integrity",
+      "reason": "value=1.0 vs warn>0.0/alert>1.0/safe_stop>2.0",
+      "severity": "WARN",
+      "source_path": "runs/phase19_state/reconciliation_report.json",
+      "value": 1.0
+    },
+    {
+      "default_action": "DEGRADE",
+      "fail_safe_on_missing": true,
+      "metric_key": "execution_feasibility_gap",
+      "monitor_id": "M007",
+      "monitor_name": "execution_realism_feasibility",
+      "reason": "value=0.0 vs warn>0.05/alert>0.1/safe_stop>0.2",
+      "severity": "OK",
+      "source_path": "runs/*/stage10_paper_desk/validation_dashboard.json",
+      "value": 0.0
+    },
+    {
+      "default_action": "SAFE_STOP",
+      "fail_safe_on_missing": true,
+      "metric_key": "capital_reserve_breach_count",
+      "monitor_id": "M008",
+      "monitor_name": "capital_usage_reserve_breach",
+      "reason": "value=0.0 vs warn>0.0/alert>1.0/safe_stop>2.0",
+      "severity": "OK",
+      "source_path": "runs/*/stage10_paper_desk/portfolio_state_log.csv",
+      "value": 0.0
+    },
+    {
+      "default_action": "ALERT",
+      "fail_safe_on_missing": true,
+      "metric_key": "dashboard_freshness_seconds",
+      "monitor_id": "M009",
+      "monitor_name": "dashboard_freshness_health",
+      "reason": "value=0.0 vs warn>120.0/alert>300.0/safe_stop>900.0",
+      "severity": "OK",
+      "source_path": "dashboard_overhaul/data/dashboard_completeness_status.json",
+      "value": 0.0
+    }
+  ]
+}

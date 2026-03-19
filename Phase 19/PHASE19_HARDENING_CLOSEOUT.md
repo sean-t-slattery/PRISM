@@ -13,3 +13,10 @@
 
 ## Conservative conclusion
 Phase 19 hardening confidence increased for paper-mode accounting persistence and restart integrity. This remains non-live evidence.
+
+
+## Multiprocess contention addendum
+- `PHASE19_MULTIPROCESS_CONTENTION_SPEC.md`
+- `PHASE19_MULTIPROCESS_CONTENTION_RESULTS.md`
+- `PHASE19_MULTIPROCESS_CONTENTION_RESULTS.csv`
+- Blocker F28-003 disposition: CLOSED for pre-demo scope.

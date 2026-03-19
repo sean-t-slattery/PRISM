@@ -35,6 +35,11 @@ class TradeFillJournal:
         fill_id = str(fill.get("idempotency_key") or fill.get("fill_id") or "")
         if not fill_id:
             raise ValueError("fill must include idempotency_key or fill_id")
+
+        # Always refresh from persisted index to reduce stale in-memory dedupe views under process contention.
+        latest = self.store.read_json(DEDUPE, default={"seen_fill_ids": []})
+        self._seen = set(latest.get("seen_fill_ids", []))
+
         if fill_id in self._seen:
             return False, {"skipped": True, "reason": "duplicate_fill", "fill_id": fill_id}
 

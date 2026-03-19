@@ -1,0 +1,13 @@
+{
+  "demote_count": 0,
+  "generated_at": "2026-03-19T18:23:15.520350Z",
+  "promote_count": 0,
+  "quarantine_count": 1,
+  "research_queue_count": 1,
+  "run_dir": "/repo/prism/PRISM/runs/phase21_lifecycle/phase22-wallclock-phase22-wallclock-20260319T1823Z-tick01-warn",
+  "run_label": "phase22-wallclock-phase22-wallclock-20260319T1823Z-tick01-warn",
+  "strategies": [
+    "paper_cycle_phase22-wallclock-phase22-wallclock-20260319T1823Z-tick01-warn"
+  ],
+  "transition_count": 1
+}

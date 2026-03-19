@@ -13,3 +13,10 @@ Where run-backed primitives exist (Phase 18 run manifest, Phase 20 decisions, Ph
 
 ## Boundary
 Dashboard must visibly retain paper-only boundary text at all times.
+
+
+## Supersession note (Phase 28 pre-demo pass)
+For final pre-demo provenance adjudication, use:
+- `PHASE17_28_DASHBOARD_TRUTH_LAYER_AUDIT.md`
+- `PHASE17_28_DASHBOARD_FIELD_PROVENANCE_MATRIX.csv`
+- `PHASE17_28_OPERATOR_BOUNDARY_AND_WARNING_SPEC.md`
