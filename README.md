@@ -1,230 +1,189 @@
-# PRISM / CAPOPM — Reproducible Synthetic + Real-Data (Proxy Evidence)
+# PRISM
 
-PRISM is a reproducible research codebase for evaluating CAPOPM-style Bayesian inference under:
-- **synthetic DGPs** (paper suite), and
-- **real-market proxy evidence** derived from market microstructure.
+## Abstract
+PRISM (Probabilistic Regime-Integrated Signal Model) is a research and operations framework for Bayesian market inference under strict governance controls. The repository combines:
+- theory-aligned model code,
+- synthetic experiment programs,
+- real-data adapter workflows, and
+- paper-only operational gates.
 
-**Important posture:** real-market results in this repo are *illustrative / demonstration / proxy evidence only* and are not sufficient to claim theoretical validation or dominance.
-
----
-
-## Project overview
-PRISM provides:
-- a governance-first pipeline (static policy gates + audits)
-- artifact-based reproducibility (hashes + manifest)
-- real-data adapter layers that do **not** modify the Bayesian core
-
-This repository currently includes:
-- Stage B synthetic harness (A/B/C tiers)
-- Stage B.4 Databento integration (probe + campaigns)
-- real-data experiment campaigns:
-  - `REALDATA_GRID_RUN` (~50 experiments, ~$0.28)
-  - `REALDATA_EXPANDED_VALIDATION` (300 experiments, ~$2.86)
-- dashboard UI for interactive exploration
-
-## PRISM architecture
-
-```
-Synthetic experiments (A/B/C tiers)
-  run_paper_suite.py
-    -> src/capopm/experiments/*
-      -> src/capopm/experiments/runner.py
-        -> results/<scenario>/{summary.json,metrics_aggregated.csv,tests.csv,reliability_*.csv,audit.json}
-
-Real-data (Stage B.4)
-  Databento -> src/capopm/realdata/* -> evidence tape
-    -> counts_from_trade_tape()  (core seam)
-    -> (demo) beta_binomial_update + posterior_prices (no core edits)
-    -> results/REALDATA_*/*
-```
-
-### Core “frozen” Bayesian modules
-Do not edit (governance constraint):
-- `src/capopm/likelihood.py`
-- `src/capopm/posterior.py`
-- `src/capopm/pricing.py`
+PRISM is designed for reproducibility and conservative interpretation. Results in this repository should not be interpreted as live-trading authorization.
 
 ---
 
-## Experiment campaigns
-### REALDATA_GRID_RUN (bounded ≤ $20)
-- Command:
-  - `PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_GRID_RUN`
-- Outputs:
-  - `results/REALDATA_GRID_RUN/`
+## Introduction
+PRISM evolved from CAPOPM and is organized to separate **model validity**, **operational reliability**, and **approval semantics**.
 
-### REALDATA_EXPANDED_VALIDATION (bounded ≤ $50)
-- Command:
-  - `PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_EXPANDED_VALIDATION_RUN`
-- Outputs:
-  - `results/REALDATA_EXPANDED_VALIDATION/`
-
-### Databento live probe (single request)
-- Command:
-  - `PRISM_DATABENTO_LIVE=1 python3 scripts/run_databento_live_probe.py`
-- Outputs:
-  - `results/DATABENTO_LIVE_PROBE/`
+The system is intentionally fail-closed:
+- it prefers explicit evidence over implied readiness,
+- it preserves paper-only boundaries unless explicitly changed by user authority,
+- and it prevents overclaiming from partial evidence.
 
 ---
 
-## Synthetic paper suite
-Entry point:
-- `python run_paper_suite.py --tier paper`
+## Methods
 
-Outputs:
-- `results/<scenario>/summary.json`
-- `results/<scenario>/metrics_aggregated.csv`
-- `results/<scenario>/tests.csv`
-- `results/<scenario>/reliability_<model>.csv`
-- `results/<scenario>/audit.json`
+### 1) Theoretical model core
+The canonical Bayesian core is implemented under `src/capopm/`.
 
-Governance gates:
-- AST policy gate: `scripts/forbidden_ast_check.py` + `forbidden_policy.txt`
-- Audit criteria: `src/capopm/experiments/audit.py` + `audit_contracts.py`
+Core modules include:
+- structural and hybrid priors,
+- likelihood and posterior updates,
+- pricing/projection utilities,
+- market simulation and correction layers.
 
----
+### 2) Synthetic validation program
+Synthetic validation is executed through tiered experiments (A/B/C families), with standardized outputs under `results/` and per-scenario audit artifacts.
 
-## 3) Real-data (Stage B.4) — Adapter layer
-### Adapter package
+Primary entry points:
+- `run_paper_suite.py`
+- `scripts/run_audit_layer.py`
+
+### 3) Real-data evidence adapter
+PRISM includes a real-data pathway that converts market microstructure data into evidence tape compatible with the Bayesian inference seam. This layer is intended for controlled evaluation and comparison, not for unrestricted deployment claims.
+
+Key paths:
 - `src/capopm/realdata/`
-  - `schema.py` (canonical schemas)
-  - `adapter.py` (fixture parser; provider adapters live elsewhere)
-  - `trade_reconstruction.py` (explicit fills first; deterministic inference optional)
-  - `evidence.py` (emits CAPOPM-compatible evidence tape)
-  - `diagnostics.py`
+- `scripts/run_databento_live_probe.py`
+- `scripts/run_experiment.py`
 
-**Compatibility target:** the adapter must emit tape entries compatible with:
-- `src/capopm/likelihood.py::counts_from_trade_tape()`
+### 4) Governance and no-overclaim controls
+Policy and gate enforcement are first-class components. Important mechanisms include:
+- artifact and manifest tracking,
+- explicit phase-level governance specs,
+- preapproval gating semantics,
+- signoff interpretation controls.
 
-That means each entry provides:
-- `side ∈ {YES, NO}`
-- `size > 0`
-- timestamp (`timestamp_ns`)
+Relevant files:
+- `Governance/`
+- `PAPER_RUN_MANIFEST.json`
+- `Phase 18/` through `Phase 28/`
 
-### Evidence contract versioning
-- `capopm.realdata.evidence.v1` (see `EvidenceTapeV1` in `src/capopm/realdata/schema.py`)
-
-### Real-data adapter docs
-- `docs/REALDATA_ADAPTER.md`
-
----
-
-## Predictive evaluation (proxy)
-Predictive evaluation is performed on **proxy outcomes** defined from future trade-price direction.
-
-- Theory/metric mapping:
-  - `docs/THEORY_METRIC_ALIGNMENT.md`
-- Predictive report:
-  - `docs/PREDICTIVE_EVALUATION.md`
-- Predictive outputs:
-  - `results/REALDATA_EXPANDED_VALIDATION/predictive/`
-- Predictive figures:
-  - `results/REALDATA_EXPANDED_VALIDATION/prism_showcase_predictive/`
-
----
-
-## Databento integration (probe + campaigns)
-Databento SDK source is vendored locally for reference:
-- `docs/databento/databento-python/`
-
-Databento integration lives under:
-- `src/capopm/realdata/databento/`
-
-Key guardrails:
-- default is **MockTransport** (no network)
-- live calls require `PRISM_DATABENTO_LIVE=1`
-- all live calls must preflight `metadata.get_cost` and enforce budget caps
-
-### Live probe (single request)
-- runner: `scripts/run_databento_live_probe.py`
-- outputs: `results/DATABENTO_LIVE_PROBE/*` and raw response under `data/databento/live_probe/<timestamp>/raw.csv`
-
-### Real-data grid campaign (bounded ≤ $20)
-- scenario: `REALDATA_GRID_RUN`
-- runner:
-  - `PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_GRID_RUN`
-
-Design note (budget): downloads each time window once (5 live calls), then runs ~50 local grid cells.
-
-### Expanded validation campaign (bounded ≤ $50)
-- Scenario: `REALDATA_EXPANDED_VALIDATION_RUN`
-- Command:
-  - `PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_EXPANDED_VALIDATION_RUN`
-- Robustness tests:
-  - `python3 scripts/run_realdata_robustness_tests.py`
-
-Docs:
-- `docs/REALDATA_EXPANDED_VALIDATION.md`
-
-## Baseline model comparisons (illustrative)
-Baselines live in:
-- `src/capopm/baselines/`
-
-Comparison artifacts:
-- `results/REALDATA_EXPANDED_VALIDATION/comparison/`
-- `results/REALDATA_EXPANDED_VALIDATION/prism_showcase_comparison/`
-
-Report:
-- `docs/BASELINE_MODEL_COMPARISON.md`
-
----
-
-## 5) Visualizations
-This repo intentionally avoids heavy plotting dependencies in the default runtime.
-
-Generate black-background showcase figures from grid artifacts:
-- `python3 scripts/realdata_grid_viz_suite.py`
-- `python3 scripts/realdata_grid_animation_frames.py`
-
-Outputs:
-- `results/REALDATA_GRID_RUN/prism_showcase/` (PNG + SVG)
-- `results/REALDATA_GRID_RUN/videos/posterior_learning.gif` (animation fallback)
-
-Note: PDF export may be blocked by local ImageMagick security policy.
-
-## Reproducibility instructions
-Rebuild analyses + figures from saved artifacts (no Databento calls):
+### 5) Reproducibility and execution discipline
+Most workflows are script-driven and write auditable artifacts to repo-visible paths. Rebuild-oriented workflow:
 
 ```bash
 python3 scripts/reproduce_prism_results.py
 ```
 
-Repro guide:
-- `docs/REPRODUCIBILITY.md`
+---
 
-Artifact audit:
-- `docs/RESEARCH_ARTIFACT_AUDIT.md`
+## Project Layout (Core)
+
+```text
+src/capopm/                    Bayesian core + experiments
+scripts/                       Reproducible runners and checks
+results/                       Scenario-level outputs and audits
+runs/                          Program and operational evidence bundles
+Governance/                    Phase governance contracts
+Phase 18 ... Phase 28/         Operational governance and readiness artifacts
+docs/                          Technical and operational documentation
+```
 
 ---
 
-## Interactive Dashboard
-Run the local dashboard (reads artifacts only; no API calls):
+## How to Run (Common)
 
-- `python3 dashboard/run_dashboard.py`
+### Synthetic paper suite
+```bash
+python3 run_paper_suite.py --tier paper
+```
 
-Then open:
-- <http://127.0.0.1:8050/>
+### Real-data probe (controlled)
+```bash
+PRISM_DATABENTO_LIVE=1 python3 scripts/run_databento_live_probe.py
+```
 
-Docs:
-- `docs/PRISM_DASHBOARD.md`
+### Real-data experiment campaign
+```bash
+PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_GRID_RUN
+```
 
-### Example figures
-- `paper/figures/fig4_temporal_robustness.png`
-- `paper/figures/fig5_weighting_variance_heatmap.png`
-- `paper/figures/fig7_predictive_reliability.png`
-
----
-
-## 6) Claim discipline / disclaimers (required)
-- **Proxy evidence disclaimer:** microstructure evidence is not a literal YES/NO parimutuel venue.
-- **Dependence disclaimer:** market events are dependent; interpret stability via effective sample size n* (ESS proxies).
-- **Latent regime disclaimer:** regimes are unobserved; do not treat regime labels as ground truth.
-- **No dominance disclaimer:** do not claim dominance / “empirically validated” from these runs.
+### Expanded real-data validation
+```bash
+PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_EXPANDED_VALIDATION_RUN
+```
 
 ---
 
-## 7) Where to look
-- Real-data probe artifacts: `results/DATABENTO_LIVE_PROBE/`
-- Real-data grid artifacts: `results/REALDATA_GRID_RUN/`
-- Real-data grid write-up: `docs/REALDATA_GRID_RESULTS.md`
-- Synthetic paper suite registry: `PAPER_RUN_MANIFEST.json`
+## Results (Theoretical / Synthetic / Live DataBento)
+
+### Theoretical
+- PRISM implements the CAPOPM-aligned Bayesian framework and associated correction/evaluation layers.
+- Theoretical implementation completeness does not itself establish empirical validation.
+
+### Synthetic
+- Synthetic experiments and audits are implemented and reproducible.
+- Current status should be treated conservatively: synthetic evidence is informative but not a blanket proof of live readiness.
+
+### Live DataBento
+- Live-data workflows exist for bounded, controlled evidence collection and evaluation.
+- These results are **proxy/operational evidence**, not stand-alone proof of theoretical dominance or production authorization.
+
+---
+
+## Claim Discipline
+- No single packet, run, or dashboard state should be interpreted as live-trading permission.
+- Emulation-equivalent evidence is not wall-clock uptime evidence.
+- Approval-packet completion is distinct from live authorization.
+
+
+# PRISM-KALSHI
+
+## Abstract
+PRISM-KALSHI is the exchange-facing workflow layer for ingesting Kalshi market data, normalizing it into PRISM-compatible structures, and running controlled paper-mode workflows with strict governance boundaries.
+
+## Introduction
+PRISM-KALSHI is designed to:
+- keep connector logic modular,
+- preserve separation between data ingestion and model claims,
+- and support paper-mode validation without exposing operational secrets.
+
+It is implemented with mock-first testing and explicit boundaries around live actions.
+
+## Project Layout
+
+Key paths:
+- `src/prism_kalshi_live/` — connectors, schemas, mapping, fixtures
+- `src/prism_director/live_kalshi/` — workflow, paper order routing, state store, kill switch
+- `scripts/run_kalshi_market_discovery.py` — discovery utility
+- `scripts/run_live_kalshi_prism_test.py` — controlled workflow runner
+- `docs/LIVE_KALSHI_WORKFLOW.md` and `docs/kalshi/` — runbooks/checklists
+
+## Kalshi Workflow
+1. **Discovery & intake**
+   - Load market/event metadata through approved interfaces.
+2. **Normalization**
+   - Validate incoming structures against schema contracts.
+3. **Event-to-evidence mapping**
+   - Convert exchange events into PRISM-compatible evidence records.
+4. **Paper-mode execution path**
+   - Route through paper order logic and persistent state tracking.
+5. **Monitoring and controls**
+   - Apply kill-switch, lifecycle, and governance checks.
+6. **Artifact emission**
+   - Write auditable outputs to `runs/` and phase-governed packet locations.
+
+No credentials, secrets, or account-sensitive details are documented in this README.
+
+## Practical Commands
+
+### Market discovery
+```bash
+python3 scripts/run_kalshi_market_discovery.py
+```
+
+### Controlled Kalshi workflow test
+```bash
+python3 scripts/run_live_kalshi_prism_test.py --mock
+```
+
+## Governance Boundary
+- PRISM-KALSHI outputs can support readiness evaluation but do not grant live authorization on their own.
+- Explicit user approval remains required for any live-pilot activation step.
+
+## Remaining Work
+- Expand run-backed evidence depth across longer organic operation windows.
+- Strengthen multi-process contention and fault-injection validation for persistent state.
+- Continue closing residual risk caveats in final readiness packets.
+- Maintain strict separation between paper-readiness evidence and live authorization semantics.
