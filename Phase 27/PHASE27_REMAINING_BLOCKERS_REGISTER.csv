@@ -1,0 +1,4 @@
+blocker_id,description,severity,owner,closure_condition,status
+B27-001,"No wall-clock 24/7 continuous uptime proof; Phase22 remains emulation-equivalent",Medium,Governance,"stand up immutable wall-clock lane or maintain constrained acceptance label",OPEN
+B27-002,"Residual risk caveats RR23-001/RR23-003 remain open",High,Risk Owner,"close or explicitly accept at restricted pilot authorization event",OPEN
+B27-003,"True multi-process contention testing for phase19 persistence not yet demonstrated",Medium,Reliability/QA,"add lock-contention harness with replay stress",OPEN

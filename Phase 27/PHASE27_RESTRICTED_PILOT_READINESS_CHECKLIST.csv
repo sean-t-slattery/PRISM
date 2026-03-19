@@ -1,0 +1,11 @@
+check_id,artifact_path,status,reason
+strategy_whitelist_integrity,Phase 23/PHASE23_DEPLOYABLE_REGISTRY_PAPER_MODE.csv,PASS,
+market_context_whitelist_integrity,Phase 23/PHASE23_LIVE_PILOT_CONSTRAINTS.md,PASS,
+persistent_state_health,runs/phase19_state/reconciliation_report.json,PASS,
+accounting_reconciliation,PHASE19_RECONCILIATION_RESULTS.md,PASS,
+monitor_health,Phase 20/PHASE20_RUN_BACKED_MONITOR_EVIDENCE.md,PASS,
+lifecycle_health,Phase 21/PHASE21_RUN_BACKED_LIFECYCLE_EVIDENCE.md,PASS,
+dashboard_health,PHASE17_24_DASHBOARD_SYNC_REPORT.md,PASS,
+anomaly_closure_status,Phase 22/PHASE22_ACCEPTANCE_REVIEW.md,PASS,
+packet_completeness,Phase 23/PHASE23_APPROVAL_GRADE_PACKET.md,PASS,
+preapproval_gate_completeness,Phase 24/PHASE24_PREAPPROVAL_GATE_SPEC.md,PASS,
