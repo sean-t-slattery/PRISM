@@ -1,0 +1,7 @@
+capability,test_family,evidence_path,status,residual_gap
+persistence,phase19_adversarial_dedupe,PHASE19_ADVERSARIAL_SCENARIO_RESULTS.csv,PASS,"true multiprocess contention not proven"
+restart_resume,phase19_restart_cycles,runs/phase19_state/adversarial/restart_mark_cycles/scenario_result.json,PASS,"network/exchange reconnect path out of scope"
+stale_data,phase20_policy_and_runbacked,Phase 20/PHASE20_STALE_DATA_POLICY.md,PASS,"needs longer organic cadence"
+contradiction_detection,phase20_spec_and_decisions,Phase 20/PHASE20_CONTRADICTION_DETECTION_SPEC.md,PASS,"broader contradiction corpus pending"
+monitor_escalation,phase20_warn_alert_safestop,Phase 20/PHASE20_RUN_BACKED_MONITOR_EVIDENCE.md,PASS,"more organic run windows desirable"
+lifecycle_quarantine,phase21_transition_evidence,Phase 21/PHASE21_RUN_BACKED_LIFECYCLE_EVIDENCE.md,PASS,"expanded transition diversity pending"
