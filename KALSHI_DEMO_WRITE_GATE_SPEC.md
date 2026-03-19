@@ -17,7 +17,8 @@ Prevent accidental venue-side writes during demo integration.
 
 ## Recheck evidence
 - `runs/kalshi-demo-writegate-20260319T2053Z/kalshi_demo_write_gate/write_gate_result.json`
-- Result: `executed=false` (prepared-not-executed)
+- `runs/kalshi-demo-writegate-20260319T2127Z/kalshi_demo_write_gate/write_gate_result.json`
+- Result: `executed=false` (prepared-not-executed) when gate not explicitly enabled
 
 ## Lifecycle contract note
 - Cancellation semantics are bound to `DELETE /portfolio/orders/{order_id}` (not `/cancel`).

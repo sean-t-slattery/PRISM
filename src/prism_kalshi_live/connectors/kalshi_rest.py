@@ -296,3 +296,6 @@ class KalshiRestClient:
 
     def get_historical_orders(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
         return self._request_json("/historical/orders", method="GET", params=params or {})
+
+    def get_positions(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
+        return self._request_json("/portfolio/positions", method="GET", params=params or {})

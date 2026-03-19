@@ -1,22 +1,25 @@
 # KALSHI_DEMO_FINAL_DECISION
 
 ## Classification
-`LIFECYCLE_AMBIGUITY_RESOLVED_NOT_YET_WRITE_READY`
+`NOT_YET_READY_FOR_GATED_DEMO_WRITE_VALIDATION`
 
 ## Why
-This pass isolated and evidenced the main lifecycle ambiguity causes:
-1. **Contract mismatch** in prior implementation: cancel was called at the wrong path (`.../cancel`), now reconciled to official `DELETE /portfolio/orders/{order_id}`.
-2. **Read-surface lag/visibility issue**: query surfaces (`query-exchange`) remained behind and did not promptly reflect the submitted order, while exchange-side cancel returned the order state successfully.
+A corrected bounded rerun was executed under full gating controls and produced one real bounded buy submission (~$9.90 target notional), but:
+- buy fill_count remained zero (`immediate_or_cancel` order canceled unfilled)
+- no position was acquired
+- immediate sell-to-flatten could not be exercised because there was nothing to flatten
+
+Given the objective of this pass (entry + confirmed fill/position + immediate sell-to-flatten + coherent post-trade state), evidence remains insufficient for upgrade to `DEMO_INTEGRATION_READY_WITH_GATED_WRITE_PATH`.
 
 ## What is now proven
-- Returned `order_id` was real and actionable.
-- Cancel contract mismatch was remediated and validated with a successful diagnostic cancel response.
-- Read-surface ambiguity is explainable via lag/visibility behavior, supported by `user_data_timestamp` drift observations.
-- Local PRISM evidence capture for lifecycle diagnostics is improved and audit-sufficient.
+- Demo auth still works.
+- Gate remains fail-closed and default-off.
+- One real bounded demo buy submission can be executed through gated path.
+- End state in this rerun was safely de-risked (no confirmed open position).
 
-## Why this is not yet write-ready
-A clean end-to-end rerun under corrected lifecycle handling has not yet been completed in this pass to reclassify as fully gated-write ready.
+## What is not yet proven
+- Coherent filled entry plus immediate sell-to-flatten lifecycle in one bounded cycle.
 
 ## Boundary
 - This does not imply production readiness.
-- This does not authorize unrestricted demo order execution.
+- This does not imply unrestricted demo order permission.

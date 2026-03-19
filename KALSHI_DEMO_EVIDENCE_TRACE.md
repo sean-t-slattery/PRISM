@@ -1,39 +1,34 @@
 # KALSHI_DEMO_EVIDENCE_TRACE
 
-## Lifecycle investigation baseline
-- prior bounded write artifact:
-  - `runs/kalshi-demo-write-validate-20260319T2050Z/kalshi_demo_write_validation/write_validation.json`
+## Preflight safety
+- Auth preflight pass:
+  - `runs/kalshi-demo-auth-20260319T2124Z/kalshi_demo_auth/auth_verification.json`
+- Tracked-file secret scan clear (no private key blocks in tracked files).
 
-## Hypothesis and contract reconciliation
-- `KALSHI_DEMO_LIFECYCLE_HYPOTHESIS_MATRIX.md`
-- `KALSHI_DEMO_LIFECYCLE_CONTRACT_RECONCILIATION.md`
-- `KALSHI_DEMO_ORDER_ENDPOINT_COMPARISON_TABLE.csv`
-- official source: `https://docs.kalshi.com/openapi.yaml`
+## Gate integrity
+- Gate audit:
+  - `KALSHI_DEMO_CORRECTED_RERUN_GATE_AUDIT.md`
+- Negative-path evidence:
+  - `runs/kalshi-demo-write-gate-neg-20260319T2124Z/kalshi_demo_write_gate_negative/negative_tests.json`
+- Default-off post-run gate check:
+  - `runs/kalshi-demo-writegate-20260319T2127Z/kalshi_demo_write_gate/write_gate_result.json`
 
-## Identifier/path audit and instrumentation
-- `KALSHI_DEMO_IDENTIFIER_AND_PATH_AUDIT.md`
-- updated connector:
-  - cancel path corrected to `DELETE /portfolio/orders/{order_id}`
-  - added `decrease_order` and `get_historical_orders`
-- updated harness capture in `run_demo_write_validation.py`
+## Corrected bounded rerun trade cycle
+- Run artifact:
+  - `runs/kalshi-demo-corrected-rerun-20260319T2126Z/kalshi_demo_corrected_trade_cycle/trade_cycle.json`
+- Buy submission result:
+  - `KALSHI_DEMO_CORRECTED_RERUN_BUY_RESULTS.md`
+- Sell-to-flatten result:
+  - `KALSHI_DEMO_CORRECTED_RERUN_SELL_RESULTS.md`
+- Lifecycle + final position notes:
+  - `KALSHI_DEMO_CORRECTED_RERUN_LIFECYCLE_RESULTS.md`
+  - `KALSHI_DEMO_CORRECTED_RERUN_FINAL_POSITION_NOTE.md`
 
-## Read-surface/timing investigation
-- `KALSHI_DEMO_LIFECYCLE_READ_SURFACE_RESULTS.md`
-- artifact:
-  - `runs/kalshi-demo-lifecycle-readprobe-20260319T2100Z/kalshi_demo_lifecycle_readprobe/readprobe.json`
+## Post-rerun read-only integrity
+- `runs/kalshi-demo-readonly-20260319T2127Z/kalshi_demo_read_only/read_only_smoke.json`
 
-## Minimal diagnostic interaction
-- `KALSHI_DEMO_LIFECYCLE_DIAGNOSTIC_ACTION_RESULTS.md`
-- artifact:
-  - `runs/kalshi-demo-lifecycle-diagnostic-20260319T2100Z/kalshi_demo_lifecycle_diagnostic/diagnostic_action.json`
-
-## Local-state coherence
-- `KALSHI_DEMO_LOCAL_STATE_COHERENCE_NOTE.md`
-
-## Safety/boundary checks preserved
-- auth preflight pass:
-  - `runs/kalshi-demo-auth-20260319T2042Z/kalshi_demo_auth/auth_verification.json`
-- write gate negative tests:
-  - `runs/kalshi-demo-write-gate-neg-20260319T2043Z/kalshi_demo_write_gate_negative/negative_tests.json`
-- default-off gate recheck:
-  - `runs/kalshi-demo-writegate-20260319T2053Z/kalshi_demo_write_gate/write_gate_result.json`
+## Investigation context preserved
+- lifecycle hypothesis/contract artifacts from prior investigation remain canonical context:
+  - `KALSHI_DEMO_LIFECYCLE_HYPOTHESIS_MATRIX.md`
+  - `KALSHI_DEMO_LIFECYCLE_CONTRACT_RECONCILIATION.md`
+  - `KALSHI_DEMO_ORDER_ENDPOINT_COMPARISON_TABLE.csv`

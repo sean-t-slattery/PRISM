@@ -1,0 +1,540 @@
+{
+  "base_url": "https://demo-api.kalshi.co/trade-api/v2",
+  "buy_count": 10,
+  "buy_filled_count": 0,
+  "buy_notional_cents_target": 990,
+  "buy_order_id": "f6bbf6ba-37a3-477a-943a-03dfad6206a0",
+  "buy_payload_sanitized": {
+    "action": "buy",
+    "count": 10,
+    "no_price": 99,
+    "side": "no",
+    "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+    "time_in_force": "immediate_or_cancel",
+    "type": "limit",
+    "yes_price": null
+  },
+  "buy_price": 99,
+  "buy_submission": {
+    "data": {
+      "order": {
+        "action": "buy",
+        "client_order_id": "d40be0e5-8e1b-4368-a838-009eaa15c9e4",
+        "created_time": "2026-03-19T21:25:19.773802Z",
+        "expiration_time": null,
+        "fill_count_fp": "0.00",
+        "initial_count_fp": "10.00",
+        "last_update_time": "2026-03-19T21:25:19.773802Z",
+        "maker_fees_dollars": "0.000000",
+        "maker_fill_cost_dollars": "0.000000",
+        "no_price_dollars": "0.9900",
+        "order_group_id": null,
+        "order_id": "f6bbf6ba-37a3-477a-943a-03dfad6206a0",
+        "remaining_count_fp": "0.00",
+        "side": "no",
+        "status": "canceled",
+        "subaccount_number": 0,
+        "taker_fees_dollars": "0.000000",
+        "taker_fill_cost_dollars": "0.000000",
+        "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG",
+        "type": "limit",
+        "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+        "yes_price_dollars": "0.0100"
+      }
+    },
+    "ok": true
+  },
+  "env": "demo",
+  "final_position_observed": null,
+  "final_state": "buy_not_filled_safely_derisked",
+  "gate": {
+    "allowed": true,
+    "checks": {
+      "approval_token_match": true,
+      "bounded_buy_notional_cents": true,
+      "bounded_buy_notional_target_approx_10": true,
+      "bounded_buy_price": true,
+      "bounded_count": true,
+      "bounded_sell_price": true,
+      "env_demo": true,
+      "execute_flag": true,
+      "single_cycle": true,
+      "single_market": true,
+      "write_enable": true
+    }
+  },
+  "polls": [
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": []
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "error": "HTTP error 404 for GET /portfolio/orders/f6bbf6ba-37a3-477a-943a-03dfad6206a0 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}",
+        "ok": false
+      },
+      "historical_orders": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_canceled": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_executed": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_resting": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "poll": 0,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [],
+          "market_positions": []
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T21:25:19.801820Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-19T20:23:02.840221Z"
+        },
+        "ok": true
+      }
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": []
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "error": "HTTP error 404 for GET /portfolio/orders/f6bbf6ba-37a3-477a-943a-03dfad6206a0 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}",
+        "ok": false
+      },
+      "historical_orders": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_canceled": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_executed": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_resting": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "poll": 1,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [],
+          "market_positions": []
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T21:25:23.227563Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-19T20:23:14.626337Z"
+        },
+        "ok": true
+      }
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": []
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "error": "HTTP error 404 for GET /portfolio/orders/f6bbf6ba-37a3-477a-943a-03dfad6206a0 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}",
+        "ok": false
+      },
+      "historical_orders": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_canceled": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_executed": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_resting": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "poll": 2,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [],
+          "market_positions": []
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T21:25:26.431291Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-19T20:23:30.144297Z"
+        },
+        "ok": true
+      }
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": []
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "error": "HTTP error 404 for GET /portfolio/orders/f6bbf6ba-37a3-477a-943a-03dfad6206a0 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}",
+        "ok": false
+      },
+      "historical_orders": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_canceled": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_executed": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_resting": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "poll": 3,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [],
+          "market_positions": []
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T21:25:29.668671Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-19T20:23:49.110728Z"
+        },
+        "ok": true
+      }
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": []
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "error": "HTTP error 404 for GET /portfolio/orders/f6bbf6ba-37a3-477a-943a-03dfad6206a0 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}",
+        "ok": false
+      },
+      "historical_orders": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_canceled": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_executed": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_resting": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "poll": 4,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [],
+          "market_positions": []
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T21:25:32.892442Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-19T20:24:08.003586Z"
+        },
+        "ok": true
+      }
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": []
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "error": "HTTP error 404 for GET /portfolio/orders/f6bbf6ba-37a3-477a-943a-03dfad6206a0 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}",
+        "ok": false
+      },
+      "historical_orders": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_canceled": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_executed": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_resting": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "poll": 5,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [],
+          "market_positions": []
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T21:25:36.201533Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-19T20:24:27.370852Z"
+        },
+        "ok": true
+      }
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": []
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "error": "HTTP error 404 for GET /portfolio/orders/f6bbf6ba-37a3-477a-943a-03dfad6206a0 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}",
+        "ok": false
+      },
+      "historical_orders": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_canceled": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_executed": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_resting": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "poll": 6,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [],
+          "market_positions": []
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T21:25:39.464689Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-19T20:24:44.632272Z"
+        },
+        "ok": true
+      }
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": []
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "error": "HTTP error 404 for GET /portfolio/orders/f6bbf6ba-37a3-477a-943a-03dfad6206a0 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}",
+        "ok": false
+      },
+      "historical_orders": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_canceled": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_executed": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "orders_resting": {
+        "data": {
+          "cursor": "",
+          "orders": []
+        },
+        "ok": true
+      },
+      "poll": 7,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [],
+          "market_positions": []
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T21:25:42.660260Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-19T20:25:06.849434Z"
+        },
+        "ok": true
+      }
+    }
+  ],
+  "pre_user_data_timestamp": {
+    "data": {
+      "as_of_time": "2026-03-19T20:23:01.404571Z"
+    },
+    "ok": true
+  },
+  "run_id": "kalshi-demo-corrected-rerun-20260319T2126Z",
+  "sell_filled_count": 0,
+  "sell_order_id": null,
+  "sell_price": 1,
+  "sell_submission": {
+    "error": "buy_unfilled_no_position_to_flatten",
+    "ok": false
+  },
+  "side": "no",
+  "ticker": "KXVALORANTGAME-26MAR20BLGJDG-JDG"
+}
