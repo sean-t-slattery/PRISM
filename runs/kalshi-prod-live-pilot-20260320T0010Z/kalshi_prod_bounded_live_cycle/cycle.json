@@ -1,0 +1,614 @@
+{
+  "buy": {
+    "filled_count_observed": 1,
+    "initial_fill_count": 1,
+    "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+    "payload": {
+      "action": "buy",
+      "count": 1,
+      "side": "yes",
+      "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+      "time_in_force": "immediate_or_cancel",
+      "type": "limit",
+      "yes_price": 78
+    },
+    "submit": {
+      "data": {
+        "order": {
+          "action": "buy",
+          "client_order_id": "ffb25ac2-eab7-4dcf-b5f0-90ef64c234bc",
+          "created_time": "2026-03-19T23:37:28.655853Z",
+          "expiration_time": null,
+          "fill_count_fp": "1.00",
+          "initial_count_fp": "1.00",
+          "last_update_time": "2026-03-19T23:37:28.655853Z",
+          "maker_fees_dollars": "0.0000",
+          "maker_fill_cost_dollars": "0.0000",
+          "no_price_dollars": "0.2200",
+          "order_group_id": null,
+          "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+          "remaining_count_fp": "0.00",
+          "side": "yes",
+          "status": "executed",
+          "subaccount_number": 0,
+          "taker_fees_dollars": "0.0200",
+          "taker_fill_cost_dollars": "0.7800",
+          "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+          "type": "limit",
+          "user_id": "460436d2-dc66-4d1e-bd7b-72d91f0946df",
+          "yes_price_dollars": "0.7800"
+        }
+      },
+      "ok": true
+    }
+  },
+  "buy_notional_cents": 78,
+  "buy_price": 78,
+  "count": 1,
+  "final_state": "flat_or_zero_position",
+  "gate_checks": {
+    "bounded_notional": true,
+    "env_prod": true,
+    "execute": true,
+    "token_match": true,
+    "write_enable": true
+  },
+  "polls": [
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "buy",
+              "count_fp": "1.00",
+              "created_time": "2026-03-19T23:37:28.655853Z",
+              "fee_cost": "0.0200",
+              "fill_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+              "is_taker": true,
+              "market_ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "no_price_dollars": "0.2200",
+              "no_price_fixed": "0.2200",
+              "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+              "side": "yes",
+              "subaccount_number": 0,
+              "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "trade_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+              "ts": 1773963448,
+              "yes_price_dollars": "0.7800",
+              "yes_price_fixed": "0.7800"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "data": {
+          "order": {
+            "action": "buy",
+            "client_order_id": "ffb25ac2-eab7-4dcf-b5f0-90ef64c234bc",
+            "created_time": "2026-03-19T23:37:28.655853Z",
+            "expiration_time": null,
+            "fill_count_fp": "1.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T23:37:28.655853Z",
+            "maker_fees_dollars": "0.0000",
+            "maker_fill_cost_dollars": "0.0000",
+            "no_price_dollars": "0.2200",
+            "order_group_id": null,
+            "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.0200",
+            "taker_fill_cost_dollars": "0.7800",
+            "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "type": "limit",
+            "user_id": "460436d2-dc66-4d1e-bd7b-72d91f0946df",
+            "yes_price_dollars": "0.7800"
+          }
+        },
+        "ok": true
+      },
+      "idx": 0,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.7800",
+              "event_ticker": "KXWTAMATCH-26MAR20RAKKOS",
+              "fees_paid_dollars": "0.0200",
+              "realized_pnl_dollars": "0.0000",
+              "total_cost_dollars": "0.7800",
+              "total_cost_shares_fp": "1.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "0.0200",
+              "last_updated_ts": "2026-03-19T23:37:28.656017Z",
+              "market_exposure_dollars": "0.7800",
+              "position_fp": "1.00",
+              "realized_pnl_dollars": "0.0000",
+              "resting_orders_count": 0,
+              "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "total_traded_dollars": "0.7800"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T23:37:28.671940Z"
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "buy",
+              "count_fp": "1.00",
+              "created_time": "2026-03-19T23:37:28.655853Z",
+              "fee_cost": "0.0200",
+              "fill_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+              "is_taker": true,
+              "market_ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "no_price_dollars": "0.2200",
+              "no_price_fixed": "0.2200",
+              "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+              "side": "yes",
+              "subaccount_number": 0,
+              "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "trade_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+              "ts": 1773963448,
+              "yes_price_dollars": "0.7800",
+              "yes_price_fixed": "0.7800"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "data": {
+          "order": {
+            "action": "buy",
+            "client_order_id": "ffb25ac2-eab7-4dcf-b5f0-90ef64c234bc",
+            "created_time": "2026-03-19T23:37:28.655853Z",
+            "expiration_time": null,
+            "fill_count_fp": "1.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T23:37:28.655853Z",
+            "maker_fees_dollars": "0.0000",
+            "maker_fill_cost_dollars": "0.0000",
+            "no_price_dollars": "0.2200",
+            "order_group_id": null,
+            "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.0200",
+            "taker_fill_cost_dollars": "0.7800",
+            "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "type": "limit",
+            "user_id": "460436d2-dc66-4d1e-bd7b-72d91f0946df",
+            "yes_price_dollars": "0.7800"
+          }
+        },
+        "ok": true
+      },
+      "idx": 1,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.7800",
+              "event_ticker": "KXWTAMATCH-26MAR20RAKKOS",
+              "fees_paid_dollars": "0.0200",
+              "realized_pnl_dollars": "0.0000",
+              "total_cost_dollars": "0.7800",
+              "total_cost_shares_fp": "1.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "0.0200",
+              "last_updated_ts": "2026-03-19T23:37:28.656017Z",
+              "market_exposure_dollars": "0.7800",
+              "position_fp": "1.00",
+              "realized_pnl_dollars": "0.0000",
+              "resting_orders_count": 0,
+              "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "total_traded_dollars": "0.7800"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T23:37:31.097946Z"
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "buy",
+              "count_fp": "1.00",
+              "created_time": "2026-03-19T23:37:28.655853Z",
+              "fee_cost": "0.0200",
+              "fill_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+              "is_taker": true,
+              "market_ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "no_price_dollars": "0.2200",
+              "no_price_fixed": "0.2200",
+              "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+              "side": "yes",
+              "subaccount_number": 0,
+              "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "trade_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+              "ts": 1773963448,
+              "yes_price_dollars": "0.7800",
+              "yes_price_fixed": "0.7800"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "data": {
+          "order": {
+            "action": "buy",
+            "client_order_id": "ffb25ac2-eab7-4dcf-b5f0-90ef64c234bc",
+            "created_time": "2026-03-19T23:37:28.655853Z",
+            "expiration_time": null,
+            "fill_count_fp": "1.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T23:37:28.655853Z",
+            "maker_fees_dollars": "0.0000",
+            "maker_fill_cost_dollars": "0.0000",
+            "no_price_dollars": "0.2200",
+            "order_group_id": null,
+            "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.0200",
+            "taker_fill_cost_dollars": "0.7800",
+            "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "type": "limit",
+            "user_id": "460436d2-dc66-4d1e-bd7b-72d91f0946df",
+            "yes_price_dollars": "0.7800"
+          }
+        },
+        "ok": true
+      },
+      "idx": 2,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.7800",
+              "event_ticker": "KXWTAMATCH-26MAR20RAKKOS",
+              "fees_paid_dollars": "0.0200",
+              "realized_pnl_dollars": "0.0000",
+              "total_cost_dollars": "0.7800",
+              "total_cost_shares_fp": "1.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "0.0200",
+              "last_updated_ts": "2026-03-19T23:37:28.656017Z",
+              "market_exposure_dollars": "0.7800",
+              "position_fp": "1.00",
+              "realized_pnl_dollars": "0.0000",
+              "resting_orders_count": 0,
+              "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "total_traded_dollars": "0.7800"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T23:37:33.490043Z"
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "buy",
+              "count_fp": "1.00",
+              "created_time": "2026-03-19T23:37:28.655853Z",
+              "fee_cost": "0.0200",
+              "fill_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+              "is_taker": true,
+              "market_ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "no_price_dollars": "0.2200",
+              "no_price_fixed": "0.2200",
+              "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+              "side": "yes",
+              "subaccount_number": 0,
+              "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "trade_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+              "ts": 1773963448,
+              "yes_price_dollars": "0.7800",
+              "yes_price_fixed": "0.7800"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "data": {
+          "order": {
+            "action": "buy",
+            "client_order_id": "ffb25ac2-eab7-4dcf-b5f0-90ef64c234bc",
+            "created_time": "2026-03-19T23:37:28.655853Z",
+            "expiration_time": null,
+            "fill_count_fp": "1.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T23:37:28.655853Z",
+            "maker_fees_dollars": "0.0000",
+            "maker_fill_cost_dollars": "0.0000",
+            "no_price_dollars": "0.2200",
+            "order_group_id": null,
+            "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.0200",
+            "taker_fill_cost_dollars": "0.7800",
+            "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "type": "limit",
+            "user_id": "460436d2-dc66-4d1e-bd7b-72d91f0946df",
+            "yes_price_dollars": "0.7800"
+          }
+        },
+        "ok": true
+      },
+      "idx": 3,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.7800",
+              "event_ticker": "KXWTAMATCH-26MAR20RAKKOS",
+              "fees_paid_dollars": "0.0200",
+              "realized_pnl_dollars": "0.0000",
+              "total_cost_dollars": "0.7800",
+              "total_cost_shares_fp": "1.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "0.0200",
+              "last_updated_ts": "2026-03-19T23:37:28.656017Z",
+              "market_exposure_dollars": "0.7800",
+              "position_fp": "1.00",
+              "realized_pnl_dollars": "0.0000",
+              "resting_orders_count": 0,
+              "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+              "total_traded_dollars": "0.7800"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "ts": "2026-03-19T23:37:35.921264Z"
+    }
+  ],
+  "post": {
+    "balance": {
+      "data": {
+        "balance": 927,
+        "portfolio_value": 0,
+        "updated_ts": 1773963458
+      },
+      "ok": true
+    },
+    "fills": {
+      "data": {
+        "cursor": "",
+        "fills": [
+          {
+            "action": "sell",
+            "count_fp": "1.00",
+            "created_time": "2026-03-19T23:37:38.426295Z",
+            "fee_cost": "0.0100",
+            "fill_id": "45eb1b18-f058-453b-b2e3-8b7ac1557208",
+            "is_taker": true,
+            "market_ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "no_price_dollars": "0.9200",
+            "no_price_fixed": "0.9200",
+            "order_id": "7c4eedd6-89d8-4156-8148-c6907240fbd8",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "trade_id": "45eb1b18-f058-453b-b2e3-8b7ac1557208",
+            "ts": 1773963458,
+            "yes_price_dollars": "0.0800",
+            "yes_price_fixed": "0.0800"
+          },
+          {
+            "action": "buy",
+            "count_fp": "1.00",
+            "created_time": "2026-03-19T23:37:28.655853Z",
+            "fee_cost": "0.0200",
+            "fill_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+            "is_taker": true,
+            "market_ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "no_price_dollars": "0.2200",
+            "no_price_fixed": "0.2200",
+            "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "trade_id": "b7814626-c255-49f4-42ee-7c7868a51eb8",
+            "ts": 1773963448,
+            "yes_price_dollars": "0.7800",
+            "yes_price_fixed": "0.7800"
+          }
+        ]
+      },
+      "ok": true
+    },
+    "orders": {
+      "data": {
+        "cursor": "",
+        "orders": [
+          {
+            "action": "sell",
+            "client_order_id": "d7ab43ad-fbed-466f-a99e-ba4dba965201",
+            "created_time": "2026-03-19T23:37:38.426295Z",
+            "expiration_time": null,
+            "fill_count_fp": "1.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T23:37:38.426295Z",
+            "maker_fees_dollars": "0.0000",
+            "maker_fill_cost_dollars": "0.0000",
+            "no_price_dollars": "0.9200",
+            "order_group_id": null,
+            "order_id": "7c4eedd6-89d8-4156-8148-c6907240fbd8",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.0100",
+            "taker_fill_cost_dollars": "0.9200",
+            "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "type": "limit",
+            "user_id": "460436d2-dc66-4d1e-bd7b-72d91f0946df",
+            "yes_price_dollars": "0.0800"
+          },
+          {
+            "action": "buy",
+            "client_order_id": "ffb25ac2-eab7-4dcf-b5f0-90ef64c234bc",
+            "created_time": "2026-03-19T23:37:28.655853Z",
+            "expiration_time": null,
+            "fill_count_fp": "1.00",
+            "initial_count_fp": "1.00",
+            "last_update_time": "2026-03-19T23:37:28.655853Z",
+            "maker_fees_dollars": "0.0000",
+            "maker_fill_cost_dollars": "0.0000",
+            "no_price_dollars": "0.2200",
+            "order_group_id": null,
+            "order_id": "ebd24dd4-3047-42a1-b19c-f21f91d8858d",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.0200",
+            "taker_fill_cost_dollars": "0.7800",
+            "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "type": "limit",
+            "user_id": "460436d2-dc66-4d1e-bd7b-72d91f0946df",
+            "yes_price_dollars": "0.7800"
+          }
+        ]
+      },
+      "ok": true
+    },
+    "positions": {
+      "data": {
+        "cursor": "",
+        "event_positions": [
+          {
+            "event_exposure_dollars": "0.0000",
+            "event_ticker": "KXWTAMATCH-26MAR20RAKKOS",
+            "fees_paid_dollars": "0.0300",
+            "realized_pnl_dollars": "-0.7000",
+            "total_cost_dollars": "1.7000",
+            "total_cost_shares_fp": "2.00"
+          }
+        ],
+        "market_positions": [
+          {
+            "fees_paid_dollars": "0.0300",
+            "last_updated_ts": "2026-03-19T23:37:38.426463Z",
+            "market_exposure_dollars": "0.0000",
+            "position_fp": "0.00",
+            "realized_pnl_dollars": "-0.7000",
+            "resting_orders_count": 0,
+            "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+            "total_traded_dollars": "1.7000"
+          }
+        ]
+      },
+      "ok": true
+    }
+  },
+  "pre": {
+    "balance": {
+      "data": {
+        "balance": 1000,
+        "portfolio_value": 0,
+        "updated_ts": 1773963448
+      },
+      "ok": true
+    },
+    "positions": {
+      "data": {
+        "cursor": "",
+        "event_positions": [],
+        "market_positions": []
+      },
+      "ok": true
+    }
+  },
+  "run_id": "kalshi-prod-live-pilot-20260320T0010Z",
+  "sell": {
+    "initial_fill_count": 1,
+    "order_id": "7c4eedd6-89d8-4156-8148-c6907240fbd8",
+    "payload": {
+      "action": "sell",
+      "count": 1,
+      "side": "yes",
+      "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+      "time_in_force": "immediate_or_cancel",
+      "type": "limit",
+      "yes_price": 8
+    },
+    "submit": {
+      "data": {
+        "order": {
+          "action": "sell",
+          "client_order_id": "d7ab43ad-fbed-466f-a99e-ba4dba965201",
+          "created_time": "2026-03-19T23:37:38.426295Z",
+          "expiration_time": null,
+          "fill_count_fp": "1.00",
+          "initial_count_fp": "1.00",
+          "last_update_time": "2026-03-19T23:37:38.426295Z",
+          "maker_fees_dollars": "0.0000",
+          "maker_fill_cost_dollars": "0.0000",
+          "no_price_dollars": "0.9200",
+          "order_group_id": null,
+          "order_id": "7c4eedd6-89d8-4156-8148-c6907240fbd8",
+          "remaining_count_fp": "0.00",
+          "side": "yes",
+          "status": "executed",
+          "subaccount_number": 0,
+          "taker_fees_dollars": "0.0100",
+          "taker_fill_cost_dollars": "0.9200",
+          "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK",
+          "type": "limit",
+          "user_id": "460436d2-dc66-4d1e-bd7b-72d91f0946df",
+          "yes_price_dollars": "0.0800"
+        }
+      },
+      "ok": true
+    }
+  },
+  "sell_price": 8,
+  "side": "yes",
+  "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK"
+}

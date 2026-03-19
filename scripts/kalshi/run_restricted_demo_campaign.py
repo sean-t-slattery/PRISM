@@ -36,7 +36,7 @@ def _best_bid_cents(levels: List[List[str]]) -> tuple[int, int]:
     return int(round(_to_float(px_s) * 100)), int(round(_to_float(qty_s)))
 
 
-def select_candidate(client: KalshiRestClient, allowlist: List[str], max_notional_cents: int) -> Dict[str, Any] | None:
+def select_candidate(client: KalshiRestClient, allowlist: List[str], max_notional_cents: int, max_count_per_cycle: int) -> Dict[str, Any] | None:
     best = None
     for ticker in allowlist:
         try:
@@ -55,7 +55,7 @@ def select_candidate(client: KalshiRestClient, allowlist: List[str], max_notiona
             qty_cap = min(nb_q, yb_q)
             if buy_c > 0 and qty_cap > 0:
                 max_cnt = max_notional_cents // buy_c
-                cnt = int(min(qty_cap, max_cnt))
+                cnt = int(min(qty_cap, max_cnt, max_count_per_cycle))
                 if cnt >= 1:
                     spread = buy_c - sell_c
                     cand = {
@@ -80,6 +80,7 @@ def main() -> None:
     p.add_argument("--max-notional-cents", type=int, default=1000)
     p.add_argument("--approval-token", required=True)
     p.add_argument("--allowlist", nargs="+", required=True)
+    p.add_argument("--max-count-per-cycle", type=int, default=10)
     p.add_argument("--resume", action="store_true")
     args = p.parse_args()
 
@@ -97,6 +98,7 @@ def main() -> None:
             "run_id": args.run_id,
             "cycles_target": args.cycles,
             "max_notional_cents": args.max_notional_cents,
+            "max_count_per_cycle": args.max_count_per_cycle,
             "allowlist": args.allowlist,
             "cycles": [],
             "all_pass": True,
@@ -106,7 +108,7 @@ def main() -> None:
     client = KalshiRestClient(require_auth=True)
 
     for idx in range(completed + 1, args.cycles + 1):
-        cand = select_candidate(client, args.allowlist, args.max_notional_cents)
+        cand = select_candidate(client, args.allowlist, args.max_notional_cents, args.max_count_per_cycle)
         if not cand:
             rec = {"cycle": idx, "ok": False, "reason": "no_fillable_candidate"}
             summary["cycles"].append(rec)

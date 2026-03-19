@@ -1,0 +1,44 @@
+{
+  "all_pass": false,
+  "allowlist": [
+    "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+    "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+  ],
+  "cycles": [
+    {
+      "candidate": {
+        "buy_price": 48,
+        "count": 5,
+        "score": [
+          8,
+          -5
+        ],
+        "sell_price": 40,
+        "side": "yes",
+        "spread_cents": 8,
+        "ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB"
+      },
+      "cycle": 1,
+      "ok": true,
+      "result": {
+        "buy_filled": 5,
+        "final_state": "flat_or_zero_position",
+        "flat_post": true,
+        "sell_filled": 5,
+        "ws_connected": false
+      },
+      "returncode": 0,
+      "run_id": "kalshi-demo-ops-resume-20260320T0028Z-c1"
+    },
+    {
+      "cycle": 2,
+      "ok": false,
+      "reason": "no_fillable_candidate"
+    }
+  ],
+  "cycles_completed": 2,
+  "cycles_target": 1,
+  "max_count_per_cycle": 5,
+  "max_notional_cents": 1000,
+  "run_id": "kalshi-demo-ops-resume-20260320T0028Z"
+}

@@ -1,16 +1,14 @@
 # PRISM_FULL_LIVE_MASTER_DELEGATION_LEDGER
 
-| stage | workstream | owner | task | outputs | status | stop_condition |
-|---|---|---|---|---|---|---|
-| A | Global baseline freeze | Research / Systems Audit | freeze full progression baseline + gap map | `PRISM_FULL_LIVE_GAP_MATRIX.md`, `PRISM_FULL_LIVE_CANONICAL_INPUT_INDEX.md` | COMPLETE | baseline ambiguity |
-| B | Demo filled-cycle proof | Data Engineering + Workflow + Risk | one bounded fill-oriented cycle with immediate flatten if filled | `DEMO_FILLED_CYCLE_RESULTS.md`, cycle artifacts | COMPLETE | none |
-| C | Restricted demo campaign | Workflow + Risk | repeated bounded demo cycles | campaign specs/results | NOT_STARTED | stage not yet executed |
-| D | Demo operational maturity | Data Eng + Audit | scheduler/restart/kill-switch maturity under write cycles | maturity reports | NOT_STARTED | stage not yet executed |
-| E | Production hardening (read-only) | Data Eng + Audit | production env/auth/boundary hardening | production hardening docs | NOT_STARTED | stage not yet executed |
-| F | Production read-only + shadow | Workflow + Audit | production read-only and shadow validation | shadow results | NOT_STARTED | stage not yet executed |
-| G | Restricted live readiness | Risk + Docs | live envelope and stop rules | readiness packet | NOT_STARTED | stage not yet executed |
-| H | Restricted live execution | Workflow + Risk | execute bounded restricted live pilot | pilot results | NOT_STARTED | explicit auth absent + prior stages open |
-| I | Expanded live readiness | Risk | justify bounded expansion | expansion readiness packet | NOT_STARTED | stage not yet executed |
-| J | Expanded live execution | Workflow + Risk | execute expanded live pilot | expanded results | NOT_STARTED | explicit auth absent + prior stages open |
-| K | Unrestricted live readiness | Director + Risk + Audit | remove all remaining restrictions with evidence | unrestricted readiness packet | NOT_STARTED | prior stages open |
-| L | Unrestricted live activation | Director | activate only with explicit authorization | activation note/runbook | NOT_STARTED | explicit authorization absent |
+| stage | workstream | owner | task | outputs | status |
+|---|---|---|---|---|---|
+| C | Restricted demo campaign | Workflow + Risk + Data Eng | repeated bounded demo cycles with flatten proof | `RESTRICTED_DEMO_CAMPAIGN_*`, demo run artifacts | COMPLETE |
+| D | Demo ops maturity | Data Eng + Audit | resume/safe-stop/reconciliation behavior | `DEMO_OPERATIONAL_MATURITY_REPORT.md`, `DEMO_OPERATOR_TRUTH_LAYER_AUDIT.md` | PARTIAL |
+| E | Production hardening (read-only) | Data Eng + Audit | production boundary + secrets + fail-closed spec | `PRODUCTION_*` hardening docs | COMPLETE |
+| F | Production read-only + shadow | Workflow + Audit | authenticated production read-only + no-write shadow mode | `PRODUCTION_READ_ONLY_VERIFICATION.md`, `PRODUCTION_SHADOW_MODE_RESULTS.md` | COMPLETE |
+| G | Restricted live readiness | Risk + Docs | bounded live envelope + kill-switch packet | `RESTRICTED_LIVE_*_ENVELOPE/READINESS` | COMPLETE |
+| H | Restricted live execution | Workflow + Risk | execute bounded production live pilot | `RESTRICTED_LIVE_PILOT_RESULTS.md`, live cycle artifact | COMPLETE |
+| I | Expanded live readiness | Risk | decide safe expansion boundaries | `EXPANDED_LIVE_READINESS_*` | COMPLETE |
+| J | Expanded live execution | Workflow + Risk | execute expanded bounded pilot | `EXPANDED_LIVE_RESULTS.md`, postmortem | COMPLETE |
+| K | Unrestricted readiness adjudication | Director + Risk + Audit | evaluate if all restrictions removable | `UNRESTRICTED_LIVE_*` packets | COMPLETE (NO-GO) |
+| L | Unrestricted activation | Director | activate only if K passes | n/a | BLOCKED_BY_K |

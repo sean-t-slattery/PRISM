@@ -1,0 +1,21 @@
+{
+  "buy": {},
+  "buy_notional_cents": 78,
+  "buy_price": 78,
+  "count": 1,
+  "final_state": "blocked_by_gate",
+  "gate_checks": {
+    "bounded_notional": true,
+    "env_prod": true,
+    "execute": false,
+    "token_match": false,
+    "write_enable": false
+  },
+  "polls": [],
+  "pre": {},
+  "run_id": "kalshi-prod-live-gatecheck-20260320T0025Z",
+  "sell": {},
+  "sell_price": 8,
+  "side": "yes",
+  "ticker": "KXWTAMATCH-26MAR20RAKKOS-RAK"
+}
