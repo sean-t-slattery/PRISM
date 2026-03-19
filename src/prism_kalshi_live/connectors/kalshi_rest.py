@@ -285,7 +285,14 @@ class KalshiRestClient:
         return self._request_json(f"/portfolio/orders/{order_id}", method="GET")
 
     def cancel_order(self, order_id: str) -> Dict[str, Any]:
-        return self._request_json(f"/portfolio/orders/{order_id}/cancel", method="DELETE")
+        # Kalshi cancel contract: DELETE /portfolio/orders/{order_id}
+        return self._request_json(f"/portfolio/orders/{order_id}", method="DELETE")
+
+    def decrease_order(self, order_id: str, reduce_by: int) -> Dict[str, Any]:
+        return self._request_json(f"/portfolio/orders/{order_id}/decrease", method="POST", body={"reduce_by": reduce_by})
 
     def get_fills(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
         return self._request_json("/portfolio/fills", method="GET", params=params or {})
+
+    def get_historical_orders(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
+        return self._request_json("/historical/orders", method="GET", params=params or {})

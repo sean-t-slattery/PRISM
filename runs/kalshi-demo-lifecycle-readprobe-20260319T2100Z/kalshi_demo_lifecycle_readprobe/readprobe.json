@@ -1,0 +1,306 @@
+{
+  "run_id": "kalshi-demo-lifecycle-readprobe-20260319T2100Z",
+  "order_id": "152b0094-c4ec-4c73-984e-d155134694d5",
+  "rows": [
+    {
+      "poll": 0,
+      "ts": "2026-03-19T21:04:42.282216Z",
+      "user_data_ts": {
+        "ok": true,
+        "keys": [
+          "as_of_time"
+        ],
+        "as_of_time": "2026-03-19T18:36:36.027885Z"
+      },
+      "get_order": {
+        "ok": false,
+        "error": "HTTP error 404 for GET /portfolio/orders/152b0094-c4ec-4c73-984e-d155134694d5 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+      },
+      "orders_resting": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "orders_canceled": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "hist_orders": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "fills_order": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "fills"
+        ],
+        "count": 0
+      }
+    },
+    {
+      "poll": 1,
+      "ts": "2026-03-19T21:04:45.543419Z",
+      "user_data_ts": {
+        "ok": true,
+        "keys": [
+          "as_of_time"
+        ],
+        "as_of_time": "2026-03-19T18:36:43.922017Z"
+      },
+      "get_order": {
+        "ok": false,
+        "error": "HTTP error 404 for GET /portfolio/orders/152b0094-c4ec-4c73-984e-d155134694d5 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+      },
+      "orders_resting": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "orders_canceled": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "hist_orders": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "fills_order": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "fills"
+        ],
+        "count": 0
+      }
+    },
+    {
+      "poll": 2,
+      "ts": "2026-03-19T21:04:48.426539Z",
+      "user_data_ts": {
+        "ok": true,
+        "keys": [
+          "as_of_time"
+        ],
+        "as_of_time": "2026-03-19T18:36:53.792758Z"
+      },
+      "get_order": {
+        "ok": false,
+        "error": "HTTP error 404 for GET /portfolio/orders/152b0094-c4ec-4c73-984e-d155134694d5 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+      },
+      "orders_resting": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "orders_canceled": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "hist_orders": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "fills_order": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "fills"
+        ],
+        "count": 0
+      }
+    },
+    {
+      "poll": 3,
+      "ts": "2026-03-19T21:04:51.413078Z",
+      "user_data_ts": {
+        "ok": true,
+        "keys": [
+          "as_of_time"
+        ],
+        "as_of_time": "2026-03-19T18:37:01.616587Z"
+      },
+      "get_order": {
+        "ok": false,
+        "error": "HTTP error 404 for GET /portfolio/orders/152b0094-c4ec-4c73-984e-d155134694d5 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+      },
+      "orders_resting": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "orders_canceled": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "hist_orders": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "fills_order": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "fills"
+        ],
+        "count": 0
+      }
+    },
+    {
+      "poll": 4,
+      "ts": "2026-03-19T21:04:54.299958Z",
+      "user_data_ts": {
+        "ok": true,
+        "keys": [
+          "as_of_time"
+        ],
+        "as_of_time": "2026-03-19T18:37:13.930596Z"
+      },
+      "get_order": {
+        "ok": false,
+        "error": "HTTP error 404 for GET /portfolio/orders/152b0094-c4ec-4c73-984e-d155134694d5 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+      },
+      "orders_resting": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "orders_canceled": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "hist_orders": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "fills_order": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "fills"
+        ],
+        "count": 0
+      }
+    },
+    {
+      "poll": 5,
+      "ts": "2026-03-19T21:04:57.348850Z",
+      "user_data_ts": {
+        "ok": true,
+        "keys": [
+          "as_of_time"
+        ],
+        "as_of_time": "2026-03-19T18:37:27.453271Z"
+      },
+      "get_order": {
+        "ok": false,
+        "error": "HTTP error 404 for GET /portfolio/orders/152b0094-c4ec-4c73-984e-d155134694d5 body={\"error\":{\"code\":\"not_found\",\"message\":\"not found\",\"service\":\"query-exchange\"}}"
+      },
+      "orders_resting": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "orders_canceled": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "hist_orders": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "orders"
+        ],
+        "count": 0,
+        "contains_order": false
+      },
+      "fills_order": {
+        "ok": true,
+        "keys": [
+          "cursor",
+          "fills"
+        ],
+        "count": 0
+      }
+    }
+  ]
+}

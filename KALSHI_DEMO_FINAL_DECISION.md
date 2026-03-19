@@ -1,24 +1,22 @@
 # KALSHI_DEMO_FINAL_DECISION
 
 ## Classification
-`NOT_YET_READY_FOR_GATED_DEMO_WRITE_VALIDATION`
+`LIFECYCLE_AMBIGUITY_RESOLVED_NOT_YET_WRITE_READY`
 
 ## Why
-- Preflight safety checks passed (auth, tracked secret scan, demo boundary).
-- Gate integrity checks passed, including negative-path blocking.
-- One bounded gated demo write submission succeeded and returned an acknowledged order payload.
-- However, post-submission lifecycle observation remained incoherent in this pass:
-  - direct order lookup returned 404
-  - cancel endpoint returned 404
-  - orders/fills snapshots returned empty
+This pass isolated and evidenced the main lifecycle ambiguity causes:
+1. **Contract mismatch** in prior implementation: cancel was called at the wrong path (`.../cancel`), now reconciled to official `DELETE /portfolio/orders/{order_id}`.
+2. **Read-surface lag/visibility issue**: query surfaces (`query-exchange`) remained behind and did not promptly reflect the submitted order, while exchange-side cancel returned the order state successfully.
 
-Given lifecycle/cleanup ambiguity, evidence is insufficient for upgrade to `DEMO_INTEGRATION_READY_WITH_GATED_WRITE_PATH`.
+## What is now proven
+- Returned `order_id` was real and actionable.
+- Cancel contract mismatch was remediated and validated with a successful diagnostic cancel response.
+- Read-surface ambiguity is explainable via lag/visibility behavior, supported by `user_data_timestamp` drift observations.
+- Local PRISM evidence capture for lifecycle diagnostics is improved and audit-sufficient.
 
-## What remains true
-- Read-only demo integration remains healthy.
-- Write path remains fail-closed and OFF by default outside explicit gated execution.
+## Why this is not yet write-ready
+A clean end-to-end rerun under corrected lifecycle handling has not yet been completed in this pass to reclassify as fully gated-write ready.
 
 ## Boundary
-- This is demo-only validation work.
-- Not production readiness.
-- Not unrestricted demo trading permission.
+- This does not imply production readiness.
+- This does not authorize unrestricted demo order execution.

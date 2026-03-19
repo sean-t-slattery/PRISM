@@ -1,0 +1,8 @@
+operation,official_contract,prior_prism_usage,investigation_result,action
+GetOrder,GET /portfolio/orders/{order_id},GET /portfolio/orders/{order_id},404 from query-exchange during probe window,retain endpoint and document lag behavior
+GetOrders,GET /portfolio/orders,GET /portfolio/orders,status filters returned empty during probe window,retain + document possible lag/historical cutoff behavior
+GetHistoricalOrders,GET /historical/orders,GET /historical/orders,empty during probe window,retain for archival visibility checks
+CancelOrder,DELETE /portfolio/orders/{order_id},DELETE /portfolio/orders/{order_id}/cancel,prior mismatch caused 404,fix to official path
+DecreaseOrder,POST /portfolio/orders/{order_id}/decrease,not wired previously,diagnostic call after cancel returned not_found on already-canceled order,add method and document usage constraints
+GetFills,GET /portfolio/fills,GET /portfolio/fills,empty for investigated order in probe window,retain
+UserDataTimestamp,GET /exchange/user_data_timestamp,GET /exchange/user_data_timestamp,as_of_time lag observed,use as visibility-lag indicator

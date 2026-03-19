@@ -77,11 +77,15 @@ def main() -> None:
         "base_url": os.environ.get("KALSHI_DEMO_API_ROOT", ""),
         "gate": gate,
         "executed": False,
+        "pre_user_data_timestamp": None,
+        "post_user_data_timestamp": None,
         "submission": None,
         "order_lookup": None,
         "orders_snapshot": None,
+        "historical_orders_snapshot": None,
         "fills_snapshot": None,
         "cancel": None,
+        "decrease": None,
     }
 
     order_payload = {
@@ -115,6 +119,11 @@ def main() -> None:
 
     client = KalshiRestClient(require_auth=True)
 
+    try:
+        out["pre_user_data_timestamp"] = client._request_json("/exchange/user_data_timestamp", method="GET")
+    except Exception as exc:
+        out["pre_user_data_timestamp"] = {"error": str(exc)}
+
     # Submission
     try:
         submission = client.create_order(order_payload)
@@ -136,6 +145,11 @@ def main() -> None:
                 out["orders_snapshot"] = {"error": str(exc)}
 
             try:
+                out["historical_orders_snapshot"] = client.get_historical_orders({"ticker": args.ticker, "limit": 20})
+            except Exception as exc:
+                out["historical_orders_snapshot"] = {"error": str(exc)}
+
+            try:
                 out["fills_snapshot"] = client.get_fills({"order_id": oid, "limit": 20})
             except Exception as exc:
                 out["fills_snapshot"] = {"error": str(exc)}
@@ -148,6 +162,11 @@ def main() -> None:
     except Exception as exc:
         out["executed"] = False
         out["submission_error"] = str(exc)
+
+    try:
+        out["post_user_data_timestamp"] = client._request_json("/exchange/user_data_timestamp", method="GET")
+    except Exception as exc:
+        out["post_user_data_timestamp"] = {"error": str(exc)}
 
     (run_dir / "write_validation.json").write_text(json.dumps(out, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(json.dumps(out, indent=2, sort_keys=True))
