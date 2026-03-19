@@ -37,3 +37,9 @@ hw5_exercises_extract.txt
 # Runtime infra state (generated at execution time)
 data/live_kalshi/infra/*.json
 data/live_kalshi/infra/*.jsonl
+
+# Local secrets/runtime env (never commit)
+.secrets/
+*.pem
+*.key
+*.env.local

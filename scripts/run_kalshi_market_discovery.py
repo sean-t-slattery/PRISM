@@ -7,9 +7,10 @@ Writes:
 - runs/<run_id>/market_discovery/selected_markets.json
 - runs/<run_id>/market_discovery/DISCOVERY_REPORT.md
 
-Requires env:
-- KALSHI_KEY_ID
-- KALSHI_PRIVATE_KEY_PATH (/secrets/kalshi_private_key.pem)
+Requires env (demo-safe preferred):
+- KALSHI_ENV=demo
+- KALSHI_DEMO_API_KEY_ID
+- KALSHI_DEMO_PRIVATE_KEY_PATH
 
 No trading.
 """
@@ -18,7 +19,13 @@ from __future__ import annotations
 
 import argparse
 import os
+import sys
 from datetime import datetime, timezone
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
 from src.prism_director.market_discovery.workflow import MarketDiscoveryConfig, run_kalshi_market_discovery
 
@@ -37,12 +44,15 @@ def main() -> None:
     p.add_argument("--max-markets", type=int, default=10)
     args = p.parse_args()
 
-    # Fail-fast: file-based secret required.
-    pem_path = os.environ.get("KALSHI_PRIVATE_KEY_PATH")
-    if pem_path != "/secrets/kalshi_private_key.pem":
-        raise SystemExit("KALSHI_PRIVATE_KEY_PATH must be /secrets/kalshi_private_key.pem")
+    # Fail-fast: require explicit demo mode and readable private key path.
+    if os.environ.get("KALSHI_ENV", "").strip().lower() != "demo":
+        raise SystemExit("KALSHI_ENV must be demo for this discovery flow")
+
+    pem_path = os.environ.get("KALSHI_DEMO_PRIVATE_KEY_PATH", "")
+    if not pem_path:
+        raise SystemExit("KALSHI_DEMO_PRIVATE_KEY_PATH is required")
     if not os.access(pem_path, os.R_OK):
-        raise SystemExit("Kalshi private key PEM is missing/unreadable")
+        raise SystemExit("Kalshi demo private key PEM is missing/unreadable")
 
     cfg = MarketDiscoveryConfig(
         run_id=args.run_id,

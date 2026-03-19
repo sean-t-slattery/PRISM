@@ -53,6 +53,11 @@ def main() -> None:
     if args.mock is False:
         args.live = True
 
+    if args.live:
+        env = os.environ.get("KALSHI_ENV", "").strip().lower()
+        if env != "demo":
+            raise SystemExit("Live connector mode is restricted to KALSHI_ENV=demo in this integration pass")
+
     wf = WORKFLOWS["LIVE_KALSHI_PRISM_TEST"]
     infra = wf.knobs.get("infra_services", {})
     cfg = LiveKalshiWorkflowConfig(

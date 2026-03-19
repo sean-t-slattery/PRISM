@@ -1,0 +1,8 @@
+{
+  "auth_verified": false,
+  "base_url": "https://demo-api.kalshi.co/trade-api/v2",
+  "endpoint": "/portfolio/balance",
+  "env": "demo",
+  "error": "HTTP error 401 for GET /portfolio/balance",
+  "run_id": "kalshi-demo-auth-20260319T1930Z"
+}

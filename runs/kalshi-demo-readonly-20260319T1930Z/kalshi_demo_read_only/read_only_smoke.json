@@ -1,0 +1,28 @@
+{
+  "all_checks_pass": false,
+  "base_url": "https://demo-api.kalshi.co/trade-api/v2",
+  "checks": [
+    {
+      "endpoint": "/portfolio/balance",
+      "error": "HTTP error 401 for GET /portfolio/balance",
+      "name": "portfolio_balance",
+      "ok": false
+    },
+    {
+      "endpoint": "/markets",
+      "name": "markets_lookup",
+      "ok": true,
+      "selected_market": "KXQUICKSETTLE-26MAR19H0900-3"
+    },
+    {
+      "endpoint": "/markets/KXQUICKSETTLE-26MAR19H0900-3/orderbook",
+      "name": "orderbook_lookup",
+      "ok": true,
+      "response_keys": [
+        "orderbook_fp"
+      ]
+    }
+  ],
+  "env": "demo",
+  "run_id": "kalshi-demo-readonly-20260319T1930Z"
+}
