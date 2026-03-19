@@ -70,6 +70,8 @@ def main() -> None:
     p.add_argument("--count", type=int, default=10)
     p.add_argument("--buy-type", default="limit", choices=["limit", "market"])
     p.add_argument("--sell-type", default="limit", choices=["limit", "market"])
+    p.add_argument("--buy-time-in-force", default="immediate_or_cancel", choices=["fill_or_kill", "good_till_canceled", "immediate_or_cancel"])
+    p.add_argument("--sell-time-in-force", default="immediate_or_cancel", choices=["fill_or_kill", "good_till_canceled", "immediate_or_cancel"])
     p.add_argument("--buy-price", type=int, default=99)
     p.add_argument("--sell-price", type=int, default=1)
     p.add_argument("--execute", action="store_true")
@@ -123,7 +125,7 @@ def main() -> None:
         "ticker": args.ticker,
         "client_order_id": str(uuid.uuid4()),
         "type": args.buy_type,
-        "time_in_force": "good_till_cancelled" if args.buy_type == "limit" else "fill_or_kill",
+        "time_in_force": args.buy_time_in_force if args.buy_type == "limit" else "fill_or_kill",
         "action": "buy",
         "side": args.side,
         "count": args.count if args.buy_type == "limit" else None,
@@ -187,7 +189,7 @@ def main() -> None:
         "ticker": args.ticker,
         "client_order_id": str(uuid.uuid4()),
         "type": args.sell_type,
-        "time_in_force": "immediate_or_cancel" if args.sell_type == "limit" else "fill_or_kill",
+        "time_in_force": args.sell_time_in_force if args.sell_type == "limit" else "fill_or_kill",
         "action": "sell",
         "side": args.side,
         "count": int(buy_filled),

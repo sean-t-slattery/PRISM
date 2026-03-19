@@ -1,9 +1,15 @@
 # KALSHI_DEMO_OPERATOR_RUNBOOK
 
-Current status reflects latest websocket-assisted bounded cycle evidence.
+Current canonical demo status:
+- `DEMO_INTEGRATION_READY_WITH_GATED_WRITE_PATH`
 
-Operational boundary:
-- demo-only
-- explicit gate required for any write
-- single bounded cycle only
-- no unrestricted demo or production trading authorization implied
+Meaning:
+- one bounded real demo buy filled
+- one immediate bounded real demo sell flattened that acquired quantity
+- post-cycle position returned to zero
+- gate remains default-off outside controlled execution
+
+Not implied:
+- repeated restricted demo autonomy
+- production write readiness
+- live trading authorization
