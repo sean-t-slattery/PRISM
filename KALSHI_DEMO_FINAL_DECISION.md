@@ -1,20 +1,20 @@
 # KALSHI_DEMO_FINAL_DECISION
 
 ## Classification
-`NOT_YET_READY_FOR_KALSHI_DEMO_INTEGRATION`
+`DEMO_INTEGRATION_READY_READ_ONLY`
 
 ## Why
-- Auth/signing implementation is now explicit and tested at unit level.
-- Demo read-only market endpoints are reachable.
-- But authenticated account-safe endpoint check (`/portfolio/balance`) returned 401 with supplied credentials, so authenticated connectivity is not solid.
-
-## What passed
-- Demo/prod boundary hardening in scripts and connector.
-- Secret-handling path with git-ignore protections.
-- Gated write path prepared and OFF by default.
-
-## What blocks upgrade to ready status
-- Resolve demo credential binding so signed account endpoint succeeds.
+- Active-tree tracked secret blocker was remediated (`docs/CAPOPM.txt` redacted) and tracked-file scans report no private key blocks.
+- Auth root cause was isolated to signing-path canonicalization and fixed.
+- Authenticated demo account-safe endpoint verification now passes (`GET /portfolio/balance` HTTP 200).
+- Read-only market-data checks pass (`/markets`, `/markets/<market>/orderbook`).
+- PRISM workflow coherence in demo live mode is evidenced.
+- Write path remains fail-closed and OFF by default.
 
 ## Boundary
-No production integration or production order permission is implied.
+- This is demo read-only readiness only.
+- This is not production readiness.
+- This does not authorize uncontrolled demo or production order execution.
+
+## Residual risk note
+- Repository history may still include legacy secret material from prior commits; history remediation follow-up remains recommended even though active tree is remediated.

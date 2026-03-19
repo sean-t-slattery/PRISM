@@ -51,6 +51,19 @@ def _base_url() -> str:
     return os.environ.get("KALSHI_BASE_URL", "https://api.elections.kalshi.com/trade-api/v2")
 
 
+def _signing_path(base_url: str, request_path: str) -> str:
+    """Build path used for Kalshi signature payload (without query parameters).
+
+    Kalshi signatures are evaluated against the HTTP path as sent, which includes
+    any API prefix present in the base URL (e.g. `/trade-api/v2`).
+    """
+    base_path = urllib.parse.urlparse(base_url).path or ""
+    base_path = base_path.rstrip("/")
+    req_path = request_path if request_path.startswith("/") else f"/{request_path}"
+    full = f"{base_path}{req_path}" if base_path else req_path
+    return full or "/"
+
+
 def _auth_material() -> Tuple[str, Path]:
     """Resolve key id + private key path with explicit demo/prod boundary."""
     env = _kalshi_env()
@@ -142,7 +155,11 @@ class KalshiRestClient:
         self.timeout_s = _env_float("KALSHI_TIMEOUT_S", self.timeout_s)
 
     def ensure_auth(self) -> None:
-        _auth_headers_from_env(require=self.require_auth, method="GET", path_without_query="/portfolio/balance")
+        _auth_headers_from_env(
+            require=self.require_auth,
+            method="GET",
+            path_without_query=_signing_path(self.base_url, "/portfolio/balance"),
+        )
 
     def _request_json(
         self,
@@ -159,10 +176,11 @@ class KalshiRestClient:
             q = urllib.parse.urlencode({k: v for k, v in params.items() if v is not None})
             url = url + ("?" + q)
 
+        signing_path = _signing_path(self.base_url, path)
         headers = {
             "Accept": "application/json",
             "Content-Type": "application/json",
-            **_auth_headers_from_env(require=self.require_auth, method=method, path_without_query=path),
+            **_auth_headers_from_env(require=self.require_auth, method=method, path_without_query=signing_path),
         }
 
         debug = os.environ.get("KALSHI_DEBUG", "0") == "1"

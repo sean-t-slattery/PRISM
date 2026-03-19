@@ -1,0 +1,96 @@
+% apa_template.tex
+% Minimal APA-ish (tabular-only) report template for PRISM live Kalshi runs.
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{graphicx}
+
+\title{PRISM Kalshi Live Market Evaluation}
+\author{PRISM Director (automated report)}
+\date{2026-03-19T19:59:10.215642Z}
+
+\begin{document}
+\maketitle
+
+\section*{Run Metadata}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Run ID: & 20260319T195909Z \\
+Workflow: & LIVE\_KALSHI\_PRISM\_TEST \\
+Git commit: & c037f375914d070d734b64fd5e3e10b244d15187 \\
+\bottomrule
+\end{tabular}
+
+\section*{Abstract}
+This automated report summarizes a PRISM live market evaluation run. Markets tested: 1. Metric batches recorded: 3. Artifacts were generated under the standard run directory with schema-validated routing and redaction.
+
+\section{Introduction}
+This run evaluates PRISM’s streaming inference behavior on (potentially) live Kalshi markets using a read-only connector and strict vertical isolation.
+
+\section{Methods}
+The workflow ingests incremental market events (mock fixtures by default; REST polling in live mode), maps events to bounded effective evidence counts, and updates Beta posterior parameters in O(1) per batch. All cross-vertical messages are enforced by the prism-director router (allow-lists, schema validation, redaction).
+
+\section{Results}
+\subsection*{Table 1 --- Market Coverage}
+\begin{tabular}{|l|l|l|}
+\hline
+Market & Has posterior & Has diagnostics \\
+\hline
+KXQUICKSETTLE-26MAR19H1000-3 & True & true \\
+\hline
+\end{tabular}
+
+\subsection*{Table 2 --- Event Processing Summary}
+\begin{tabular}{|l|l|}
+\hline
+Rows & Example fields \\
+\hline
+3 & data\_quality\_flags, latency\_ms, market\_id, run\_id, score\_proxy, t \\
+\hline
+\end{tabular}
+
+\subsection*{Table 3 --- Posterior Statistics (last observed state)}
+\begin{tabular}{|l|l|l|l|l|l|}
+\hline
+Market & t & alpha & beta & mean & var \\
+\hline
+KXQUICKSETTLE-26MAR19H1000-3 & 1773950349.9130542 & 1.0 & 1.0 & 0.5 & 0.08333333333333333 \\
+\hline
+\end{tabular}
+
+\subsection*{Table 4 --- Evidence Aggregation Metrics}
+\begin{tabular}{|l|l|}
+\hline
+Key & Value \\
+\hline
+knobs & \{'market\_filters': \{'series': [], 'tickers': [], 'event\_type\_allowlist': [], 'min\_volume': 0, 'max\_bid\_ask\_spread': None\}, 'streaming': \{'batch\_size': 50, 'update\_cadence\_ms': 250\}, 'pause\_thresholds': \{'stale\_feed\_seconds': 30, 'max\_error\_rate': 0.05\}, 'artifact\_pins': \{'prior\_template\_artifact\_id': None, 'calibration\_table\_artifact\_id': None, 'feature\_mapping\_artifact\_id': None\}, 'infra\_services': \{'kill\_switch\_path': 'data/live\_kalshi/infra/global\_kill\_switch.json', 'state\_store\_path': 'data/live\_kalshi/infra/live\_state\_store.json', 'paper\_orders\_path': 'data/live\_kalshi/infra/paper\_orders.jsonl'\}\} \\
+markets & ['KXQUICKSETTLE-26MAR19H1000-3'] \\
+\hline
+\end{tabular}
+
+\subsection*{Table 5 --- Guardrail Incidents}
+\begin{tabular}{|l|l|l|}
+\hline
+Type & Market & Reason \\
+\hline
+(none) &  &  \\
+\hline
+\end{tabular}
+
+\section{Discussion}
+Results should be interpreted in light of connector mode (mock vs live), data quality flags, and any incidents. Posterior stability and guardrail behavior are summarized in the tables below.
+
+\section{Conclusion}
+PRISM produced reproducible streaming artifacts; next steps include expanding market discovery and improving connector robustness.
+
+\section*{References}
+\begin{itemize}
+  \item Kalshi API documentation: \url{https://docs.kalshi.com/}
+  \item PRISM framework: this repository (see manuscript under \texttt{paper/prism/}).
+  \item Market microstructure (background): see PRISM bibliography in \texttt{paper/prism/Refs.bib}.
+\end{itemize}
+
+\end{document}

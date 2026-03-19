@@ -73,7 +73,7 @@ class TestKalshiDemoAuthSigning(unittest.TestCase):
                 client.list_markets({"path": "/markets", "status": "open", "limit": 5})
 
         self.assertEqual(captured["method"], "GET")
-        self.assertEqual(captured["path_without_query"], "/markets")
+        self.assertEqual(captured["path_without_query"], "/trade-api/v2/markets")
 
 
 if __name__ == "__main__":

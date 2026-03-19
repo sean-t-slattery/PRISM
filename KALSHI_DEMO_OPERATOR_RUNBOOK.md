@@ -3,35 +3,37 @@
 ## Scope
 Kalshi DEMO integration operations for PRISM. Not production authorization.
 
-## Required environment
-Set locally (untracked):
+## Required environment (local only)
 - `KALSHI_ENV=demo`
 - `KALSHI_DEMO_API_ROOT=https://demo-api.kalshi.co/trade-api/v2`
 - `KALSHI_DEMO_API_KEY_ID=<demo key id>`
-- `KALSHI_DEMO_PRIVATE_KEY_PATH=<local pem path>`
+- `KALSHI_DEMO_PRIVATE_KEY_PATH=<local untracked pem path>`
 
-## Setup steps
-1. Place demo private key in local git-ignored path.
-2. Restrict file permissions (`chmod 600`).
-3. Load env from local file (example):
-   - `. ./.secrets/kalshi_demo.env`
+## Secret handling
+- Keep key material only in local untracked paths (e.g., `.secrets/`).
+- Restrict permissions (`chmod 600`).
+- Never commit raw key material.
 
-## Auth verification
+## Verification sequence
+1. Auth verification:
 ```bash
 python3 scripts/kalshi/run_demo_auth_verification.py --run-id <RUN_ID>
 ```
-
-## Read-only smoke
+2. Read-only smoke:
 ```bash
 python3 scripts/kalshi/run_demo_read_only_smoke.py --run-id <RUN_ID>
 ```
-
-## Optional write-gate dry run (no execution)
+3. Optional write-gate check (no write execution):
 ```bash
 python3 scripts/kalshi/run_demo_write_smoke_gated.py --run-id <RUN_ID>
 ```
 
-## Safety notes
-- Do not commit secrets.
-- Do not switch to `KALSHI_ENV=prod` in this pass.
-- Successful market-data reads do not imply account-auth success.
+## Expected successful state for read-only readiness
+- `/portfolio/balance` authenticated request returns 200
+- `/markets` read-only lookup succeeds
+- `/markets/<market>/orderbook` lookup succeeds
+- write gate remains OFF by default
+
+## Boundary
+- Demo readiness is not production readiness.
+- Write-capable path remains explicitly gated and off by default.

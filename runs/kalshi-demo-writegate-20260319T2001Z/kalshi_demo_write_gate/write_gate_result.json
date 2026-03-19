@@ -1,0 +1,8 @@
+{
+  "env_demo": true,
+  "execute_flag": false,
+  "executed": false,
+  "gate_enabled": false,
+  "reason": "blocked: KALSHI_DEMO_WRITE_ENABLE != 1",
+  "run_id": "kalshi-demo-writegate-20260319T2001Z"
+}

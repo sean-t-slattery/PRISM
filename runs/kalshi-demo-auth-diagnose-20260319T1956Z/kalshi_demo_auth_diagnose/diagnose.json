@@ -1,0 +1,60 @@
+{
+  "base_url": "https://demo-api.kalshi.co/trade-api/v2",
+  "results": [
+    {
+      "body_preview": "{\"error\":{\"code\":\"authentication_error\",\"message\":\"authentication_error\",\"details\":\"INCORRECT_API_KEY_SIGNATURE\"}}",
+      "id": "v1_pss_digest_ms_path",
+      "req_path": "/portfolio/balance",
+      "sign_mode": "pss_digest",
+      "sign_path": "/portfolio/balance",
+      "status": 401,
+      "ts_mode": "ms"
+    },
+    {
+      "body_preview": "{\"error\":{\"code\":\"authentication_error\",\"message\":\"authentication_error\",\"details\":\"INCORRECT_API_KEY_SIGNATURE\"}}",
+      "id": "v2_pss_max_ms_path",
+      "req_path": "/portfolio/balance",
+      "sign_mode": "pss_max",
+      "sign_path": "/portfolio/balance",
+      "status": 401,
+      "ts_mode": "ms"
+    },
+    {
+      "body_preview": "{\"balance\":600000,\"portfolio_value\":0,\"updated_ts\":1773950262}",
+      "id": "v3_pss_max_ms_prefixed",
+      "req_path": "/portfolio/balance",
+      "sign_mode": "pss_max",
+      "sign_path": "/trade-api/v2/portfolio/balance",
+      "status": 200,
+      "ts_mode": "ms"
+    },
+    {
+      "body_preview": "{\"balance\":600000,\"portfolio_value\":0,\"updated_ts\":1773950262}",
+      "id": "v4_pss_digest_ms_prefixed",
+      "req_path": "/portfolio/balance",
+      "sign_mode": "pss_digest",
+      "sign_path": "/trade-api/v2/portfolio/balance",
+      "status": 200,
+      "ts_mode": "ms"
+    },
+    {
+      "body_preview": "{\"error\":{\"code\":\"authentication_error\",\"message\":\"authentication_error\",\"details\":\"INCORRECT_API_KEY_SIGNATURE\"}}",
+      "id": "v5_pkcs1_ms_path",
+      "req_path": "/portfolio/balance",
+      "sign_mode": "pkcs1v15",
+      "sign_path": "/portfolio/balance",
+      "status": 401,
+      "ts_mode": "ms"
+    },
+    {
+      "body_preview": "{\"error\":{\"code\":\"authentication_error\",\"message\":\"authentication_error\",\"details\":\"INCORRECT_API_KEY_SIGNATURE\"}}",
+      "id": "v6_pss_max_s_path",
+      "req_path": "/portfolio/balance",
+      "sign_mode": "pss_max",
+      "sign_path": "/portfolio/balance",
+      "status": 401,
+      "ts_mode": "s"
+    }
+  ],
+  "run_id": "kalshi-demo-auth-diagnose-20260319T1956Z"
+}

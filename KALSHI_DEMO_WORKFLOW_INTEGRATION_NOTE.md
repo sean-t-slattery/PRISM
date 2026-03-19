@@ -1,17 +1,24 @@
 # KALSHI_DEMO_WORKFLOW_INTEGRATION_NOTE
 
-## Integration changes
-- `scripts/run_live_kalshi_prism_test.py` now fail-closes live connector mode unless `KALSHI_ENV=demo`.
-- `scripts/run_kalshi_market_discovery.py` now requires demo env vars and readable demo private key path.
-- `src/prism_kalshi_live/connectors/kalshi_rest.py` now provides demo/prod selection and proper signing.
+## Integration status
+Demo environment is integrated into PRISM workflow with explicit boundary controls.
 
-## Environment / boundary matrix
-| mode | env requirement | venue writes | status |
+## Enforced boundaries
+- `KALSHI_ENV=demo` is required for live connector mode in this pass.
+- Demo credentials use `KALSHI_DEMO_*` variable namespace.
+- Production endpoint/credential path remains out of scope.
+- Write-capable behavior remains fail-closed and off by default.
+
+## Coherent PRISM workflow evidence
+- Live-demo workflow run (no writes):
+  - `runs/20260319T195909Z/live_kalshi/`
+- Read-only endpoint validation:
+  - `runs/kalshi-demo-readonly-20260319T2000Z/kalshi_demo_read_only/read_only_smoke.json`
+
+## Environment/boundary matrix
+| mode | environment | write capability | state |
 |---|---|---|---|
-| mock | none | disabled | default-safe |
-| live-read-only-demo | `KALSHI_ENV=demo` + demo credentials | disabled by workflow intent | enabled with constraints |
-| write-capable-demo | explicit gate + token + execute flag | blocked by default | prepared-not-executed |
-| production | `KALSHI_ENV=prod` + prod credentials | out of scope in this pass | forbidden in this pass |
-
-## Workflow claim boundary
-A working one-off script is not treated as full PRISM integration. Integration claim is limited to wiring, boundary controls, and verified smoke surfaces in this pass.
+| mock | any | disabled | safe default |
+| live demo read-only | `KALSHI_ENV=demo` + demo creds | disabled by design | enabled |
+| live demo write-capable | explicit gate + token + execute | blocked by default | prepared-not-executed |
+| production | `KALSHI_ENV=prod` | out of scope | forbidden in this pass |
