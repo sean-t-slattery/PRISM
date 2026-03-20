@@ -1,0 +1,1835 @@
+{
+  "buy": {
+    "filled_count_observed": 2,
+    "initial_fill_count": 2,
+    "order_id": "2da2e43b-5fe3-4e8e-8cea-b649bf4cb3aa",
+    "payload": {
+      "action": "buy",
+      "count": 2,
+      "side": "yes",
+      "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+      "time_in_force": "immediate_or_cancel",
+      "type": "limit",
+      "yes_price": 4
+    },
+    "submit": {
+      "data": {
+        "order": {
+          "action": "buy",
+          "client_order_id": "b2544c7b-4188-45dc-b441-35f22ddd31b3",
+          "created_time": "2026-03-20T01:03:08.762485Z",
+          "expiration_time": null,
+          "fill_count_fp": "2.00",
+          "initial_count_fp": "2.00",
+          "last_update_time": "2026-03-20T01:03:08.762485Z",
+          "maker_fees_dollars": "0.000000",
+          "maker_fill_cost_dollars": "0.000000",
+          "no_price_dollars": "0.9600",
+          "order_group_id": null,
+          "order_id": "2da2e43b-5fe3-4e8e-8cea-b649bf4cb3aa",
+          "remaining_count_fp": "0.00",
+          "side": "yes",
+          "status": "executed",
+          "subaccount_number": 0,
+          "taker_fees_dollars": "0.010000",
+          "taker_fill_cost_dollars": "0.080000",
+          "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+          "type": "limit",
+          "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+          "yes_price_dollars": "0.0400"
+        }
+      },
+      "ok": true
+    }
+  },
+  "buy_notional_cents": 8,
+  "buy_price": 4,
+  "buy_type": "limit",
+  "count": 2,
+  "final_state": "flat_or_zero_position",
+  "gate_checks": {
+    "bounded_notional": true,
+    "env_demo": true,
+    "execute": true,
+    "token_match": true,
+    "write_enable": true
+  },
+  "polls": [
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "buy",
+              "count_fp": "2.00",
+              "created_time": "2026-03-20T01:03:08.762485Z",
+              "fee_cost": "0.010000",
+              "fill_id": "1388be17-ee93-7174-9b0f-0d85c6cff508",
+              "is_taker": true,
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "no_price_dollars": "0.9600",
+              "no_price_fixed": "0.9600",
+              "order_id": "2da2e43b-5fe3-4e8e-8cea-b649bf4cb3aa",
+              "side": "yes",
+              "subaccount_number": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "trade_id": "1388be17-ee93-7174-9b0f-0d85c6cff508",
+              "ts": 1773968588,
+              "yes_price_dollars": "0.0400",
+              "yes_price_fixed": "0.0400"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "data": {
+          "order": {
+            "action": "buy",
+            "client_order_id": "b2544c7b-4188-45dc-b441-35f22ddd31b3",
+            "created_time": "2026-03-20T01:03:08.762485Z",
+            "expiration_time": null,
+            "fill_count_fp": "2.00",
+            "initial_count_fp": "2.00",
+            "last_update_time": "2026-03-20T01:03:08.762485Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9600",
+            "order_group_id": null,
+            "order_id": "2da2e43b-5fe3-4e8e-8cea-b649bf4cb3aa",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.010000",
+            "taker_fill_cost_dollars": "0.080000",
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0400"
+          }
+        },
+        "ok": true
+      },
+      "idx": 0,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.080000",
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "fees_paid_dollars": "1.280000",
+              "realized_pnl_dollars": "-1.460000",
+              "total_cost_dollars": "147.540000",
+              "total_cost_shares_fp": "294.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "1.250000",
+              "last_updated_ts": "2026-03-20T01:03:08.762812Z",
+              "market_exposure_dollars": "0.080000",
+              "position_fp": "2.00",
+              "realized_pnl_dollars": "-1.440000",
+              "resting_orders_count": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "total_traded_dollars": "145.520000"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "ts": "2026-03-20T01:03:08.795442Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-20T01:03:08.876373Z"
+        },
+        "ok": true
+      }
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "buy",
+              "count_fp": "2.00",
+              "created_time": "2026-03-20T01:03:08.762485Z",
+              "fee_cost": "0.010000",
+              "fill_id": "1388be17-ee93-7174-9b0f-0d85c6cff508",
+              "is_taker": true,
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "no_price_dollars": "0.9600",
+              "no_price_fixed": "0.9600",
+              "order_id": "2da2e43b-5fe3-4e8e-8cea-b649bf4cb3aa",
+              "side": "yes",
+              "subaccount_number": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "trade_id": "1388be17-ee93-7174-9b0f-0d85c6cff508",
+              "ts": 1773968588,
+              "yes_price_dollars": "0.0400",
+              "yes_price_fixed": "0.0400"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "data": {
+          "order": {
+            "action": "buy",
+            "client_order_id": "b2544c7b-4188-45dc-b441-35f22ddd31b3",
+            "created_time": "2026-03-20T01:03:08.762485Z",
+            "expiration_time": null,
+            "fill_count_fp": "2.00",
+            "initial_count_fp": "2.00",
+            "last_update_time": "2026-03-20T01:03:08.762485Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9600",
+            "order_group_id": null,
+            "order_id": "2da2e43b-5fe3-4e8e-8cea-b649bf4cb3aa",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.010000",
+            "taker_fill_cost_dollars": "0.080000",
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0400"
+          }
+        },
+        "ok": true
+      },
+      "idx": 1,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.080000",
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "fees_paid_dollars": "1.280000",
+              "realized_pnl_dollars": "-1.460000",
+              "total_cost_dollars": "147.540000",
+              "total_cost_shares_fp": "294.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "1.250000",
+              "last_updated_ts": "2026-03-20T01:03:08.762812Z",
+              "market_exposure_dollars": "0.080000",
+              "position_fp": "2.00",
+              "realized_pnl_dollars": "-1.440000",
+              "resting_orders_count": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "total_traded_dollars": "145.520000"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "ts": "2026-03-20T01:03:11.496151Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-20T01:03:11.627024Z"
+        },
+        "ok": true
+      }
+    },
+    {
+      "buy_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "buy",
+              "count_fp": "2.00",
+              "created_time": "2026-03-20T01:03:08.762485Z",
+              "fee_cost": "0.010000",
+              "fill_id": "1388be17-ee93-7174-9b0f-0d85c6cff508",
+              "is_taker": true,
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "no_price_dollars": "0.9600",
+              "no_price_fixed": "0.9600",
+              "order_id": "2da2e43b-5fe3-4e8e-8cea-b649bf4cb3aa",
+              "side": "yes",
+              "subaccount_number": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "trade_id": "1388be17-ee93-7174-9b0f-0d85c6cff508",
+              "ts": 1773968588,
+              "yes_price_dollars": "0.0400",
+              "yes_price_fixed": "0.0400"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "buy_get_order": {
+        "data": {
+          "order": {
+            "action": "buy",
+            "client_order_id": "b2544c7b-4188-45dc-b441-35f22ddd31b3",
+            "created_time": "2026-03-20T01:03:08.762485Z",
+            "expiration_time": null,
+            "fill_count_fp": "2.00",
+            "initial_count_fp": "2.00",
+            "last_update_time": "2026-03-20T01:03:08.762485Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9600",
+            "order_group_id": null,
+            "order_id": "2da2e43b-5fe3-4e8e-8cea-b649bf4cb3aa",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.010000",
+            "taker_fill_cost_dollars": "0.080000",
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0400"
+          }
+        },
+        "ok": true
+      },
+      "idx": 2,
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.080000",
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "fees_paid_dollars": "1.280000",
+              "realized_pnl_dollars": "-1.460000",
+              "total_cost_dollars": "147.540000",
+              "total_cost_shares_fp": "294.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "1.250000",
+              "last_updated_ts": "2026-03-20T01:03:08.762812Z",
+              "market_exposure_dollars": "0.080000",
+              "position_fp": "2.00",
+              "realized_pnl_dollars": "-1.440000",
+              "resting_orders_count": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "total_traded_dollars": "145.520000"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "ts": "2026-03-20T01:03:14.173342Z",
+      "user_data_timestamp": {
+        "data": {
+          "as_of_time": "2026-03-20T01:03:14.231062Z"
+        },
+        "ok": true
+      }
+    }
+  ],
+  "post": {
+    "fills": {
+      "data": {
+        "cursor": "",
+        "fills": [
+          {
+            "action": "sell",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T01:03:16.993628Z",
+            "fee_cost": "0.010000",
+            "fill_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "no_price_dollars": "0.9700",
+            "no_price_fixed": "0.9700",
+            "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "trade_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+            "ts": 1773968596,
+            "yes_price_dollars": "0.0300",
+            "yes_price_fixed": "0.0300"
+          },
+          {
+            "action": "buy",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T01:03:08.762485Z",
+            "fee_cost": "0.010000",
+            "fill_id": "1388be17-ee93-7174-9b0f-0d85c6cff508",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "no_price_dollars": "0.9600",
+            "no_price_fixed": "0.9600",
+            "order_id": "2da2e43b-5fe3-4e8e-8cea-b649bf4cb3aa",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "trade_id": "1388be17-ee93-7174-9b0f-0d85c6cff508",
+            "ts": 1773968588,
+            "yes_price_dollars": "0.0400",
+            "yes_price_fixed": "0.0400"
+          },
+          {
+            "action": "sell",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T01:02:44.906542Z",
+            "fee_cost": "0.010000",
+            "fill_id": "0e638f62-ba45-7d76-6c82-7998ba023758",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "no_price_dollars": "0.9700",
+            "no_price_fixed": "0.9700",
+            "order_id": "eadbb16a-0dfe-4da3-b3aa-e0c63d5c289a",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "trade_id": "0e638f62-ba45-7d76-6c82-7998ba023758",
+            "ts": 1773968564,
+            "yes_price_dollars": "0.0300",
+            "yes_price_fixed": "0.0300"
+          },
+          {
+            "action": "buy",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T01:02:36.399059Z",
+            "fee_cost": "0.010000",
+            "fill_id": "dfd6a520-ee03-7384-2583-2fd1da1e30b8",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "no_price_dollars": "0.9600",
+            "no_price_fixed": "0.9600",
+            "order_id": "1eb562f6-9fc7-4e32-a349-bedcb878c2c6",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "trade_id": "dfd6a520-ee03-7384-2583-2fd1da1e30b8",
+            "ts": 1773968556,
+            "yes_price_dollars": "0.0400",
+            "yes_price_fixed": "0.0400"
+          },
+          {
+            "action": "sell",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T01:02:12.140062Z",
+            "fee_cost": "0.010000",
+            "fill_id": "7908d3d5-bc43-5358-cf01-f6d34ce20733",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19DETWAS-WAS2",
+            "no_price_dollars": "0.9800",
+            "no_price_fixed": "0.9800",
+            "order_id": "509fa1cf-b8f1-446e-96b6-20e4f1e73fff",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19DETWAS-WAS2",
+            "trade_id": "7908d3d5-bc43-5358-cf01-f6d34ce20733",
+            "ts": 1773968532,
+            "yes_price_dollars": "0.0200",
+            "yes_price_fixed": "0.0200"
+          },
+          {
+            "action": "buy",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T01:02:03.558873Z",
+            "fee_cost": "0.010000",
+            "fill_id": "60efec41-bdbc-5c5e-083a-353de3e2018a",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19DETWAS-WAS2",
+            "no_price_dollars": "0.9700",
+            "no_price_fixed": "0.9700",
+            "order_id": "834fed4f-b7b0-477f-a376-eb414404f5fc",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19DETWAS-WAS2",
+            "trade_id": "60efec41-bdbc-5c5e-083a-353de3e2018a",
+            "ts": 1773968523,
+            "yes_price_dollars": "0.0300",
+            "yes_price_fixed": "0.0300"
+          },
+          {
+            "action": "sell",
+            "count_fp": "8.00",
+            "created_time": "2026-03-20T00:35:33.029435Z",
+            "fee_cost": "0.110000",
+            "fill_id": "7a82e011-3d80-43df-2370-4c0c44eb8e44",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2500",
+            "no_price_fixed": "0.2500",
+            "order_id": "addad25d-4de2-4293-a388-0bfc6cf2ef4f",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "7a82e011-3d80-43df-2370-4c0c44eb8e44",
+            "ts": 1773966933,
+            "yes_price_dollars": "0.7500",
+            "yes_price_fixed": "0.7500"
+          },
+          {
+            "action": "buy",
+            "count_fp": "8.00",
+            "created_time": "2026-03-20T00:35:24.734321Z",
+            "fee_cost": "0.110000",
+            "fill_id": "9ce76ff5-c33b-4f4e-9653-fc633b84f6cb",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2400",
+            "no_price_fixed": "0.2400",
+            "order_id": "5b9e993c-c7fb-4244-8e75-88aced7bd2c6",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "9ce76ff5-c33b-4f4e-9653-fc633b84f6cb",
+            "ts": 1773966924,
+            "yes_price_dollars": "0.7600",
+            "yes_price_fixed": "0.7600"
+          },
+          {
+            "action": "sell",
+            "count_fp": "8.00",
+            "created_time": "2026-03-20T00:35:00.988512Z",
+            "fee_cost": "0.110000",
+            "fill_id": "f40adaf3-3d10-697f-86bc-24f0cb9d6ae8",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2500",
+            "no_price_fixed": "0.2500",
+            "order_id": "4e78dce5-cdc6-483b-8afb-11c34f2f5664",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "f40adaf3-3d10-697f-86bc-24f0cb9d6ae8",
+            "ts": 1773966900,
+            "yes_price_dollars": "0.7500",
+            "yes_price_fixed": "0.7500"
+          },
+          {
+            "action": "buy",
+            "count_fp": "8.00",
+            "created_time": "2026-03-20T00:34:52.638555Z",
+            "fee_cost": "0.110000",
+            "fill_id": "3f47f8fe-c5c7-620a-3b7c-05c4c59ade7b",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2400",
+            "no_price_fixed": "0.2400",
+            "order_id": "3376bcfe-0644-4915-a53e-76c512fc58ea",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "3f47f8fe-c5c7-620a-3b7c-05c4c59ade7b",
+            "ts": 1773966892,
+            "yes_price_dollars": "0.7600",
+            "yes_price_fixed": "0.7600"
+          },
+          {
+            "action": "sell",
+            "count_fp": "8.00",
+            "created_time": "2026-03-20T00:34:27.163847Z",
+            "fee_cost": "0.110000",
+            "fill_id": "7f0d445f-69cc-7d5b-5e64-d3b232a8c814",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2500",
+            "no_price_fixed": "0.2500",
+            "order_id": "ecb93b4e-d8f1-4d32-bccd-2c13f1623edb",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "7f0d445f-69cc-7d5b-5e64-d3b232a8c814",
+            "ts": 1773966867,
+            "yes_price_dollars": "0.7500",
+            "yes_price_fixed": "0.7500"
+          },
+          {
+            "action": "buy",
+            "count_fp": "8.00",
+            "created_time": "2026-03-20T00:34:18.959396Z",
+            "fee_cost": "0.110000",
+            "fill_id": "3ac6736e-b9ef-4646-97fd-6a8225af436b",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2400",
+            "no_price_fixed": "0.2400",
+            "order_id": "f216de1a-194e-4006-8e1e-2d14aaf13fae",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "3ac6736e-b9ef-4646-97fd-6a8225af436b",
+            "ts": 1773966858,
+            "yes_price_dollars": "0.7600",
+            "yes_price_fixed": "0.7600"
+          },
+          {
+            "action": "sell",
+            "count_fp": "5.00",
+            "created_time": "2026-03-20T00:33:53.915066Z",
+            "fee_cost": "0.070000",
+            "fill_id": "9e09d6e2-c888-65bb-1a69-4493ae61add8",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2500",
+            "no_price_fixed": "0.2500",
+            "order_id": "d4f81fe1-b0a0-4b0a-adce-49db965067a8",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "9e09d6e2-c888-65bb-1a69-4493ae61add8",
+            "ts": 1773966833,
+            "yes_price_dollars": "0.7500",
+            "yes_price_fixed": "0.7500"
+          },
+          {
+            "action": "buy",
+            "count_fp": "5.00",
+            "created_time": "2026-03-20T00:33:45.742519Z",
+            "fee_cost": "0.070000",
+            "fill_id": "778fd0ed-ed43-7bb6-e544-d13f0894ffbb",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2400",
+            "no_price_fixed": "0.2400",
+            "order_id": "a144b6fa-cc65-4f7a-92b0-43fbe1bfd09a",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "778fd0ed-ed43-7bb6-e544-d13f0894ffbb",
+            "ts": 1773966825,
+            "yes_price_dollars": "0.7600",
+            "yes_price_fixed": "0.7600"
+          },
+          {
+            "action": "sell",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T00:33:19.80814Z",
+            "fee_cost": "0.030000",
+            "fill_id": "425af5a2-2f7c-745b-ce21-a69fcc44bc90",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2500",
+            "no_price_fixed": "0.2500",
+            "order_id": "63ecd731-895d-4f72-98dc-71588ed923fa",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "425af5a2-2f7c-745b-ce21-a69fcc44bc90",
+            "ts": 1773966799,
+            "yes_price_dollars": "0.7500",
+            "yes_price_fixed": "0.7500"
+          },
+          {
+            "action": "buy",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T00:33:11.731305Z",
+            "fee_cost": "0.030000",
+            "fill_id": "592f08d0-ab63-7c72-54e7-017680a6aa77",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2400",
+            "no_price_fixed": "0.2400",
+            "order_id": "aaec80f5-9ded-4e8b-bed8-b7e983b345e9",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "592f08d0-ab63-7c72-54e7-017680a6aa77",
+            "ts": 1773966791,
+            "yes_price_dollars": "0.7600",
+            "yes_price_fixed": "0.7600"
+          },
+          {
+            "action": "sell",
+            "count_fp": "5.00",
+            "created_time": "2026-03-20T00:32:57.910851Z",
+            "fee_cost": "0.070000",
+            "fill_id": "7e7472e3-4ce0-496b-837f-4dcde1a175dc",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2500",
+            "no_price_fixed": "0.2500",
+            "order_id": "ece776e1-d1ba-403e-8b8b-cb8c05a051a9",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "7e7472e3-4ce0-496b-837f-4dcde1a175dc",
+            "ts": 1773966777,
+            "yes_price_dollars": "0.7500",
+            "yes_price_fixed": "0.7500"
+          },
+          {
+            "action": "buy",
+            "count_fp": "5.00",
+            "created_time": "2026-03-20T00:32:49.76645Z",
+            "fee_cost": "0.070000",
+            "fill_id": "6f95eb5c-c8b3-6ee2-0681-c468e45063b7",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2400",
+            "no_price_fixed": "0.2400",
+            "order_id": "27423816-8519-4a2f-aa41-06ae1a8ef799",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "6f95eb5c-c8b3-6ee2-0681-c468e45063b7",
+            "ts": 1773966769,
+            "yes_price_dollars": "0.7600",
+            "yes_price_fixed": "0.7600"
+          },
+          {
+            "action": "sell",
+            "count_fp": "5.00",
+            "created_time": "2026-03-20T00:32:23.652294Z",
+            "fee_cost": "0.070000",
+            "fill_id": "63b537c5-5370-7fbb-dcba-3bf80eabfb4c",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2500",
+            "no_price_fixed": "0.2500",
+            "order_id": "eb9727a8-565e-4d8a-9c7a-96017e62f20d",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "63b537c5-5370-7fbb-dcba-3bf80eabfb4c",
+            "ts": 1773966743,
+            "yes_price_dollars": "0.7500",
+            "yes_price_fixed": "0.7500"
+          },
+          {
+            "action": "buy",
+            "count_fp": "5.00",
+            "created_time": "2026-03-20T00:32:15.496929Z",
+            "fee_cost": "0.070000",
+            "fill_id": "4fcb21c7-ebfb-5de6-c934-5d807672876f",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2400",
+            "no_price_fixed": "0.2400",
+            "order_id": "2f558ab0-4dcb-46ee-99ac-60d43e064eaf",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "4fcb21c7-ebfb-5de6-c934-5d807672876f",
+            "ts": 1773966735,
+            "yes_price_dollars": "0.7600",
+            "yes_price_fixed": "0.7600"
+          },
+          {
+            "action": "sell",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T00:31:51.034955Z",
+            "fee_cost": "0.030000",
+            "fill_id": "a35434ad-2ea0-59b3-24f0-2b80f3ec3564",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2500",
+            "no_price_fixed": "0.2500",
+            "order_id": "5baf6772-492a-4408-a268-121f41330187",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "a35434ad-2ea0-59b3-24f0-2b80f3ec3564",
+            "ts": 1773966711,
+            "yes_price_dollars": "0.7500",
+            "yes_price_fixed": "0.7500"
+          },
+          {
+            "action": "buy",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T00:31:42.740678Z",
+            "fee_cost": "0.030000",
+            "fill_id": "ebbdf383-5e53-4dea-d88e-b4da6585604b",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2400",
+            "no_price_fixed": "0.2400",
+            "order_id": "86483e21-60a1-42ed-9dc2-da82bafbb766",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "ebbdf383-5e53-4dea-d88e-b4da6585604b",
+            "ts": 1773966702,
+            "yes_price_dollars": "0.7600",
+            "yes_price_fixed": "0.7600"
+          },
+          {
+            "action": "sell",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T00:31:18.406798Z",
+            "fee_cost": "0.030000",
+            "fill_id": "c44d7389-4d60-6417-4149-7b522899d108",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2500",
+            "no_price_fixed": "0.2500",
+            "order_id": "426936bb-51da-4b61-bb06-462bf7ee789c",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "c44d7389-4d60-6417-4149-7b522899d108",
+            "ts": 1773966678,
+            "yes_price_dollars": "0.7500",
+            "yes_price_fixed": "0.7500"
+          },
+          {
+            "action": "buy",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T00:31:10.181626Z",
+            "fee_cost": "0.030000",
+            "fill_id": "82ef4dda-32c7-41d6-9c15-21e05ab3eb5b",
+            "is_taker": true,
+            "market_ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "no_price_dollars": "0.2400",
+            "no_price_fixed": "0.2400",
+            "order_id": "5c1c91b7-3b84-41e2-8ce4-3fcc353615a2",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBAGAME-26MAR21GSWATL-ATL",
+            "trade_id": "82ef4dda-32c7-41d6-9c15-21e05ab3eb5b",
+            "ts": 1773966670,
+            "yes_price_dollars": "0.7600",
+            "yes_price_fixed": "0.7600"
+          },
+          {
+            "action": "sell",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T00:30:45.514967Z",
+            "fee_cost": "0.010000",
+            "fill_id": "df37f5da-6769-4f7c-4430-293c0b91261c",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA14",
+            "no_price_dollars": "0.9300",
+            "no_price_fixed": "0.9300",
+            "order_id": "36167326-e17f-432d-b980-23b0d5b4e2a1",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA14",
+            "trade_id": "df37f5da-6769-4f7c-4430-293c0b91261c",
+            "ts": 1773966645,
+            "yes_price_dollars": "0.0700",
+            "yes_price_fixed": "0.0700"
+          },
+          {
+            "action": "buy",
+            "count_fp": "2.00",
+            "created_time": "2026-03-20T00:30:37.2679Z",
+            "fee_cost": "0.020000",
+            "fill_id": "084a9644-59c2-5c60-ff22-19cf72d44e65",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA14",
+            "no_price_dollars": "0.9200",
+            "no_price_fixed": "0.9200",
+            "order_id": "74e534d9-c40f-47b4-9f57-f86041dc1655",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA14",
+            "trade_id": "084a9644-59c2-5c60-ff22-19cf72d44e65",
+            "ts": 1773966637,
+            "yes_price_dollars": "0.0800",
+            "yes_price_fixed": "0.0800"
+          },
+          {
+            "action": "sell",
+            "count_fp": "3.00",
+            "created_time": "2026-03-20T00:29:05.31658Z",
+            "fee_cost": "0.030000",
+            "fill_id": "5c072cb4-034f-69e2-369f-2c68001a4a52",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.8300",
+            "no_price_fixed": "0.8300",
+            "order_id": "2a7c949f-cbda-4ad0-a103-652071513f5b",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "5c072cb4-034f-69e2-369f-2c68001a4a52",
+            "ts": 1773966545,
+            "yes_price_dollars": "0.1700",
+            "yes_price_fixed": "0.1700"
+          },
+          {
+            "action": "buy",
+            "count_fp": "3.00",
+            "created_time": "2026-03-20T00:28:57.017384Z",
+            "fee_cost": "0.040000",
+            "fill_id": "9538dd06-455d-41b4-225f-b5d4a0cfeb17",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.7900",
+            "no_price_fixed": "0.7900",
+            "order_id": "c7c8737d-a334-4293-a024-218d9be8bd14",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "9538dd06-455d-41b4-225f-b5d4a0cfeb17",
+            "ts": 1773966537,
+            "yes_price_dollars": "0.2100",
+            "yes_price_fixed": "0.2100"
+          },
+          {
+            "action": "sell",
+            "count_fp": "3.00",
+            "created_time": "2026-03-20T00:28:41.615866Z",
+            "fee_cost": "0.030000",
+            "fill_id": "38a9adad-4573-66aa-832e-3ffddc66d59e",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.8300",
+            "no_price_fixed": "0.8300",
+            "order_id": "f35734d9-9a55-4902-8c6f-21c5064e18a8",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "38a9adad-4573-66aa-832e-3ffddc66d59e",
+            "ts": 1773966521,
+            "yes_price_dollars": "0.1700",
+            "yes_price_fixed": "0.1700"
+          },
+          {
+            "action": "buy",
+            "count_fp": "3.00",
+            "created_time": "2026-03-20T00:28:33.366443Z",
+            "fee_cost": "0.040000",
+            "fill_id": "01215c08-ea25-45fc-b0dc-daa9d87738cf",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.7900",
+            "no_price_fixed": "0.7900",
+            "order_id": "62ce133e-08ea-4381-8484-fa52c5c689e2",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "01215c08-ea25-45fc-b0dc-daa9d87738cf",
+            "ts": 1773966513,
+            "yes_price_dollars": "0.2100",
+            "yes_price_fixed": "0.2100"
+          },
+          {
+            "action": "sell",
+            "count_fp": "4.00",
+            "created_time": "2026-03-20T00:28:18.070996Z",
+            "fee_cost": "0.040000",
+            "fill_id": "99527b7e-84db-6ab6-94c2-7f40c372087e",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.8300",
+            "no_price_fixed": "0.8300",
+            "order_id": "5b29c16d-6a3f-4a05-8994-31ea418b2fd0",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "99527b7e-84db-6ab6-94c2-7f40c372087e",
+            "ts": 1773966498,
+            "yes_price_dollars": "0.1700",
+            "yes_price_fixed": "0.1700"
+          },
+          {
+            "action": "buy",
+            "count_fp": "4.00",
+            "created_time": "2026-03-20T00:28:09.962104Z",
+            "fee_cost": "0.050000",
+            "fill_id": "a009dff7-5d95-7c30-2c8f-b60d010468b7",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.7900",
+            "no_price_fixed": "0.7900",
+            "order_id": "0a8433c1-e506-4df2-a390-217bf39a5dfc",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "a009dff7-5d95-7c30-2c8f-b60d010468b7",
+            "ts": 1773966489,
+            "yes_price_dollars": "0.2100",
+            "yes_price_fixed": "0.2100"
+          },
+          {
+            "action": "sell",
+            "count_fp": "4.00",
+            "created_time": "2026-03-20T00:27:54.51016Z",
+            "fee_cost": "0.040000",
+            "fill_id": "c3a58413-a977-4682-fc93-02d91f24461a",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.8300",
+            "no_price_fixed": "0.8300",
+            "order_id": "cd943eb6-2154-4108-9380-6e8c369ebc49",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "c3a58413-a977-4682-fc93-02d91f24461a",
+            "ts": 1773966474,
+            "yes_price_dollars": "0.1700",
+            "yes_price_fixed": "0.1700"
+          },
+          {
+            "action": "buy",
+            "count_fp": "4.00",
+            "created_time": "2026-03-20T00:27:46.343171Z",
+            "fee_cost": "0.050000",
+            "fill_id": "51bbb270-d1e5-4608-f15e-f42c3c3ed30f",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.7900",
+            "no_price_fixed": "0.7900",
+            "order_id": "36e8a8a0-061a-437c-94e4-71f3bcd4f312",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "51bbb270-d1e5-4608-f15e-f42c3c3ed30f",
+            "ts": 1773966466,
+            "yes_price_dollars": "0.2100",
+            "yes_price_fixed": "0.2100"
+          },
+          {
+            "action": "sell",
+            "count_fp": "5.00",
+            "created_time": "2026-03-19T23:40:09.6373Z",
+            "fee_cost": "0.090000",
+            "fill_id": "77f280ef-8244-725f-ff59-0c112c316a23",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "no_price_dollars": "0.5600",
+            "no_price_fixed": "0.5600",
+            "order_id": "3d8f6ee2-c6e2-4ca1-912b-27332618c6d2",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "trade_id": "77f280ef-8244-725f-ff59-0c112c316a23",
+            "ts": 1773963609,
+            "yes_price_dollars": "0.4400",
+            "yes_price_fixed": "0.4400"
+          },
+          {
+            "action": "buy",
+            "count_fp": "5.00",
+            "created_time": "2026-03-19T23:40:01.494092Z",
+            "fee_cost": "0.090000",
+            "fill_id": "63174e85-a493-7bad-8589-a73be31bdcf8",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "no_price_dollars": "0.5200",
+            "no_price_fixed": "0.5200",
+            "order_id": "49bc151f-8e39-4cd3-88ff-2f58a871d6ce",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "trade_id": "63174e85-a493-7bad-8589-a73be31bdcf8",
+            "ts": 1773963601,
+            "yes_price_dollars": "0.4800",
+            "yes_price_fixed": "0.4800"
+          },
+          {
+            "action": "sell",
+            "count_fp": "8.00",
+            "created_time": "2026-03-19T23:39:02.844627Z",
+            "fee_cost": "0.080000",
+            "fill_id": "15b671b6-a091-570c-ea58-44ad9bcdf70c",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.8300",
+            "no_price_fixed": "0.8300",
+            "order_id": "d3e9eff4-617e-4438-9fff-432ecd97a678",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "15b671b6-a091-570c-ea58-44ad9bcdf70c",
+            "ts": 1773963542,
+            "yes_price_dollars": "0.1700",
+            "yes_price_fixed": "0.1700"
+          },
+          {
+            "action": "buy",
+            "count_fp": "8.00",
+            "created_time": "2026-03-19T23:38:54.422421Z",
+            "fee_cost": "0.100000",
+            "fill_id": "93043ace-12c9-6c56-1889-fac457f62db2",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.7900",
+            "no_price_fixed": "0.7900",
+            "order_id": "1341a2f0-2604-4a33-a8ef-3d811a108bf4",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "93043ace-12c9-6c56-1889-fac457f62db2",
+            "ts": 1773963534,
+            "yes_price_dollars": "0.2100",
+            "yes_price_fixed": "0.2100"
+          },
+          {
+            "action": "sell",
+            "count_fp": "8.00",
+            "created_time": "2026-03-19T23:35:39.719756Z",
+            "fee_cost": "0.080000",
+            "fill_id": "12685b71-7caf-55b3-086b-5ccb73da5f99",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.8300",
+            "no_price_fixed": "0.8300",
+            "order_id": "0e920279-cf24-46a0-aadc-0c04b79bdf32",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "12685b71-7caf-55b3-086b-5ccb73da5f99",
+            "ts": 1773963339,
+            "yes_price_dollars": "0.1700",
+            "yes_price_fixed": "0.1700"
+          },
+          {
+            "action": "buy",
+            "count_fp": "8.00",
+            "created_time": "2026-03-19T23:35:31.555486Z",
+            "fee_cost": "0.100000",
+            "fill_id": "5866da4b-f1d1-7ffe-5e67-2753fd5ed7a2",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.7900",
+            "no_price_fixed": "0.7900",
+            "order_id": "61991ad1-5ec2-4ed9-b954-8ae4f0bab570",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "5866da4b-f1d1-7ffe-5e67-2753fd5ed7a2",
+            "ts": 1773963331,
+            "yes_price_dollars": "0.2100",
+            "yes_price_fixed": "0.2100"
+          },
+          {
+            "action": "sell",
+            "count_fp": "8.00",
+            "created_time": "2026-03-19T23:35:16.443293Z",
+            "fee_cost": "0.140000",
+            "fill_id": "2389bade-59ed-57b8-e5e5-785510e5bdc2",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "no_price_dollars": "0.5600",
+            "no_price_fixed": "0.5600",
+            "order_id": "ca07c49c-56d7-455e-9ea4-9bd6f7d35e7b",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "trade_id": "2389bade-59ed-57b8-e5e5-785510e5bdc2",
+            "ts": 1773963316,
+            "yes_price_dollars": "0.4400",
+            "yes_price_fixed": "0.4400"
+          },
+          {
+            "action": "buy",
+            "count_fp": "8.00",
+            "created_time": "2026-03-19T23:35:08.296604Z",
+            "fee_cost": "0.140000",
+            "fill_id": "184f2fe7-4f03-6d41-0347-d0a78c5ea194",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "no_price_dollars": "0.5200",
+            "no_price_fixed": "0.5200",
+            "order_id": "976a0d47-34dd-4968-a94c-b2bfb3a08995",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "trade_id": "184f2fe7-4f03-6d41-0347-d0a78c5ea194",
+            "ts": 1773963308,
+            "yes_price_dollars": "0.4800",
+            "yes_price_fixed": "0.4800"
+          },
+          {
+            "action": "sell",
+            "count_fp": "20.00",
+            "created_time": "2026-03-19T23:22:10.144124Z",
+            "fee_cost": "0.350000",
+            "fill_id": "10161768-186c-5708-46ad-94d03e00dc79",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "no_price_dollars": "0.5600",
+            "no_price_fixed": "0.5600",
+            "order_id": "c42fb696-b1dc-4476-b471-e9551de893dc",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "trade_id": "10161768-186c-5708-46ad-94d03e00dc79",
+            "ts": 1773962530,
+            "yes_price_dollars": "0.4400",
+            "yes_price_fixed": "0.4400"
+          },
+          {
+            "action": "buy",
+            "count_fp": "20.00",
+            "created_time": "2026-03-19T23:22:01.932608Z",
+            "fee_cost": "0.350000",
+            "fill_id": "59034a62-189b-50b5-cf78-be9a98820c0c",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "no_price_dollars": "0.5200",
+            "no_price_fixed": "0.5200",
+            "order_id": "87391426-613b-4615-9a43-6930f697a2f3",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "trade_id": "59034a62-189b-50b5-cf78-be9a98820c0c",
+            "ts": 1773962521,
+            "yes_price_dollars": "0.4800",
+            "yes_price_fixed": "0.4800"
+          },
+          {
+            "action": "sell",
+            "count_fp": "47.00",
+            "created_time": "2026-03-19T23:21:46.007358Z",
+            "fee_cost": "0.470000",
+            "fill_id": "02e11d0f-cfc5-6bd6-7890-040081b3957f",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.8300",
+            "no_price_fixed": "0.8300",
+            "order_id": "583f6687-a925-4a50-b576-1003a3ff7225",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "02e11d0f-cfc5-6bd6-7890-040081b3957f",
+            "ts": 1773962506,
+            "yes_price_dollars": "0.1700",
+            "yes_price_fixed": "0.1700"
+          },
+          {
+            "action": "buy",
+            "count_fp": "47.00",
+            "created_time": "2026-03-19T23:21:37.880532Z",
+            "fee_cost": "0.550000",
+            "fill_id": "10bb659c-60e5-4a1a-b62b-f47367eb90c6",
+            "is_taker": true,
+            "market_ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "no_price_dollars": "0.7900",
+            "no_price_fixed": "0.7900",
+            "order_id": "33ae7524-ba8f-43a0-8347-be2cd617e4a9",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU",
+            "trade_id": "10bb659c-60e5-4a1a-b62b-f47367eb90c6",
+            "ts": 1773962497,
+            "yes_price_dollars": "0.2100",
+            "yes_price_fixed": "0.2100"
+          },
+          {
+            "action": "sell",
+            "count_fp": "142.00",
+            "created_time": "2026-03-19T23:07:35.49693Z",
+            "fee_cost": "0.570000",
+            "fill_id": "cb9bf9f7-6efd-7cb4-f2d9-ad9f035836a3",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "no_price_dollars": "0.9400",
+            "no_price_fixed": "0.9400",
+            "order_id": "8d808fb5-2446-4d21-9ded-f9bdb0f6adf9",
+            "side": "no",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "trade_id": "cb9bf9f7-6efd-7cb4-f2d9-ad9f035836a3",
+            "ts": 1773961655,
+            "yes_price_dollars": "0.0600",
+            "yes_price_fixed": "0.0600"
+          },
+          {
+            "action": "buy",
+            "count_fp": "142.00",
+            "created_time": "2026-03-19T23:07:21.636202Z",
+            "fee_cost": "0.650000",
+            "fill_id": "835ce57c-3252-4c09-b065-3f65b2c13e87",
+            "is_taker": true,
+            "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "no_price_dollars": "0.9300",
+            "no_price_fixed": "0.9300",
+            "order_id": "4d65d03d-0b44-436f-8393-e1e0672ca164",
+            "side": "yes",
+            "subaccount_number": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "trade_id": "835ce57c-3252-4c09-b065-3f65b2c13e87",
+            "ts": 1773961641,
+            "yes_price_dollars": "0.0700",
+            "yes_price_fixed": "0.0700"
+          }
+        ]
+      },
+      "ok": true
+    },
+    "orders_resting": {
+      "data": {
+        "cursor": "",
+        "orders": []
+      },
+      "ok": true
+    },
+    "positions": {
+      "data": {
+        "cursor": "",
+        "event_positions": [
+          {
+            "event_exposure_dollars": "0.000000",
+            "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+            "fees_paid_dollars": "1.290000",
+            "realized_pnl_dollars": "-1.480000",
+            "total_cost_dollars": "149.480000",
+            "total_cost_shares_fp": "296.00"
+          }
+        ],
+        "market_positions": [
+          {
+            "fees_paid_dollars": "1.260000",
+            "last_updated_ts": "2026-03-20T01:03:16.993887Z",
+            "market_exposure_dollars": "0.000000",
+            "position_fp": "0.00",
+            "realized_pnl_dollars": "-1.460000",
+            "resting_orders_count": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "total_traded_dollars": "147.460000"
+          }
+        ]
+      },
+      "ok": true
+    },
+    "user_data_timestamp": {
+      "data": {
+        "as_of_time": "2026-03-20T01:03:30.168257Z"
+      },
+      "ok": true
+    }
+  },
+  "pre": {
+    "positions": {
+      "data": {
+        "cursor": "",
+        "event_positions": [
+          {
+            "event_exposure_dollars": "0.000000",
+            "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+            "fees_paid_dollars": "1.270000",
+            "realized_pnl_dollars": "-1.460000",
+            "total_cost_dollars": "147.460000",
+            "total_cost_shares_fp": "292.00"
+          }
+        ],
+        "market_positions": [
+          {
+            "fees_paid_dollars": "1.240000",
+            "last_updated_ts": "2026-03-20T01:02:44.90686Z",
+            "market_exposure_dollars": "0.000000",
+            "position_fp": "0.00",
+            "realized_pnl_dollars": "-1.440000",
+            "resting_orders_count": 0,
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "total_traded_dollars": "145.440000"
+          }
+        ]
+      },
+      "ok": true
+    },
+    "user_data_timestamp": {
+      "data": {
+        "as_of_time": "2026-03-20T01:03:08.327736Z"
+      },
+      "ok": true
+    }
+  },
+  "run_id": "kalshi-demo-autonomous-session-20260320T0104Z-A_universe_open_small-c3",
+  "sell": {
+    "initial_fill_count": 2,
+    "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+    "payload": {
+      "action": "sell",
+      "count": 2,
+      "side": "yes",
+      "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+      "time_in_force": "immediate_or_cancel",
+      "type": "limit",
+      "yes_price": 3
+    },
+    "submit": {
+      "data": {
+        "order": {
+          "action": "sell",
+          "client_order_id": "c9579855-0de2-4c6b-9373-6565034ddb95",
+          "created_time": "2026-03-20T01:03:16.993628Z",
+          "expiration_time": null,
+          "fill_count_fp": "2.00",
+          "initial_count_fp": "2.00",
+          "last_update_time": "2026-03-20T01:03:16.993628Z",
+          "maker_fees_dollars": "0.000000",
+          "maker_fill_cost_dollars": "0.000000",
+          "no_price_dollars": "0.9700",
+          "order_group_id": null,
+          "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+          "remaining_count_fp": "0.00",
+          "side": "yes",
+          "status": "executed",
+          "subaccount_number": 0,
+          "taker_fees_dollars": "0.010000",
+          "taker_fill_cost_dollars": "1.940000",
+          "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+          "type": "limit",
+          "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+          "yes_price_dollars": "0.0300"
+        }
+      },
+      "ok": true
+    }
+  },
+  "sell_polls": [
+    {
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.000000",
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "fees_paid_dollars": "1.290000",
+              "realized_pnl_dollars": "-1.480000",
+              "total_cost_dollars": "149.480000",
+              "total_cost_shares_fp": "296.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "1.260000",
+              "last_updated_ts": "2026-03-20T01:03:16.993887Z",
+              "market_exposure_dollars": "0.000000",
+              "position_fp": "0.00",
+              "realized_pnl_dollars": "-1.460000",
+              "resting_orders_count": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "total_traded_dollars": "147.460000"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "sell",
+              "count_fp": "2.00",
+              "created_time": "2026-03-20T01:03:16.993628Z",
+              "fee_cost": "0.010000",
+              "fill_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "is_taker": true,
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "no_price_dollars": "0.9700",
+              "no_price_fixed": "0.9700",
+              "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+              "side": "no",
+              "subaccount_number": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "trade_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "ts": 1773968596,
+              "yes_price_dollars": "0.0300",
+              "yes_price_fixed": "0.0300"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_get_order": {
+        "data": {
+          "order": {
+            "action": "sell",
+            "client_order_id": "c9579855-0de2-4c6b-9373-6565034ddb95",
+            "created_time": "2026-03-20T01:03:16.993628Z",
+            "expiration_time": null,
+            "fill_count_fp": "2.00",
+            "initial_count_fp": "2.00",
+            "last_update_time": "2026-03-20T01:03:16.993628Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9700",
+            "order_group_id": null,
+            "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.010000",
+            "taker_fill_cost_dollars": "1.940000",
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0300"
+          }
+        },
+        "ok": true
+      },
+      "sell_idx": 0,
+      "ts": "2026-03-20T01:03:17.021369Z"
+    },
+    {
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.000000",
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "fees_paid_dollars": "1.290000",
+              "realized_pnl_dollars": "-1.480000",
+              "total_cost_dollars": "149.480000",
+              "total_cost_shares_fp": "296.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "1.260000",
+              "last_updated_ts": "2026-03-20T01:03:16.993887Z",
+              "market_exposure_dollars": "0.000000",
+              "position_fp": "0.00",
+              "realized_pnl_dollars": "-1.460000",
+              "resting_orders_count": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "total_traded_dollars": "147.460000"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "sell",
+              "count_fp": "2.00",
+              "created_time": "2026-03-20T01:03:16.993628Z",
+              "fee_cost": "0.010000",
+              "fill_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "is_taker": true,
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "no_price_dollars": "0.9700",
+              "no_price_fixed": "0.9700",
+              "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+              "side": "no",
+              "subaccount_number": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "trade_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "ts": 1773968596,
+              "yes_price_dollars": "0.0300",
+              "yes_price_fixed": "0.0300"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_get_order": {
+        "data": {
+          "order": {
+            "action": "sell",
+            "client_order_id": "c9579855-0de2-4c6b-9373-6565034ddb95",
+            "created_time": "2026-03-20T01:03:16.993628Z",
+            "expiration_time": null,
+            "fill_count_fp": "2.00",
+            "initial_count_fp": "2.00",
+            "last_update_time": "2026-03-20T01:03:16.993628Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9700",
+            "order_group_id": null,
+            "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.010000",
+            "taker_fill_cost_dollars": "1.940000",
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0300"
+          }
+        },
+        "ok": true
+      },
+      "sell_idx": 1,
+      "ts": "2026-03-20T01:03:19.540284Z"
+    },
+    {
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.000000",
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "fees_paid_dollars": "1.290000",
+              "realized_pnl_dollars": "-1.480000",
+              "total_cost_dollars": "149.480000",
+              "total_cost_shares_fp": "296.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "1.260000",
+              "last_updated_ts": "2026-03-20T01:03:16.993887Z",
+              "market_exposure_dollars": "0.000000",
+              "position_fp": "0.00",
+              "realized_pnl_dollars": "-1.460000",
+              "resting_orders_count": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "total_traded_dollars": "147.460000"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "sell",
+              "count_fp": "2.00",
+              "created_time": "2026-03-20T01:03:16.993628Z",
+              "fee_cost": "0.010000",
+              "fill_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "is_taker": true,
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "no_price_dollars": "0.9700",
+              "no_price_fixed": "0.9700",
+              "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+              "side": "no",
+              "subaccount_number": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "trade_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "ts": 1773968596,
+              "yes_price_dollars": "0.0300",
+              "yes_price_fixed": "0.0300"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_get_order": {
+        "data": {
+          "order": {
+            "action": "sell",
+            "client_order_id": "c9579855-0de2-4c6b-9373-6565034ddb95",
+            "created_time": "2026-03-20T01:03:16.993628Z",
+            "expiration_time": null,
+            "fill_count_fp": "2.00",
+            "initial_count_fp": "2.00",
+            "last_update_time": "2026-03-20T01:03:16.993628Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9700",
+            "order_group_id": null,
+            "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.010000",
+            "taker_fill_cost_dollars": "1.940000",
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0300"
+          }
+        },
+        "ok": true
+      },
+      "sell_idx": 2,
+      "ts": "2026-03-20T01:03:22.051662Z"
+    },
+    {
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.000000",
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "fees_paid_dollars": "1.290000",
+              "realized_pnl_dollars": "-1.480000",
+              "total_cost_dollars": "149.480000",
+              "total_cost_shares_fp": "296.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "1.260000",
+              "last_updated_ts": "2026-03-20T01:03:16.993887Z",
+              "market_exposure_dollars": "0.000000",
+              "position_fp": "0.00",
+              "realized_pnl_dollars": "-1.460000",
+              "resting_orders_count": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "total_traded_dollars": "147.460000"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "sell",
+              "count_fp": "2.00",
+              "created_time": "2026-03-20T01:03:16.993628Z",
+              "fee_cost": "0.010000",
+              "fill_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "is_taker": true,
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "no_price_dollars": "0.9700",
+              "no_price_fixed": "0.9700",
+              "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+              "side": "no",
+              "subaccount_number": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "trade_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "ts": 1773968596,
+              "yes_price_dollars": "0.0300",
+              "yes_price_fixed": "0.0300"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_get_order": {
+        "data": {
+          "order": {
+            "action": "sell",
+            "client_order_id": "c9579855-0de2-4c6b-9373-6565034ddb95",
+            "created_time": "2026-03-20T01:03:16.993628Z",
+            "expiration_time": null,
+            "fill_count_fp": "2.00",
+            "initial_count_fp": "2.00",
+            "last_update_time": "2026-03-20T01:03:16.993628Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9700",
+            "order_group_id": null,
+            "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.010000",
+            "taker_fill_cost_dollars": "1.940000",
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0300"
+          }
+        },
+        "ok": true
+      },
+      "sell_idx": 3,
+      "ts": "2026-03-20T01:03:24.588719Z"
+    },
+    {
+      "positions": {
+        "data": {
+          "cursor": "",
+          "event_positions": [
+            {
+              "event_exposure_dollars": "0.000000",
+              "event_ticker": "KXNBASPREAD-26MAR19MILUTA",
+              "fees_paid_dollars": "1.290000",
+              "realized_pnl_dollars": "-1.480000",
+              "total_cost_dollars": "149.480000",
+              "total_cost_shares_fp": "296.00"
+            }
+          ],
+          "market_positions": [
+            {
+              "fees_paid_dollars": "1.260000",
+              "last_updated_ts": "2026-03-20T01:03:16.993887Z",
+              "market_exposure_dollars": "0.000000",
+              "position_fp": "0.00",
+              "realized_pnl_dollars": "-1.460000",
+              "resting_orders_count": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "total_traded_dollars": "147.460000"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_fills": {
+        "data": {
+          "cursor": "",
+          "fills": [
+            {
+              "action": "sell",
+              "count_fp": "2.00",
+              "created_time": "2026-03-20T01:03:16.993628Z",
+              "fee_cost": "0.010000",
+              "fill_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "is_taker": true,
+              "market_ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "no_price_dollars": "0.9700",
+              "no_price_fixed": "0.9700",
+              "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+              "side": "no",
+              "subaccount_number": 0,
+              "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+              "trade_id": "9ced8da4-48ed-6eb2-05b3-7bc1b465f954",
+              "ts": 1773968596,
+              "yes_price_dollars": "0.0300",
+              "yes_price_fixed": "0.0300"
+            }
+          ]
+        },
+        "ok": true
+      },
+      "sell_get_order": {
+        "data": {
+          "order": {
+            "action": "sell",
+            "client_order_id": "c9579855-0de2-4c6b-9373-6565034ddb95",
+            "created_time": "2026-03-20T01:03:16.993628Z",
+            "expiration_time": null,
+            "fill_count_fp": "2.00",
+            "initial_count_fp": "2.00",
+            "last_update_time": "2026-03-20T01:03:16.993628Z",
+            "maker_fees_dollars": "0.000000",
+            "maker_fill_cost_dollars": "0.000000",
+            "no_price_dollars": "0.9700",
+            "order_group_id": null,
+            "order_id": "4e7831db-b154-4952-a9e6-a0507ec5db19",
+            "remaining_count_fp": "0.00",
+            "side": "yes",
+            "status": "executed",
+            "subaccount_number": 0,
+            "taker_fees_dollars": "0.010000",
+            "taker_fill_cost_dollars": "1.940000",
+            "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+            "type": "limit",
+            "user_id": "c381e84c-244b-43bd-a0af-1095c750ba57",
+            "yes_price_dollars": "0.0300"
+          }
+        },
+        "ok": true
+      },
+      "sell_idx": 4,
+      "ts": "2026-03-20T01:03:27.071217Z"
+    }
+  ],
+  "sell_price": 3,
+  "sell_type": "limit",
+  "side": "yes",
+  "ticker": "KXNBASPREAD-26MAR19MILUTA-UTA20",
+  "ws_probe": {
+    "attempted": true,
+    "connected": false,
+    "error": "Handshake status 401 Unauthorized -+-+- {'content-type': 'application/json; charset=utf-8', 'content-length': '80', 'connection': 'close', 'date': 'Fri, 20 Mar 2026 01:03:08 GMT', 'content-security-policy': \"default-src 'none';\", 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-content-type-options': 'nosniff', 'x-cache': 'Error from cloudfront', 'via': '1.1 a4391a3f53e81642124e524d08954a92.cloudfront.net (CloudFront)', 'x-amz-cf-pop': 'ORD58-P10', 'x-amz-cf-id': 'Adhv2xhSg2FmhRAL77blV3cLwMfgvqOC5bbu2crga747lkmM7ZQDmg=='} -+-+- b'{\"code\":\"token_authentication_failure\",\"message\":\"token authentication failure\"}'",
+    "note": "websocket user-event capture unavailable in this harness; fallback to REST+local capture"
+  }
+}
