@@ -1,0 +1,430 @@
+{
+  "allowlist": [
+    "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+    "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+  ],
+  "overall_pass": true,
+  "pillars": {
+    "D1_scheduler": {
+      "details": [
+        {
+          "cmd": [
+            "python3",
+            "scripts/kalshi/run_restricted_demo_campaign.py",
+            "--run-id",
+            "kalshi-demo-stage-d-20260320T0035Z-d1-1",
+            "--cycles",
+            "1",
+            "--max-notional-cents",
+            "1000",
+            "--max-count-per-cycle",
+            "4",
+            "--approval-token",
+            "WRITEPASS_20260319",
+            "--allowlist",
+            "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+          ],
+          "returncode": 0,
+          "stdout_json": {
+            "all_pass": true,
+            "allowlist": [
+              "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+              "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+            ],
+            "cycles": [
+              {
+                "candidate": {
+                  "buy_price": 21,
+                  "count": 4,
+                  "score": [
+                    4,
+                    -4
+                  ],
+                  "sell_price": 17,
+                  "side": "yes",
+                  "spread_cents": 4,
+                  "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+                },
+                "cycle": 1,
+                "ok": true,
+                "result": {
+                  "buy_filled": 4,
+                  "final_state": "flat_or_zero_position",
+                  "flat_post": true,
+                  "sell_filled": 4,
+                  "ws_connected": false
+                },
+                "returncode": 0,
+                "run_id": "kalshi-demo-stage-d-20260320T0035Z-d1-1-c1"
+              }
+            ],
+            "cycles_completed": 1,
+            "cycles_target": 1,
+            "max_count_per_cycle": 4,
+            "max_notional_cents": 1000,
+            "run_id": "kalshi-demo-stage-d-20260320T0035Z-d1-1"
+          }
+        },
+        {
+          "cmd": [
+            "python3",
+            "scripts/kalshi/run_restricted_demo_campaign.py",
+            "--run-id",
+            "kalshi-demo-stage-d-20260320T0035Z-d1-2",
+            "--cycles",
+            "1",
+            "--max-notional-cents",
+            "1000",
+            "--max-count-per-cycle",
+            "4",
+            "--approval-token",
+            "WRITEPASS_20260319",
+            "--allowlist",
+            "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+          ],
+          "returncode": 0,
+          "stdout_json": {
+            "all_pass": true,
+            "allowlist": [
+              "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+              "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+            ],
+            "cycles": [
+              {
+                "candidate": {
+                  "buy_price": 21,
+                  "count": 4,
+                  "score": [
+                    4,
+                    -4
+                  ],
+                  "sell_price": 17,
+                  "side": "yes",
+                  "spread_cents": 4,
+                  "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+                },
+                "cycle": 1,
+                "ok": true,
+                "result": {
+                  "buy_filled": 4,
+                  "final_state": "flat_or_zero_position",
+                  "flat_post": true,
+                  "sell_filled": 4,
+                  "ws_connected": false
+                },
+                "returncode": 0,
+                "run_id": "kalshi-demo-stage-d-20260320T0035Z-d1-2-c1"
+              }
+            ],
+            "cycles_completed": 1,
+            "cycles_target": 1,
+            "max_count_per_cycle": 4,
+            "max_notional_cents": 1000,
+            "run_id": "kalshi-demo-stage-d-20260320T0035Z-d1-2"
+          }
+        }
+      ],
+      "ok": true,
+      "unique_run_ids": true
+    },
+    "D2_restart_resume": {
+      "first": {
+        "cmd": [
+          "python3",
+          "scripts/kalshi/run_restricted_demo_campaign.py",
+          "--run-id",
+          "kalshi-demo-stage-d-20260320T0035Z-d2-resume",
+          "--cycles",
+          "1",
+          "--max-notional-cents",
+          "1000",
+          "--max-count-per-cycle",
+          "3",
+          "--approval-token",
+          "WRITEPASS_20260319",
+          "--allowlist",
+          "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+          "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+        ],
+        "returncode": 0,
+        "stdout_json": {
+          "all_pass": true,
+          "allowlist": [
+            "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+          ],
+          "cycles": [
+            {
+              "candidate": {
+                "buy_price": 21,
+                "count": 3,
+                "score": [
+                  4,
+                  -3
+                ],
+                "sell_price": 17,
+                "side": "yes",
+                "spread_cents": 4,
+                "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+              },
+              "cycle": 1,
+              "ok": true,
+              "result": {
+                "buy_filled": 3,
+                "final_state": "flat_or_zero_position",
+                "flat_post": true,
+                "sell_filled": 3,
+                "ws_connected": false
+              },
+              "returncode": 0,
+              "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume-c1"
+            }
+          ],
+          "cycles_completed": 1,
+          "cycles_target": 1,
+          "max_count_per_cycle": 3,
+          "max_notional_cents": 1000,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume"
+        }
+      },
+      "ok": true,
+      "resume": {
+        "cmd": [
+          "python3",
+          "scripts/kalshi/run_restricted_demo_campaign.py",
+          "--run-id",
+          "kalshi-demo-stage-d-20260320T0035Z-d2-resume",
+          "--resume",
+          "--cycles",
+          "2",
+          "--max-notional-cents",
+          "1000",
+          "--max-count-per-cycle",
+          "3",
+          "--approval-token",
+          "WRITEPASS_20260319",
+          "--allowlist",
+          "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+          "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+        ],
+        "returncode": 0,
+        "stdout_json": {
+          "all_pass": true,
+          "allowlist": [
+            "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+            "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+          ],
+          "cycles": [
+            {
+              "candidate": {
+                "buy_price": 21,
+                "count": 3,
+                "score": [
+                  4,
+                  -3
+                ],
+                "sell_price": 17,
+                "side": "yes",
+                "spread_cents": 4,
+                "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+              },
+              "cycle": 1,
+              "ok": true,
+              "result": {
+                "buy_filled": 3,
+                "final_state": "flat_or_zero_position",
+                "flat_post": true,
+                "sell_filled": 3,
+                "ws_connected": false
+              },
+              "returncode": 0,
+              "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume-c1"
+            },
+            {
+              "candidate": {
+                "buy_price": 21,
+                "count": 3,
+                "score": [
+                  4,
+                  -3
+                ],
+                "sell_price": 17,
+                "side": "yes",
+                "spread_cents": 4,
+                "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+              },
+              "cycle": 2,
+              "ok": true,
+              "result": {
+                "buy_filled": 3,
+                "final_state": "flat_or_zero_position",
+                "flat_post": true,
+                "sell_filled": 3,
+                "ws_connected": false
+              },
+              "returncode": 0,
+              "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume-c2"
+            }
+          ],
+          "cycles_completed": 2,
+          "cycles_target": 1,
+          "max_count_per_cycle": 3,
+          "max_notional_cents": 1000,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume"
+        }
+      }
+    },
+    "D3_reconciliation": {
+      "checks": [
+        {
+          "artifact": "runs/kalshi-demo-stage-d-20260320T0035Z-d1-1-c1/kalshi_demo_ws_fill_cycle/cycle.json",
+          "ok": true,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d1-1-c1"
+        },
+        {
+          "artifact": "runs/kalshi-demo-stage-d-20260320T0035Z-d1-2-c1/kalshi_demo_ws_fill_cycle/cycle.json",
+          "ok": true,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d1-2-c1"
+        },
+        {
+          "artifact": "runs/kalshi-demo-stage-d-20260320T0035Z-d2-resume-c1/kalshi_demo_ws_fill_cycle/cycle.json",
+          "ok": true,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume-c1"
+        },
+        {
+          "artifact": "runs/kalshi-demo-stage-d-20260320T0035Z-d2-resume-c2/kalshi_demo_ws_fill_cycle/cycle.json",
+          "ok": true,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume-c2"
+        }
+      ],
+      "ok": true
+    },
+    "D4_killswitch": {
+      "default_off": {
+        "cmd": [
+          "python3",
+          "scripts/kalshi/run_demo_write_smoke_gated.py",
+          "--run-id",
+          "kalshi-demo-stage-d-20260320T0035Z-d4-defaultoff"
+        ],
+        "returncode": 0,
+        "stdout_json": {
+          "env_demo": true,
+          "execute_flag": false,
+          "executed": false,
+          "gate_enabled": false,
+          "reason": "blocked: KALSHI_DEMO_WRITE_ENABLE != 1",
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d4-defaultoff"
+        }
+      },
+      "negative_tests": {
+        "cmd": [
+          "python3",
+          "scripts/kalshi/run_demo_write_gate_negative_tests.py",
+          "--run-id",
+          "kalshi-demo-stage-d-20260320T0035Z-d4-neg"
+        ],
+        "returncode": 0,
+        "stdout_json": {
+          "all_expected_blocked": true,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d4-neg",
+          "scenarios": [
+            {
+              "blocked": true,
+              "bounded": true,
+              "env_demo": false,
+              "execute_flag": true,
+              "gate_enabled": true,
+              "id": "missing_demo_env",
+              "reasons": [
+                "env_not_demo"
+              ],
+              "token_match": true
+            },
+            {
+              "blocked": true,
+              "bounded": true,
+              "env_demo": true,
+              "execute_flag": true,
+              "gate_enabled": false,
+              "id": "missing_enable_flag",
+              "reasons": [
+                "write_enable_off"
+              ],
+              "token_match": true
+            },
+            {
+              "blocked": true,
+              "bounded": true,
+              "env_demo": true,
+              "execute_flag": false,
+              "gate_enabled": true,
+              "id": "missing_execute_flag",
+              "reasons": [
+                "execute_flag_missing"
+              ],
+              "token_match": true
+            },
+            {
+              "blocked": true,
+              "bounded": true,
+              "env_demo": true,
+              "execute_flag": true,
+              "gate_enabled": true,
+              "id": "token_mismatch",
+              "reasons": [
+                "approval_token_mismatch"
+              ],
+              "token_match": false
+            },
+            {
+              "blocked": true,
+              "bounded": false,
+              "env_demo": true,
+              "execute_flag": true,
+              "gate_enabled": true,
+              "id": "unbounded_order",
+              "reasons": [
+                "order_not_bounded"
+              ],
+              "token_match": true
+            }
+          ]
+        }
+      },
+      "ok": true
+    },
+    "D5_truth_layer": {
+      "anomalies": [
+        {
+          "fills_ok": true,
+          "order404_seen": false,
+          "positions_ok": true,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d1-1-c1"
+        },
+        {
+          "fills_ok": true,
+          "order404_seen": true,
+          "positions_ok": true,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d1-2-c1"
+        },
+        {
+          "fills_ok": true,
+          "order404_seen": false,
+          "positions_ok": true,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume-c1"
+        },
+        {
+          "fills_ok": true,
+          "order404_seen": false,
+          "positions_ok": true,
+          "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume-c2"
+        }
+      ],
+      "ok": true
+    }
+  },
+  "run_id": "kalshi-demo-stage-d-20260320T0035Z"
+}

@@ -1,12 +1,12 @@
 # DEMO_OPERATOR_TRUTH_LAYER_AUDIT
 
-Truth surfaces used in demo write cycles:
-- write acknowledgments
-- fills endpoint
-- positions endpoint
-- user_data_timestamp
-- local cycle artifacts
+Truth hierarchy used for demo write adjudication:
+1. fills
+2. positions
+3. write acknowledgments
+4. user_data_timestamp
+5. get_order when available
 
-Observed caveat:
-- `GET /portfolio/orders/{order_id}` intermittently returns 404 for otherwise evidenced fills.
-- Fills + positions remained coherent for state adjudication and final flatness.
+Observed edge case:
+- get_order may 404 even when a real fill occurred.
+- system treats this as a surface inconsistency, not absence of venue action.

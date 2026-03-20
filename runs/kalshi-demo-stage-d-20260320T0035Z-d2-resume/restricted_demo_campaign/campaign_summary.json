@@ -1,0 +1,64 @@
+{
+  "all_pass": true,
+  "allowlist": [
+    "KXNCAAMBGAME-26MAR21VANNEB-NEB",
+    "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+  ],
+  "cycles": [
+    {
+      "candidate": {
+        "buy_price": 21,
+        "count": 3,
+        "score": [
+          4,
+          -3
+        ],
+        "sell_price": 17,
+        "side": "yes",
+        "spread_cents": 4,
+        "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+      },
+      "cycle": 1,
+      "ok": true,
+      "result": {
+        "buy_filled": 3,
+        "final_state": "flat_or_zero_position",
+        "flat_post": true,
+        "sell_filled": 3,
+        "ws_connected": false
+      },
+      "returncode": 0,
+      "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume-c1"
+    },
+    {
+      "candidate": {
+        "buy_price": 21,
+        "count": 3,
+        "score": [
+          4,
+          -3
+        ],
+        "sell_price": 17,
+        "side": "yes",
+        "spread_cents": 4,
+        "ticker": "KXNCAAMBGAME-26MAR21TCUDUKE-TCU"
+      },
+      "cycle": 2,
+      "ok": true,
+      "result": {
+        "buy_filled": 3,
+        "final_state": "flat_or_zero_position",
+        "flat_post": true,
+        "sell_filled": 3,
+        "ws_connected": false
+      },
+      "returncode": 0,
+      "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume-c2"
+    }
+  ],
+  "cycles_completed": 2,
+  "cycles_target": 1,
+  "max_count_per_cycle": 3,
+  "max_notional_cents": 1000,
+  "run_id": "kalshi-demo-stage-d-20260320T0035Z-d2-resume"
+}

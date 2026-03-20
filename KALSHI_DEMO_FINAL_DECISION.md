@@ -1,6 +1,12 @@
 # KALSHI_DEMO_FINAL_DECISION
 
 ## Demo classification
-`DEMO_INTEGRATION_READY_WITH_GATED_WRITE_PATH`
+`UNRESTRICTED_DEMO_ACTIVATED`
 
-Demo write-path and repeatability are proven under bounded controls.
+## Basis
+- Stage D proven in full
+- unrestricted-demo ladder passed on open-universe discovery
+- current demo positions on exercised markets are flat
+
+## Boundary
+This applies to Kalshi demo only.

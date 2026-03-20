@@ -1,9 +1,9 @@
 # DEMO_AUTONOMY_BOUNDARY_NOTE
 
-Demo autonomy remains bounded:
-- explicit market allowlists
-- per-cycle notional and size caps
-- immediate flatten logic
-- safe-stop on missing fillable candidates
-
-No implication of unrestricted demo or production autonomy.
+Demo autonomy is now approved for unrestricted market discovery within the demo venue.
+Retained safeguards:
+- demo/prod boundary
+- fail-closed write gate
+- audit logging and artifact capture
+- emergency flatten/safe-stop logic
+- operator stop authority

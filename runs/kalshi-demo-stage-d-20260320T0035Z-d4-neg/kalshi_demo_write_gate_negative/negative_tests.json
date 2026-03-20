@@ -1,0 +1,66 @@
+{
+  "all_expected_blocked": true,
+  "run_id": "kalshi-demo-stage-d-20260320T0035Z-d4-neg",
+  "scenarios": [
+    {
+      "blocked": true,
+      "bounded": true,
+      "env_demo": false,
+      "execute_flag": true,
+      "gate_enabled": true,
+      "id": "missing_demo_env",
+      "reasons": [
+        "env_not_demo"
+      ],
+      "token_match": true
+    },
+    {
+      "blocked": true,
+      "bounded": true,
+      "env_demo": true,
+      "execute_flag": true,
+      "gate_enabled": false,
+      "id": "missing_enable_flag",
+      "reasons": [
+        "write_enable_off"
+      ],
+      "token_match": true
+    },
+    {
+      "blocked": true,
+      "bounded": true,
+      "env_demo": true,
+      "execute_flag": false,
+      "gate_enabled": true,
+      "id": "missing_execute_flag",
+      "reasons": [
+        "execute_flag_missing"
+      ],
+      "token_match": true
+    },
+    {
+      "blocked": true,
+      "bounded": true,
+      "env_demo": true,
+      "execute_flag": true,
+      "gate_enabled": true,
+      "id": "token_mismatch",
+      "reasons": [
+        "approval_token_mismatch"
+      ],
+      "token_match": false
+    },
+    {
+      "blocked": true,
+      "bounded": false,
+      "env_demo": true,
+      "execute_flag": true,
+      "gate_enabled": true,
+      "id": "unbounded_order",
+      "reasons": [
+        "order_not_bounded"
+      ],
+      "token_match": true
+    }
+  ]
+}
