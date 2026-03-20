@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -34,6 +35,28 @@ def _best_bid(levels: List[List[str]]) -> tuple[int, int]:
         return 0, 0
     px_s, qty_s = levels[-1]
     return int(round(_to_float(px_s) * 100)), int(round(_to_float(qty_s)))
+
+
+def _extract_error_code(err_text: str | None) -> str | None:
+    if not err_text:
+        return None
+    m = re.search(r'"code"\s*:\s*"([a-zA-Z0-9_\-]+)"', str(err_text))
+    return m.group(1) if m else None
+
+
+def _is_blocklist_worthy(final_state: str | None, err_code: str | None) -> bool:
+    if err_code in {
+        "exchange_is_paused",
+        "market_is_paused",
+        "market_closed",
+        "market_not_open",
+        "not_found",
+        "invalid_parameters",
+    }:
+        return True
+    if final_state in {"buy_submit_failed", "sell_submit_failed", "buy_unfilled"}:
+        return True
+    return False
 
 
 def discover_candidates(client: KalshiRestClient, max_pages: int = 20, per_page: int = 200) -> List[Dict[str, Any]]:
@@ -130,11 +153,17 @@ def run_cycle(run_id: str, cand: Dict[str, Any], count: int, approval_token: str
         obj = json.loads(p.stdout)
     except Exception:
         obj = {"parse_error": True, "stdout_tail": p.stdout[-2000:]}
+    buy_err = ((obj.get("buy") or {}).get("submit") or {}).get("error")
+    sell_err = ((obj.get("sell") or {}).get("submit") or {}).get("error")
     out["result"] = {
         "final_state": obj.get("final_state"),
         "buy_filled": (obj.get("buy") or {}).get("filled_count_observed"),
         "sell_filled": (obj.get("sell") or {}).get("initial_fill_count"),
         "ws_connected": (obj.get("ws_probe") or {}).get("connected"),
+        "buy_submit_error": buy_err,
+        "buy_error_code": _extract_error_code(buy_err),
+        "sell_submit_error": sell_err,
+        "sell_error_code": _extract_error_code(sell_err),
     }
     flat = None
     try:
@@ -155,6 +184,7 @@ def main() -> None:
     p.add_argument("--out-root", default="runs")
     p.add_argument("--approval-token", required=True)
     p.add_argument("--max-pages", type=int, default=20)
+    p.add_argument("--max-candidate-attempts", type=int, default=5)
     args = p.parse_args()
 
     if os.environ.get("KALSHI_ENV", "").strip().lower() != "demo":
@@ -177,43 +207,74 @@ def main() -> None:
         "overall_pass": True,
         "unique_tickers": [],
     }
-    used_tickers = set()
+    used_tickers: set[str] = set()
+    blocked_tickers: Dict[str, str] = {}
 
     for rung in rungs:
         r = {"id": rung["id"], "params": rung, "cycles": [], "pass": False}
         success = 0
         for i in range(1, rung["cycles"] + 1):
-            cands = discover_candidates(client, max_pages=args.max_pages)
-            if not cands:
-                r["cycles"].append({"cycle": i, "ok": False, "reason": "no_candidate_global_scan"})
-                break
-            cand = cands[0]
-            # avoid hammering single ticker when alternatives exist
-            if len(cands) > 1 and cand["ticker"] in used_tickers:
-                cand = cands[1]
-            buy_c = int(cand["buy_price"])
-            max_cnt_by_notional = max(1, rung["max_notional_cents"] // max(buy_c, 1))
-            count = int(min(rung["max_count"], cand["qty_cap"], max_cnt_by_notional))
-            if count < 1:
-                r["cycles"].append({"cycle": i, "ok": False, "reason": "count_below_one", "candidate": cand})
-                break
+            cycle_success = False
+            attempts = 0
+            failure_reason = "cycle_failed_after_attempts"
 
-            rid = f"{args.run_id}-{rung['id']}-c{i}"
-            out = run_cycle(rid, cand, count, args.approval_token)
-            out["cycle"] = i
-            out["candidate"] = cand
-            out["count"] = count
-            r["cycles"].append(out)
-            if out.get("ok"):
-                success += 1
-                used_tickers.add(cand["ticker"])
-            else:
-                # one soft retry with smaller count for edge handling
+            while attempts < args.max_candidate_attempts:
+                attempts += 1
+                cands = discover_candidates(client, max_pages=args.max_pages)
+                cands = [c for c in cands if c.get("ticker") not in blocked_tickers]
+                if not cands:
+                    failure_reason = "no_candidate_after_blocklist"
+                    break
+
+                # prefer ticker diversity when available
+                untraded = [c for c in cands if c.get("ticker") not in used_tickers]
+                cand = untraded[0] if untraded else cands[0]
+
+                buy_c = int(cand["buy_price"])
+                max_cnt_by_notional = max(1, rung["max_notional_cents"] // max(buy_c, 1))
+                count = int(min(rung["max_count"], cand["qty_cap"], max_cnt_by_notional))
+                if count < 1:
+                    blocked_tickers[cand["ticker"]] = "count_below_one"
+                    r["cycles"].append({
+                        "cycle": i,
+                        "attempt": attempts,
+                        "ok": False,
+                        "reason": "count_below_one",
+                        "candidate": cand,
+                    })
+                    failure_reason = "count_below_one"
+                    continue
+
+                rid = f"{args.run_id}-{rung['id']}-c{i}-a{attempts}"
+                out = run_cycle(rid, cand, count, args.approval_token)
+                out["cycle"] = i
+                out["attempt"] = attempts
+                out["candidate"] = cand
+                out["count"] = count
+                r["cycles"].append(out)
+
+                if out.get("ok"):
+                    success += 1
+                    used_tickers.add(cand["ticker"])
+                    cycle_success = True
+                    break
+
+                final_state = str((out.get("result") or {}).get("final_state") or "")
+                err_code = (out.get("result") or {}).get("buy_error_code") or (out.get("result") or {}).get("sell_error_code")
+                if _is_blocklist_worthy(final_state, err_code):
+                    blocked_tickers[cand["ticker"]] = str(err_code or final_state or "failure")
+                    out["failure_action"] = "blocklist_and_rotate_candidate"
+                    failure_reason = str(err_code or final_state or "failure")
+                    continue
+
+                # soft retry with smaller size for non-hard failures
                 retry_count = max(1, count // 2)
-                if retry_count < count:
+                if retry_count < count and attempts < args.max_candidate_attempts:
+                    attempts += 1
                     rid2 = f"{rid}-retry"
                     out2 = run_cycle(rid2, cand, retry_count, args.approval_token)
                     out2["cycle"] = i
+                    out2["attempt"] = attempts
                     out2["candidate"] = cand
                     out2["count"] = retry_count
                     out2["retry"] = True
@@ -221,11 +282,27 @@ def main() -> None:
                     if out2.get("ok"):
                         success += 1
                         used_tickers.add(cand["ticker"])
-                    else:
+                        cycle_success = True
                         break
-                else:
-                    break
+                    final_state2 = str((out2.get("result") or {}).get("final_state") or "")
+                    err_code2 = (out2.get("result") or {}).get("buy_error_code") or (out2.get("result") or {}).get("sell_error_code")
+                    if _is_blocklist_worthy(final_state2, err_code2):
+                        blocked_tickers[cand["ticker"]] = str(err_code2 or final_state2 or "retry_failure")
+                    failure_reason = str(err_code2 or final_state2 or "retry_failure")
+                    continue
+
+                blocked_tickers[cand["ticker"]] = str(err_code or final_state or "non_retryable_failure")
+                failure_reason = str(err_code or final_state or "non_retryable_failure")
+
+            if not cycle_success:
+                r["cycles"].append({
+                    "cycle": i,
+                    "ok": False,
+                    "reason": failure_reason,
+                    "attempts": attempts,
+                })
             time.sleep(1)
+
         r["success_count"] = success
         r["pass"] = success >= rung["min_success"]
         summary["rungs"].append(r)
@@ -233,6 +310,7 @@ def main() -> None:
 
     summary["unique_tickers"] = sorted(used_tickers)
     summary["unique_ticker_count"] = len(used_tickers)
+    summary["blocked_tickers"] = blocked_tickers
     if summary["unique_ticker_count"] < 2:
         summary["overall_pass"] = False
         summary["note"] = "insufficient ticker diversity"
