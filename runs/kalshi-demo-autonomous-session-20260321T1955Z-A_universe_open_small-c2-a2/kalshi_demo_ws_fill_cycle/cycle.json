@@ -1,0 +1,78 @@
+{
+  "buy": {
+    "payload": {
+      "action": "buy",
+      "count": 2,
+      "side": "yes",
+      "ticker": "KXNBAGAME-26MAR23INDORL-ORL",
+      "time_in_force": "immediate_or_cancel",
+      "type": "limit",
+      "yes_price": 87
+    },
+    "submit": {
+      "error": "HTTP error 503 for POST /portfolio/orders body={\"error\":{\"code\":\"service_unavailable\",\"message\":\"service_unavailable\",\"service\":\"exchange\"}}",
+      "ok": false
+    }
+  },
+  "buy_notional_cents": 174,
+  "buy_price": 87,
+  "buy_type": "limit",
+  "count": 2,
+  "final_state": "buy_submit_failed",
+  "gate_checks": {
+    "bounded_notional": true,
+    "env_demo": true,
+    "execute": true,
+    "token_match": true,
+    "write_enable": true
+  },
+  "polls": [],
+  "pre": {
+    "positions": {
+      "data": {
+        "cursor": "",
+        "event_positions": [
+          {
+            "event_exposure_dollars": "0.000000",
+            "event_ticker": "KXNBAGAME-26MAR23INDORL",
+            "fees_paid_dollars": "0.130000",
+            "realized_pnl_dollars": "-0.120000",
+            "total_cost_dollars": "7.120000",
+            "total_cost_shares_fp": "14.00"
+          }
+        ],
+        "market_positions": [
+          {
+            "fees_paid_dollars": "0.040000",
+            "last_updated_ts": "2026-03-21T18:02:11.366617Z",
+            "market_exposure_dollars": "0.000000",
+            "position_fp": "0.00",
+            "realized_pnl_dollars": "-0.020000",
+            "resting_orders_count": 0,
+            "ticker": "KXNBAGAME-26MAR23INDORL-ORL",
+            "total_traded_dollars": "2.020000"
+          }
+        ]
+      },
+      "ok": true
+    },
+    "user_data_timestamp": {
+      "data": {
+        "as_of_time": "2026-03-21T18:56:59.333072Z"
+      },
+      "ok": true
+    }
+  },
+  "run_id": "kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c2-a2",
+  "sell": {},
+  "sell_price": 85,
+  "sell_type": "limit",
+  "side": "yes",
+  "ticker": "KXNBAGAME-26MAR23INDORL-ORL",
+  "ws_probe": {
+    "attempted": true,
+    "connected": false,
+    "error": "Handshake status 401 Unauthorized -+-+- {'content-type': 'application/json; charset=utf-8', 'content-length': '80', 'connection': 'close', 'date': 'Sat, 21 Mar 2026 19:57:08 GMT', 'content-security-policy': \"default-src 'none';\", 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-content-type-options': 'nosniff', 'x-cache': 'Error from cloudfront', 'via': '1.1 7519a4a87d7f5856f8f6329f3b7f615e.cloudfront.net (CloudFront)', 'x-amz-cf-pop': 'ORD58-P10', 'x-amz-cf-id': '37G5end5xRNedn0cTv_CeHkLm1RH3gWLetoqML41LP8pd5ukMoJzZA=='} -+-+- b'{\"code\":\"token_authentication_failure\",\"message\":\"token authentication failure\"}'",
+    "note": "websocket user-event capture unavailable in this harness; fallback to REST+local capture"
+  }
+}

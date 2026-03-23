@@ -1,0 +1,207 @@
+{
+  "note": "insufficient ticker diversity",
+  "overall_pass": false,
+  "run_id": "kalshi-demo-autonomous-session-20260320T2139Z",
+  "rungs": [
+    {
+      "cycles": [
+        {
+          "candidate": {
+            "buy_price": 97,
+            "qty_cap": 1,
+            "sell_price": 94,
+            "side": "yes",
+            "spread_cents": 3,
+            "status": "active",
+            "ticker": "KXNCAAWBGAME-26MAR20MOSUTEX-TEX",
+            "title": "Missouri St. at Texas Winner?"
+          },
+          "cmd": [
+            "python3",
+            "scripts/kalshi/run_demo_websocket_fill_cycle.py",
+            "--run-id",
+            "kalshi-demo-autonomous-session-20260320T2139Z-A_universe_open_small-c1",
+            "--ticker",
+            "KXNCAAWBGAME-26MAR20MOSUTEX-TEX",
+            "--side",
+            "yes",
+            "--count",
+            "1",
+            "--buy-type",
+            "limit",
+            "--sell-type",
+            "limit",
+            "--buy-time-in-force",
+            "immediate_or_cancel",
+            "--sell-time-in-force",
+            "immediate_or_cancel",
+            "--buy-price",
+            "97",
+            "--sell-price",
+            "94",
+            "--execute",
+            "--approval-token",
+            "WRITEPASS_20260319",
+            "--observe-seconds",
+            "6"
+          ],
+          "count": 1,
+          "cycle": 1,
+          "ok": false,
+          "result": {
+            "buy_filled": null,
+            "final_state": "buy_submit_failed",
+            "flat_post": true,
+            "sell_filled": null,
+            "ws_connected": false
+          },
+          "returncode": 2
+        }
+      ],
+      "id": "A_universe_open_small",
+      "params": {
+        "cycles": 3,
+        "id": "A_universe_open_small",
+        "max_count": 2,
+        "max_notional_cents": 1000,
+        "min_success": 2
+      },
+      "pass": false,
+      "success_count": 0
+    },
+    {
+      "cycles": [
+        {
+          "candidate": {
+            "buy_price": 97,
+            "qty_cap": 1,
+            "sell_price": 94,
+            "side": "yes",
+            "spread_cents": 3,
+            "status": "active",
+            "ticker": "KXNCAAWBGAME-26MAR20MOSUTEX-TEX",
+            "title": "Missouri St. at Texas Winner?"
+          },
+          "cmd": [
+            "python3",
+            "scripts/kalshi/run_demo_websocket_fill_cycle.py",
+            "--run-id",
+            "kalshi-demo-autonomous-session-20260320T2139Z-B_universe_open_medium-c1",
+            "--ticker",
+            "KXNCAAWBGAME-26MAR20MOSUTEX-TEX",
+            "--side",
+            "yes",
+            "--count",
+            "1",
+            "--buy-type",
+            "limit",
+            "--sell-type",
+            "limit",
+            "--buy-time-in-force",
+            "immediate_or_cancel",
+            "--sell-time-in-force",
+            "immediate_or_cancel",
+            "--buy-price",
+            "97",
+            "--sell-price",
+            "94",
+            "--execute",
+            "--approval-token",
+            "WRITEPASS_20260319",
+            "--observe-seconds",
+            "6"
+          ],
+          "count": 1,
+          "cycle": 1,
+          "ok": false,
+          "result": {
+            "buy_filled": null,
+            "final_state": "buy_submit_failed",
+            "flat_post": true,
+            "sell_filled": null,
+            "ws_connected": false
+          },
+          "returncode": 2
+        }
+      ],
+      "id": "B_universe_open_medium",
+      "params": {
+        "cycles": 3,
+        "id": "B_universe_open_medium",
+        "max_count": 5,
+        "max_notional_cents": 3000,
+        "min_success": 2
+      },
+      "pass": false,
+      "success_count": 0
+    },
+    {
+      "cycles": [
+        {
+          "candidate": {
+            "buy_price": 97,
+            "qty_cap": 1,
+            "sell_price": 94,
+            "side": "yes",
+            "spread_cents": 3,
+            "status": "active",
+            "ticker": "KXNCAAWBGAME-26MAR20MOSUTEX-TEX",
+            "title": "Missouri St. at Texas Winner?"
+          },
+          "cmd": [
+            "python3",
+            "scripts/kalshi/run_demo_websocket_fill_cycle.py",
+            "--run-id",
+            "kalshi-demo-autonomous-session-20260320T2139Z-C_universe_open_large-c1",
+            "--ticker",
+            "KXNCAAWBGAME-26MAR20MOSUTEX-TEX",
+            "--side",
+            "yes",
+            "--count",
+            "1",
+            "--buy-type",
+            "limit",
+            "--sell-type",
+            "limit",
+            "--buy-time-in-force",
+            "immediate_or_cancel",
+            "--sell-time-in-force",
+            "immediate_or_cancel",
+            "--buy-price",
+            "97",
+            "--sell-price",
+            "94",
+            "--execute",
+            "--approval-token",
+            "WRITEPASS_20260319",
+            "--observe-seconds",
+            "6"
+          ],
+          "count": 1,
+          "cycle": 1,
+          "ok": false,
+          "result": {
+            "buy_filled": null,
+            "final_state": "buy_submit_failed",
+            "flat_post": true,
+            "sell_filled": null,
+            "ws_connected": false
+          },
+          "returncode": 2
+        }
+      ],
+      "id": "C_universe_open_large",
+      "params": {
+        "cycles": 3,
+        "id": "C_universe_open_large",
+        "max_count": 8,
+        "max_notional_cents": 5000,
+        "min_success": 2
+      },
+      "pass": false,
+      "success_count": 0
+    }
+  ],
+  "unique_ticker_count": 0,
+  "unique_tickers": []
+}

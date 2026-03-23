@@ -1,0 +1,58 @@
+{
+  "buy": {
+    "payload": {
+      "action": "buy",
+      "count": 2,
+      "side": "yes",
+      "ticker": "KXNCAAMBSPREAD-26MAR21TCUDUKE-DUKE28",
+      "time_in_force": "immediate_or_cancel",
+      "type": "limit",
+      "yes_price": 8
+    },
+    "submit": {
+      "error": "HTTP error 503 for POST /portfolio/orders body={\"error\":{\"code\":\"service_unavailable\",\"message\":\"service_unavailable\",\"service\":\"exchange\"}}",
+      "ok": false
+    }
+  },
+  "buy_notional_cents": 16,
+  "buy_price": 8,
+  "buy_type": "limit",
+  "count": 2,
+  "final_state": "buy_submit_failed",
+  "gate_checks": {
+    "bounded_notional": true,
+    "env_demo": true,
+    "execute": true,
+    "token_match": true,
+    "write_enable": true
+  },
+  "polls": [],
+  "pre": {
+    "positions": {
+      "data": {
+        "cursor": "",
+        "event_positions": [],
+        "market_positions": []
+      },
+      "ok": true
+    },
+    "user_data_timestamp": {
+      "data": {
+        "as_of_time": "2026-03-21T18:56:59.333072Z"
+      },
+      "ok": true
+    }
+  },
+  "run_id": "kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c1-a3",
+  "sell": {},
+  "sell_price": 7,
+  "sell_type": "limit",
+  "side": "yes",
+  "ticker": "KXNCAAMBSPREAD-26MAR21TCUDUKE-DUKE28",
+  "ws_probe": {
+    "attempted": true,
+    "connected": false,
+    "error": "Handshake status 401 Unauthorized -+-+- {'content-type': 'application/json; charset=utf-8', 'content-length': '80', 'connection': 'close', 'date': 'Sat, 21 Mar 2026 19:55:53 GMT', 'content-security-policy': \"default-src 'none';\", 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-content-type-options': 'nosniff', 'x-cache': 'Error from cloudfront', 'via': '1.1 6cfd0bb50d0e5000d88c2347c1521a2e.cloudfront.net (CloudFront)', 'x-amz-cf-pop': 'ORD58-P10', 'x-amz-cf-id': 'ONmE0sR_rPcufZ4pjm3GT1Aj2RYRsVgXCmCxyUiLs_g526VGx21FHg=='} -+-+- b'{\"code\":\"token_authentication_failure\",\"message\":\"token authentication failure\"}'",
+    "note": "websocket user-event capture unavailable in this harness; fallback to REST+local capture"
+  }
+}

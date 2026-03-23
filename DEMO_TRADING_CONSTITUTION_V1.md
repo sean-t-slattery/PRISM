@@ -51,7 +51,7 @@ A strategy is tradable only if all are true:
 - Max per-order notional: **$20**
 - Max per-market net exposure: **$60**
 - Max per-strategy allocated exposure: **$30**
-- Max concurrent open positions: **8**
+- Max concurrent open positions: **30**
 - Max daily realized loss stop: **-$25**
 - Max rolling peak-to-trough drawdown stop: **-$40**
 

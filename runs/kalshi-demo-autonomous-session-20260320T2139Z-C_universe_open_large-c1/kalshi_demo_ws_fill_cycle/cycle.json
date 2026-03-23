@@ -1,0 +1,58 @@
+{
+  "buy": {
+    "payload": {
+      "action": "buy",
+      "count": 1,
+      "side": "yes",
+      "ticker": "KXNCAAWBGAME-26MAR20MOSUTEX-TEX",
+      "time_in_force": "immediate_or_cancel",
+      "type": "limit",
+      "yes_price": 97
+    },
+    "submit": {
+      "error": "HTTP error 409 for POST /portfolio/orders body={\"error\":{\"code\":\"exchange_is_paused\",\"message\":\"exchange is paused\",\"service\":\"exchange\"}}",
+      "ok": false
+    }
+  },
+  "buy_notional_cents": 97,
+  "buy_price": 97,
+  "buy_type": "limit",
+  "count": 1,
+  "final_state": "buy_submit_failed",
+  "gate_checks": {
+    "bounded_notional": true,
+    "env_demo": true,
+    "execute": true,
+    "token_match": true,
+    "write_enable": true
+  },
+  "polls": [],
+  "pre": {
+    "positions": {
+      "data": {
+        "cursor": "",
+        "event_positions": [],
+        "market_positions": []
+      },
+      "ok": true
+    },
+    "user_data_timestamp": {
+      "data": {
+        "as_of_time": "2026-03-20T21:05:16.456595Z"
+      },
+      "ok": true
+    }
+  },
+  "run_id": "kalshi-demo-autonomous-session-20260320T2139Z-C_universe_open_large-c1",
+  "sell": {},
+  "sell_price": 94,
+  "sell_type": "limit",
+  "side": "yes",
+  "ticker": "KXNCAAWBGAME-26MAR20MOSUTEX-TEX",
+  "ws_probe": {
+    "attempted": true,
+    "connected": false,
+    "error": "Handshake status 401 Unauthorized -+-+- {'content-type': 'application/json; charset=utf-8', 'content-length': '80', 'connection': 'close', 'date': 'Fri, 20 Mar 2026 21:39:00 GMT', 'content-security-policy': \"default-src 'none';\", 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-content-type-options': 'nosniff', 'x-cache': 'Error from cloudfront', 'via': '1.1 e3c842dc909e196086e730c7cd1792fe.cloudfront.net (CloudFront)', 'x-amz-cf-pop': 'ORD58-P10', 'x-amz-cf-id': 'tylqSJ1dgUQ4JndGjU6RZdaquQUStaSrpbgBmXbrJEGg8kccl54jWg=='} -+-+- b'{\"code\":\"token_authentication_failure\",\"message\":\"token authentication failure\"}'",
+    "note": "websocket user-event capture unavailable in this harness; fallback to REST+local capture"
+  }
+}
