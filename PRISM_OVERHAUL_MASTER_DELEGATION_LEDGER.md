@@ -2,8 +2,8 @@
 
 | workstream | owner | task | stage | status | stop condition |
 |---|---|---|---|---|---|
-| A | PRISM Data Engineering | mandatory decision interface + wiring + trace generation + bounded demo attempt | F1-F4,F9 | COMPLETE | demo auth unavailable |
-| B | Kalshi Signal / Workflow | posterior-to-side/price/size/no-trade authority mapping | F2,F5,F7,F8 | COMPLETE | none |
-| C | PRISM Backtesting & Risk | enforce risk/no-trade policy and bounded sizing checks | F1,F4,F5,F7 | COMPLETE | none |
-| D | PRISM Documentation / Paper Writing | follow-up architecture closeout and final packet | F1-F10 | COMPLETE | none |
-| E | PRISM Research / Systems Audit | bypass audit, authority claim audit, final consistency checks | F1,F5,F7,F10 | COMPLETE | remote push blocked |
+| A | PRISM Data Engineering | auth restore + bounded runner execution + artifact capture | H1-H4 | COMPLETE | none |
+| B | Kalshi Signal / Workflow | verify posterior side/price/size mapping in executed run | H2-H5 | COMPLETE | none |
+| C | PRISM Backtesting & Risk | verify bounded envelope, no-trade gates, final flatness | H2-H6 | COMPLETE | none |
+| D | PRISM Documentation / Paper Writing | update auth-cleared final packet and notes | H1-H7 | COMPLETE | none |
+| E | PRISM Research / Systems Audit | verify causal posterior launch and no bypass reappearance | H2-H7 | COMPLETE | none |

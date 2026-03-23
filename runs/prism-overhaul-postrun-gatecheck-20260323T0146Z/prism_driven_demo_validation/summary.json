@@ -1,0 +1,21 @@
+{
+  "blocked_by_gate": true,
+  "decisions": 0,
+  "execute": true,
+  "gate_checks": {
+    "env_demo": true,
+    "token_match": true,
+    "write_enable": false
+  },
+  "max_markets": 1,
+  "max_notional_cents": 500,
+  "max_trades": 1,
+  "no_trade": 0,
+  "records": [],
+  "run_id": "prism-overhaul-postrun-gatecheck-20260323T0146Z",
+  "shadow_mock": false,
+  "trade_attempts": 0,
+  "trade_decisions": 0,
+  "trade_successes": 0,
+  "ts": "2026-03-23T01:35:11.670235Z"
+}

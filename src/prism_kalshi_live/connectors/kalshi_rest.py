@@ -12,8 +12,10 @@ Implementation notes:
 
 from __future__ import annotations
 
+import base64
 import json
 import os
+import subprocess
 import time
 import urllib.error
 import urllib.parse
@@ -38,16 +40,48 @@ def _base_url() -> str:
     return os.environ.get("KALSHI_BASE_URL", "https://api.elections.kalshi.com/trade-api/v2")
 
 
-def _auth_headers_from_env(*, require: bool = False) -> Dict[str, str]:
+def _signing_path(base_url: str, path: str) -> str:
+    parsed = urllib.parse.urlparse(base_url)
+    prefix = parsed.path.rstrip("/")
+    if not path.startswith("/"):
+        path = "/" + path
+    return f"{prefix}{path}"
+
+
+def _sign_request(private_key_path: str, message: str) -> str:
+    if not os.path.isfile(private_key_path):
+        raise KalshiRestError(f"KALSHI_PRIVATE_KEY_PATH does not exist: {private_key_path}")
+    if not os.access(private_key_path, os.R_OK):
+        raise KalshiRestError(f"KALSHI_PRIVATE_KEY_PATH is not readable: {private_key_path}")
+    proc = subprocess.run(
+        [
+            "openssl",
+            "dgst",
+            "-sha256",
+            "-sign",
+            private_key_path,
+            "-sigopt",
+            "rsa_padding_mode:pss",
+            "-sigopt",
+            "rsa_pss_saltlen:digest",
+        ],
+        input=message.encode("utf-8"),
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        check=False,
+    )
+    if proc.returncode != 0:
+        raise KalshiRestError(f"openssl signing failed: {proc.stderr.decode('utf-8', errors='ignore')}")
+    return base64.b64encode(proc.stdout).decode("ascii")
+
+
+def _auth_headers_for_request(*, method: str, path: str, base_url: str, require: bool = False) -> Dict[str, str]:
     """Auth header mapping.
 
     Supported auth sources:
     - Bearer token via KALSHI_BEARER_TOKEN
     - Key id/secret via KALSHI_KEY_ID + KALSHI_KEY_SECRET
-    - Key id + private key path via KALSHI_KEY_ID + KALSHI_PRIVATE_KEY_PATH
-
-    NOTE: This client does not do full RSA signing in this implementation; for
-    private-key mode it validates file existence/readability and passes key id.
+    - Key id + private key path via KALSHI_KEY_ID + KALSHI_PRIVATE_KEY_PATH (RSA-PSS)
     """
 
     key_id = os.environ.get("KALSHI_KEY_ID")
@@ -60,16 +94,16 @@ def _auth_headers_from_env(*, require: bool = False) -> Dict[str, str]:
     if bearer:
         headers["Authorization"] = f"Bearer {bearer}"
 
-    if key_id and key_secret:
+    if key_id and private_key_path:
+        ts = str(int(time.time() * 1000))
+        signing_msg = f"{ts}{method.upper()}{_signing_path(base_url, path)}"
+        sig = _sign_request(private_key_path, signing_msg)
+        headers["KALSHI-ACCESS-KEY"] = key_id
+        headers["KALSHI-ACCESS-TIMESTAMP"] = ts
+        headers["KALSHI-ACCESS-SIGNATURE"] = sig
+    elif key_id and key_secret:
         headers["X-Kalshi-Key-Id"] = key_id
         headers["X-Kalshi-Key-Secret"] = key_secret
-    elif key_id and private_key_path:
-        if not os.path.isfile(private_key_path):
-            raise KalshiRestError(f"KALSHI_PRIVATE_KEY_PATH does not exist: {private_key_path}")
-        if not os.access(private_key_path, os.R_OK):
-            raise KalshiRestError(f"KALSHI_PRIVATE_KEY_PATH is not readable: {private_key_path}")
-        headers["X-Kalshi-Key-Id"] = key_id
-        headers["X-Kalshi-Auth-Mode"] = "private_key_path"
 
     if require and not headers:
         raise KalshiRestError(
@@ -95,7 +129,7 @@ class KalshiRestClient:
         self.timeout_s = _env_float("KALSHI_TIMEOUT_S", self.timeout_s)
 
     def ensure_auth(self) -> None:
-        _auth_headers_from_env(require=self.require_auth)
+        _auth_headers_for_request(method="GET", path="/portfolio/balance", base_url=self.base_url, require=self.require_auth)
 
     def _request_json(
         self,
@@ -117,7 +151,7 @@ class KalshiRestClient:
         headers = {
             "Accept": "application/json",
             "Content-Type": "application/json",
-            **_auth_headers_from_env(require=self.require_auth),
+            **_auth_headers_for_request(method=method_u, path=path, base_url=self.base_url, require=self.require_auth),
         }
 
         data_bytes = None
@@ -242,9 +276,13 @@ class KalshiRestClient:
     # --- Write endpoints (bounded execution harnesses) ---
     def create_order(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
         require_artifact = os.environ.get("PRISM_REQUIRE_DECISION_ARTIFACT", "1") == "1"
-        if require_artifact and not payload.get("decision_artifact_id"):
+        artifact_id = payload.get("decision_artifact_id")
+        if require_artifact and not artifact_id:
             raise KalshiRestError("create_order blocked: missing decision_artifact_id")
-        return self._request_json("/portfolio/orders", method="POST", body=payload)
+        body = dict(payload)
+        # artifact id is local control-plane metadata; do not send to venue API schema.
+        body.pop("decision_artifact_id", None)
+        return self._request_json("/portfolio/orders", method="POST", body=body)
 
     def cancel_order(self, order_id: str) -> Dict[str, Any]:
         return self._request_json(f"/portfolio/orders/{order_id}", method="DELETE")

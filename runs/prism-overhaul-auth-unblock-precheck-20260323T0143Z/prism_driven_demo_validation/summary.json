@@ -1,0 +1,23 @@
+{
+  "blocked_by_gate": false,
+  "decisions": 1,
+  "execute": false,
+  "gate_checks": {},
+  "max_markets": 1,
+  "max_notional_cents": 500,
+  "max_trades": 0,
+  "no_trade": 0,
+  "records": [
+    {
+      "decision": "TRADE",
+      "execution": null,
+      "market_id": "KXNBAGAME-26MAR24ORLCLE-ORL"
+    }
+  ],
+  "run_id": "prism-overhaul-auth-unblock-precheck-20260323T0143Z",
+  "shadow_mock": false,
+  "trade_attempts": 0,
+  "trade_decisions": 1,
+  "trade_successes": 0,
+  "ts": "2026-03-23T01:34:27.132698Z"
+}
