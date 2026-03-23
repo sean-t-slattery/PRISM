@@ -3,8 +3,12 @@
 Repo state at completion pass:
 - local branch remains diverged from `origin/main` with extensive unrelated dirty/untracked files.
 
-Resolution action in this pass:
+Resolution actions attempted:
 - staged and committed only overhaul-relevant files.
-- prepared dedicated authoritative branch push for this completion packet.
+- attempted dedicated authoritative branch push:
+  - first failure: host key verification
+  - after host trust fix: `Permission denied (publickey)`
 
-If mainline fast-forward reconciliation is still blocked, this branch is the authoritative artifact anchor for this pass.
+Current outcome:
+- completion commits exist locally but could not be pushed from this runtime due missing SSH key permission.
+- authoritative remote landing remains an open blocker.

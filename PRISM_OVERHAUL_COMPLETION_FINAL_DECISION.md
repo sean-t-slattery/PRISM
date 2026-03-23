@@ -1,10 +1,12 @@
 # PRISM_OVERHAUL_COMPLETION_FINAL_DECISION
 
 ## Classification
-`PRISM_DRIVEN_DEMO_VALIDATION_READY`
+`STOPPED_AT_HIGHEST_HONEST_STATE`
 
 ## Rationale
-- In-scope trading surface is now authoritatively PRISM-driven.
-- Heuristic-only in-scope launch authority is closed out.
-- Posterior artifact enforcement is mandatory and tested.
-- A real bounded demo trade could not be executed in this runtime because auth is unavailable.
+- In-scope trading surface was tightened to PRISM-driven authority and artifact enforcement is mandatory.
+- But two completion blockers remain:
+  1. bounded PRISM-driven demo execution could not run due auth unavailability in this runtime,
+  2. authoritative remote landing could not be completed (git push blocked by missing SSH key permission).
+
+Therefore the pass stops conservatively below empirical demo validation readiness.
