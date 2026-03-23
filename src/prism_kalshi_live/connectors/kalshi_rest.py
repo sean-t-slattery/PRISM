@@ -1,11 +1,13 @@
-"""Kalshi REST client (read-only, mock-friendly).
+"""Kalshi REST client.
+
+Default posture is read-first and fail-closed. This module now supports
+bounded write endpoints used by PRISM-driven demo validation harnesses.
 
 Implementation notes:
 - Uses stdlib urllib (no third-party deps)
 - Retries with exponential backoff on 429/5xx
 - Auth is loaded from env vars only (never committed)
-
-This client returns normalized python dicts only.
+- Returns normalized python dicts
 """
 
 from __future__ import annotations
@@ -32,7 +34,7 @@ def _env_float(name: str, default: float) -> float:
 
 
 def _base_url() -> str:
-    # Default to Kalshi trade API v2 base (read-only endpoints still apply).
+    # Default to Kalshi trade API v2 base.
     return os.environ.get("KALSHI_BASE_URL", "https://api.elections.kalshi.com/trade-api/v2")
 
 
@@ -40,17 +42,12 @@ def _auth_headers_from_env(*, require: bool = False) -> Dict[str, str]:
     """Auth header mapping.
 
     Supported auth sources:
+    - Bearer token via KALSHI_BEARER_TOKEN
+    - Key id/secret via KALSHI_KEY_ID + KALSHI_KEY_SECRET
+    - Key id + private key path via KALSHI_KEY_ID + KALSHI_PRIVATE_KEY_PATH
 
-    - If KALSHI_BEARER_TOKEN is set, pass Authorization: Bearer ...
-    - If KALSHI_KEY_ID + KALSHI_KEY_SECRET are set, pass them as headers.
-    - If KALSHI_KEY_ID + KALSHI_PRIVATE_KEY_PATH are set, treat that as valid
-      file-based auth material for now. We do not perform full RSA signing yet;
-      we only verify the file exists/readable and pass the key id header so the
-      workflow can continue to the next stage.
-
-    In live mode, set require=True to fail fast when nothing is provided.
-
-    This function never logs secrets.
+    NOTE: This client does not do full RSA signing in this implementation; for
+    private-key mode it validates file existence/readability and passes key id.
     """
 
     key_id = os.environ.get("KALSHI_KEY_ID")
@@ -64,21 +61,13 @@ def _auth_headers_from_env(*, require: bool = False) -> Dict[str, str]:
         headers["Authorization"] = f"Bearer {bearer}"
 
     if key_id and key_secret:
-        # Placeholder headers; replace with signed/JWT scheme once upstream is pinned.
         headers["X-Kalshi-Key-Id"] = key_id
         headers["X-Kalshi-Key-Secret"] = key_secret
-
     elif key_id and private_key_path:
-        # File-based key path accepted as valid auth material for now.
         if not os.path.isfile(private_key_path):
-            raise KalshiRestError(
-                f"KALSHI_PRIVATE_KEY_PATH does not exist: {private_key_path}"
-            )
+            raise KalshiRestError(f"KALSHI_PRIVATE_KEY_PATH does not exist: {private_key_path}")
         if not os.access(private_key_path, os.R_OK):
-            raise KalshiRestError(
-                f"KALSHI_PRIVATE_KEY_PATH is not readable: {private_key_path}"
-            )
-
+            raise KalshiRestError(f"KALSHI_PRIVATE_KEY_PATH is not readable: {private_key_path}")
         headers["X-Kalshi-Key-Id"] = key_id
         headers["X-Kalshi-Auth-Mode"] = "private_key_path"
 
@@ -90,6 +79,7 @@ def _auth_headers_from_env(*, require: bool = False) -> Dict[str, str]:
         )
 
     return headers
+
 
 @dataclass
 class KalshiRestClient:
@@ -107,74 +97,76 @@ class KalshiRestClient:
     def ensure_auth(self) -> None:
         _auth_headers_from_env(require=self.require_auth)
 
-    def _request_json(self, path: str, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
-        # Join base_url and path safely.
+    def _request_json(
+        self,
+        path: str,
+        params: Optional[Mapping[str, Any]] = None,
+        *,
+        method: str = "GET",
+        body: Optional[Mapping[str, Any]] = None,
+    ) -> Dict[str, Any]:
         if not path.startswith("/"):
             path = "/" + path
+        method_u = method.upper().strip()
         url = self.base_url.rstrip("/") + path
         if params:
             q = urllib.parse.urlencode({k: v for k, v in params.items() if v is not None})
-            url = url + ("?" + q)
+            if q:
+                url = url + "?" + q
 
         headers = {
             "Accept": "application/json",
+            "Content-Type": "application/json",
             **_auth_headers_from_env(require=self.require_auth),
         }
 
+        data_bytes = None
+        if body is not None:
+            data_bytes = json.dumps(body).encode("utf-8")
+
         debug = os.environ.get("KALSHI_DEBUG", "0") == "1"
         if debug:
-            # Safe diagnostics: never print headers or secrets.
-            print(f"[kalshi_rest] base_url={self.base_url}")
-            print(f"[kalshi_rest] path={path}")
+            print(f"[kalshi_rest] method={method_u} path={path}")
 
         last_err: Optional[Exception] = None
         for attempt in range(self.max_retries + 1):
             try:
-                req = urllib.request.Request(url=url, headers=headers, method="GET")
+                req = urllib.request.Request(url=url, headers=headers, method=method_u, data=data_bytes)
                 with urllib.request.urlopen(req, timeout=self.timeout_s) as resp:
-                    body = resp.read().decode("utf-8")
+                    raw = resp.read().decode("utf-8")
                     if debug:
-                        print(f"[kalshi_rest] status=2xx bytes={len(body)}")
-                    return json.loads(body) if body else {}
+                        print(f"[kalshi_rest] status=2xx bytes={len(raw)}")
+                    return json.loads(raw) if raw else {}
             except urllib.error.HTTPError as e:
                 last_err = e
                 status = getattr(e, "code", None)
+                body_txt = ""
+                try:
+                    body_txt = e.read().decode("utf-8", errors="ignore")
+                except Exception:
+                    body_txt = ""
                 if debug:
-                    print(f"[kalshi_rest] status={status} (http_error)")
+                    print(f"[kalshi_rest] status={status} method={method_u} path={path} body={body_txt[:300]}")
                 if status in (429, 500, 502, 503, 504) and attempt < self.max_retries:
                     time.sleep(self.backoff_s * (2**attempt))
                     continue
-                raise KalshiRestError(f"HTTP error {status} for {path}") from e
+                raise KalshiRestError(f"HTTP error {status} for {method_u} {path} body={body_txt}") from e
             except Exception as e:
                 last_err = e
                 if attempt < self.max_retries:
                     time.sleep(self.backoff_s * (2**attempt))
                     continue
-                raise KalshiRestError(f"Request failed for {path}") from e
+                raise KalshiRestError(f"Request failed for {method_u} {path}") from e
 
         raise KalshiRestError("Request failed") from last_err
 
-    # Read-only endpoints (best-effort names; can be updated when API is pinned)
+    # --- Read endpoints ---
     def list_markets(self, filters: Mapping[str, Any]) -> Dict[str, Any]:
-        """Raw market list endpoint call (dict).
-
-        This is a thin wrapper around the Kalshi markets endpoint.
-        """
-
         path = str(filters.get("path", "/markets"))
         params = {k: v for k, v in filters.items() if k not in {"path"}}
-        return self._request_json(path, params=params)
+        return self._request_json(path, params=params, method="GET")
 
     def discover_markets(self, filters: Mapping[str, Any]) -> "list[dict]":
-        """Return normalized market dicts.
-
-        Filters (best-effort, applied client-side if API doesn’t support them):
-        - status="open"
-        - min_liquidity
-        - min_time_to_expiry_s
-        - event_type_allowlist
-        """
-
         raw = self.list_markets(filters)
         markets = raw.get("markets") or raw.get("data") or raw.get("results") or []
 
@@ -191,7 +183,6 @@ class KalshiRestClient:
             if status and m.get("status") and m.get("status") != status:
                 continue
 
-            # best-effort fields
             liq = m.get("liquidity") or m.get("liquidity_score")
             if min_liq is not None and isinstance(liq, (int, float)) and float(liq) < float(min_liq):
                 continue
@@ -210,22 +201,53 @@ class KalshiRestClient:
                 continue
 
             out.append(m)
-
         return out
 
+    def get_market(self, ticker: str) -> Dict[str, Any]:
+        raw = self.list_markets({"tickers": ticker, "limit": 1})
+        markets = raw.get("markets") or []
+        if not markets:
+            raise KalshiRestError(f"Market not found for ticker={ticker}")
+        m = markets[0]
+        if not isinstance(m, dict):
+            raise KalshiRestError(f"Invalid market payload for ticker={ticker}")
+        return m
+
     def get_trades(self, *, market_id: str, since: Optional[float] = None, limit: int = 200) -> Dict[str, Any]:
-        """Fetch recent trades (read-only).
-
-        Kalshi trade API v2 supports a list endpoint:
-          GET /markets/trades?market_ticker=<ticker>
-
-        Some deployments do not expose /markets/<ticker>/trades.
-        """
-
         path = "/markets/trades"
         params = {"market_ticker": market_id, "since": since, "limit": limit}
-        return self._request_json(path, params=params)
+        return self._request_json(path, params=params, method="GET")
 
     def get_orderbook(self, *, market_id: str) -> Dict[str, Any]:
-        path = f"/markets/{market_id}/orderbook"
-        return self._request_json(path, params=None)
+        return self._request_json(f"/markets/{market_id}/orderbook", method="GET")
+
+    def get_portfolio_balance(self) -> Dict[str, Any]:
+        return self._request_json("/portfolio/balance", method="GET")
+
+    def get_orders(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
+        return self._request_json("/portfolio/orders", params=params, method="GET")
+
+    def get_order(self, order_id: str) -> Dict[str, Any]:
+        return self._request_json(f"/portfolio/orders/{order_id}", method="GET")
+
+    def get_fills(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
+        return self._request_json("/portfolio/fills", params=params, method="GET")
+
+    def get_positions(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
+        return self._request_json("/portfolio/positions", params=params, method="GET")
+
+    def get_user_data_timestamp(self) -> Dict[str, Any]:
+        return self._request_json("/exchange/user_data_timestamp", method="GET")
+
+    # --- Write endpoints (bounded execution harnesses) ---
+    def create_order(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        require_artifact = os.environ.get("PRISM_REQUIRE_DECISION_ARTIFACT", "1") == "1"
+        if require_artifact and not payload.get("decision_artifact_id"):
+            raise KalshiRestError("create_order blocked: missing decision_artifact_id")
+        return self._request_json("/portfolio/orders", method="POST", body=payload)
+
+    def cancel_order(self, order_id: str) -> Dict[str, Any]:
+        return self._request_json(f"/portfolio/orders/{order_id}", method="DELETE")
+
+    def decrease_order(self, order_id: str, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        return self._request_json(f"/portfolio/orders/{order_id}/decrease", method="POST", body=payload)

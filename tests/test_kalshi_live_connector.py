@@ -39,6 +39,11 @@ class TestKalshiRestRetries(unittest.TestCase):
             out = client.list_markets({"path": "/v1/markets"})
             self.assertTrue(out["ok"])
 
+    def test_create_order_requires_decision_artifact(self) -> None:
+        client = KalshiRestClient(base_url="https://example.com", max_retries=0)
+        with self.assertRaises(Exception):
+            client.create_order({"ticker": "T1", "action": "buy", "side": "yes", "count": 1, "yes_price": 50})
+
 
 if __name__ == "__main__":
     unittest.main()
