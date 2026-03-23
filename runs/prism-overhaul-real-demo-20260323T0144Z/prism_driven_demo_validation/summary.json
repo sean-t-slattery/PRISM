@@ -1,0 +1,27 @@
+{
+  "blocked_by_gate": false,
+  "decisions": 1,
+  "execute": true,
+  "gate_checks": {
+    "env_demo": true,
+    "token_match": true,
+    "write_enable": true
+  },
+  "max_markets": 1,
+  "max_notional_cents": 500,
+  "max_trades": 1,
+  "no_trade": 0,
+  "records": [
+    {
+      "decision": "TRADE",
+      "execution": "flat_or_zero_position",
+      "market_id": "KXNBAGAME-26MAR24ORLCLE-ORL"
+    }
+  ],
+  "run_id": "prism-overhaul-real-demo-20260323T0144Z",
+  "shadow_mock": false,
+  "trade_attempts": 1,
+  "trade_decisions": 1,
+  "trade_successes": 1,
+  "ts": "2026-03-23T01:34:40.314086Z"
+}
