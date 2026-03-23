@@ -1,0 +1,33 @@
+{
+  "blocked_by_gate": false,
+  "decisions": 3,
+  "execute": false,
+  "gate_checks": {},
+  "max_markets": 3,
+  "max_notional_cents": 500,
+  "max_trades": 0,
+  "no_trade": 1,
+  "records": [
+    {
+      "decision": "TRADE",
+      "execution": null,
+      "market_id": "MOCK-MKT-YES"
+    },
+    {
+      "decision": "TRADE",
+      "execution": null,
+      "market_id": "MOCK-MKT-NO"
+    },
+    {
+      "decision": "NO_TRADE",
+      "execution": null,
+      "market_id": "MOCK-MKT-ABSTAIN"
+    }
+  ],
+  "run_id": "prism-overhaul-shadow-retest-20260323T0021Z",
+  "shadow_mock": true,
+  "trade_attempts": 0,
+  "trade_decisions": 2,
+  "trade_successes": 0,
+  "ts": "2026-03-23T00:20:54.092788Z"
+}

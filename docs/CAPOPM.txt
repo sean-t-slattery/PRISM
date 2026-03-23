@@ -1,7 +1,5 @@
-# CAPOPM legacy note (redacted)
+[REDACTED]
 
-This file previously contained secret key material and has been redacted.
-
-No private key material should ever be stored in tracked repository files.
-
-If you need credential material for local testing, place it only in local untracked paths (e.g., `.secrets/`) with strict permissions.
+This file previously contained sensitive key material and has been sanitized.
+Use canonical research documents (e.g., CAPOPM.pdf and derived markdown artifacts)
+for model documentation.

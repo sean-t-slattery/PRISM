@@ -1,20 +1,17 @@
-"""Kalshi REST client (demo-safe, read-only by default).
+"""Kalshi REST client.
 
-Capabilities:
-- Explicit demo/prod environment boundary selection.
-- RSA-PSS request signing with required Kalshi headers.
-- Signature payload format: timestamp_ms + HTTP_METHOD + path_without_query.
-- Read-only helper endpoints for smoke checks.
+Default posture is read-first and fail-closed. This module now supports
+bounded write endpoints used by PRISM-driven demo validation harnesses.
 
-Security constraints:
-- Secrets are loaded from environment only.
-- No secret values are logged.
-- Signing path never includes query parameters in the signed message.
+Implementation notes:
+- Uses stdlib urllib (no third-party deps)
+- Retries with exponential backoff on 429/5xx
+- Auth is loaded from env vars only (never committed)
+- Returns normalized python dicts
 """
 
 from __future__ import annotations
 
-import base64
 import json
 import os
 import time
@@ -22,11 +19,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
-from pathlib import Path
-from typing import Any, Dict, Mapping, Optional, Tuple
-
-from cryptography.hazmat.primitives import hashes, serialization
-from cryptography.hazmat.primitives.asymmetric import padding
+from typing import Any, Dict, Mapping, Optional
 
 
 class KalshiRestError(RuntimeError):
@@ -40,103 +33,50 @@ def _env_float(name: str, default: float) -> float:
         return default
 
 
-def _kalshi_env() -> str:
-    return str(os.environ.get("KALSHI_ENV", "prod")).strip().lower()
-
-
 def _base_url() -> str:
-    env = _kalshi_env()
-    if env == "demo":
-        return os.environ.get("KALSHI_DEMO_API_ROOT", "https://demo-api.kalshi.co/trade-api/v2")
+    # Default to Kalshi trade API v2 base.
     return os.environ.get("KALSHI_BASE_URL", "https://api.elections.kalshi.com/trade-api/v2")
 
 
-def _signing_path(base_url: str, request_path: str) -> str:
-    """Build path used for Kalshi signature payload (without query parameters).
+def _auth_headers_from_env(*, require: bool = False) -> Dict[str, str]:
+    """Auth header mapping.
 
-    Kalshi signatures are evaluated against the HTTP path as sent, which includes
-    any API prefix present in the base URL (e.g. `/trade-api/v2`).
+    Supported auth sources:
+    - Bearer token via KALSHI_BEARER_TOKEN
+    - Key id/secret via KALSHI_KEY_ID + KALSHI_KEY_SECRET
+    - Key id + private key path via KALSHI_KEY_ID + KALSHI_PRIVATE_KEY_PATH
+
+    NOTE: This client does not do full RSA signing in this implementation; for
+    private-key mode it validates file existence/readability and passes key id.
     """
-    base_path = urllib.parse.urlparse(base_url).path or ""
-    base_path = base_path.rstrip("/")
-    req_path = request_path if request_path.startswith("/") else f"/{request_path}"
-    full = f"{base_path}{req_path}" if base_path else req_path
-    return full or "/"
 
-
-def _auth_material() -> Tuple[str, Path]:
-    """Resolve key id + private key path with explicit demo/prod boundary."""
-    env = _kalshi_env()
-    if env == "demo":
-        key_id = os.environ.get("KALSHI_DEMO_API_KEY_ID", "").strip()
-        key_path = os.environ.get("KALSHI_DEMO_PRIVATE_KEY_PATH", "").strip()
-    else:
-        key_id = os.environ.get("KALSHI_KEY_ID", "").strip()
-        key_path = os.environ.get("KALSHI_PRIVATE_KEY_PATH", "").strip()
-
-    if not key_id:
-        raise KalshiRestError(f"missing Kalshi key id for env={env}")
-    if not key_path:
-        raise KalshiRestError(f"missing Kalshi private key path for env={env}")
-
-    p = Path(key_path)
-    if not p.is_file():
-        raise KalshiRestError(f"Kalshi private key path does not exist: {p}")
-    if not os.access(p, os.R_OK):
-        raise KalshiRestError(f"Kalshi private key path is unreadable: {p}")
-
-    return key_id, p
-
-
-def _load_private_key(path: Path):
-    try:
-        return serialization.load_pem_private_key(path.read_bytes(), password=None)
-    except Exception as e:
-        raise KalshiRestError(f"failed loading private key from {path}") from e
-
-
-def _signed_headers(method: str, path_without_query: str) -> Dict[str, str]:
-    key_id, key_path = _auth_material()
-    private_key = _load_private_key(key_path)
-
-    ts_ms = str(int(time.time() * 1000))
-    msg = f"{ts_ms}{method.upper()}{path_without_query}".encode("utf-8")
-    sig = private_key.sign(
-        msg,
-        padding.PSS(mgf=padding.MGF1(hashes.SHA256()), salt_length=padding.PSS.DIGEST_LENGTH),
-        hashes.SHA256(),
-    )
-    sig_b64 = base64.b64encode(sig).decode("ascii")
-
-    return {
-        "KALSHI-ACCESS-KEY": key_id,
-        "KALSHI-ACCESS-TIMESTAMP": ts_ms,
-        "KALSHI-ACCESS-SIGNATURE": sig_b64,
-    }
-
-
-def _auth_headers_from_env(*, require: bool = False, method: str = "GET", path_without_query: str = "/") -> Dict[str, str]:
-    """Generate auth headers.
-
-    Primary mode: signed headers via private key (demo/prod env aware).
-    Optional fallback: bearer token, if explicitly configured.
-    """
+    key_id = os.environ.get("KALSHI_KEY_ID")
+    key_secret = os.environ.get("KALSHI_KEY_SECRET")
+    bearer = os.environ.get("KALSHI_BEARER_TOKEN")
+    private_key_path = os.environ.get("KALSHI_PRIVATE_KEY_PATH")
 
     headers: Dict[str, str] = {}
 
-    bearer = os.environ.get("KALSHI_BEARER_TOKEN", "").strip()
     if bearer:
         headers["Authorization"] = f"Bearer {bearer}"
 
-    # Private key signing mode (preferred and required in this pass)
-    try:
-        headers.update(_signed_headers(method=method, path_without_query=path_without_query))
-    except Exception:
-        if require:
-            raise
+    if key_id and key_secret:
+        headers["X-Kalshi-Key-Id"] = key_id
+        headers["X-Kalshi-Key-Secret"] = key_secret
+    elif key_id and private_key_path:
+        if not os.path.isfile(private_key_path):
+            raise KalshiRestError(f"KALSHI_PRIVATE_KEY_PATH does not exist: {private_key_path}")
+        if not os.access(private_key_path, os.R_OK):
+            raise KalshiRestError(f"KALSHI_PRIVATE_KEY_PATH is not readable: {private_key_path}")
+        headers["X-Kalshi-Key-Id"] = key_id
+        headers["X-Kalshi-Auth-Mode"] = "private_key_path"
 
     if require and not headers:
-        raise KalshiRestError("missing Kalshi auth material")
+        raise KalshiRestError(
+            "Missing Kalshi credentials. Set KALSHI_BEARER_TOKEN or "
+            "(KALSHI_KEY_ID and KALSHI_KEY_SECRET) or "
+            "(KALSHI_KEY_ID and KALSHI_PRIVATE_KEY_PATH)."
+        )
 
     return headers
 
@@ -155,74 +95,72 @@ class KalshiRestClient:
         self.timeout_s = _env_float("KALSHI_TIMEOUT_S", self.timeout_s)
 
     def ensure_auth(self) -> None:
-        _auth_headers_from_env(
-            require=self.require_auth,
-            method="GET",
-            path_without_query=_signing_path(self.base_url, "/portfolio/balance"),
-        )
+        _auth_headers_from_env(require=self.require_auth)
 
     def _request_json(
         self,
         path: str,
         params: Optional[Mapping[str, Any]] = None,
+        *,
         method: str = "GET",
-        body: Optional[Dict[str, Any]] = None,
+        body: Optional[Mapping[str, Any]] = None,
     ) -> Dict[str, Any]:
         if not path.startswith("/"):
             path = "/" + path
-
+        method_u = method.upper().strip()
         url = self.base_url.rstrip("/") + path
         if params:
             q = urllib.parse.urlencode({k: v for k, v in params.items() if v is not None})
-            url = url + ("?" + q)
+            if q:
+                url = url + "?" + q
 
-        signing_path = _signing_path(self.base_url, path)
         headers = {
             "Accept": "application/json",
             "Content-Type": "application/json",
-            **_auth_headers_from_env(require=self.require_auth, method=method, path_without_query=signing_path),
+            **_auth_headers_from_env(require=self.require_auth),
         }
+
+        data_bytes = None
+        if body is not None:
+            data_bytes = json.dumps(body).encode("utf-8")
 
         debug = os.environ.get("KALSHI_DEBUG", "0") == "1"
         if debug:
-            # Safe diagnostics only.
-            print(f"[kalshi_rest] env={_kalshi_env()} base_url={self.base_url}")
-            print(f"[kalshi_rest] method={method} path={path}")
-
-        data = None
-        if body is not None:
-            data = json.dumps(body).encode("utf-8")
+            print(f"[kalshi_rest] method={method_u} path={path}")
 
         last_err: Optional[Exception] = None
         for attempt in range(self.max_retries + 1):
             try:
-                req = urllib.request.Request(url=url, headers=headers, method=method, data=data)
+                req = urllib.request.Request(url=url, headers=headers, method=method_u, data=data_bytes)
                 with urllib.request.urlopen(req, timeout=self.timeout_s) as resp:
-                    payload = resp.read().decode("utf-8")
-                    return json.loads(payload) if payload else {}
+                    raw = resp.read().decode("utf-8")
+                    if debug:
+                        print(f"[kalshi_rest] status=2xx bytes={len(raw)}")
+                    return json.loads(raw) if raw else {}
             except urllib.error.HTTPError as e:
                 last_err = e
                 status = getattr(e, "code", None)
-                body_preview = ""
+                body_txt = ""
                 try:
-                    body_preview = e.read().decode("utf-8", errors="ignore")[:300]
+                    body_txt = e.read().decode("utf-8", errors="ignore")
                 except Exception:
-                    body_preview = ""
+                    body_txt = ""
+                if debug:
+                    print(f"[kalshi_rest] status={status} method={method_u} path={path} body={body_txt[:300]}")
                 if status in (429, 500, 502, 503, 504) and attempt < self.max_retries:
                     time.sleep(self.backoff_s * (2**attempt))
                     continue
-                extra = f" body={body_preview}" if body_preview else ""
-                raise KalshiRestError(f"HTTP error {status} for {method} {path}{extra}") from e
+                raise KalshiRestError(f"HTTP error {status} for {method_u} {path} body={body_txt}") from e
             except Exception as e:
                 last_err = e
                 if attempt < self.max_retries:
                     time.sleep(self.backoff_s * (2**attempt))
                     continue
-                raise KalshiRestError(f"Request failed for {method} {path}") from e
+                raise KalshiRestError(f"Request failed for {method_u} {path}") from e
 
-        raise KalshiRestError("request failed") from last_err
+        raise KalshiRestError("Request failed") from last_err
 
-    # ---- Read-only endpoints ----
+    # --- Read endpoints ---
     def list_markets(self, filters: Mapping[str, Any]) -> Dict[str, Any]:
         path = str(filters.get("path", "/markets"))
         params = {k: v for k, v in filters.items() if k not in {"path"}}
@@ -244,6 +182,7 @@ class KalshiRestClient:
                 continue
             if status and m.get("status") and m.get("status") != status:
                 continue
+
             liq = m.get("liquidity") or m.get("liquidity_score")
             if min_liq is not None and isinstance(liq, (int, float)) and float(liq) < float(min_liq):
                 continue
@@ -262,11 +201,22 @@ class KalshiRestClient:
                 continue
 
             out.append(m)
-
         return out
 
+    def get_market(self, ticker: str) -> Dict[str, Any]:
+        raw = self.list_markets({"tickers": ticker, "limit": 1})
+        markets = raw.get("markets") or []
+        if not markets:
+            raise KalshiRestError(f"Market not found for ticker={ticker}")
+        m = markets[0]
+        if not isinstance(m, dict):
+            raise KalshiRestError(f"Invalid market payload for ticker={ticker}")
+        return m
+
     def get_trades(self, *, market_id: str, since: Optional[float] = None, limit: int = 200) -> Dict[str, Any]:
-        return self._request_json("/markets/trades", params={"market_ticker": market_id, "since": since, "limit": limit}, method="GET")
+        path = "/markets/trades"
+        params = {"market_ticker": market_id, "since": since, "limit": limit}
+        return self._request_json(path, params=params, method="GET")
 
     def get_orderbook(self, *, market_id: str) -> Dict[str, Any]:
         return self._request_json(f"/markets/{market_id}/orderbook", method="GET")
@@ -274,28 +224,30 @@ class KalshiRestClient:
     def get_portfolio_balance(self) -> Dict[str, Any]:
         return self._request_json("/portfolio/balance", method="GET")
 
-    # ---- Optional write-capable helpers (must be externally gated) ----
-    def create_order(self, payload: Dict[str, Any]) -> Dict[str, Any]:
-        return self._request_json("/portfolio/orders", method="POST", body=payload)
-
     def get_orders(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
-        return self._request_json("/portfolio/orders", method="GET", params=params or {})
+        return self._request_json("/portfolio/orders", params=params, method="GET")
 
     def get_order(self, order_id: str) -> Dict[str, Any]:
         return self._request_json(f"/portfolio/orders/{order_id}", method="GET")
 
-    def cancel_order(self, order_id: str) -> Dict[str, Any]:
-        # Kalshi cancel contract: DELETE /portfolio/orders/{order_id}
-        return self._request_json(f"/portfolio/orders/{order_id}", method="DELETE")
-
-    def decrease_order(self, order_id: str, reduce_by: int) -> Dict[str, Any]:
-        return self._request_json(f"/portfolio/orders/{order_id}/decrease", method="POST", body={"reduce_by": reduce_by})
-
     def get_fills(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
-        return self._request_json("/portfolio/fills", method="GET", params=params or {})
-
-    def get_historical_orders(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
-        return self._request_json("/historical/orders", method="GET", params=params or {})
+        return self._request_json("/portfolio/fills", params=params, method="GET")
 
     def get_positions(self, params: Optional[Mapping[str, Any]] = None) -> Dict[str, Any]:
-        return self._request_json("/portfolio/positions", method="GET", params=params or {})
+        return self._request_json("/portfolio/positions", params=params, method="GET")
+
+    def get_user_data_timestamp(self) -> Dict[str, Any]:
+        return self._request_json("/exchange/user_data_timestamp", method="GET")
+
+    # --- Write endpoints (bounded execution harnesses) ---
+    def create_order(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        require_artifact = os.environ.get("PRISM_REQUIRE_DECISION_ARTIFACT", "1") == "1"
+        if require_artifact and not payload.get("decision_artifact_id"):
+            raise KalshiRestError("create_order blocked: missing decision_artifact_id")
+        return self._request_json("/portfolio/orders", method="POST", body=payload)
+
+    def cancel_order(self, order_id: str) -> Dict[str, Any]:
+        return self._request_json(f"/portfolio/orders/{order_id}", method="DELETE")
+
+    def decrease_order(self, order_id: str, payload: Mapping[str, Any]) -> Dict[str, Any]:
+        return self._request_json(f"/portfolio/orders/{order_id}/decrease", method="POST", body=payload)

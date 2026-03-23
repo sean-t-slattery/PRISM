@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "required": [
+    "run_id",
+    "decision_artifact_id",
+    "market_id",
+    "decision",
+    "prior_components",
+    "likelihood_inputs",
+    "offsets_applied",
+    "posterior",
+    "recommendation"
+  ],
+  "properties": {
+    "run_id": {"type": "string"},
+    "decision_artifact_id": {"type": "string"},
+    "market_id": {"type": "string"},
+    "decision": {"type": "string", "enum": ["TRADE", "NO_TRADE"]},
+    "no_trade_reason": {"type": ["string", "null"]},
+    "prior_components": {"type": "object"},
+    "likelihood_inputs": {"type": "object"},
+    "offsets_applied": {"type": "object"},
+    "posterior": {"type": "object"},
+    "recommendation": {"type": "object"}
+  }
+}
