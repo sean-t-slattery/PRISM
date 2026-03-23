@@ -6,6 +6,7 @@ Safety preserved/improved:
 - create-order now requires decision artifact id
 - auth absence blocks cleanly with structured artifact
 - plaintext key previously found in `docs/CAPOPM.txt` was redacted in this pass
+- repo-scan bypass test confirms no active alternate create-order caller in current code surface
 
-Residual safety issue:
-- repo still contains legacy heuristic execution paths not yet removed.
+Residual safety note:
+- internal transport `_request_json` remains capable of non-GET calls, so governance must continue to treat direct connector misuse as a future regression risk.
