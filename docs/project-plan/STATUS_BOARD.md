@@ -56,10 +56,11 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 - Fail-closed evidence: [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md)
 
 ## Repo landing status
-- 2026-04-08 01:33 America/Chicago: local `main` was already `ahead 1` of `origin/main` before this slice started.
-- 2026-04-08 01:33 America/Chicago: this slice is recorded in the current local `main` commit (`docs: add current project status board`).
-- 2026-04-08 01:33 America/Chicago: `git push origin main` failed with `Permission denied (publickey)`.
-- Result: the remote was **not** updated in this run; local commits remain ahead of `origin/main` until SSH auth is fixed.
+- 2026-04-08 01:33 America/Chicago: local `main` was already `ahead 1` of `origin/main` before the status-board slice started.
+- 2026-04-08 01:33 America/Chicago: the earlier status-board commit could not be pushed because `git push origin main` failed with `Permission denied (publickey)`.
+- 2026-04-08 06:46 America/Chicago: this verification-matrix slice was committed locally as `f081d43f` (`docs: add verification matrix`).
+- 2026-04-08 06:47 America/Chicago: `git push origin main` failed again with `Permission denied (publickey)`.
+- Result: the remote was **not** updated in this run; local `main` is now `ahead 3` of `origin/main` until SSH auth is repaired.
 
 ## Claim strengthened by this file
 The repo now has one explicit file mapping several readiness-adjacent claims to exact commands, expected artifacts, and pass rules instead of leaving that reconstruction to humans.

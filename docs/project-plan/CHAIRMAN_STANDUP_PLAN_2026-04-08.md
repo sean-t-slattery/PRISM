@@ -83,3 +83,7 @@ When a block yields a coherent improvement:
 - 2026-04-08 06:36 America/Chicago — Completed the next highest-priority verification-hardening slice by adding `docs/project-plan/VERIFICATION_MATRIX.md`, linking it from status surfaces, and validating concrete commands for mock workflow artifacts, isolation/fail-closed tests, recursive artifact-hash integrity, and fixture-backed safety-stop semantics. Claim strengthened: key readiness-adjacent claims now map to exact commands, expected artifacts, and pass criteria in one place.
 
 - 2026-04-08 06:36 America/Chicago — Newly surfaced blocker: `tests.test_prism_execution_bypass_audit` currently fails because it flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site. The matrix records this as `BLOCKED`; no claim was upgraded past that evidence.
+
+- 2026-04-08 06:47 America/Chicago — Local commit `f081d43f` (`docs: add verification matrix`) was created for this slice.
+
+- 2026-04-08 06:47 America/Chicago — `git push origin main` failed with `Permission denied (publickey)`. Remote `origin/main` was not updated; local `main` is now `ahead 3` until SSH auth is repaired.
