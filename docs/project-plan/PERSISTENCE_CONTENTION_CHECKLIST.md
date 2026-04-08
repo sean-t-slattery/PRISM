@@ -1,0 +1,45 @@
+# PRISM / PRISM-KALSHI Persistence & Contention Checklist
+
+_Last updated: 2026-04-08_
+
+This checklist surfaces the existing Phase 19 state/restart/contention harnesses as a first-class verification surface.
+
+## What this checklist is for
+Use it to verify that the PRISM-KALSHI state path remains honest under:
+- clean startup,
+- restart / resume,
+- scenario replay,
+- malformed or adversarial state,
+- and true multiprocess contention.
+
+## Current harnesses
+
+### 1) Baseline state reconcile demo
+- **Command:** `python3 scripts/phase19/run_phase19_state_reconcile.py`
+- **Expected evidence:** artifacts under `runs/phase19_state/` plus a current reconcile summary.
+- **Use when:** confirming the basic persistent-state path still works end to end.
+
+### 2) Validation scenario pack
+- **Command:** `python3 scripts/phase19/run_phase19_validation_scenarios.py`
+- **Expected evidence:** validation artifacts covering restart / replay style scenarios.
+- **Use when:** checking that the repo still handles the documented happy-path and restart-adjacent scenarios.
+
+### 3) Adversarial scenario pack
+- **Command:** `python3 scripts/phase19/run_phase19_adversarial_scenarios.py`
+- **Expected evidence:** artifacts showing how the state path reacts to malformed or hostile inputs.
+- **Use when:** testing the fail-closed side of persistent-state handling.
+
+### 4) True multiprocess contention harness
+- **Command:** `python3 scripts/phase19/run_phase19_multiprocess_contention.py`
+- **Expected evidence:**
+  - `Phase 19/PHASE19_MULTIPROCESS_CONTENTION_RESULTS.csv`
+  - `runs/phase19_state/contention/summary.json`
+- **Use when:** checking lock discipline, dedupe behavior, and stale-state handling under simultaneous writers.
+
+## Checklist
+- [ ] Run the baseline reconcile demo from a clean writable state root.
+- [ ] Run the validation scenario pack and record the main artifact locations.
+- [ ] Run the adversarial scenario pack and note any fail-closed expectations that regress.
+- [ ] Run the true multiprocess contention harness and capture the CSV + JSON summary paths.
+- [ ] Promote the executed rows into `VERIFICATION_MATRIX.md` with honest status updates.
+- [ ] If any run is blocked by stale state layout or write-path friction, record that as a fresh blocker instead of silently skipping it.

@@ -10,6 +10,7 @@ It is a verification index, **not** a live-authorization packet.
 - In this runtime, `python3 -m unittest` is the portable test entrypoint; `pytest` is not installed.
 - Status values:
   - **PASS** — command ran in this slice and met the stated pass rule.
+  - **DEFINED** — command and artifact expectations are now captured, but the harness was not freshly re-run in this slice.
   - **ENV-GATED** — command is defined, but this slice did not have the required credentials / inputs to run it honestly.
   - **BLOCKED** — the verification command currently fails and identifies a real blocker.
 
@@ -22,6 +23,7 @@ It is a verification index, **not** a live-authorization packet.
 | Authenticated read-only live probe | **ENV-GATED** | The exact command and artifact expectations are defined, but this slice did not claim an authenticated live probe without credentials and market ids. |
 | Research artifact integrity | **PASS** | Recursive `artifact_hashes.json` checks matched `summary.json` for 353 result directories. |
 | Safety-stop semantics | **PASS** | The fixture-backed reliability monitor demo emits a `SAFE_STOP` decision that disables strategy output and requires manual reset. |
+| Phase 19 persistence / contention harness surface | **DEFINED** | The existing restart, adversarial, and true multiprocess contention commands are now captured in `PERSISTENCE_CONTENTION_CHECKLIST.md`, but were not freshly re-run in this slice. |
 | Write-path authority narrowness audit | **BLOCKED** | The current audit flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site. |
 
 ## Verification rows
@@ -158,5 +160,14 @@ It is a verification index, **not** a live-authorization packet.
 - **Current status:** **BLOCKED** — the audit currently fails because it flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site.
 - **Boundary / caveat:** this is exactly why the matrix exists: a repo can be broadly disciplined and still have a concrete launch-surface blocker that must be resolved or explicitly re-scoped.
 
+## Persistence / restart / contention control surface
+The repo now has a dedicated checklist for the Phase 19 state-hardening harnesses:
+- `scripts/phase19/run_phase19_state_reconcile.py`
+- `scripts/phase19/run_phase19_validation_scenarios.py`
+- `scripts/phase19/run_phase19_adversarial_scenarios.py`
+- `scripts/phase19/run_phase19_multiprocess_contention.py`
+
+See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact command-to-artifact expectations before promoting fresh results into this matrix.
+
 ## Strongest current conclusion
-The repo now has a single file that maps several important readiness-adjacent claims to exact commands and pass criteria. The verification surface is materially stronger than before this slice, but it still does **not** justify stronger claims than the evidence supports: authenticated read-only live proof remains env-gated, persistence/contention coverage is still missing from this matrix, and the write-path authority audit currently exposes a real blocker.
+The repo now has a single file that maps several important readiness-adjacent claims to exact commands and pass criteria. The verification surface is materially stronger than before this slice, but it still does **not** justify stronger claims than the evidence supports: authenticated read-only live proof remains env-gated, persistence/contention execution still needs fresh artifact-backed runs, and the write-path authority audit currently exposes a real blocker.

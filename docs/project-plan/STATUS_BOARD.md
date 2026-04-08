@@ -34,7 +34,7 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 
 ## Open blockers / caveats
 1. **Evidence-depth gap:** longer-horizon paper-mode evidence is still thinner than the governance language around it.
-2. **State-hardening gap:** persistence, restart, and multi-process contention validation for PRISM-KALSHI state is not yet surfaced as a first-class current checklist or verification row.
+2. **State-hardening gap:** persistence, restart, and multi-process contention work is now captured in `PERSISTENCE_CONTENTION_CHECKLIST.md`, but the harnesses still need fresh executed evidence in the current verification surface.
 3. **Write-path authority gap:** `tests.test_prism_execution_bypass_audit` currently flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site.
 4. **Packet-sprawl gap:** historical readiness and decision packets remain numerous; this board points to the current branch of work but does not yet archive or supersede all older narratives.
 5. **Authorization boundary:** nothing in this board, the verification matrix, or linked packets constitutes live-trading permission.
@@ -42,8 +42,8 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 ## Next 5 tasks
 | Priority | Task | Intended output |
 |---|---|---|
-| 1 | Add a PRISM-KALSHI persistence/contention checklist | Current-state checklist for restart, dedupe, lock, and state corruption scenarios |
-| 2 | Extend `docs/project-plan/VERIFICATION_MATRIX.md` with persistence/contention rows | Command-backed restart / lock / corruption verification entries |
+| 1 | Execute `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md` from a clean writable state root | Fresh artifact-backed restart / lock / corruption evidence |
+| 2 | Promote executed persistence/contention checks into `docs/project-plan/VERIFICATION_MATRIX.md` | Honest status rows for restart / contention harnesses |
 | 3 | Resolve or explicitly re-scope the `create_order` call in `scripts/kalshi/run_demo_write_validation.py` | A passing write-path authority audit or a documented scope exception |
 | 4 | Add authenticated read-only live probe evidence or preserve the row as explicitly env-gated | Fresh artifact-backed live read-only run note with caveats intact |
 | 5 | Collapse "current packet / blockers" language in top-level docs around this board | README + workflow docs point to one status source instead of multiple implied packets |
@@ -51,17 +51,15 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 ## Where to look first
 - Stand-up execution plan: [`CHAIRMAN_STANDUP_PLAN_2026-04-08.md`](./CHAIRMAN_STANDUP_PLAN_2026-04-08.md)
 - Current workflow surface: [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md)
+- Persistence/contention checklist: [`./PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md)
 - Verification matrix: [`./VERIFICATION_MATRIX.md`](./VERIFICATION_MATRIX.md)
 - Current conservative decision: [`../../PRISM_OVERHAUL_FOLLOWUP_FINAL_DECISION.md`](../../PRISM_OVERHAUL_FOLLOWUP_FINAL_DECISION.md)
 - Fail-closed evidence: [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md)
 
 ## Repo landing status
-- 2026-04-08 01:33 America/Chicago: local `main` was already `ahead 1` of `origin/main` before the status-board slice started.
-- 2026-04-08 01:33 America/Chicago: the earlier status-board commit could not be pushed because `git push origin main` failed with `Permission denied (publickey)`.
-- 2026-04-08 06:46 America/Chicago: this verification-matrix slice was committed locally as `f081d43f` (`docs: add verification matrix`).
-- 2026-04-08 06:47 America/Chicago: `git push origin main` failed again with `Permission denied (publickey)`.
-- 2026-04-08 06:48 America/Chicago: the push-blocker note for this failure was committed locally as `d5c43926` (`docs: record push blocker`).
-- Result: the remote was **not** updated in this run; local `main` remains ahead of `origin/main` until SSH auth is repaired.
+- 2026-04-08: `origin/main` is currently caught up with the documented status-board and verification-matrix work.
+- The earlier push/auth blocker is now historical context, not an active standing blocker.
+- If remote sync fails again in a future slice, record it as a fresh operational blocker instead of preserving stale ahead-of-origin language.
 
 ## Claim strengthened by this file
 The repo now has one explicit file mapping several readiness-adjacent claims to exact commands, expected artifacts, and pass rules instead of leaving that reconstruction to humans.
