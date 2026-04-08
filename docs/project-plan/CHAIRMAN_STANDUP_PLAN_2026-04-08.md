@@ -1,0 +1,75 @@
+# Chairman Stand-up Plan — 2026-04-08
+
+## Project
+PRISM / PRISM-KALSHI
+
+## Goal / outline
+PRISM is a governed Bayesian market-inference and exchange-integration program. The repo combines a research core, synthetic validation, controlled live-data adapters, and explicit fail-closed governance for paper-mode Kalshi workflows.
+
+## Current progress
+- Deep repo history exists and recent commits show real operational movement, not a blank scaffold.
+- Core research, synthetic validation, and controlled Kalshi workflow layers are present.
+- Governance artifacts, router isolation rules, and audit discipline are already unusually mature.
+- Test surface exists across decision, workflow, control-plane, reporting, and live-mode mocked flows.
+- README and system docs already express the intended claim discipline clearly.
+
+## Remaining to complete
+1. Convert “governed readiness” into reproducible evidence with fewer narrative gaps.
+2. Expand longer-horizon run-backed evidence for PRISM-KALSHI under paper mode.
+3. Strengthen state contention, fault-injection, and persistence validation.
+4. Tighten the boundary between research evidence, operational evidence, and live authorization packets.
+5. Reduce document sprawl by linking current status, blockers, and next actions from one place.
+
+## Candid critique / contradictions
+- The project is disciplined in theory, but the repo still asks humans to assemble status from too many places.
+- There is a recurring temptation to interpret readiness packets as operational permission. The docs explicitly warn against this, but the repo could do more to keep that distinction visible.
+- Recent momentum has leaned heavily on packetization and gating; the next gains need to come from evidence depth and repeatability, not more ceremonial paperwork.
+
+## Improvement opportunities
+- Add a compact status board that points to the single current branch of work.
+- Make fault-injection and persistence stress tests first-class, not implied future work.
+- Add a verification matrix that maps each readiness claim to exact commands, artifacts, and pass criteria.
+- Document current blockers and caveats in one file instead of scattering them across phase packets.
+
+## Completion plan
+
+### Milestone 1 — Status compression
+- Create one current-status file that names the active objective, current blockers, and next 5 tasks.
+- Link it from the README and workflow docs.
+
+### Milestone 2 — Verification hardening
+- Add a verification matrix for mocked workflow, read-only live probe, artifact integrity, router isolation, and kill-switch semantics.
+- Make each readiness claim point to a command and an artifact.
+
+### Milestone 3 — Evidence depth
+- Run longer paper-mode evidence collection windows.
+- Add persistence/contention tests and targeted failure-injection runs.
+- Summarize what is proven vs merely scaffolded.
+
+### Milestone 4 — Packet cleanup
+- Collapse duplicate readiness language.
+- Keep one authoritative current packet and archive superseded packet narratives.
+
+## 30-minute execution cadence
+Every 30-minute block should do exactly one of:
+1. Close one verification gap.
+2. Harden one workflow/control path.
+3. Produce one artifact-backed evidence increment.
+4. Compress one piece of documentation into a more truthful source of record.
+
+Block structure:
+- 5 min: read this plan + git status + active blockers.
+- 20 min: execute one narrow slice.
+- 5 min: update docs/project-plan or status file, then commit if coherent.
+
+## Commit / push rule
+When a block yields a coherent improvement:
+- commit with a narrow message,
+- push to `origin/main`,
+- record what claim became stronger.
+
+## Immediate next slices
+1. Add `docs/project-plan/STATUS_BOARD.md`.
+2. Add `docs/project-plan/VERIFICATION_MATRIX.md`.
+3. Add persistence/contention checklist for PRISM-KALSHI state.
+4. Add a single “current packet / current blockers” section to README.
