@@ -86,4 +86,6 @@ When a block yields a coherent improvement:
 
 - 2026-04-08 06:47 America/Chicago — Local commit `f081d43f` (`docs: add verification matrix`) was created for this slice.
 
-- 2026-04-08 06:47 America/Chicago — `git push origin main` failed with `Permission denied (publickey)`. Remote `origin/main` was not updated; local `main` is now `ahead 3` until SSH auth is repaired.
+- 2026-04-08 06:47 America/Chicago — `git push origin main` failed with `Permission denied (publickey)`. Remote `origin/main` was not updated.
+
+- 2026-04-08 06:48 America/Chicago — The push-blocker note for this failure was committed locally as `d5c43926` (`docs: record push blocker`). Local `main` remains ahead of `origin/main` until SSH auth is repaired.
