@@ -126,6 +126,7 @@ PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_EXP
 - No single packet, run, or dashboard state should be interpreted as live-trading permission.
 - Emulation-equivalent evidence is not wall-clock uptime evidence.
 - Approval-packet completion is distinct from live authorization.
+- Current status / blockers / next tasks are tracked in [`docs/project-plan/STATUS_BOARD.md`](docs/project-plan/STATUS_BOARD.md).
 
 
 # PRISM-KALSHI

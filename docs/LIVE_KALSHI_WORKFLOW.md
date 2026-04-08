@@ -6,6 +6,10 @@ This repo includes a **mock-first** live workflow harness that validates PRISMâ€
 - **PRISM-kalshi**: live connectors/ingestion/live evaluation
 - **prism-director**: the **only** allowed bridge (router + schema validation + redaction + rate/size limits)
 
+## Current status / blockers
+For the current active objective, blockers, and next tasks, start with [`docs/project-plan/STATUS_BOARD.md`](project-plan/STATUS_BOARD.md).
+That board is a status compression artifact, not a live-authorization signal.
+
 ## Run (mock-first)
 
 From repo root:

@@ -69,7 +69,12 @@ When a block yields a coherent improvement:
 - record what claim became stronger.
 
 ## Immediate next slices
-1. Add `docs/project-plan/STATUS_BOARD.md`.
-2. Add `docs/project-plan/VERIFICATION_MATRIX.md`.
-3. Add persistence/contention checklist for PRISM-KALSHI state.
-4. Add a single “current packet / current blockers” section to README.
+1. [x] Add `docs/project-plan/STATUS_BOARD.md`.
+2. [ ] Add `docs/project-plan/VERIFICATION_MATRIX.md`.
+3. [ ] Add persistence/contention checklist for PRISM-KALSHI state.
+4. [ ] Add a single “current packet / current blockers” section to README.
+
+## Execution log
+- 2026-04-08 01:33 America/Chicago — Completed the highest-priority documentation-compression slice by adding `docs/project-plan/STATUS_BOARD.md` and linking it from `README.md` and `docs/LIVE_KALSHI_WORKFLOW.md`. Claim strengthened: the repo now has one explicit current-status board for active objective, blockers, and next actions.
+
+- 2026-04-08 01:33 America/Chicago — `git push origin main` failed with `Permission denied (publickey)`. Remote `origin/main` was not updated; local branch remains ahead until SSH auth is repaired.
