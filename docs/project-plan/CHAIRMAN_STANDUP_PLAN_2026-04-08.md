@@ -70,11 +70,16 @@ When a block yields a coherent improvement:
 
 ## Immediate next slices
 1. [x] Add `docs/project-plan/STATUS_BOARD.md`.
-2. [ ] Add `docs/project-plan/VERIFICATION_MATRIX.md`.
+2. [x] Add `docs/project-plan/VERIFICATION_MATRIX.md`.
 3. [ ] Add persistence/contention checklist for PRISM-KALSHI state.
-4. [ ] Add a single “current packet / current blockers” section to README.
+4. [ ] Resolve or explicitly re-scope the write-path authority audit blocker.
+5. [ ] Add a single “current packet / current blockers” section to README.
 
 ## Execution log
 - 2026-04-08 01:33 America/Chicago — Completed the highest-priority documentation-compression slice by adding `docs/project-plan/STATUS_BOARD.md` and linking it from `README.md` and `docs/LIVE_KALSHI_WORKFLOW.md`. Claim strengthened: the repo now has one explicit current-status board for active objective, blockers, and next actions.
 
 - 2026-04-08 01:33 America/Chicago — `git push origin main` failed with `Permission denied (publickey)`. Remote `origin/main` was not updated; local branch remains ahead until SSH auth is repaired.
+
+- 2026-04-08 06:36 America/Chicago — Completed the next highest-priority verification-hardening slice by adding `docs/project-plan/VERIFICATION_MATRIX.md`, linking it from status surfaces, and validating concrete commands for mock workflow artifacts, isolation/fail-closed tests, recursive artifact-hash integrity, and fixture-backed safety-stop semantics. Claim strengthened: key readiness-adjacent claims now map to exact commands, expected artifacts, and pass criteria in one place.
+
+- 2026-04-08 06:36 America/Chicago — Newly surfaced blocker: `tests.test_prism_execution_bypass_audit` currently fails because it flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site. The matrix records this as `BLOCKED`; no claim was upgraded past that evidence.

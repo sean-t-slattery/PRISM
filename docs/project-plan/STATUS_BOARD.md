@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Status Board
 
-_Last updated: 2026-04-08 (Chairman stand-up slice 1)_
+_Last updated: 2026-04-08 (Chairman stand-up slice 2)_
 
 ## Purpose
 This file is the current source of record for:
@@ -19,7 +19,7 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 - The in-scope PRISM-driven trade path is constrained by PRISM decision artifacts rather than spread/depth heuristics alone.
 - Shadow-mode and follow-up validation show posterior-driven `TRADE` and `NO_TRADE` outcomes are both represented in the current path.
 - Fail-closed behavior is documented for missing posterior, missing `decision_artifact_id`, missing auth, and no-trade execution skip semantics.
-- The repo is still stronger on governance framing than on single-file reproducible verification mapping.
+- A command-to-artifact verification matrix now exists, but authenticated live read-only proof is still env-gated and one write-path authority audit currently fails.
 
 ## Current packet / evidence anchors
 | Area | Current reference | Supports | Does **not** support |
@@ -30,26 +30,28 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 | Shadow-mode follow-up | [`../../PRISM_SHADOW_MODE_FOLLOWUP_VALIDATION.md`](../../PRISM_SHADOW_MODE_FOLLOWUP_VALIDATION.md) | Posterior-driven decision traces remain active in follow-up shadow validation | Real exchange-side write proof |
 | Launch-path surface audit | [`../../PRISM_OVERHAUL_REMAINING_LAUNCH_PATH_AUDIT.md`](../../PRISM_OVERHAUL_REMAINING_LAUNCH_PATH_AUDIT.md) | Current launch-capable surface and where authority is enforced | End-to-end operational sufficiency by itself |
 | Workflow reference | [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md) | Current mock-first / read-only workflow surface and artifacts | Final readiness adjudication |
+| Verification matrix | [`./VERIFICATION_MATRIX.md`](./VERIFICATION_MATRIX.md) | Exact command -> artifact -> pass-rule mapping for key readiness-adjacent claims | Authenticated live proof, persistence/contention completeness, or write-path blocker resolution by itself |
 
 ## Open blockers / caveats
-1. **Verification gap:** there is still no single matrix mapping each readiness claim to an exact command, expected artifact, and pass rule.
-2. **Evidence-depth gap:** longer-horizon paper-mode evidence is still thinner than the governance language around it.
-3. **State-hardening gap:** persistence, restart, and multi-process contention validation for PRISM-KALSHI state is not yet surfaced as a first-class current checklist.
+1. **Evidence-depth gap:** longer-horizon paper-mode evidence is still thinner than the governance language around it.
+2. **State-hardening gap:** persistence, restart, and multi-process contention validation for PRISM-KALSHI state is not yet surfaced as a first-class current checklist or verification row.
+3. **Write-path authority gap:** `tests.test_prism_execution_bypass_audit` currently flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site.
 4. **Packet-sprawl gap:** historical readiness and decision packets remain numerous; this board points to the current branch of work but does not yet archive or supersede all older narratives.
-5. **Authorization boundary:** nothing in this board or linked packets constitutes live-trading permission.
+5. **Authorization boundary:** nothing in this board, the verification matrix, or linked packets constitutes live-trading permission.
 
 ## Next 5 tasks
 | Priority | Task | Intended output |
 |---|---|---|
-| 1 | Add `docs/project-plan/VERIFICATION_MATRIX.md` | Canonical claim -> command -> artifact -> pass-criteria table |
-| 2 | Add a PRISM-KALSHI persistence/contention checklist | Current-state checklist for restart, dedupe, lock, and state corruption scenarios |
-| 3 | Map the mocked workflow claim to exact commands and artifacts | Reproducible mocked-workflow evidence row(s) for the verification matrix |
-| 4 | Map the read-only live probe claim to exact commands and artifacts | Reproducible live-probe evidence row(s) with caveats preserved |
+| 1 | Add a PRISM-KALSHI persistence/contention checklist | Current-state checklist for restart, dedupe, lock, and state corruption scenarios |
+| 2 | Extend `docs/project-plan/VERIFICATION_MATRIX.md` with persistence/contention rows | Command-backed restart / lock / corruption verification entries |
+| 3 | Resolve or explicitly re-scope the `create_order` call in `scripts/kalshi/run_demo_write_validation.py` | A passing write-path authority audit or a documented scope exception |
+| 4 | Add authenticated read-only live probe evidence or preserve the row as explicitly env-gated | Fresh artifact-backed live read-only run note with caveats intact |
 | 5 | Collapse "current packet / blockers" language in top-level docs around this board | README + workflow docs point to one status source instead of multiple implied packets |
 
 ## Where to look first
 - Stand-up execution plan: [`CHAIRMAN_STANDUP_PLAN_2026-04-08.md`](./CHAIRMAN_STANDUP_PLAN_2026-04-08.md)
 - Current workflow surface: [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md)
+- Verification matrix: [`./VERIFICATION_MATRIX.md`](./VERIFICATION_MATRIX.md)
 - Current conservative decision: [`../../PRISM_OVERHAUL_FOLLOWUP_FINAL_DECISION.md`](../../PRISM_OVERHAUL_FOLLOWUP_FINAL_DECISION.md)
 - Fail-closed evidence: [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md)
 
@@ -60,4 +62,4 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 - Result: the remote was **not** updated in this run; local commits remain ahead of `origin/main` until SSH auth is fixed.
 
 ## Claim strengthened by this file
-The repo now has one explicit place to read the active objective, current blockers, and next actions without inferring status from scattered packets.
+The repo now has one explicit file mapping several readiness-adjacent claims to exact commands, expected artifacts, and pass rules instead of leaving that reconstruction to humans.

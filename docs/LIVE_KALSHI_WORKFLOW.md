@@ -8,7 +8,8 @@ This repo includes a **mock-first** live workflow harness that validates PRISMâ€
 
 ## Current status / blockers
 For the current active objective, blockers, and next tasks, start with [`docs/project-plan/STATUS_BOARD.md`](project-plan/STATUS_BOARD.md).
-That board is a status compression artifact, not a live-authorization signal.
+For exact command-to-artifact verification rows, use [`docs/project-plan/VERIFICATION_MATRIX.md`](project-plan/VERIFICATION_MATRIX.md).
+Those files are status / verification artifacts, not live-authorization signals.
 
 ## Run (mock-first)
 

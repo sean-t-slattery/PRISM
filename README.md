@@ -127,6 +127,7 @@ PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_EXP
 - Emulation-equivalent evidence is not wall-clock uptime evidence.
 - Approval-packet completion is distinct from live authorization.
 - Current status / blockers / next tasks are tracked in [`docs/project-plan/STATUS_BOARD.md`](docs/project-plan/STATUS_BOARD.md).
+- Exact command-to-artifact verification rows are tracked in [`docs/project-plan/VERIFICATION_MATRIX.md`](docs/project-plan/VERIFICATION_MATRIX.md).
 
 
 # PRISM-KALSHI
