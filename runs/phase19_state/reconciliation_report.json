@@ -1,12 +1,20 @@
 {
-  "checked_at": "2026-03-19T13:06:41.144595+00:00",
-  "mismatch_count": 0,
-  "mismatches": [],
-  "status": "PASS",
+  "checked_at": "2026-04-09T00:13:46.213265+00:00",
+  "mismatch_count": 1,
+  "mismatches": [
+    {
+      "actual": 0.35,
+      "component": "reported.unrealized_pnl",
+      "delta": -0.35,
+      "expected": 0.7,
+      "explanation": "externally reported unrealized pnl does not match ledger"
+    }
+  ],
+  "status": "FAIL",
   "totals": {
     "fills": 1,
     "inventory_markets": 1,
-    "ledger_entries": 2,
+    "ledger_entries": 3,
     "strategy_exposures": 1
   }
 }

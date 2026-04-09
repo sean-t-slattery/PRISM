@@ -37,9 +37,10 @@ Use it to verify that the PRISM-KALSHI state path remains honest under:
 - **Use when:** checking lock discipline, dedupe behavior, and stale-state handling under simultaneous writers.
 
 ## Checklist
-- [ ] Run the baseline reconcile demo from a clean writable state root.
+- [ ] Run the baseline reconcile demo from a clean writable state root.  
+  2026-04-08 slice 3: reran `python3 scripts/phase19/run_phase19_state_reconcile.py`; artifacts were emitted under `runs/phase19_state/`, but reconciliation was **BLOCKED** by `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`, `mismatch_count = 1`).
 - [ ] Run the validation scenario pack and record the main artifact locations.
 - [ ] Run the adversarial scenario pack and note any fail-closed expectations that regress.
 - [ ] Run the true multiprocess contention harness and capture the CSV + JSON summary paths.
-- [ ] Promote the executed rows into `VERIFICATION_MATRIX.md` with honest status updates.
-- [ ] If any run is blocked by stale state layout or write-path friction, record that as a fresh blocker instead of silently skipping it.
+- [x] Promote the executed rows into `VERIFICATION_MATRIX.md` with honest status updates.
+- [x] If any run is blocked by stale state layout or write-path friction, record that as a fresh blocker instead of silently skipping it.

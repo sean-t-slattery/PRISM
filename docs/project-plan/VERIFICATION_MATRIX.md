@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-04-08 (Chairman stand-up slice 2)_
+_Last updated: 2026-04-08 (Chairman stand-up slice 3)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -23,7 +23,7 @@ It is a verification index, **not** a live-authorization packet.
 | Authenticated read-only live probe | **ENV-GATED** | The exact command and artifact expectations are defined, but this slice did not claim an authenticated live probe without credentials and market ids. |
 | Research artifact integrity | **PASS** | Recursive `artifact_hashes.json` checks matched `summary.json` for 353 result directories. |
 | Safety-stop semantics | **PASS** | The fixture-backed reliability monitor demo emits a `SAFE_STOP` decision that disables strategy output and requires manual reset. |
-| Phase 19 persistence / contention harness surface | **DEFINED** | The existing restart, adversarial, and true multiprocess contention commands are now captured in `PERSISTENCE_CONTENTION_CHECKLIST.md`, but were not freshly re-run in this slice. |
+| Phase 19 persistence / contention harness surface | **BLOCKED** | The baseline state-reconcile harness was freshly re-run in this slice and currently fails reconciliation on `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`); the remaining restart/contention commands are still checklist-defined but not freshly rerun here. |
 | Write-path authority narrowness audit | **BLOCKED** | The current audit flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site. |
 
 ## Verification rows
@@ -145,7 +145,18 @@ It is a verification index, **not** a live-authorization packet.
 - **Current status:** **PASS** — validated in this slice; the emitted summary shows `SAFE_STOP` with strategy output disabled.
 - **Boundary / caveat:** this is fixture-backed monitor evidence. It is stronger than prose alone, but it is not the same as a full end-to-end trip of the live workflow's file-backed global kill switch.
 
-### 6) Write-path authority narrowness audit
+### 6) Baseline state reconcile demo
+- **Claim surface:** the Phase 19 persistent-state path can resume, dedupe, and reconcile its stored state without surfacing a ledger/report mismatch.
+- **Command:**
+  ```bash
+  python3 scripts/phase19/run_phase19_state_reconcile.py
+  ```
+- **Expected evidence:** artifact output under `runs/phase19_state/` plus a reconciliation summary with `status = PASS` and `mismatch_count = 0`.
+- **Pass rule:** command exits `0`, writes the expected state artifacts, and the printed `reconciliation` block shows no mismatches.
+- **Current status:** **BLOCKED** — freshly rerun in this slice. The harness emitted state under `runs/phase19_state/`, but the reconciliation summary reported `status = FAIL`, `mismatch_count = 1`, and a concrete drift on `reported.unrealized_pnl` (`expected 0.7`, `actual 0.35`).
+- **Boundary / caveat:** this is a useful control-surface result even though the command completed. The blocker is not “the script crashed”; it is that the current persisted-state demo does not reconcile cleanly enough to promote stronger restart/persistence claims.
+
+### 7) Write-path authority narrowness audit
 - **Claim surface:** only the explicitly allowed PRISM validation path may call `create_order`, and stray write-capable callsites are treated as blockers.
 - **Command:**
   ```bash
@@ -170,4 +181,4 @@ The repo now has a dedicated checklist for the Phase 19 state-hardening harnesse
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact command-to-artifact expectations before promoting fresh results into this matrix.
 
 ## Strongest current conclusion
-The repo now has a single file that maps several important readiness-adjacent claims to exact commands and pass criteria. The verification surface is materially stronger than before this slice, but it still does **not** justify stronger claims than the evidence supports: authenticated read-only live proof remains env-gated, persistence/contention execution still needs fresh artifact-backed runs, and the write-path authority audit currently exposes a real blocker.
+The repo now has a single file that maps several important readiness-adjacent claims to exact commands and pass criteria. The verification surface is materially stronger than before this slice, but it still does **not** justify stronger claims than the evidence supports: authenticated read-only live proof remains env-gated, the baseline Phase 19 state reconcile harness now exposes a concrete persistence mismatch that must be fixed before stronger restart claims, additional contention harnesses still need fresh artifact-backed runs, and the write-path authority audit currently exposes a real blocker.

@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Status Board
 
-_Last updated: 2026-04-08 (Chairman stand-up slice 2)_
+_Last updated: 2026-04-08 (Chairman stand-up slice 3)_
 
 ## Purpose
 This file is the current source of record for:
@@ -19,7 +19,7 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 - The in-scope PRISM-driven trade path is constrained by PRISM decision artifacts rather than spread/depth heuristics alone.
 - Shadow-mode and follow-up validation show posterior-driven `TRADE` and `NO_TRADE` outcomes are both represented in the current path.
 - Fail-closed behavior is documented for missing posterior, missing `decision_artifact_id`, missing auth, and no-trade execution skip semantics.
-- A command-to-artifact verification matrix now exists, but authenticated live read-only proof is still env-gated and one write-path authority audit currently fails.
+- A command-to-artifact verification matrix now exists, but authenticated live read-only proof is still env-gated, the freshly rerun baseline Phase 19 state-reconcile demo currently reports a persisted-state mismatch, and one write-path authority audit still fails.
 
 ## Current packet / evidence anchors
 | Area | Current reference | Supports | Does **not** support |
@@ -34,7 +34,7 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 
 ## Open blockers / caveats
 1. **Evidence-depth gap:** longer-horizon paper-mode evidence is still thinner than the governance language around it.
-2. **State-hardening gap:** persistence, restart, and multi-process contention work is now captured in `PERSISTENCE_CONTENTION_CHECKLIST.md`, but the harnesses still need fresh executed evidence in the current verification surface.
+2. **State-hardening gap:** the freshly rerun baseline Phase 19 state-reconcile harness emitted `runs/phase19_state/` artifacts but failed reconciliation on `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`); the remaining restart and contention harnesses still need fresh executed evidence in the current verification surface.
 3. **Write-path authority gap:** `tests.test_prism_execution_bypass_audit` currently flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site.
 4. **Packet-sprawl gap:** historical readiness and decision packets remain numerous; this board points to the current branch of work but does not yet archive or supersede all older narratives.
 5. **Authorization boundary:** nothing in this board, the verification matrix, or linked packets constitutes live-trading permission.
@@ -42,8 +42,8 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 ## Next 5 tasks
 | Priority | Task | Intended output |
 |---|---|---|
-| 1 | Execute `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md` from a clean writable state root | Fresh artifact-backed restart / lock / corruption evidence |
-| 2 | Promote executed persistence/contention checks into `docs/project-plan/VERIFICATION_MATRIX.md` | Honest status rows for restart / contention harnesses |
+| 1 | Diagnose and fix the Phase 19 baseline reconcile mismatch on `reported.unrealized_pnl` | A rerun of `run_phase19_state_reconcile.py` with `status = PASS` and `mismatch_count = 0` |
+| 2 | Execute the remaining `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md` harnesses from a clean writable state root | Fresh artifact-backed restart / lock / corruption evidence beyond the baseline demo |
 | 3 | Resolve or explicitly re-scope the `create_order` call in `scripts/kalshi/run_demo_write_validation.py` | A passing write-path authority audit or a documented scope exception |
 | 4 | Add authenticated read-only live probe evidence or preserve the row as explicitly env-gated | Fresh artifact-backed live read-only run note with caveats intact |
 | 5 | Collapse "current packet / blockers" language in top-level docs around this board | README + workflow docs point to one status source instead of multiple implied packets |
