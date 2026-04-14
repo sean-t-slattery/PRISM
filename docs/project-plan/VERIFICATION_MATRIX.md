@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-04-09 (status-hardening slice: persistence freshness surfacing)_
+_Last updated: 2026-04-14 (status-hardening slice: stale-status cleanup / dated verification provenance)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -9,10 +9,11 @@ It is a verification index, **not** a live-authorization packet.
 - Commands assume repo root (`/repo/prism/PRISM`).
 - In this runtime, `python3 -m unittest` is the portable test entrypoint; `pytest` is not installed.
 - Status values:
-  - **PASS** — command ran in this slice and met the stated pass rule.
-  - **DEFINED** — command and artifact expectations are now captured, but the harness was not freshly re-run in this slice.
-  - **ENV-GATED** — command is defined, but this slice did not have the required credentials / inputs to run it honestly.
-  - **BLOCKED** — the verification command currently fails and identifies a real blocker.
+  - **PASS** — the command has a dated successful verification note in this file and met the stated pass rule when last run.
+  - **DEFINED** — command and artifact expectations are captured, but no dated successful verification run is recorded here yet.
+  - **ENV-GATED** — command is defined, but the required credentials / inputs were not available for an honest run in the last verification attempt recorded here.
+  - **BLOCKED** — the verification command has a dated failing verification note in this file and identifies a real blocker.
+- This 2026-04-14 slice is a documentation-freshness cleanup only. It does **not** claim that the verification commands below were freshly rerun today unless a row says so explicitly.
 
 ## Current verification summary
 
@@ -20,10 +21,10 @@ It is a verification index, **not** a live-authorization packet.
 |---|---|---|
 | Mocked workflow artifact emission | **PASS** | The mock CLI writes the expected `live_kalshi` artifacts and infra snapshot without network access. |
 | Isolation / schema / fail-closed decision bundle | **PASS** | Router policy, schema rejection, redaction, offline Kalshi refs bootstrap, connector guardrails, and PRISM decision fail-closed behavior pass in one reproducible unittest bundle. |
-| Authenticated read-only live probe | **ENV-GATED** | The exact command and artifact expectations are defined, but this slice did not claim an authenticated live probe without credentials and market ids. |
-| Research artifact integrity | **PASS** | Recursive `artifact_hashes.json` checks matched `summary.json` for 353 result directories. |
-| Safety-stop semantics | **PASS** | The fixture-backed reliability monitor demo emits a `SAFE_STOP` decision that disables strategy output and requires manual reset. |
-| Phase 19 persistence / contention harness surface | **BLOCKED** | The baseline state-reconcile harness was freshly re-run in this slice and currently fails reconciliation on `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`); the validation-scenario, adversarial-scenario, and multiprocess-contention commands are surfaced separately as checklist-defined but not freshly rerun here. |
+| Authenticated read-only live probe | **ENV-GATED** | The exact command and artifact expectations are defined, but no authenticated live probe is recorded because the last verification attempt noted here did not have credentials or market ids. |
+| Research artifact integrity | **PASS** | Recursive `artifact_hashes.json` checks matched `summary.json` for 353 result directories in the last recorded verification run. |
+| Safety-stop semantics | **PASS** | The fixture-backed reliability monitor demo emitted a `SAFE_STOP` decision that disables strategy output and requires manual reset in the last recorded verification run. |
+| Phase 19 persistence / contention harness surface | **BLOCKED** | The baseline state-reconcile harness last rerun on 2026-04-08 failed reconciliation on `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`); the validation-scenario, adversarial-scenario, and multiprocess-contention commands are surfaced separately as checklist-defined and still lack fresh recorded runs here. |
 | Write-path authority narrowness audit | **BLOCKED** | The current audit flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site. |
 
 ## Verification rows
@@ -48,7 +49,7 @@ It is a verification index, **not** a live-authorization packet.
   - `live_kalshi/markets/<market_id>/posterior_timeseries.csv`
   - `RUN_NOTE.md` / `run_manifest.json`
 - **Pass rule:** command exits `0` and the artifact files above exist for the run.
-- **Current status:** **PASS** — validated in this slice with run id `20260408T113541Z` under `/tmp/prism_live_verify_1NzPum/20260408T113541Z/`.
+- **Current status:** **PASS** — last verified on 2026-04-08 with run id `20260408T113541Z` under `/tmp/prism_live_verify_1NzPum/20260408T113541Z/`.
 - **Boundary / caveat:** fixture-driven mock execution proves artifact plumbing and infra snapshot creation, not authenticated exchange connectivity.
 
 ### 2) Isolation / schema / fail-closed decision bundle
@@ -72,7 +73,7 @@ It is a verification index, **not** a live-authorization packet.
   - offline refs lockfile at `external/kalshi_org/KALSHI_REFS.lock`
   - mocked live-workflow artifacts emitted during the bundle run
 - **Pass rule:** unittest exits `0`; the bundle reports `OK`; no Kalshi credentials are required.
-- **Current status:** **PASS** — validated in this slice (`Ran 16 tests in 0.120s`, `OK`).
+- **Current status:** **PASS** — last verified on 2026-04-08 (`Ran 16 tests in 0.120s`, `OK`).
 - **Boundary / caveat:** this proves the code surface and mock / offline safety rails. It does **not** by itself prove a real authenticated live read-only probe occurred.
 
 ### 3) Authenticated read-only live probe
@@ -94,7 +95,7 @@ It is a verification index, **not** a live-authorization packet.
   - `runs/<run_id>/live_kalshi/incidents.jsonl`
   - `runs/<run_id>/live_kalshi/markets/<market_id>/posterior_timeseries.csv`
 - **Pass rule:** command exits `0`, emits artifacts, and performs only the documented read-only market discovery / market-data path.
-- **Current status:** **ENV-GATED** — not executed in this slice because no opt-in credentials and concrete market ids were supplied here.
+- **Current status:** **ENV-GATED** — not executed in the last verification attempt recorded here because no opt-in credentials and concrete market ids were supplied.
 - **Boundary / caveat:** until this row is backed by a fresh authenticated run artifact, the strongest honest claim is that the live read-only path is documented and code-surfaced, not currently evidenced in this runtime.
 
 ### 4) Research artifact integrity
@@ -124,7 +125,7 @@ It is a verification index, **not** a live-authorization packet.
   ```
 - **Expected evidence:** printed counts for checked result directories, missing summaries, and mismatches.
 - **Pass rule:** `missing_summary == 0` and `mismatches == 0`.
-- **Current status:** **PASS** — validated in this slice with `checked=353`, `missing_summary=0`, `mismatches=0`.
+- **Current status:** **PASS** — last verified on 2026-04-08 with `checked=353`, `missing_summary=0`, `mismatches=0`.
 - **Boundary / caveat:** this is integrity proof for stored artifacts, not proof that the underlying experiments remain operationally rerunnable in the current runtime.
 
 ### 5) Safety-stop semantics
@@ -142,7 +143,7 @@ It is a verification index, **not** a live-authorization packet.
   - `global_action = SAFE_STOP`
   - `allow_strategy_output = false`
   - `manual_reset_required = true`
-- **Current status:** **PASS** — validated in this slice; the emitted summary shows `SAFE_STOP` with strategy output disabled.
+- **Current status:** **PASS** — last verified on 2026-04-08; the emitted summary shows `SAFE_STOP` with strategy output disabled.
 - **Boundary / caveat:** this is fixture-backed monitor evidence. It is stronger than prose alone, but it is not the same as a full end-to-end trip of the live workflow's file-backed global kill switch.
 
 ### 6) Baseline state reconcile demo
@@ -153,12 +154,12 @@ It is a verification index, **not** a live-authorization packet.
   ```
 - **Expected evidence:** artifact output under `runs/phase19_state/` plus a reconciliation summary with `status = PASS` and `mismatch_count = 0`.
 - **Pass rule:** command exits `0`, writes the expected state artifacts, and the printed `reconciliation` block shows no mismatches.
-- **Current status:** **BLOCKED** — freshly rerun in this slice. The harness emitted state under `runs/phase19_state/`, but the reconciliation summary reported `status = FAIL`, `mismatch_count = 1`, and a concrete drift on `reported.unrealized_pnl` (`expected 0.7`, `actual 0.35`).
+- **Current status:** **BLOCKED** — last verified on 2026-04-08. The harness emitted state under `runs/phase19_state/`, but the reconciliation summary reported `status = FAIL`, `mismatch_count = 1`, and a concrete drift on `reported.unrealized_pnl` (`expected 0.7`, `actual 0.35`).
 - **Boundary / caveat:** this is a useful control-surface result even though the command completed. The blocker is not “the script crashed”; it is that the current persisted-state demo does not reconcile cleanly enough to promote stronger restart/persistence claims.
 - **Adjacent checklist rows now explicitly surfaced:**
-  - `python3 scripts/phase19/run_phase19_validation_scenarios.py` — **DEFINED**, not freshly rerun in this slice.
-  - `python3 scripts/phase19/run_phase19_adversarial_scenarios.py` — **DEFINED**, not freshly rerun in this slice.
-  - `python3 scripts/phase19/run_phase19_multiprocess_contention.py` — **DEFINED**, not freshly rerun in this slice.
+  - `python3 scripts/phase19/run_phase19_validation_scenarios.py` — **DEFINED**, not freshly rerun in the verification history recorded here.
+  - `python3 scripts/phase19/run_phase19_adversarial_scenarios.py` — **DEFINED**, not freshly rerun in the verification history recorded here.
+  - `python3 scripts/phase19/run_phase19_multiprocess_contention.py` — **DEFINED**, not freshly rerun in the verification history recorded here.
 
 ### 7) Write-path authority narrowness audit
 - **Claim surface:** only the explicitly allowed PRISM validation path may call `create_order`, and stray write-capable callsites are treated as blockers.
@@ -185,4 +186,4 @@ The repo now has a dedicated checklist for the Phase 19 state-hardening harnesse
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact command-to-artifact expectations before promoting fresh results into this matrix.
 
 ## Strongest current conclusion
-The repo now has a single file that maps several important readiness-adjacent claims to exact commands and pass criteria. The verification surface is materially stronger than before this slice, but it still does **not** justify stronger claims than the evidence supports: authenticated read-only live proof remains env-gated, the baseline Phase 19 state reconcile harness now exposes a concrete persistence mismatch that must be fixed before stronger restart claims, additional contention harnesses still need fresh artifact-backed runs, and the write-path authority audit currently exposes a real blocker.
+The repo now has a single file that maps several important readiness-adjacent claims to exact commands and pass criteria. The verification surface is materially stronger than before the 2026-04-08 verification run this file records, but it still does **not** justify stronger claims than the evidence supports: authenticated read-only live proof remains env-gated, the baseline Phase 19 state reconcile harness exposes a concrete persistence mismatch that must be fixed before stronger restart claims, additional contention harnesses still need fresh artifact-backed runs, and the write-path authority audit currently exposes a real blocker.

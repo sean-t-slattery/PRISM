@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Status Board
 
-_Last updated: 2026-04-09 (status-hardening slice: persistence freshness surfacing)_
+_Last updated: 2026-04-14 (status-hardening slice: stale-status cleanup / dated verification provenance)_
 
 ## Purpose
 This file is the current source of record for:
@@ -19,8 +19,8 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 - The in-scope PRISM-driven trade path is constrained by PRISM decision artifacts rather than spread/depth heuristics alone.
 - Shadow-mode and follow-up validation show posterior-driven `TRADE` and `NO_TRADE` outcomes are both represented in the current path.
 - Fail-closed behavior is documented for missing posterior, missing `decision_artifact_id`, missing auth, and no-trade execution skip semantics.
-- A command-to-artifact verification matrix now exists, and the persistence/contention checklist now explicitly distinguishes the one freshly rerun Phase 19 baseline harness from the three remaining checklist-defined-but-not-rerun state-hardening harnesses.
-- Authenticated live read-only proof is still env-gated, the freshly rerun baseline Phase 19 state-reconcile demo currently reports a persisted-state mismatch, and one write-path authority audit still fails.
+- A command-to-artifact verification matrix now exists, and the persistence/contention checklist explicitly distinguishes the one baseline Phase 19 harness last rerun on 2026-04-08 from the three remaining checklist-defined but not freshly rerun state-hardening harnesses.
+- Authenticated live read-only proof is still env-gated, the baseline Phase 19 state-reconcile demo last rerun on 2026-04-08 still reports a persisted-state mismatch, and one write-path authority audit still fails.
 
 ## Current packet / evidence anchors
 | Area | Current reference | Supports | Does **not** support |
@@ -35,7 +35,7 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 
 ## Open blockers / caveats
 1. **Evidence-depth gap:** longer-horizon paper-mode evidence is still thinner than the governance language around it.
-2. **State-hardening gap:** the freshly rerun baseline Phase 19 state-reconcile harness emitted `runs/phase19_state/` artifacts but failed reconciliation on `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`); the validation-scenario pack, adversarial-scenario pack, and true multiprocess-contention harness are now explicitly surfaced as checklist-defined but still need fresh executed evidence in the current verification surface.
+2. **State-hardening gap:** the baseline Phase 19 state-reconcile harness last rerun on 2026-04-08 emitted `runs/phase19_state/` artifacts but failed reconciliation on `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`); the validation-scenario pack, adversarial-scenario pack, and true multiprocess-contention harness are explicitly surfaced as checklist-defined but still need fresh executed evidence in the current verification surface.
 3. **Write-path authority gap:** `tests.test_prism_execution_bypass_audit` currently flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site.
 4. **Packet-sprawl gap:** historical readiness and decision packets remain numerous; this board points to the current branch of work but does not yet archive or supersede all older narratives.
 5. **Authorization boundary:** nothing in this board, the verification matrix, or linked packets constitutes live-trading permission.
@@ -58,8 +58,8 @@ Convert the repo's current "governed readiness" posture into a compact, reproduc
 - Fail-closed evidence: [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md)
 
 ## Repo landing status
-- 2026-04-08: `origin/main` is currently caught up with the documented status-board and verification-matrix work.
-- The earlier push/auth blocker is now historical context, not an active standing blocker.
+- 2026-04-14: `origin/main` is still caught up with the documented status-board and verification-matrix work (`HEAD = origin/main` during this stale-status cleanup slice).
+- The earlier push/auth blocker remains historical context, not an active standing blocker.
 - If remote sync fails again in a future slice, record it as a fresh operational blocker instead of preserving stale ahead-of-origin language.
 
 ## Claim strengthened by this file
