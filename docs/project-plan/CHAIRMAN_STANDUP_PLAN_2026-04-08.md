@@ -71,9 +71,9 @@ When a block yields a coherent improvement:
 ## Immediate next slices
 1. [x] Add `docs/project-plan/STATUS_BOARD.md`.
 2. [x] Add `docs/project-plan/VERIFICATION_MATRIX.md`.
-3. [ ] Add persistence/contention checklist for PRISM-KALSHI state.
-4. [ ] Resolve or explicitly re-scope the write-path authority audit blocker.
-5. [ ] Add a single “current packet / current blockers” section to README.
+3. [ ] Restore readable ownership/mode for `docs/project-plan/{STATUS_BOARD,VERIFICATION_MATRIX,PERSISTENCE_CONTENTION_CHECKLIST}.md` so status-hardening slices can resume without guessing.
+4. [ ] Add persistence/contention checklist for PRISM-KALSHI state once the checklist file is readable/editable.
+5. [ ] Resolve or explicitly re-scope the write-path authority audit blocker after the status surfaces are readable again.
 
 ## Execution log
 - 2026-04-08 01:33 America/Chicago — Completed the highest-priority documentation-compression slice by adding `docs/project-plan/STATUS_BOARD.md` and linking it from `README.md` and `docs/LIVE_KALSHI_WORKFLOW.md`. Claim strengthened: the repo now has one explicit current-status board for active objective, blockers, and next actions.
@@ -89,3 +89,5 @@ When a block yields a coherent improvement:
 - 2026-04-08 06:47 America/Chicago — `git push origin main` failed with `Permission denied (publickey)`. Remote `origin/main` was not updated.
 
 - 2026-04-08 06:48 America/Chicago — The push-blocker note for this failure was committed locally as `d5c43926` (`docs: record push blocker`). Local `main` remains ahead of `origin/main` until SSH auth is repaired.
+
+- 2026-04-13 21:04 America/Chicago — Blocker-cleanup slice only: the current status-control files (`docs/project-plan/STATUS_BOARD.md`, `docs/project-plan/VERIFICATION_MATRIX.md`, and `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md`) are still `root:root` with mode `0600`, while `git status` also shows in-flight modifications on the first two. This runtime can neither read nor safely harden those sources of truth, so no claim was upgraded and no broad implementation work was attempted. Truthful next step is to restore readable ownership/mode before resuming status-board or verification-matrix maintenance.

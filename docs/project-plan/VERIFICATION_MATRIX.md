@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-04-08 (Chairman stand-up slice 3)_
+_Last updated: 2026-04-09 (status-hardening slice: persistence freshness surfacing)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -23,7 +23,7 @@ It is a verification index, **not** a live-authorization packet.
 | Authenticated read-only live probe | **ENV-GATED** | The exact command and artifact expectations are defined, but this slice did not claim an authenticated live probe without credentials and market ids. |
 | Research artifact integrity | **PASS** | Recursive `artifact_hashes.json` checks matched `summary.json` for 353 result directories. |
 | Safety-stop semantics | **PASS** | The fixture-backed reliability monitor demo emits a `SAFE_STOP` decision that disables strategy output and requires manual reset. |
-| Phase 19 persistence / contention harness surface | **BLOCKED** | The baseline state-reconcile harness was freshly re-run in this slice and currently fails reconciliation on `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`); the remaining restart/contention commands are still checklist-defined but not freshly rerun here. |
+| Phase 19 persistence / contention harness surface | **BLOCKED** | The baseline state-reconcile harness was freshly re-run in this slice and currently fails reconciliation on `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`); the validation-scenario, adversarial-scenario, and multiprocess-contention commands are surfaced separately as checklist-defined but not freshly rerun here. |
 | Write-path authority narrowness audit | **BLOCKED** | The current audit flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site. |
 
 ## Verification rows
@@ -155,6 +155,10 @@ It is a verification index, **not** a live-authorization packet.
 - **Pass rule:** command exits `0`, writes the expected state artifacts, and the printed `reconciliation` block shows no mismatches.
 - **Current status:** **BLOCKED** — freshly rerun in this slice. The harness emitted state under `runs/phase19_state/`, but the reconciliation summary reported `status = FAIL`, `mismatch_count = 1`, and a concrete drift on `reported.unrealized_pnl` (`expected 0.7`, `actual 0.35`).
 - **Boundary / caveat:** this is a useful control-surface result even though the command completed. The blocker is not “the script crashed”; it is that the current persisted-state demo does not reconcile cleanly enough to promote stronger restart/persistence claims.
+- **Adjacent checklist rows now explicitly surfaced:**
+  - `python3 scripts/phase19/run_phase19_validation_scenarios.py` — **DEFINED**, not freshly rerun in this slice.
+  - `python3 scripts/phase19/run_phase19_adversarial_scenarios.py` — **DEFINED**, not freshly rerun in this slice.
+  - `python3 scripts/phase19/run_phase19_multiprocess_contention.py` — **DEFINED**, not freshly rerun in this slice.
 
 ### 7) Write-path authority narrowness audit
 - **Claim surface:** only the explicitly allowed PRISM validation path may call `create_order`, and stray write-capable callsites are treated as blockers.

@@ -1,8 +1,8 @@
 # PRISM / PRISM-KALSHI Persistence & Contention Checklist
 
-_Last updated: 2026-04-08_
+_Last updated: 2026-04-09 (status-hardening slice: persistence freshness surfacing)_
 
-This checklist surfaces the existing Phase 19 state/restart/contention harnesses as a first-class verification surface.
+This checklist surfaces the existing Phase 19 state/restart/contention harnesses as a first-class verification surface. It also separates freshly rerun evidence from commands that are only defined on paper so the status board and verification matrix do not over-claim execution freshness.
 
 ## What this checklist is for
 Use it to verify that the PRISM-KALSHI state path remains honest under:
@@ -11,6 +11,15 @@ Use it to verify that the PRISM-KALSHI state path remains honest under:
 - scenario replay,
 - malformed or adversarial state,
 - and true multiprocess contention.
+
+## Current execution freshness
+
+| Harness | Current status | Fresh artifact-backed execution in the current status surface? |
+|---|---|---|
+| `python3 scripts/phase19/run_phase19_state_reconcile.py` | **BLOCKED** | **Yes** — rerun on 2026-04-08; emitted `runs/phase19_state/` artifacts but failed reconciliation on `reported.unrealized_pnl` drift (`expected 0.7`, `actual 0.35`). |
+| `python3 scripts/phase19/run_phase19_validation_scenarios.py` | **DEFINED** | **No** — command and expected evidence are documented here, but no fresh run is surfaced in the current board/matrix. |
+| `python3 scripts/phase19/run_phase19_adversarial_scenarios.py` | **DEFINED** | **No** — command and expected evidence are documented here, but no fresh run is surfaced in the current board/matrix. |
+| `python3 scripts/phase19/run_phase19_multiprocess_contention.py` | **DEFINED** | **No** — command and expected evidence are documented here, but no fresh run is surfaced in the current board/matrix. |
 
 ## Current harnesses
 
