@@ -1,9 +1,9 @@
 {
-  "as_of_ts": "2026-04-09T00:13:46.210434+00:00",
+  "as_of_ts": "2026-04-25T03:08:33.479457+00:00",
   "cash": 995.8,
   "realized_pnl": 0.0,
   "reserved": 0.0,
   "run_id": "phase19-demo-run",
   "session_id": "session-001",
-  "unrealized_pnl": 0.7
+  "unrealized_pnl": 0.35
 }

@@ -1,0 +1,86 @@
+{
+  "all_pass": true,
+  "outcomes": [
+    {
+      "category": "dedupe",
+      "description": "Burst duplicate replay across session boundary",
+      "fills_total": 1,
+      "ledger_entries": 1,
+      "mismatch_count": 0,
+      "notes": "Only first unique fill should persist.",
+      "restart_events": 1,
+      "scenario_dir": "/repo/prism/PRISM/runs/phase19_state/adversarial/duplicate_burst",
+      "scenario_id": "adv_duplicate_burst_replay",
+      "skipped_duplicates": 3,
+      "status": "PASS"
+    },
+    {
+      "category": "interleaving",
+      "description": "Interleaved session replay simulating concurrent-like sequence overlap",
+      "fills_total": 4,
+      "ledger_entries": 4,
+      "mismatch_count": 0,
+      "notes": "Sequence order interleaving preserved with consistent reconciliation.",
+      "restart_events": 2,
+      "scenario_dir": "/repo/prism/PRISM/runs/phase19_state/adversarial/interleaved_sessions",
+      "scenario_id": "adv_interleaved_multi_session",
+      "skipped_duplicates": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "fuzz",
+      "description": "Randomized fill stream with overlap-replay to stress dedupe and position/accounting consistency",
+      "fills_total": 20,
+      "ledger_entries": 20,
+      "mismatch_count": 0,
+      "notes": "Seed=1901",
+      "restart_events": 2,
+      "scenario_dir": "/repo/prism/PRISM/runs/phase19_state/adversarial/fuzzed_orders",
+      "scenario_id": "adv_fuzzed_fill_sequence",
+      "skipped_duplicates": 2,
+      "status": "PASS"
+    },
+    {
+      "category": "restart",
+      "description": "Multi-restart sequence with mark-to-market events between resumes",
+      "fills_total": 3,
+      "ledger_entries": 6,
+      "mismatch_count": 0,
+      "notes": "Includes mark events and restart boundaries.",
+      "restart_events": 3,
+      "scenario_dir": "/repo/prism/PRISM/runs/phase19_state/adversarial/restart_mark_cycles",
+      "scenario_id": "adv_restart_mark_cycles",
+      "skipped_duplicates": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "failure-path",
+      "description": "Malformed event rejection and recovery replay without double-booking",
+      "fills_total": 1,
+      "ledger_entries": 1,
+      "mismatch_count": 0,
+      "notes": "Malformed error observed: ",
+      "restart_events": 1,
+      "scenario_dir": "/repo/prism/PRISM/runs/phase19_state/adversarial/failure_path_recovery",
+      "scenario_id": "adv_failure_path_recovery",
+      "skipped_duplicates": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "inventory",
+      "description": "Cross-market long/short mixes with multi-strategy exposure checks",
+      "fills_total": 4,
+      "ledger_entries": 4,
+      "mismatch_count": 0,
+      "notes": "Checks inventory and exposure consistency across market ids.",
+      "restart_events": 0,
+      "scenario_dir": "/repo/prism/PRISM/runs/phase19_state/adversarial/cross_market_netting",
+      "scenario_id": "adv_cross_market_inventory_consistency",
+      "skipped_duplicates": 0,
+      "status": "PASS"
+    }
+  ],
+  "results_csv": "/repo/prism/PRISM/PHASE19_ADVERSARIAL_SCENARIO_RESULTS.csv",
+  "scenario_count": 6,
+  "total_mismatch_count": 0
+}

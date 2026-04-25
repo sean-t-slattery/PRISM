@@ -1,0 +1,9 @@
+{
+  "as_of_ts": "2026-04-25T03:08:33.862522+00:00",
+  "cash": 1003.1630000000002,
+  "realized_pnl": 0.0,
+  "reserved": 0.0,
+  "run_id": "phase19-adv-fuzz",
+  "session_id": "fuzz-1",
+  "unrealized_pnl": 0.0
+}

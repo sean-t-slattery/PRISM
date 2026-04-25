@@ -1,0 +1,70 @@
+{
+  "first": {
+    "applied_fills": 1,
+    "fills_total": 1,
+    "ledger": {
+      "as_of_ts": "2026-04-25T03:08:33.643895+00:00",
+      "cash": 997.945,
+      "realized_pnl": 0.0,
+      "reserved": 0.0,
+      "run_id": "phase19-adv-dupe-burst",
+      "session_id": "sess-1",
+      "unrealized_pnl": 0.0
+    },
+    "lock_timeouts": 0,
+    "malformed_rejected": 0,
+    "position_book": {
+      "as_of_ts": "2026-04-25T03:08:33.646022+00:00",
+      "avg_cost_by_market": {
+        "MKT-A": 0.41
+      },
+      "exposure_by_strategy": {
+        "strat-A": 2.05
+      },
+      "inventory_by_market": {
+        "MKT-A": 5.0
+      }
+    },
+    "skipped_duplicates": 2
+  },
+  "reconciliation": {
+    "checked_at": "2026-04-25T03:08:33.648799+00:00",
+    "mismatch_count": 0,
+    "mismatches": [],
+    "status": "PASS",
+    "totals": {
+      "fills": 1,
+      "inventory_markets": 1,
+      "ledger_entries": 1,
+      "strategy_exposures": 1
+    }
+  },
+  "second": {
+    "applied_fills": 0,
+    "fills_total": 1,
+    "ledger": {
+      "as_of_ts": "2026-04-25T03:08:33.643895+00:00",
+      "cash": 997.945,
+      "realized_pnl": 0.0,
+      "reserved": 0.0,
+      "run_id": "phase19-adv-dupe-burst",
+      "session_id": "sess-1",
+      "unrealized_pnl": 0.0
+    },
+    "lock_timeouts": 0,
+    "malformed_rejected": 0,
+    "position_book": {
+      "as_of_ts": "2026-04-25T03:08:33.646022+00:00",
+      "avg_cost_by_market": {
+        "MKT-A": 0.41
+      },
+      "exposure_by_strategy": {
+        "strat-A": 2.05
+      },
+      "inventory_by_market": {
+        "MKT-A": 5.0
+      }
+    },
+    "skipped_duplicates": 1
+  }
+}

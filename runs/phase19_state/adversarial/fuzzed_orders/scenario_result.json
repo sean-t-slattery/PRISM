@@ -1,0 +1,113 @@
+{
+  "reconciliation": {
+    "checked_at": "2026-04-25T03:08:33.866664+00:00",
+    "mismatch_count": 0,
+    "mismatches": [],
+    "status": "PASS",
+    "totals": {
+      "fills": 20,
+      "inventory_markets": 2,
+      "ledger_entries": 20,
+      "strategy_exposures": 3
+    }
+  },
+  "runs": [
+    {
+      "applied_fills": 10,
+      "fills_total": 10,
+      "ledger": {
+        "as_of_ts": "2026-04-25T03:08:33.775676+00:00",
+        "cash": 1011.9440000000002,
+        "realized_pnl": 0.0,
+        "reserved": 0.0,
+        "run_id": "phase19-adv-fuzz",
+        "session_id": "fuzz-1",
+        "unrealized_pnl": 0.0
+      },
+      "lock_timeouts": 0,
+      "malformed_rejected": 0,
+      "position_book": {
+        "as_of_ts": "2026-04-25T03:08:33.777388+00:00",
+        "avg_cost_by_market": {
+          "MKT-F1": 0.56875,
+          "MKT-F2": 0.5700000000000001
+        },
+        "exposure_by_strategy": {
+          "strat-F1": 2.13,
+          "strat-F2": 7.26,
+          "strat-F3": 6.08
+        },
+        "inventory_by_market": {
+          "MKT-F1": -10.0,
+          "MKT-F2": -8.0
+        }
+      },
+      "skipped_duplicates": 0
+    },
+    {
+      "applied_fills": 5,
+      "fills_total": 15,
+      "ledger": {
+        "as_of_ts": "2026-04-25T03:08:33.819440+00:00",
+        "cash": 1008.9870000000002,
+        "realized_pnl": 0.0,
+        "reserved": 0.0,
+        "run_id": "phase19-adv-fuzz",
+        "session_id": "fuzz-1",
+        "unrealized_pnl": 0.0
+      },
+      "lock_timeouts": 0,
+      "malformed_rejected": 0,
+      "position_book": {
+        "as_of_ts": "2026-04-25T03:08:33.821141+00:00",
+        "avg_cost_by_market": {
+          "MKT-F1": 0.5998589743589744,
+          "MKT-F2": 0.45857142857142863
+        },
+        "exposure_by_strategy": {
+          "strat-F1": 2.9699999999999998,
+          "strat-F2": 9.0,
+          "strat-F3": 11.24
+        },
+        "inventory_by_market": {
+          "MKT-F1": -1.0,
+          "MKT-F2": -14.0
+        }
+      },
+      "skipped_duplicates": 2
+    },
+    {
+      "applied_fills": 5,
+      "fills_total": 20,
+      "ledger": {
+        "as_of_ts": "2026-04-25T03:08:33.862522+00:00",
+        "cash": 1003.1630000000002,
+        "realized_pnl": 0.0,
+        "reserved": 0.0,
+        "run_id": "phase19-adv-fuzz",
+        "session_id": "fuzz-1",
+        "unrealized_pnl": 0.0
+      },
+      "lock_timeouts": 0,
+      "malformed_rejected": 0,
+      "position_book": {
+        "as_of_ts": "2026-04-25T03:08:33.864345+00:00",
+        "avg_cost_by_market": {
+          "MKT-F1": 0.5849764957264957,
+          "MKT-F2": 0.5087755102040817
+        },
+        "exposure_by_strategy": {
+          "strat-F1": 4.609999999999999,
+          "strat-F2": 12.360000000000001,
+          "strat-F3": 13.89
+        },
+        "inventory_by_market": {
+          "MKT-F1": 3.0,
+          "MKT-F2": -8.0
+        }
+      },
+      "skipped_duplicates": 0
+    }
+  ],
+  "seed": 1901
+}

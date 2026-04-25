@@ -1,0 +1,9 @@
+{
+  "as_of_ts": "2026-04-25T03:08:33.922200+00:00",
+  "cash": 998.998,
+  "realized_pnl": 0.0,
+  "reserved": 0.0,
+  "run_id": "phase19-adv-failure-recovery",
+  "session_id": "fx-malformed",
+  "unrealized_pnl": 0.0
+}

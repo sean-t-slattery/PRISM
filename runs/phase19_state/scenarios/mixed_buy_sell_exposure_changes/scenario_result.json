@@ -1,7 +1,7 @@
 {
   "description": "Mixed BUY and SELL fills across two strategies with exposure drift checks",
   "reconciliation": {
-    "checked_at": "2026-03-19T13:06:41.255916+00:00",
+    "checked_at": "2026-04-25T03:08:33.596966+00:00",
     "mismatch_count": 0,
     "mismatches": [],
     "status": "PASS",
@@ -16,7 +16,7 @@
     "applied_fills": 3,
     "fills_total": 3,
     "ledger": {
-      "as_of_ts": "2026-03-19T13:06:41.249137+00:00",
+      "as_of_ts": "2026-04-25T03:08:33.589761+00:00",
       "cash": 997.79,
       "realized_pnl": 0.0,
       "reserved": 0.0,
@@ -24,8 +24,10 @@
       "session_id": "mixed-session-1",
       "unrealized_pnl": 0.0
     },
+    "lock_timeouts": 0,
+    "malformed_rejected": 0,
     "position_book": {
-      "as_of_ts": "2026-03-19T13:06:41.250811+00:00",
+      "as_of_ts": "2026-04-25T03:08:33.591470+00:00",
       "avg_cost_by_market": {
         "MKT-M-NO": 0.6,
         "MKT-M-YES": 0.4977777777777778

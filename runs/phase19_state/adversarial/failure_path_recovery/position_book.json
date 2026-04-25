@@ -1,0 +1,12 @@
+{
+  "as_of_ts": "2026-04-25T03:08:33.923925+00:00",
+  "avg_cost_by_market": {
+    "MKT-X": 0.5
+  },
+  "exposure_by_strategy": {
+    "strat-X": 1.0
+  },
+  "inventory_by_market": {
+    "MKT-X": 2.0
+  }
+}

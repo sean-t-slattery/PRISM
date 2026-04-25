@@ -1,0 +1,47 @@
+{
+  "reconciliation": {
+    "checked_at": "2026-04-25T03:08:33.966694+00:00",
+    "mismatch_count": 0,
+    "mismatches": [],
+    "status": "PASS",
+    "totals": {
+      "fills": 4,
+      "inventory_markets": 3,
+      "ledger_entries": 4,
+      "strategy_exposures": 2
+    }
+  },
+  "run": {
+    "applied_fills": 4,
+    "fills_total": 4,
+    "ledger": {
+      "as_of_ts": "2026-04-25T03:08:33.962712+00:00",
+      "cash": 999.466,
+      "realized_pnl": 0.0,
+      "reserved": 0.0,
+      "run_id": "phase19-adv-cross-market",
+      "session_id": "cm-session",
+      "unrealized_pnl": 0.0
+    },
+    "lock_timeouts": 0,
+    "malformed_rejected": 0,
+    "position_book": {
+      "as_of_ts": "2026-04-25T03:08:33.964528+00:00",
+      "avg_cost_by_market": {
+        "MKT-C-ALT": 0.41000000000000003,
+        "MKT-C-NO": 0.53,
+        "MKT-C-YES": 0.47
+      },
+      "exposure_by_strategy": {
+        "strat-C1": 3.4699999999999998,
+        "strat-C2": 2.87
+      },
+      "inventory_by_market": {
+        "MKT-C-ALT": 3.0,
+        "MKT-C-NO": -3.0,
+        "MKT-C-YES": 4.0
+      }
+    },
+    "skipped_duplicates": 0
+  }
+}

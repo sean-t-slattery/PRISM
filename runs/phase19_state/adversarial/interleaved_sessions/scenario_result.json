@@ -1,0 +1,102 @@
+{
+  "reconciliation": {
+    "checked_at": "2026-04-25T03:08:33.688526+00:00",
+    "mismatch_count": 0,
+    "mismatches": [],
+    "status": "PASS",
+    "totals": {
+      "fills": 4,
+      "inventory_markets": 1,
+      "ledger_entries": 4,
+      "strategy_exposures": 2
+    }
+  },
+  "runs": [
+    {
+      "applied_fills": 1,
+      "fills_total": 1,
+      "ledger": {
+        "as_of_ts": "2026-04-25T03:08:33.657972+00:00",
+        "cash": 998.797,
+        "realized_pnl": 0.0,
+        "reserved": 0.0,
+        "run_id": "phase19-adv-interleave",
+        "session_id": "alpha",
+        "unrealized_pnl": 0.0
+      },
+      "lock_timeouts": 0,
+      "malformed_rejected": 0,
+      "position_book": {
+        "as_of_ts": "2026-04-25T03:08:33.659743+00:00",
+        "avg_cost_by_market": {
+          "MKT-I": 0.4000000000000001
+        },
+        "exposure_by_strategy": {
+          "strat-I1": 1.2000000000000002
+        },
+        "inventory_by_market": {
+          "MKT-I": 3.0
+        }
+      },
+      "skipped_duplicates": 0
+    },
+    {
+      "applied_fills": 1,
+      "fills_total": 2,
+      "ledger": {
+        "as_of_ts": "2026-04-25T03:08:33.666671+00:00",
+        "cash": 999.3960000000001,
+        "realized_pnl": 0.0,
+        "reserved": 0.0,
+        "run_id": "phase19-adv-interleave",
+        "session_id": "alpha",
+        "unrealized_pnl": 0.0
+      },
+      "lock_timeouts": 0,
+      "malformed_rejected": 0,
+      "position_book": {
+        "as_of_ts": "2026-04-25T03:08:33.668409+00:00",
+        "avg_cost_by_market": {
+          "MKT-I": 0.45000000000000007
+        },
+        "exposure_by_strategy": {
+          "strat-I1": 1.2000000000000002,
+          "strat-I2": 0.6
+        },
+        "inventory_by_market": {
+          "MKT-I": 2.0
+        }
+      },
+      "skipped_duplicates": 0
+    },
+    {
+      "applied_fills": 2,
+      "fills_total": 4,
+      "ledger": {
+        "as_of_ts": "2026-04-25T03:08:33.684463+00:00",
+        "cash": 999.7120000000001,
+        "realized_pnl": 0.0,
+        "reserved": 0.0,
+        "run_id": "phase19-adv-interleave",
+        "session_id": "alpha",
+        "unrealized_pnl": 0.0
+      },
+      "lock_timeouts": 0,
+      "malformed_rejected": 0,
+      "position_book": {
+        "as_of_ts": "2026-04-25T03:08:33.686148+00:00",
+        "avg_cost_by_market": {
+          "MKT-I": 0.4833333333333334
+        },
+        "exposure_by_strategy": {
+          "strat-I1": 2.04,
+          "strat-I2": 1.7599999999999998
+        },
+        "inventory_by_market": {
+          "MKT-I": 2.0
+        }
+      },
+      "skipped_duplicates": 0
+    }
+  ]
+}

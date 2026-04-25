@@ -128,6 +128,7 @@ PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_EXP
 - Approval-packet completion is distinct from live authorization.
 - Current status / blockers / next tasks are tracked in [`docs/project-plan/STATUS_BOARD.md`](docs/project-plan/STATUS_BOARD.md).
 - Exact command-to-artifact verification rows are tracked in [`docs/project-plan/VERIFICATION_MATRIX.md`](docs/project-plan/VERIFICATION_MATRIX.md).
+- As of the 2026-04-24 truth-hardening slice, the active current-truth layer records fresh PASS results for the full Phase 19 state-hardening bundle, a freshly rerun authenticated production read-only proof, and a passing write-path authority audit. Those are verification claims, not authorization claims.
 
 
 # PRISM-KALSHI
@@ -186,6 +187,7 @@ python3 scripts/run_live_kalshi_prism_test.py --mock
 
 ## Remaining Work
 - Expand run-backed evidence depth across longer organic operation windows.
-- Strengthen multi-process contention and fault-injection validation for persistent state.
-- Continue closing residual risk caveats in final readiness packets.
+- Preserve fresh state-hardening evidence whenever the persistence path changes instead of relying on stale PASS language.
+- Continue collapsing residual historical packet sprawl so current truth stays concentrated in the board/matrix.
+- Before any broader trading-pipeline expansion, translate core PRISM theorem assumptions and guarantees into explicit pipeline contracts for signal eligibility, execution gating, risk throttles, monitoring invariants, and artifact requirements.
 - Maintain strict separation between paper-readiness evidence and live authorization semantics.

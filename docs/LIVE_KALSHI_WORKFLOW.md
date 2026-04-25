@@ -6,10 +6,15 @@ This repo includes a **mock-first** live workflow harness that validates PRISMâ€
 - **PRISM-kalshi**: live connectors/ingestion/live evaluation
 - **prism-director**: the **only** allowed bridge (router + schema validation + redaction + rate/size limits)
 
-## Current status / blockers
-For the current active objective, blockers, and next tasks, start with [`docs/project-plan/STATUS_BOARD.md`](project-plan/STATUS_BOARD.md).
+## Current status / truth surface
+For the current active objective, caveats, and next tasks, start with [`docs/project-plan/STATUS_BOARD.md`](project-plan/STATUS_BOARD.md).
 For exact command-to-artifact verification rows, use [`docs/project-plan/VERIFICATION_MATRIX.md`](project-plan/VERIFICATION_MATRIX.md).
-Those files are status / verification artifacts, not live-authorization signals.
+Those files are the active current-truth layer and are not live-authorization signals.
+
+As of the 2026-04-24 truth-hardening slice, that current-truth layer records:
+- fresh PASS results for the full four-command Phase 19 state-hardening bundle,
+- a freshly rerun authenticated production read-only proof via `scripts/kalshi/run_prod_read_only_verification.py`, and
+- a passing write-path authority audit after routing the legacy demo-write wrapper through the sanctioned PRISM-driven runner.
 
 ## Run (mock-first)
 
@@ -22,6 +27,14 @@ python3 scripts/run_live_kalshi_prism_test.py --markets DEMO1,DEMO2 --mock --bat
 ## Run (live, read-only)
 
 Live mode is **read-only** (market discovery + market data streaming only). It is **opt-in**.
+
+For current authenticated read-only provenance, the bounded proof command is:
+
+```bash
+python3 scripts/kalshi/run_prod_read_only_verification.py
+```
+
+That proof is narrower than the full workflow harness: it verifies authenticated production read-only account/market access and writes auditable artifacts under `runs/kalshi-prod-readonly-<timestamp>/kalshi_prod_read_only/`.
 
 Environment variables (no secrets committed):
 

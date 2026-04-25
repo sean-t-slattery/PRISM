@@ -1,0 +1,1 @@
+{"fee_usd": 0.002, "fill_id": "fx-key-1", "idempotency_key": "fx-key-1", "intent_id": "ok-1", "market_id": "MKT-X", "price": 0.5, "qty": 2, "run_id": "phase19-adv-failure-recovery", "session_id": "fx-1", "side": "BUY", "strategy_id": "strat-X", "ts": "2026-04-25T03:08:33.917218+00:00"}

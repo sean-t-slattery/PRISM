@@ -1,0 +1,100 @@
+{
+  "reconciliation": {
+    "checked_at": "2026-04-25T03:08:33.912953+00:00",
+    "mismatch_count": 0,
+    "mismatches": [],
+    "status": "PASS",
+    "totals": {
+      "fills": 3,
+      "inventory_markets": 1,
+      "ledger_entries": 6,
+      "strategy_exposures": 1
+    }
+  },
+  "steps": [
+    {
+      "applied_fills": 1,
+      "fills_total": 1,
+      "ledger": {
+        "as_of_ts": "2026-04-25T03:08:33.876667+00:00",
+        "cash": 999.298,
+        "realized_pnl": 0.0,
+        "reserved": 0.0,
+        "run_id": "phase19-adv-restart-mark",
+        "session_id": "rm-session-0",
+        "unrealized_pnl": 0.0
+      },
+      "lock_timeouts": 0,
+      "malformed_rejected": 0,
+      "position_book": {
+        "as_of_ts": "2026-04-25T03:08:33.878666+00:00",
+        "avg_cost_by_market": {
+          "MKT-R": 0.35
+        },
+        "exposure_by_strategy": {
+          "strat-R": 0.7
+        },
+        "inventory_by_market": {
+          "MKT-R": 2.0
+        }
+      },
+      "skipped_duplicates": 0
+    },
+    {
+      "applied_fills": 1,
+      "fills_total": 2,
+      "ledger": {
+        "as_of_ts": "2026-04-25T03:08:33.891892+00:00",
+        "cash": 998.215,
+        "realized_pnl": 0.0,
+        "reserved": 0.0,
+        "run_id": "phase19-adv-restart-mark",
+        "session_id": "rm-session-0",
+        "unrealized_pnl": 0.05
+      },
+      "lock_timeouts": 0,
+      "malformed_rejected": 0,
+      "position_book": {
+        "as_of_ts": "2026-04-25T03:08:33.894140+00:00",
+        "avg_cost_by_market": {
+          "MKT-R": 0.356
+        },
+        "exposure_by_strategy": {
+          "strat-R": 1.78
+        },
+        "inventory_by_market": {
+          "MKT-R": 5.0
+        }
+      },
+      "skipped_duplicates": 0
+    },
+    {
+      "applied_fills": 1,
+      "fills_total": 3,
+      "ledger": {
+        "as_of_ts": "2026-04-25T03:08:33.905285+00:00",
+        "cash": 996.731,
+        "realized_pnl": 0.0,
+        "reserved": 0.0,
+        "run_id": "phase19-adv-restart-mark",
+        "session_id": "rm-session-0",
+        "unrealized_pnl": 0.15000000000000002
+      },
+      "lock_timeouts": 0,
+      "malformed_rejected": 0,
+      "position_book": {
+        "as_of_ts": "2026-04-25T03:08:33.907034+00:00",
+        "avg_cost_by_market": {
+          "MKT-R": 0.3622222222222222
+        },
+        "exposure_by_strategy": {
+          "strat-R": 3.26
+        },
+        "inventory_by_market": {
+          "MKT-R": 9.0
+        }
+      },
+      "skipped_duplicates": 0
+    }
+  ]
+}

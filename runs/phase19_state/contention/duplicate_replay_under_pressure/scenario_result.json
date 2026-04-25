@@ -5,7 +5,7 @@
     "reconciliation_pass": true
   },
   "ledger_summary": {
-    "as_of_ts": "2026-03-19T18:22:33.691268+00:00",
+    "as_of_ts": "2026-04-25T03:08:35.183499+00:00",
     "cash": 998.7539999999999,
     "realized_pnl": 0.0,
     "reserved": 0.0,
@@ -14,7 +14,7 @@
     "unrealized_pnl": 0.0
   },
   "reconciliation": {
-    "checked_at": "2026-03-19T18:22:33.697550+00:00",
+    "checked_at": "2026-04-25T03:08:35.190401+00:00",
     "mismatch_count": 0,
     "mismatches": [],
     "status": "PASS",
@@ -41,7 +41,7 @@
         "applied_fills": 2,
         "fills_total": 2,
         "ledger": {
-          "as_of_ts": "2026-03-19T18:22:33.671558+00:00",
+          "as_of_ts": "2026-04-25T03:08:35.173041+00:00",
           "cash": 999.747,
           "realized_pnl": 0.0,
           "reserved": 0.0,
@@ -52,7 +52,7 @@
         "lock_timeouts": 0,
         "malformed_rejected": 0,
         "position_book": {
-          "as_of_ts": "2026-03-19T18:22:33.673700+00:00",
+          "as_of_ts": "2026-04-25T03:08:35.174805+00:00",
           "avg_cost_by_market": {
             "MKT-C": 0.4633333333333333
           },
@@ -73,7 +73,7 @@
         "applied_fills": 1,
         "fills_total": 3,
         "ledger": {
-          "as_of_ts": "2026-03-19T18:22:33.691268+00:00",
+          "as_of_ts": "2026-04-25T03:08:35.183499+00:00",
           "cash": 998.7539999999999,
           "realized_pnl": 0.0,
           "reserved": 0.0,
@@ -84,7 +84,7 @@
         "lock_timeouts": 0,
         "malformed_rejected": 0,
         "position_book": {
-          "as_of_ts": "2026-03-19T18:22:33.693064+00:00",
+          "as_of_ts": "2026-04-25T03:08:35.185287+00:00",
           "avg_cost_by_market": {
             "MKT-C": 0.4633333333333333,
             "MKT-D": 0.33

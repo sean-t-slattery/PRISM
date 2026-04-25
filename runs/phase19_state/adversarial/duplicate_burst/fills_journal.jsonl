@@ -1,0 +1,1 @@
+{"fee_usd": 0.005, "fill_id": "dup-key-1", "idempotency_key": "dup-key-1", "intent_id": "intent-dupe-burst", "market_id": "MKT-A", "price": 0.41, "qty": 5, "run_id": "phase19-adv-dupe-burst", "session_id": "sess-1", "side": "BUY", "strategy_id": "strat-A", "ts": "2026-04-25T03:08:33.637021+00:00"}
