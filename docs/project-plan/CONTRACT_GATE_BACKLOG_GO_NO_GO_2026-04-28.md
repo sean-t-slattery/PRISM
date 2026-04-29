@@ -1,0 +1,63 @@
+# Contract-Gate Backlog and Go/No-Go Checkpoint — 2026-04-28
+
+## Status
+`NO_GO_FOR_BROADER_IMPLEMENTATION / PAPER_MODE_ONLY / NON_AUTHORIZING`
+
+This backlog converts `PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md` into the next bounded actions that block any broader paper-mode contract implementation.
+
+It is docs/ledger/backlog only. It does **not** add credentials, live reads/writes, execution runners, alternate write paths, or any claim that DOG provides PRISM validation.
+
+## Go/no-go checkpoint
+
+| Scope | Decision | Reason |
+|---|---|---|
+| Broader paper-mode contract implementation | **NO-GO** | The five theorem-to-contract classes are still missing or exploratory; no complete command-backed contract bundle exists. |
+| PRISM-only contract artifact slices | **GO, bounded** | PRISM may add one missing/exploratory contract artifact plus negative tests at a time, while preserving the current no-live/no-write authority boundary. |
+| DOG-dependent implementation work | **BLOCKED** | DOG×PRISM is `STOP_OR_REFINE`; DOG remains blocked unless it beats or materially improves over reciprocal-only without increasing false-pass risk, auditability loss, or lineage ambiguity. |
+| External/live/user-authorized expansion | **NO-GO** | No request in this slice grants credentials, live reads/writes, order placement, or production execution authority. |
+
+## DOG checkpoint
+DOG×PRISM remains a useful paper stress test, not validation and not live authorization.
+
+Current DOG result: **STOP_OR_REFINE**. Reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation. Therefore every DOG-dependent backlog item below is blocked unless the next DOG evidence package satisfies all of these:
+1. beats or materially improves over reciprocal-only on PRISM-relevant contract quality;
+2. does not increase false-pass risk;
+3. does not increase auditability reconstruction loss or lineage ambiguity;
+4. remains paper/mock-only unless a separate explicit authority decision exists.
+
+## Backlog
+
+| ID | Blocking obligation | Gate class(es) | Owner lane | Current state | Verification requirement | Entry / unblock condition |
+|---|---|---|---|---|---|---|
+| B1 | Define `signal_eligibility_contract.json` or equivalent table-backed artifact with posterior schema, provenance, freshness/calibration, abstention, and theorem-assumption pass/fail fields. | Signal eligibility | PRISM-only | missing | Add artifact plus tests/fixture rows for valid posterior, stale posterior, missing provenance, low confidence, contradictory evidence, and invalid theorem assumptions. | Artifact exists; negative cases fail closed; `STATUS_BOARD.md` and `VERIFICATION_MATRIX.md` cite command-backed evidence. |
+| B2 | Map theorem assumptions into explicit signal eligibility checks rather than prose-only claims. | Signal eligibility, artifact requirements | PRISM-only | missing | Command or static check proves every promoted theorem assumption has a named field, pass/fail value, and artifact location. | No promoted theorem claim can enter a signal without a mapped eligibility field. |
+| B3 | Define paper-mode execution-gating contract for sanctioned path, `decision_artifact_id`, approval/default-off semantics, and negative cases. | Execution gating | PRISM-only | exploratory | Existing `tests.test_prism_execution_bypass_audit` must keep passing; add paper-mode negative tests for missing artifact id, missing approval, default-off mode, no-trade skip, and live-write request rejection. | Contract artifact exists and no new `create_order` callsites or execution runners appear. |
+| B4 | Define paper-mode risk throttle contract and machine-readable throttle config. | Risk throttles | PRISM-only | missing | Add tests/fixtures for max notional, size, market-count, concentration, drawdown, stale-data safe stop, confidence-to-position limits, and manual reset. | Throttle config and tests exist; failures are artifact-backed and non-live. |
+| B5 | Choose paper-mode risk-throttle numeric defaults where repo policy cannot infer safe values. | Risk throttles | external/user decision | missing | Record explicit paper-mode values or a decision to use conservative fixture-only placeholders. | User/chairman decision captured before claiming the risk-throttle row satisfied. |
+| B6 | Define monitoring invariant contract for heartbeat/freshness, reconciliation, feed contradiction, alert thresholds, safe-stop transitions, and degraded/blocked/unauthorized labels. | Monitoring invariants | PRISM-only | exploratory | Add schema plus tests/fixtures for stale heartbeat, reconciliation mismatch, contradictory feed, degraded runtime, blocked runtime, unauthorized runtime, alert threshold, and safe-stop disposition. | Monitoring invariant artifact exists and command-backed tests distinguish all required labels. |
+| B7 | Define implementation-facing artifact manifest schema tying posterior, decision, paper execution, hashes, retention, current-truth updates, and stale-claim demotion. | Artifact requirements | PRISM-only | exploratory | Add schema/static check proving deterministic artifact IDs, linkage fields, hash expectations, retention fields, and update path to `STATUS_BOARD.md` / `VERIFICATION_MATRIX.md`. | Manifest schema exists; at least one paper-mode fixture validates end-to-end lineage. |
+| B8 | Create a full paper-mode contract bundle runner/check that evaluates the five gate classes together without credentials or live writes. | All five | PRISM-only | blocked by B1-B7 | Command must run in an environment with Kalshi credentials unset and produce a pass/fail bundle artifact. Write audit and `create_order` grep must remain unchanged. | B1-B7 have artifacts/tests; bundle runner is read/mock-only and non-execution-authorizing. |
+| B9 | Provide any DOG-side replacement/improvement evidence for PRISM-facing contract quality. | Signal eligibility, monitoring invariants, artifact requirements | DOG-research | blocked | DOG evidence must compare against reciprocal-only and show better or materially improved contract quality without higher false-pass risk, auditability loss, or lineage ambiguity. | Block remains until DOG beats/materially improves over reciprocal-only under the PRISM contract scorecard. |
+| B10 | Decide whether DOG×PRISM should continue after STOP_OR_REFINE or be deferred while PRISM-only contract artifacts are built. | Cross-collaboration planning | external/user decision | exploratory | Record explicit decision in current truth if DOG work continues; otherwise mark DOG lane deferred. | User/chairman chooses continue-vs-defer after reviewing STOP_OR_REFINE and this backlog. |
+| B11 | Defer any live/write, credentialed, or production execution expansion. | Execution gating, authorization boundary | defer | deferred | No verification beyond preserving absence of new live/write paths in this slice. | Only an explicit future authorization can move this out of defer; this backlog cannot. |
+
+## Recommended next bounded slice
+Start with **B1: signal eligibility contract artifact**.
+
+Reason: it is PRISM-only, missing, non-live, and upstream of execution/risk/monitoring claims. It can be implemented with fixtures and negative tests without touching credentials, live reads/writes, or execution runners.
+
+Minimum verification for the next slice remains:
+```bash
+env -u KALSHI_PRIVATE_KEY_PATH \
+    -u KALSHI_KEY_ID \
+    -u KALSHI_KEY_SECRET \
+    -u KALSHI_BEARER_TOKEN \
+    python3 -m unittest -q tests.test_prism_execution_bypass_audit
+
+grep -RIn "create_order(" scripts src tests --include='*.py' | grep -v archive
+
+git diff --check
+```
+
+## Current conclusion
+The contract-gate path is now actionable but remains **NO-GO** for any broader paper-mode implementation until the missing/exploratory backlog items are converted into command-backed artifacts. DOG-dependent work is blocked under the reciprocal-only standard from STOP_OR_REFINE.

@@ -3,7 +3,7 @@
 ## Status
 `LEDGER_DEFINED / PAPER_MODE_ONLY / NON_AUTHORIZING`
 
-This ledger turns `THEOREM_TO_CONTRACT_GATE.md` into a compact implementation-readiness checklist for any broader paper-mode trading-pipeline or DOG-facing contract implementation.
+This ledger turns `THEOREM_TO_CONTRACT_GATE.md` into a compact implementation-readiness checklist for any broader paper-mode trading-pipeline or DOG-facing contract implementation. The owner-laned next-action backlog and go/no-go checkpoint is `docs/project-plan/CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`.
 
 It does **not** authorize credentials, live reads/writes, order placement, execution-runner expansion, alternate write paths, or production readiness claims.
 
@@ -52,4 +52,4 @@ git diff --check
 A row may move to `satisfied` only when the required artifact exists, its negative cases are command-backed, and the active truth layer references the verification evidence.
 
 ## Current conclusion
-PRISM has a clear paper-mode contract implementation map, but the broader contract implementation is **not yet satisfied**. DOG×PRISM remains a useful exploratory paper stress path after STOP_OR_REFINE, not validation and not live authorization.
+PRISM has a clear paper-mode contract implementation map, but the broader contract implementation is **not yet satisfied**. The active next-action backlog is `CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`. DOG×PRISM remains a useful exploratory paper stress path after STOP_OR_REFINE, not validation and not live authorization.
