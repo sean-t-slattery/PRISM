@@ -151,7 +151,12 @@ Stop immediately if:
 - transform outputs obscure PRISM obligations or lineage;
 - the work starts making production-readiness claims.
 
-## Current PRISM-side status
-`PLAN_DEFINED / PAPER_MOCK_ONLY / NOT IMPLEMENTED`.
+## Result ingestion
+DOG's companion mock evaluation is now ingested in PRISM current truth at `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`.
 
-This plan defines the PRISM-side contract stress target and trace families. It does not yet implement trace generation, does not evaluate DOG transforms, and does not satisfy the full theorem-to-contract gate for any concrete DOG-facing interface.
+Result: **STOP_OR_REFINE**. Reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation. Current REST is not validated for PRISM live use.
+
+## Current PRISM-side status
+`CLOSED_AS_STOP_OR_REFINE / PAPER_MOCK_ONLY / NON_AUTHORIZING`.
+
+This plan defined the PRISM-side contract stress target and trace families. DOG produced a paper/mock evaluation, but the result does not satisfy the full theorem-to-contract gate for any concrete DOG-facing interface. Future DOG×PRISM work must remain exploratory/paper-only unless a concrete interface maps and verifies all five PRISM contract classes without widening live/write authority.

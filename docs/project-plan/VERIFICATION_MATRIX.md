@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-04-24 (truth-hardening: fresh Phase 19 adjudication, write-path routing, and production read-only provenance)_
+_Last updated: 2026-04-28 (DOG×PRISM STOP_OR_REFINE ingestion and write-path audit refresh)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -25,6 +25,7 @@ It is a verification index, **not** a live-authorization packet.
 | Safety-stop semantics | **PASS** | The fixture-backed reliability monitor demo emitted a `SAFE_STOP` decision that disables strategy output and requires manual reset in the last recorded verification run. |
 | Phase 19 persistence / contention harness surface | **PASS** | Fresh baseline, validation, adversarial, and multiprocess contention harnesses all pass with zero reconciliation mismatches in the recorded 2026-04-24 run set. |
 | Write-path authority narrowness audit | **PASS** | The audit now finds no unexpected write-capable entrypoints outside the sanctioned PRISM validation runner and connector implementation. |
+| DOG×PRISM mock-result ingestion | **PASS** | DOG's paper/mock result is ingested as STOP_OR_REFINE: reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation; no live/write authority is widened. |
 
 ## Verification rows
 
@@ -177,8 +178,42 @@ It is a verification index, **not** a live-authorization packet.
   ```
 - **Expected evidence:** unittest exits `0` and reports no unexpected write-capable call sites.
 - **Pass rule:** no offenders are reported.
-- **Current status:** **PASS** — freshly rerun on 2026-04-24 (`Ran 1 test ... OK`). The prior offending script, `scripts/kalshi/run_demo_write_validation.py`, now routes to `scripts/run_prism_driven_demo_validation.py` instead of providing an independent write surface.
+- **Current status:** **PASS** — freshly rerun on 2026-04-28 (`Ran 1 test in 0.933s`, `OK`). The prior offending script, `scripts/kalshi/run_demo_write_validation.py`, now routes to `scripts/run_prism_driven_demo_validation.py` instead of providing an independent write surface.
 - **Boundary / caveat:** this audit is intentionally narrow. It proves repo-level write-path discipline against the current regex-defined surface; it does not grant broader execution authority.
+
+### 8) DOG×PRISM mock-result ingestion
+- **Claim surface:** DOG's PRISM contract mock result has been ingested into PRISM current truth without converting exploratory evidence into authorization.
+- **Command:**
+  ```bash
+  python3 - <<'PY'
+  import json, pathlib
+  p = pathlib.Path('/repo/dog/Differential-Operator-Geometry/experiments/results/prism_contract_mock_metrics.json')
+  data = json.loads(p.read_text())
+  rest = data['methods']['rest']
+  recip = data['methods']['reciprocal_only']
+  score = data['scorecard']
+  assert data['mode'] == 'paper_mock_only'
+  assert score['decision'] == 'STOP_OR_REFINE'
+  assert score['reciprocal_only_remains_enough'] is True
+  assert recip['contract_classification_error'] == rest['contract_classification_error']
+  assert recip['false_pass_rate'] == rest['false_pass_rate']
+  assert recip['runtime_ms_mean'] < rest['runtime_ms_mean']
+  assert recip['stability'] < rest['stability']
+  print({
+      'decision': score['decision'],
+      'rest_contract_error': rest['contract_classification_error'],
+      'reciprocal_contract_error': recip['contract_classification_error'],
+      'rest_false_pass': rest['false_pass_rate'],
+      'reciprocal_false_pass': recip['false_pass_rate'],
+      'reciprocal_faster': recip['runtime_ms_mean'] < rest['runtime_ms_mean'],
+      'reciprocal_more_stable': recip['stability'] < rest['stability'],
+  })
+  PY
+  ```
+- **Expected evidence:** printed dictionary showing `decision: STOP_OR_REFINE`, equal REST/reciprocal contract error and false-pass rates, and `reciprocal_faster: True`, `reciprocal_more_stable: True`.
+- **Pass rule:** assertions pass; the PRISM status board, theorem-to-contract gate, and PRISM-side DOG×PRISM note all preserve paper/mock-only, non-authorizing language.
+- **Current status:** **PASS** — verified on 2026-04-28 during PRISM ingestion of DOG's `prism_contract_mock_metrics.json`.
+- **Boundary / caveat:** this is DOG-owned simulated evidence reviewed from PRISM. It does not validate REST, DOG, or PRISM for live use and does not satisfy the theorem-to-contract gate for a production interface.
 
 ## Persistence / restart / contention control surface
 The dedicated Phase 19 checklist remains the place to keep this verification surface fresh:
@@ -190,4 +225,4 @@ The dedicated Phase 19 checklist remains the place to keep this verification sur
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact artifact anchors and execution notes.
 
 ## Strongest current conclusion
-The repo now has a compact current verification surface backed by fresh command outputs for the three formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, and write-path authority narrowness. That materially improves honesty and reproducibility, but it still does **not** authorize live trading or justify broad pipeline expansion without the future theorem-to-contract gate.
+The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, and DOG×PRISM paper/mock result ingestion. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, or justify broad pipeline expansion without satisfying the theorem-to-contract gate.

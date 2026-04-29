@@ -75,6 +75,6 @@ DOG/PRISM cross-collab can proceed only in one of two modes:
 - **Contracted mode:** each DOG-facing signal/execution/risk/monitor/artifact interface satisfies the five contract classes above and is referenced from the active truth layer.
 
 ## Current status
-`DEFINED / PAPER-MOCK SPIKE PLANNED / NOT YET SATISFIED`.
+`DEFINED / DOG×PRISM STOP_OR_REFINE / NOT YET SATISFIED`.
 
-The gate is drafted, and the first approved DOG×PRISM paper/mock-only spike plan is captured in `docs/project-plan/DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`. That plan defines simulated PRISM trace families and mapping expectations, but no broader trading pipeline or DOG/PRISM integration has yet mapped and verified a concrete interface through all five contract classes. Until that mapping exists and is verified, broader collaboration remains exploratory/paper-only.
+The gate is drafted, and the first approved DOG×PRISM paper/mock-only spike is closed in PRISM current truth as STOP_OR_REFINE via `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`. DOG's mock result did not justify promoting current REST: reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation. No broader trading pipeline or DOG/PRISM integration has yet mapped and verified a concrete interface through all five contract classes. Until that mapping exists and is verified, broader collaboration remains exploratory/paper-only and non-authorizing.
