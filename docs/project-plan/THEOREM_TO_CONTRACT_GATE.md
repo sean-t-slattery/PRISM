@@ -5,7 +5,7 @@ _Last updated: 2026-04-28_
 ## Purpose
 Before PRISM expands into a broader trading pipeline or DOG/PRISM cross-collaboration work, core PRISM theorem assumptions and guarantees must be translated into explicit operational contracts.
 
-This gate is non-authorizing. Passing or drafting this document does **not** grant live-trading permission, does **not** widen write authority, and does **not** relax the current paper-only / explicit-approval boundary.
+This gate is non-authorizing. Passing or drafting this document does **not** grant live-trading permission, does **not** widen write authority, and does **not** relax the current paper-only / explicit-approval boundary. The implementation-readiness ledger is tracked at `docs/project-plan/PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`.
 
 ## Gate rule
 No broader trading-pipeline work may claim PRISM authority unless it maps each promoted model/theorem claim to all five contract classes below:
@@ -77,4 +77,4 @@ DOG/PRISM cross-collab can proceed only in one of two modes:
 ## Current status
 `DEFINED / DOG×PRISM STOP_OR_REFINE / NOT YET SATISFIED`.
 
-The gate is drafted, and the first approved DOG×PRISM paper/mock-only spike is closed in PRISM current truth as STOP_OR_REFINE via `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`. DOG's mock result did not justify promoting current REST: reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation. No broader trading pipeline or DOG/PRISM integration has yet mapped and verified a concrete interface through all five contract classes. Until that mapping exists and is verified, broader collaboration remains exploratory/paper-only and non-authorizing.
+The gate is drafted, and the first approved DOG×PRISM paper/mock-only spike is closed in PRISM current truth as STOP_OR_REFINE via `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`. DOG's mock result did not justify promoting current REST: reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation. The paper-mode readiness ledger at `docs/project-plan/PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md` currently marks the five contract classes as missing or exploratory; no broader trading pipeline or DOG/PRISM integration has yet mapped and verified a concrete interface through all five contract classes. Until that mapping exists and is verified, broader collaboration remains exploratory/paper-only and non-authorizing.

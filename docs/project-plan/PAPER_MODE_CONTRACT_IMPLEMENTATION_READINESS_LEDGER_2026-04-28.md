@@ -1,0 +1,55 @@
+# Paper-Mode Contract Implementation Readiness Ledger — 2026-04-28
+
+## Status
+`LEDGER_DEFINED / PAPER_MODE_ONLY / NON_AUTHORIZING`
+
+This ledger turns `THEOREM_TO_CONTRACT_GATE.md` into a compact implementation-readiness checklist for any broader paper-mode trading-pipeline or DOG-facing contract implementation.
+
+It does **not** authorize credentials, live reads/writes, order placement, execution-runner expansion, alternate write paths, or production readiness claims.
+
+## DOG×PRISM result ingested
+DOG×PRISM is currently **STOP_OR_REFINE**.
+
+Source anchors:
+- PRISM ingestion note: `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`
+- DOG result note: `/repo/dog/Differential-Operator-Geometry/docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_2026-04-28.md`
+- DOG metrics artifact: `/repo/dog/Differential-Operator-Geometry/experiments/results/prism_contract_mock_metrics.json`
+
+Interpretation:
+- useful paper stress test: **yes**;
+- validation of current REST for PRISM live use: **no**;
+- live/write authorization: **no**;
+- contract-gate satisfaction for a DOG-facing implementation: **no**.
+
+Reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation. Any next DOG×PRISM paper-mode contract implementation must beat reciprocal-only without worse false-pass risk, auditability loss, or lineage ambiguity.
+
+## Readiness ledger
+
+| Gate class | Required artifact | Current status | Verification command / evidence | Next entry condition |
+|---|---|---|---|---|
+| Signal eligibility | `signal_eligibility_contract.json` or equivalent doc row with explicit posterior schema, provenance, calibration/freshness, abstention, and theorem-assumption pass/fail fields. | missing | Evidence exists only as requirements in `THEOREM_TO_CONTRACT_GATE.md` and mock trace families in `DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`; no concrete contract artifact or command-backed validation exists for a broader paper-mode implementation. | Add a machine-readable or table-backed signal eligibility contract, then add negative tests for stale posterior, missing provenance, low confidence, contradiction, and invalid theorem-assumption states. |
+| Execution gating | `execution_gating_contract.json` or equivalent verification row proving one sanctioned execution path, `decision_artifact_id` linkage, explicit approval/default-off semantics, and fail-closed negative tests. | exploratory | Existing narrow authority evidence: `env -u KALSHI_PRIVATE_KEY_PATH -u KALSHI_KEY_ID -u KALSHI_KEY_SECRET -u KALSHI_BEARER_TOKEN python3 -m unittest -q tests.test_prism_execution_bypass_audit` passes; `grep -RIn "create_order(" scripts src tests --include='*.py' \| grep -v archive` shows only sanctioned runner, connector implementation, and tests. This proves narrowness, not a full broader paper-mode contract implementation. | Define the paper-mode execution-gating contract and add tests proving missing `decision_artifact_id`, missing approval token, default-off mode, and live-write requests fail closed without adding any new write-capable callsite. |
+| Risk throttles | `risk_throttle_contract.json` or equivalent machine-readable throttle config plus test/run artifacts for max notional, size, market count, concentration, drawdown, stale-data stop, confidence-to-position, and manual reset behavior. | missing | Existing safety-stop evidence in `VERIFICATION_MATRIX.md` is fixture-backed and useful context, but there is no full paper-mode risk-throttle contract tying theorem confidence bounds to operational position limits for a broader implementation. | Add a throttle config and paper-mode tests for notional/size/concentration breach, drawdown breach, stale feed safe-stop, confidence-to-position limits, and manual reset. |
+| Monitoring invariants | `monitoring_invariant_contract.json` or equivalent artifact/test row for heartbeat/freshness, reconciliation, feed contradiction, alert thresholds, safe-stop transitions, and degraded/blocked/unauthorized labels. | exploratory | Phase 19 and Phase 20 evidence in `VERIFICATION_MATRIX.md` proves current fixture/state-hardening surfaces, but no broader paper-mode monitoring-invariant contract maps all required labels and failure dispositions for a new implementation. | Add monitoring invariant schema and tests for stale heartbeat, reconciliation mismatch, contradictory feed, degraded runtime, blocked runtime, unauthorized runtime, alert threshold, and safe-stop disposition. |
+| Artifact requirements | `artifact_requirement_contract.json` or equivalent manifest schema linking posterior, decision, execution/paper execution, hashes, retention, current-truth updates, and stale-claim demotion. | exploratory | Current artifact discipline exists through `VERIFICATION_MATRIX.md`, `STATUS_BOARD.md`, and `HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`; DOG mock ingestion is recorded, but no single implementation-facing manifest schema ties all required paper-mode contract artifacts together. | Add an implementation manifest schema and verification row proving deterministic artifact IDs, posterior/decision/paper-execution linkage, hash integrity, retention expectations, and update path back to `STATUS_BOARD.md` / `VERIFICATION_MATRIX.md`. |
+
+## Entry rule for next implementation slice
+A next paper-mode contract implementation may start only if it remains non-live and adds artifacts/tests for at least one missing or exploratory row without weakening the authority boundary.
+
+Minimum required checks for any such slice:
+```bash
+env -u KALSHI_PRIVATE_KEY_PATH \
+    -u KALSHI_KEY_ID \
+    -u KALSHI_KEY_SECRET \
+    -u KALSHI_BEARER_TOKEN \
+    python3 -m unittest -q tests.test_prism_execution_bypass_audit
+
+grep -RIn "create_order(" scripts src tests --include='*.py' | grep -v archive
+
+git diff --check
+```
+
+A row may move to `satisfied` only when the required artifact exists, its negative cases are command-backed, and the active truth layer references the verification evidence.
+
+## Current conclusion
+PRISM has a clear paper-mode contract implementation map, but the broader contract implementation is **not yet satisfied**. DOG×PRISM remains a useful exploratory paper stress path after STOP_OR_REFINE, not validation and not live authorization.

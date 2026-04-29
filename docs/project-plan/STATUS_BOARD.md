@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Status Board
 
-_Last updated: 2026-04-28 (DOG×PRISM STOP_OR_REFINE mock result ingested)_
+_Last updated: 2026-04-28 (paper-mode contract readiness ledger added)_
 
 ## Purpose
 This file is the current source of record for:
@@ -31,6 +31,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 - The future trading-pipeline theorem-to-contract gate is now drafted at `docs/project-plan/THEOREM_TO_CONTRACT_GATE.md`; it is a required mapping gate, not authorization to widen live/write scope.
 - The approved DOG×PRISM architecture spike is now defined at `docs/project-plan/DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md` as paper/mock-only trace work against DOG's post-PIVOT baseline context.
 - DOG's PRISM contract mock result has been ingested at `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`: **STOP_OR_REFINE**. Reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation; current REST is **not** validated for PRISM live use.
+- The paper-mode contract implementation readiness ledger is now defined at `docs/project-plan/PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`; it marks the five theorem-to-contract gate classes as missing or exploratory, with no broader implementation row satisfied yet.
 - The repo remains under explicit approval and paper-only governance semantics. Passing verification commands do **not** constitute live-trading authorization.
 
 ## Current truth surfaces / evidence anchors
@@ -43,6 +44,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 | Theorem-to-contract gate | [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md) | Required mapping classes before broader trading-pipeline / DOG-facing PRISM authority claims | Live/write authorization or satisfied integration proof by itself |
 | DOG×PRISM architecture spike plan | [`./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`](./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md) | Paper/mock-only trace families and joint baseline protocol for DOG post-PIVOT stress work | Production use, live/write authority, or a satisfied contract gate |
 | DOG×PRISM mock evaluation note | [`./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`](./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md) | PRISM-side ingestion of DOG's STOP_OR_REFINE paper/mock result | REST validation, production use, live/write authority, or a satisfied contract gate |
+| Paper-mode contract readiness ledger | [`./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`](./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md) | Compact missing/exploratory/satisfied ledger for the five theorem-to-contract gate classes | Authorization, implementation completion, or validation of DOG/REST for live use |
 | Follow-up validation packet | [`../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md`](../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md) | Conservative follow-up validation context for the PRISM-authoritative path | Superseding this status board as current truth |
 | Fail-closed evidence | [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md) | Negative-path enforcement for missing posterior / artifact id / auth | State-hardening or live account provenance by itself |
 | Workflow reference | [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md) | Current mock-first / read-only workflow usage surface | Final readiness adjudication |
@@ -53,6 +55,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 3. **Authorization boundary:** nothing in this board, the verification matrix, or linked packets constitutes live-trading permission.
 4. **Future trading-pipeline gate:** when PRISM work expands into a broader trading pipeline, core PRISM theorem assumptions and guarantees must first be translated into explicit trading-pipeline contracts for signal eligibility, execution gating, risk throttles, monitoring invariants, and artifact requirements. No later expansion may bypass that mapping.
 5. **DOG×PRISM result caveat:** the current DOG×PRISM result is STOP_OR_REFINE in paper/mock mode. It keeps collaboration exploratory and does not validate current REST or any DOG transform for PRISM live use.
+6. **Contract implementation caveat:** the readiness ledger is a map, not an implementation. Signal eligibility and risk throttles are still missing; execution gating, monitoring invariants, and artifact requirements remain exploratory for broader paper-mode implementation purposes.
 
 ## Next 5 tasks
 | Priority | Task | Intended output |
@@ -61,7 +64,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 | 2 | Preserve Phase 19 freshness after any persistence-path change by rerunning the full four-command bundle | Reproducible, current state-hardening evidence instead of stale claims |
 | 3 | Keep the demo-write surface narrow by retaining routing through `scripts/run_prism_driven_demo_validation.py` or retiring the legacy wrapper entirely | No stray independent write-capable entrypoints |
 | 4 | Expand authenticated verification only through bounded read-only or already-governed paths | Fresh provenance without widening risk |
-| 5 | If DOG×PRISM continues, require a next paper/mock contract implementation to beat reciprocal-only without worse false-pass risk, auditability loss, or lineage ambiguity | STOP_OR_REFINE remains the current DOG×PRISM decision until stronger evidence exists |
+| 5 | Convert one missing/exploratory row in `PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md` into a command-backed paper-mode contract artifact without widening authority | First satisfied theorem-to-contract implementation row, still non-live and paper-only |
 
 ## Where to look first
 - Current truth source: [`./STATUS_BOARD.md`](./STATUS_BOARD.md)
@@ -71,6 +74,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 - Future expansion gate: [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md)
 - DOG×PRISM paper/mock spike plan: [`./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`](./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md)
 - DOG×PRISM mock evaluation note: [`./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`](./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md)
+- Paper-mode contract readiness ledger: [`./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`](./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md)
 - Current workflow surface: [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md)
 - Current read-only provenance note: [`../../PRODUCTION_READ_ONLY_VERIFICATION.md`](../../PRODUCTION_READ_ONLY_VERIFICATION.md)
 - Fail-closed evidence: [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md)
