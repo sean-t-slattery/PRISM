@@ -29,6 +29,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 - The write-path authority audit now passes after routing the legacy `scripts/kalshi/run_demo_write_validation.py` entrypoint through the sanctioned PRISM-driven runner instead of leaving it as an independent write surface.
 - Historical packets that preserved old missing-auth, remote-push, file-permission, and write-path-audit blocker language have now been explicitly demoted by `docs/project-plan/HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`; they remain chronology only and do not override this board or the verification matrix.
 - The future trading-pipeline theorem-to-contract gate is now drafted at `docs/project-plan/THEOREM_TO_CONTRACT_GATE.md`; it is a required mapping gate, not authorization to widen live/write scope.
+- The approved DOG×PRISM architecture spike is now defined at `docs/project-plan/DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md` as paper/mock-only trace work against DOG's post-PIVOT baseline context.
 - The repo remains under explicit approval and paper-only governance semantics. Passing verification commands do **not** constitute live-trading authorization.
 
 ## Current truth surfaces / evidence anchors
@@ -39,6 +40,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 | Persistence / contention checklist | [`./PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) | Current Phase 19 state-hardening command set and artifact anchors | Distributed-storage proof across hosts |
 | Historical packet supersession | [`./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`](./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md) | Demotion of specific old blocker packets to historical-only status | Replacing this board or the verification matrix |
 | Theorem-to-contract gate | [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md) | Required mapping classes before broader trading-pipeline / DOG-facing PRISM authority claims | Live/write authorization or satisfied integration proof by itself |
+| DOG×PRISM architecture spike plan | [`./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`](./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md) | Paper/mock-only trace families and joint baseline protocol for DOG post-PIVOT stress work | Production use, live/write authority, or a satisfied contract gate |
 | Follow-up validation packet | [`../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md`](../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md) | Conservative follow-up validation context for the PRISM-authoritative path | Superseding this status board as current truth |
 | Fail-closed evidence | [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md) | Negative-path enforcement for missing posterior / artifact id / auth | State-hardening or live account provenance by itself |
 | Workflow reference | [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md) | Current mock-first / read-only workflow usage surface | Final readiness adjudication |
@@ -64,6 +66,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 - Phase 19 command surface: [`./PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md)
 - Historical packet demotion: [`./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`](./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md)
 - Future expansion gate: [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md)
+- DOG×PRISM paper/mock spike plan: [`./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`](./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md)
 - Current workflow surface: [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md)
 - Current read-only provenance note: [`../../PRODUCTION_READ_ONLY_VERIFICATION.md`](../../PRODUCTION_READ_ONLY_VERIFICATION.md)
 - Fail-closed evidence: [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md)
