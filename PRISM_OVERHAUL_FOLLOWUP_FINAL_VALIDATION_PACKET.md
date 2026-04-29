@@ -1,3 +1,5 @@
+Historical supersession note (2026-04-28): this packet preserves the 2026-03 follow-up validation state. It is not the active truth surface for auth, push, read-only provenance, Phase 19, or write-path authority. Use `docs/project-plan/STATUS_BOARD.md` and `docs/project-plan/VERIFICATION_MATRIX.md` for current status.
+
 # PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET
 
 ## Proven in follow-up
@@ -12,4 +14,4 @@
 
 ## Final follow-up status
 - materially improved and enforced in-scope PRISM authority
-- blocked from stronger classification by auth and remote push constraints
+- historical stronger classification was withheld because auth and remote push constraints were unresolved in that pass

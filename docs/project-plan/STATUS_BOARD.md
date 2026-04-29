@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Status Board
 
-_Last updated: 2026-04-24 (truth-hardening: fresh command-backed state, write-path, and read-only provenance reconciliation)_
+_Last updated: 2026-04-28 (historical-packet demotion and theorem-to-contract gate draft)_
 
 ## Purpose
 This file is the current source of record for:
@@ -12,7 +12,7 @@ This file is the current source of record for:
 It is a status board, **not** a live-authorization packet. Nothing here overrides the repo's paper-only / explicit-approval boundary.
 
 ## Active objective
-Keep one honest current-truth layer: command-backed state-hardening evidence, command-backed read-only provenance, and a narrow audited demo-write authority surface.
+Keep one honest current-truth layer: command-backed state-hardening evidence, command-backed read-only provenance, a narrow audited demo-write authority surface, and a non-authorizing theorem-to-contract gate for any broader trading-pipeline expansion.
 
 ## Current operating truth
 - PRISM research, synthetic validation, and PRISM-KALSHI workflow code are present and materially implemented.
@@ -27,6 +27,8 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 - The old “Phase 19 blocked” language is stale and has been removed from the current truth surfaces because fresh artifacts now show `PASS` with zero reconciliation mismatches.
 - Authenticated production read-only proof was freshly rerun in this session via `python3 scripts/kalshi/run_prod_read_only_verification.py`, with artifact output under `runs/kalshi-prod-readonly-20260425T030251Z/kalshi_prod_read_only/`.
 - The write-path authority audit now passes after routing the legacy `scripts/kalshi/run_demo_write_validation.py` entrypoint through the sanctioned PRISM-driven runner instead of leaving it as an independent write surface.
+- Historical packets that preserved old missing-auth, remote-push, file-permission, and write-path-audit blocker language have now been explicitly demoted by `docs/project-plan/HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`; they remain chronology only and do not override this board or the verification matrix.
+- The future trading-pipeline theorem-to-contract gate is now drafted at `docs/project-plan/THEOREM_TO_CONTRACT_GATE.md`; it is a required mapping gate, not authorization to widen live/write scope.
 - The repo remains under explicit approval and paper-only governance semantics. Passing verification commands do **not** constitute live-trading authorization.
 
 ## Current truth surfaces / evidence anchors
@@ -35,29 +37,33 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 | Status board | [`./STATUS_BOARD.md`](./STATUS_BOARD.md) | Current high-level repo truth and active caveats | Live authorization |
 | Verification matrix | [`./VERIFICATION_MATRIX.md`](./VERIFICATION_MATRIX.md) | Exact command -> artifact -> pass-rule mapping for current promoted claims | Permission to widen scope beyond documented governance |
 | Persistence / contention checklist | [`./PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) | Current Phase 19 state-hardening command set and artifact anchors | Distributed-storage proof across hosts |
+| Historical packet supersession | [`./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`](./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md) | Demotion of specific old blocker packets to historical-only status | Replacing this board or the verification matrix |
+| Theorem-to-contract gate | [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md) | Required mapping classes before broader trading-pipeline / DOG-facing PRISM authority claims | Live/write authorization or satisfied integration proof by itself |
 | Follow-up validation packet | [`../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md`](../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md) | Conservative follow-up validation context for the PRISM-authoritative path | Superseding this status board as current truth |
 | Fail-closed evidence | [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md) | Negative-path enforcement for missing posterior / artifact id / auth | State-hardening or live account provenance by itself |
 | Workflow reference | [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md) | Current mock-first / read-only workflow usage surface | Final readiness adjudication |
 
 ## Active caveats
 1. **Evidence-depth caveat:** longer-horizon paper-mode evidence is still thinner than the strongest imaginable readiness language, so current claims stay narrow and artifact-bound.
-2. **Historical packet sprawl:** older top-level packets still exist and some of them describe now-historical blocker states; this board and the verification matrix are the active truth layer.
+2. **Historical packet sprawl:** the known stale current-blocker packets have been explicitly demoted, but older top-level packets still exist as chronology; this board and the verification matrix remain the active truth layer.
 3. **Authorization boundary:** nothing in this board, the verification matrix, or linked packets constitutes live-trading permission.
 4. **Future trading-pipeline gate:** when PRISM work expands into a broader trading pipeline, core PRISM theorem assumptions and guarantees must first be translated into explicit trading-pipeline contracts for signal eligibility, execution gating, risk throttles, monitoring invariants, and artifact requirements. No later expansion may bypass that mapping.
 
 ## Next 5 tasks
 | Priority | Task | Intended output |
 |---|---|---|
-| 1 | Collapse remaining historical top-level packets that still speak in present tense about cleared blockers | Fewer misleading non-current narratives outside the board/matrix |
+| 1 | Use `HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md` as the packet-demotion index during future cleanup | No old packet can silently outrank the current truth layer |
 | 2 | Preserve Phase 19 freshness after any persistence-path change by rerunning the full four-command bundle | Reproducible, current state-hardening evidence instead of stale claims |
 | 3 | Keep the demo-write surface narrow by retaining routing through `scripts/run_prism_driven_demo_validation.py` or retiring the legacy wrapper entirely | No stray independent write-capable entrypoints |
 | 4 | Expand authenticated verification only through bounded read-only or already-governed paths | Fresh provenance without widening risk |
-| 5 | Before any broader trading-pipeline work, author the theorem-to-contract mapping gate described above | Future pipeline work remains governed by core PRISM guarantees |
+| 5 | Before any broader trading-pipeline or DOG/PRISM authority claim, satisfy `THEOREM_TO_CONTRACT_GATE.md` with concrete interface mappings | Future pipeline/cross-collab work remains governed by core PRISM guarantees |
 
 ## Where to look first
 - Current truth source: [`./STATUS_BOARD.md`](./STATUS_BOARD.md)
 - Exact verification rows: [`./VERIFICATION_MATRIX.md`](./VERIFICATION_MATRIX.md)
 - Phase 19 command surface: [`./PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md)
+- Historical packet demotion: [`./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`](./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md)
+- Future expansion gate: [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md)
 - Current workflow surface: [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md)
 - Current read-only provenance note: [`../../PRODUCTION_READ_ONLY_VERIFICATION.md`](../../PRODUCTION_READ_ONLY_VERIFICATION.md)
 - Fail-closed evidence: [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md)

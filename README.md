@@ -128,6 +128,8 @@ PRISM_DATABENTO_LIVE=1 python3 scripts/run_experiment.py --scenario REALDATA_EXP
 - Approval-packet completion is distinct from live authorization.
 - Current status / blockers / next tasks are tracked in [`docs/project-plan/STATUS_BOARD.md`](docs/project-plan/STATUS_BOARD.md).
 - Exact command-to-artifact verification rows are tracked in [`docs/project-plan/VERIFICATION_MATRIX.md`](docs/project-plan/VERIFICATION_MATRIX.md).
+- Historical blocker packets demoted from current truth are indexed in [`docs/project-plan/HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`](docs/project-plan/HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md).
+- Broader trading-pipeline / DOG-facing PRISM authority claims must satisfy [`docs/project-plan/THEOREM_TO_CONTRACT_GATE.md`](docs/project-plan/THEOREM_TO_CONTRACT_GATE.md) first.
 - As of the 2026-04-24 truth-hardening slice, the active current-truth layer records fresh PASS results for the full Phase 19 state-hardening bundle, a freshly rerun authenticated production read-only proof, and a passing write-path authority audit. Those are verification claims, not authorization claims.
 
 

@@ -1,3 +1,5 @@
+Historical supersession note (2026-04-28): this stand-up plan and execution log are retained as chronology. The old push, file-permission, and write-path-audit blocker entries below are historical snapshots, not current blocker claims. The active truth hierarchy is `docs/project-plan/STATUS_BOARD.md` first, then `docs/project-plan/VERIFICATION_MATRIX.md`, with Phase 19 detail in `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md`.
+
 # Chairman Stand-up Plan — 2026-04-08
 
 ## Project
@@ -68,12 +70,12 @@ When a block yields a coherent improvement:
 - push to `origin/main`,
 - record what claim became stronger.
 
-## Immediate next slices
+## Historical immediate next slices
 1. [x] Add `docs/project-plan/STATUS_BOARD.md`.
 2. [x] Add `docs/project-plan/VERIFICATION_MATRIX.md`.
-3. [ ] Restore readable ownership/mode for `docs/project-plan/{STATUS_BOARD,VERIFICATION_MATRIX,PERSISTENCE_CONTENTION_CHECKLIST}.md` so status-hardening slices can resume without guessing.
-4. [ ] Add persistence/contention checklist for PRISM-KALSHI state once the checklist file is readable/editable.
-5. [ ] Resolve or explicitly re-scope the write-path authority audit blocker after the status surfaces are readable again.
+3. [x] Superseded: restore readable ownership/mode for `docs/project-plan/{STATUS_BOARD,VERIFICATION_MATRIX,PERSISTENCE_CONTENTION_CHECKLIST}.md`; these files are now readable and current truth moved forward.
+4. [x] Superseded: add persistence/contention checklist for PRISM-KALSHI state; see `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md`.
+5. [x] Superseded: resolve or re-scope the write-path authority audit blocker; the legacy wrapper now routes through `scripts/run_prism_driven_demo_validation.py` and the audit passes.
 
 ## Execution log
 - 2026-04-08 01:33 America/Chicago — Completed the highest-priority documentation-compression slice by adding `docs/project-plan/STATUS_BOARD.md` and linking it from `README.md` and `docs/LIVE_KALSHI_WORKFLOW.md`. Claim strengthened: the repo now has one explicit current-status board for active objective, blockers, and next actions.
@@ -82,7 +84,7 @@ When a block yields a coherent improvement:
 
 - 2026-04-08 06:36 America/Chicago — Completed the next highest-priority verification-hardening slice by adding `docs/project-plan/VERIFICATION_MATRIX.md`, linking it from status surfaces, and validating concrete commands for mock workflow artifacts, isolation/fail-closed tests, recursive artifact-hash integrity, and fixture-backed safety-stop semantics. Claim strengthened: key readiness-adjacent claims now map to exact commands, expected artifacts, and pass criteria in one place.
 
-- 2026-04-08 06:36 America/Chicago — Newly surfaced blocker: `tests.test_prism_execution_bypass_audit` currently fails because it flags `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site. The matrix records this as `BLOCKED`; no claim was upgraded past that evidence.
+- 2026-04-08 06:36 America/Chicago — Historical blocker at that time: `tests.test_prism_execution_bypass_audit` failed because it flagged `scripts/kalshi/run_demo_write_validation.py` as an unexpected `create_order` call site. The matrix records this as `BLOCKED`; no claim was upgraded past that evidence.
 
 - 2026-04-08 06:47 America/Chicago — Local commit `f081d43f` (`docs: add verification matrix`) was created for this slice.
 
@@ -90,4 +92,4 @@ When a block yields a coherent improvement:
 
 - 2026-04-08 06:48 America/Chicago — The push-blocker note for this failure was committed locally as `d5c43926` (`docs: record push blocker`). Local `main` remains ahead of `origin/main` until SSH auth is repaired.
 
-- 2026-04-13 21:04 America/Chicago — Blocker-cleanup slice only: the current status-control files (`docs/project-plan/STATUS_BOARD.md`, `docs/project-plan/VERIFICATION_MATRIX.md`, and `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md`) are still `root:root` with mode `0600`, while `git status` also shows in-flight modifications on the first two. This runtime can neither read nor safely harden those sources of truth, so no claim was upgraded and no broad implementation work was attempted. Truthful next step is to restore readable ownership/mode before resuming status-board or verification-matrix maintenance.
+- 2026-04-13 21:04 America/Chicago — Blocker-cleanup slice only: the status-control files (`docs/project-plan/STATUS_BOARD.md`, `docs/project-plan/VERIFICATION_MATRIX.md`, and `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md`) had unreadable ownership/mode in that runtime, while `git status` also shows in-flight modifications on the first two. That runtime could neither read nor safely harden those sources of truth, so no claim was upgraded and no broad implementation work was attempted. The historical next step was to restore readable ownership/mode before resuming status-board or verification-matrix maintenance; current truth has since moved to the status board and verification matrix.
