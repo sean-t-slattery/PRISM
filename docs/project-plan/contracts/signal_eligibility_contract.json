@@ -1,0 +1,75 @@
+{
+  "schema_version": "prism-signal-eligibility-contract-v1",
+  "status": "paper_mode_contract_artifact",
+  "owner_lane": "PRISM-only",
+  "mode": "paper_mode_only",
+  "non_authorizing": true,
+  "does_not_authorize": [
+    "credentials",
+    "live_reads",
+    "live_writes",
+    "order_placement",
+    "execution_runner_expansion",
+    "alternate_write_paths",
+    "DOG_or_REST_live_validation"
+  ],
+  "required_artifact_fields": {
+    "run_id": "non_empty_string",
+    "market_id": "non_empty_string",
+    "posterior_artifact_id": "non_empty_string",
+    "posterior_schema_version": "non_empty_string",
+    "generated_at_epoch_s": "number",
+    "posterior": {
+      "mean_yes": "probability_0_1",
+      "var": "non_negative_number",
+      "confidence": "probability_0_1"
+    },
+    "provenance": {
+      "evidence_hash": "non_empty_string",
+      "source_run_id": "non_empty_string",
+      "feature_schema_version": "non_empty_string"
+    },
+    "calibration": {
+      "calibration_score": "probability_0_1"
+    },
+    "diagnostics": {
+      "contradiction_score": "probability_0_1"
+    },
+    "theorem_assumptions": {
+      "bounded_probability_space": "boolean_true",
+      "positive_posterior_mass": "boolean_true",
+      "finite_variance": "boolean_true",
+      "evidence_exchangeability_scope_documented": "boolean_true"
+    }
+  },
+  "thresholds": {
+    "max_posterior_age_s": 300,
+    "min_confidence": 0.15,
+    "min_calibration_score": 0.7,
+    "max_contradiction_score": 0.2,
+    "max_posterior_variance": 0.05
+  },
+  "fail_closed_cases": [
+    "missing_required_field",
+    "stale_posterior",
+    "missing_provenance",
+    "low_confidence",
+    "low_calibration_score",
+    "contradictory_evidence",
+    "invalid_theorem_assumption",
+    "invalid_probability_or_variance"
+  ],
+  "required_negative_fixtures": [
+    "stale_posterior",
+    "missing_provenance",
+    "low_confidence",
+    "contradictory_evidence",
+    "invalid_theorem_assumption"
+  ],
+  "current_truth_update_path": [
+    "docs/project-plan/STATUS_BOARD.md",
+    "docs/project-plan/VERIFICATION_MATRIX.md",
+    "docs/project-plan/PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md",
+    "docs/project-plan/CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md"
+  ]
+}

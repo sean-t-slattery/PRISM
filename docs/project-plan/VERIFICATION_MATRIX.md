@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-04-28 (DOG×PRISM STOP_OR_REFINE ingestion and write-path audit refresh)_
+_Last updated: 2026-04-30 (signal eligibility contract verification added)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -26,6 +26,7 @@ It is a verification index, **not** a live-authorization packet.
 | Phase 19 persistence / contention harness surface | **PASS** | Fresh baseline, validation, adversarial, and multiprocess contention harnesses all pass with zero reconciliation mismatches in the recorded 2026-04-24 run set. |
 | Write-path authority narrowness audit | **PASS** | The audit now finds no unexpected write-capable entrypoints outside the sanctioned PRISM validation runner and connector implementation. |
 | DOG×PRISM mock-result ingestion | **PASS** | DOG's paper/mock result is ingested as STOP_OR_REFINE: reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation; no live/write authority is widened. |
+| Signal eligibility paper-mode contract | **PASS** | `signal_eligibility_contract.json` exists with a non-authorizing evaluator and negative fixtures proving stale posterior, missing provenance, low confidence, contradictory evidence, and invalid theorem assumption fail closed. |
 
 ## Verification rows
 
@@ -213,7 +214,18 @@ It is a verification index, **not** a live-authorization packet.
 - **Expected evidence:** printed dictionary showing `decision: STOP_OR_REFINE`, equal REST/reciprocal contract error and false-pass rates, and `reciprocal_faster: True`, `reciprocal_more_stable: True`.
 - **Pass rule:** assertions pass; the PRISM status board, theorem-to-contract gate, and PRISM-side DOG×PRISM note all preserve paper/mock-only, non-authorizing language.
 - **Current status:** **PASS** — verified on 2026-04-28 during PRISM ingestion of DOG's `prism_contract_mock_metrics.json`.
-- **Boundary / caveat:** this is DOG-owned simulated evidence reviewed from PRISM. It does not validate REST, DOG, or PRISM for live use and does not satisfy the theorem-to-contract gate for a production interface.
+- **Boundary / caveat:** this is DOG-owned simulated evidence reviewed from PRISM. It does not validate REST, DOG, or PRISM for live use and does not satisfy the theorem-to-contract gate for a production interface. PRISM↔DOG collaboration is stood down as of `docs/project-plan/PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md`.
+
+### 9) Signal eligibility paper-mode contract
+- **Claim surface:** the first theorem-to-contract row, signal eligibility, has a paper-mode artifact and fail-closed evaluator for posterior eligibility.
+- **Command:**
+  ```bash
+  python3 -m unittest -q tests.test_signal_eligibility_contract
+  ```
+- **Expected evidence:** `Ran 8 tests ... OK`; tests cover contract non-authorization, valid eligibility, stale posterior, missing provenance, low confidence, contradictory evidence, invalid theorem assumption, and required negative-fixture enumeration.
+- **Pass rule:** unittest exits `0`; `docs/project-plan/contracts/signal_eligibility_contract.json` remains paper-mode-only and non-authorizing.
+- **Current status:** **PASS** — verified on 2026-04-30 (`Ran 8 tests in 0.001s`, `OK`).
+- **Boundary / caveat:** this satisfies B1 in paper mode only. It does not authorize live use and does not complete the broader theorem-to-contract implementation; B2-B8 remain missing/exploratory/blocked.
 
 ## Persistence / restart / contention control surface
 The dedicated Phase 19 checklist remains the place to keep this verification surface fresh:
@@ -225,4 +237,4 @@ The dedicated Phase 19 checklist remains the place to keep this verification sur
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact artifact anchors and execution notes.
 
 ## Strongest current conclusion
-The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, and DOG×PRISM paper/mock result ingestion. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, or justify broad pipeline expansion without satisfying the theorem-to-contract gate.
+The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, and the B1 signal eligibility paper-mode contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.

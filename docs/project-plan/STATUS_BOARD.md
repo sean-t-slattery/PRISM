@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Status Board
 
-_Last updated: 2026-04-28 (contract-gate backlog/go-no-go checkpoint added)_
+_Last updated: 2026-04-30 (DOG stood down; signal eligibility contract satisfied)_
 
 ## Purpose
 This file is the current source of record for:
@@ -31,8 +31,10 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 - The future trading-pipeline theorem-to-contract gate is now drafted at `docs/project-plan/THEOREM_TO_CONTRACT_GATE.md`; it is a required mapping gate, not authorization to widen live/write scope.
 - The approved DOG×PRISM architecture spike is now defined at `docs/project-plan/DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md` as paper/mock-only trace work against DOG's post-PIVOT baseline context.
 - DOG's PRISM contract mock result has been ingested at `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`: **STOP_OR_REFINE**. Reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation; current REST is **not** validated for PRISM live use.
-- The paper-mode contract implementation readiness ledger is now defined at `docs/project-plan/PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`; it marks the five theorem-to-contract gate classes as missing or exploratory, with no broader implementation row satisfied yet.
-- The contract-gate backlog/go-no-go checkpoint is now defined at `docs/project-plan/CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`: broader paper-mode implementation is **NO-GO**; bounded PRISM-only contract artifact slices are allowed; DOG-dependent work is blocked unless DOG beats or materially improves over reciprocal-only without higher false-pass/auditability/lineage risk.
+- PRISM↔DOG collaboration is now stood down by `docs/project-plan/PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md`; DOG artifacts are preserved, but PRISM is not spending active cycles on DOG integration or dependencies unless explicitly reauthorized later.
+- The paper-mode contract implementation readiness ledger is now defined at `docs/project-plan/PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`; B1 signal eligibility is now satisfied in paper mode, while broader implementation remains not satisfied.
+- The contract-gate backlog/go-no-go checkpoint is now defined at `docs/project-plan/CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`: broader paper-mode implementation is **NO-GO**; bounded PRISM-only contract artifact slices are allowed; DOG-dependent work is deferred/blocked by the stand-down directive.
+- The signal eligibility contract artifact is now command-backed at `docs/project-plan/contracts/signal_eligibility_contract.json`, with evaluator `src/prism_director/trading/signal_eligibility.py` and tests `tests/test_signal_eligibility_contract.py`.
 - The repo remains under explicit approval and paper-only governance semantics. Passing verification commands do **not** constitute live-trading authorization.
 
 ## Current truth surfaces / evidence anchors
@@ -45,8 +47,10 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 | Theorem-to-contract gate | [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md) | Required mapping classes before broader trading-pipeline / DOG-facing PRISM authority claims | Live/write authorization or satisfied integration proof by itself |
 | DOG×PRISM architecture spike plan | [`./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`](./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md) | Paper/mock-only trace families and joint baseline protocol for DOG post-PIVOT stress work | Production use, live/write authority, or a satisfied contract gate |
 | DOG×PRISM mock evaluation note | [`./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`](./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md) | PRISM-side ingestion of DOG's STOP_OR_REFINE paper/mock result | REST validation, production use, live/write authority, or a satisfied contract gate |
+| PRISM↔DOG stand-down note | [`./PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md`](./PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md) | Preserves DOG artifacts while cancelling active PRISM↔DOG dependency work | Future DOG integration without explicit reauthorization |
 | Paper-mode contract readiness ledger | [`./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`](./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md) | Compact missing/exploratory/satisfied ledger for the five theorem-to-contract gate classes | Authorization, implementation completion, or validation of DOG/REST for live use |
 | Contract-gate backlog/go-no-go | [`./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`](./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md) | Owner-laned backlog and go/no-go checkpoint for missing/exploratory contract obligations | Implementation completion, live/write authority, or DOG validation |
+| Signal eligibility contract | [`./contracts/signal_eligibility_contract.json`](./contracts/signal_eligibility_contract.json) | Paper-mode posterior eligibility artifact fields and fail-closed negative fixtures | Live authorization or complete theorem-to-contract implementation |
 | Follow-up validation packet | [`../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md`](../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md) | Conservative follow-up validation context for the PRISM-authoritative path | Superseding this status board as current truth |
 | Fail-closed evidence | [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md) | Negative-path enforcement for missing posterior / artifact id / auth | State-hardening or live account provenance by itself |
 | Workflow reference | [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md) | Current mock-first / read-only workflow usage surface | Final readiness adjudication |
@@ -56,8 +60,8 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 2. **Historical packet sprawl:** the known stale current-blocker packets have been explicitly demoted, but older top-level packets still exist as chronology; this board and the verification matrix remain the active truth layer.
 3. **Authorization boundary:** nothing in this board, the verification matrix, or linked packets constitutes live-trading permission.
 4. **Future trading-pipeline gate:** when PRISM work expands into a broader trading pipeline, core PRISM theorem assumptions and guarantees must first be translated into explicit trading-pipeline contracts for signal eligibility, execution gating, risk throttles, monitoring invariants, and artifact requirements. No later expansion may bypass that mapping.
-5. **DOG×PRISM result caveat:** the current DOG×PRISM result is STOP_OR_REFINE in paper/mock mode. It keeps collaboration exploratory and does not validate current REST or any DOG transform for PRISM live use.
-6. **Contract implementation caveat:** the readiness ledger and backlog are maps, not implementation. Signal eligibility and risk throttles are still missing; execution gating, monitoring invariants, and artifact requirements remain exploratory for broader paper-mode implementation purposes. DOG-dependent work is blocked under STOP_OR_REFINE unless it beats/materially improves over reciprocal-only without higher false-pass, auditability, or lineage risk.
+5. **DOG×PRISM result caveat:** the current DOG×PRISM result is STOP_OR_REFINE in paper/mock mode. PRISM↔DOG collaboration is now stood down; preserved DOG artifacts do not validate current REST or any DOG transform for PRISM live use.
+6. **Contract implementation caveat:** B1 signal eligibility is satisfied in paper mode, but the broader contract implementation remains incomplete. Risk throttles are still missing; execution gating, monitoring invariants, artifact requirements, and theorem-assumption mapping remain exploratory/missing for broader paper-mode implementation purposes.
 
 ## Next 5 tasks
 | Priority | Task | Intended output |
@@ -66,7 +70,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 | 2 | Preserve Phase 19 freshness after any persistence-path change by rerunning the full four-command bundle | Reproducible, current state-hardening evidence instead of stale claims |
 | 3 | Keep the demo-write surface narrow by retaining routing through `scripts/run_prism_driven_demo_validation.py` or retiring the legacy wrapper entirely | No stray independent write-capable entrypoints |
 | 4 | Expand authenticated verification only through bounded read-only or already-governed paths | Fresh provenance without widening risk |
-| 5 | Start backlog item B1 in `CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`: define the signal eligibility contract artifact and negative fixtures without widening authority | First command-backed paper-mode contract artifact candidate, still non-live and paper-only |
+| 5 | Continue with backlog item B2 in `CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`: map theorem assumptions into explicit eligibility fields without widening authority | Prose-only theorem claims cannot enter signal eligibility |
 
 ## Where to look first
 - Current truth source: [`./STATUS_BOARD.md`](./STATUS_BOARD.md)
@@ -76,6 +80,8 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 - Future expansion gate: [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md)
 - DOG×PRISM paper/mock spike plan: [`./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`](./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md)
 - DOG×PRISM mock evaluation note: [`./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`](./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md)
+- PRISM↔DOG stand-down note: [`./PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md`](./PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md)
+- Paper-mode signal eligibility contract: [`./contracts/signal_eligibility_contract.json`](./contracts/signal_eligibility_contract.json)
 - Paper-mode contract readiness ledger: [`./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`](./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md)
 - Contract-gate backlog/go-no-go checkpoint: [`./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`](./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md)
 - Current workflow surface: [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md)
