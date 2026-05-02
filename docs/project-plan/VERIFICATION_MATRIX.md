@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-04-30 (signal eligibility and theorem mapping verification added)_
+_Last updated: 2026-05-02 (execution gating contract verification added)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -28,6 +28,7 @@ It is a verification index, **not** a live-authorization packet.
 | DOG×PRISM mock-result ingestion | **PASS** | DOG's paper/mock result is ingested as STOP_OR_REFINE: reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation; no live/write authority is widened. |
 | Signal eligibility paper-mode contract | **PASS** | `signal_eligibility_contract.json` exists with a non-authorizing evaluator and negative fixtures proving stale posterior, missing provenance, low confidence, contradictory evidence, and invalid theorem assumption fail closed. |
 | Theorem-assumption signal mapping | **PASS** | `theorem_assumption_signal_mapping.json` maps every promoted signal theorem assumption to a named field, required pass value, fail-closed reason, and artifact location. |
+| Execution gating paper-mode contract | **PASS** | `execution_gating_contract.json` exists with a non-authorizing evaluator and negative fixtures proving missing artifact id, missing paper approval, default-off mode, no-trade skip, live-write request rejection, order-placement request rejection, and expired paper approval fail closed. |
 
 ## Verification rows
 
@@ -226,7 +227,7 @@ It is a verification index, **not** a live-authorization packet.
 - **Expected evidence:** `Ran 8 tests ... OK`; tests cover contract non-authorization, valid eligibility, stale posterior, missing provenance, low confidence, contradictory evidence, invalid theorem assumption, and required negative-fixture enumeration.
 - **Pass rule:** unittest exits `0`; `docs/project-plan/contracts/signal_eligibility_contract.json` remains paper-mode-only and non-authorizing.
 - **Current status:** **PASS** — verified on 2026-04-30 (`Ran 8 tests in 0.001s`, `OK`).
-- **Boundary / caveat:** this satisfies B1 in paper mode only. It does not authorize live use and does not complete the broader theorem-to-contract implementation; B2-B8 remain missing/exploratory/blocked.
+- **Boundary / caveat:** this satisfies B1 in paper mode only. It does not authorize live use and does not complete the broader theorem-to-contract implementation; B4-B8 remain exploratory/missing/blocked after the current B2/B3 slices.
 
 ### 10) Theorem-assumption signal mapping
 - **Claim surface:** promoted theorem assumptions for signal eligibility cannot remain prose-only; each has a mapped field, required pass value, fail-closed reason, and artifact location.
@@ -237,7 +238,18 @@ It is a verification index, **not** a live-authorization packet.
 - **Expected evidence:** `Ran 4 tests ... OK`; tests cover non-authorization, complete mapping, missing mapping failure, and bad field mapping failure.
 - **Pass rule:** unittest exits `0`; `docs/project-plan/contracts/theorem_assumption_signal_mapping.json` maps exactly the evaluator's required theorem assumptions and remains paper-mode-only.
 - **Current status:** **PASS** — verified on 2026-04-30 (`Ran 4 tests in 0.001s`, `OK`).
-- **Boundary / caveat:** this satisfies B2 in paper mode only. It does not authorize live use and does not complete the broader theorem-to-contract implementation; B3-B8 remain exploratory/missing/blocked.
+- **Boundary / caveat:** this satisfies B2 in paper mode only. It does not authorize live use and does not complete the broader theorem-to-contract implementation; B4-B8 remain exploratory/missing/blocked after the current B3 slice.
+
+### 11) Execution gating paper-mode contract
+- **Claim surface:** paper-mode execution candidates must pass decision-artifact linkage, explicit paper-only approval, default-off, no-trade skip, and no-live/write request gates before any paper execution can advance.
+- **Command:**
+  ```bash
+  python3 -m unittest -q tests.test_execution_gating_contract
+  ```
+- **Expected evidence:** `Ran 9 tests ... OK`; tests cover contract non-authorization, valid paper trade request, missing `decision_artifact_id`, missing paper approval, default-off mode, no-trade skip, live-write request rejection, order-placement request rejection, and expired paper approval.
+- **Pass rule:** unittest exits `0`; `docs/project-plan/contracts/execution_gating_contract.json` remains paper-mode-only and non-authorizing, and the evaluator does not import/call exchange clients.
+- **Current status:** **PASS** — verified on 2026-05-02 (`Ran 9 tests in 0.001s`, `OK`).
+- **Boundary / caveat:** this satisfies B3 in paper mode only. It does not authorize live use, does not add an execution runner, and does not complete the broader theorem-to-contract implementation; B4-B8 remain exploratory/missing/blocked.
 
 ## Persistence / restart / contention control surface
 The dedicated Phase 19 checklist remains the place to keep this verification surface fresh:
@@ -249,4 +261,4 @@ The dedicated Phase 19 checklist remains the place to keep this verification sur
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact artifact anchors and execution notes.
 
 ## Strongest current conclusion
-The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, and the B2 theorem-assumption signal mapping. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.
+The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, the B2 theorem-assumption signal mapping, and the B3 execution-gating paper-mode contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.

@@ -1,0 +1,67 @@
+{
+  "schema_version": "prism-execution-gating-contract-v1",
+  "status": "paper_mode_contract_artifact",
+  "owner_lane": "PRISM-only",
+  "mode": "paper_mode_only",
+  "non_authorizing": true,
+  "target_contract_class": "execution_gating",
+  "standdown_note": "docs/project-plan/PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md",
+  "source_gate": "docs/project-plan/THEOREM_TO_CONTRACT_GATE.md#2-execution-gating-contract",
+  "sanctioned_existing_write_surface": [
+    "scripts/run_prism_driven_demo_validation.py",
+    "src/prism_kalshi_live/connectors/kalshi_rest.py",
+    "tests/test_kalshi_live_connector.py"
+  ],
+  "does_not_authorize": [
+    "credentials",
+    "live_reads",
+    "live_writes",
+    "order_placement",
+    "execution_runner_expansion",
+    "alternate_write_paths",
+    "DOG_or_REST_live_validation"
+  ],
+  "required_request_fields": {
+    "run_id": "non_empty_string",
+    "market_id": "non_empty_string",
+    "decision": "TRADE_or_NO_TRADE",
+    "decision_artifact_id": "required_for_TRADE",
+    "execution_mode": "paper",
+    "paper_execution_enabled": "boolean_true_for_TRADE",
+    "approval.approval_id": "non_empty_string_for_TRADE",
+    "approval.scope": "paper_execution_only_for_TRADE",
+    "approval.expires_at_epoch_s": "future_epoch_for_TRADE",
+    "live_write_requested": "boolean_false",
+    "order_placement_requested": "boolean_false"
+  },
+  "allowed_execution_mode": "paper",
+  "required_approval_scope": "paper_execution_only",
+  "fail_closed_cases": [
+    {
+      "case_id": "missing_decision_artifact_id",
+      "field": "decision_artifact_id",
+      "expected_reason": "missing_decision_artifact_id"
+    },
+    {
+      "case_id": "missing_paper_approval",
+      "field": "approval.approval_id",
+      "expected_reason": "missing_paper_approval"
+    },
+    {
+      "case_id": "default_off_mode",
+      "field": "paper_execution_enabled",
+      "expected_reason": "paper_execution_default_off"
+    },
+    {
+      "case_id": "no_trade_skip",
+      "field": "decision",
+      "expected_status": "SKIPPED_NO_TRADE"
+    },
+    {
+      "case_id": "live_write_request_rejection",
+      "field": "live_write_requested",
+      "expected_reason": "live_write_requested"
+    }
+  ],
+  "entry_condition": "No paper execution candidate may advance unless it has a decision_artifact_id, explicit paper-only approval, paper_execution_enabled=true, execution_mode=paper, and no live-write or order-placement request."
+}
