@@ -1,0 +1,97 @@
+{
+  "schema_version": "prism-risk-throttle-contract-v1",
+  "status": "paper_mode_contract_artifact",
+  "owner_lane": "PRISM-only",
+  "mode": "paper_mode_only",
+  "non_authorizing": true,
+  "target_contract_class": "risk_throttles",
+  "standdown_note": "docs/project-plan/PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md",
+  "source_gate": "docs/project-plan/THEOREM_TO_CONTRACT_GATE.md#3-risk-throttle-contract",
+  "numeric_default_policy": "conservative_fixture_only_placeholders_not_live_sizing",
+  "does_not_authorize": [
+    "credentials",
+    "live_reads",
+    "live_writes",
+    "order_placement",
+    "production_position_sizing",
+    "execution_runner_expansion",
+    "alternate_write_paths",
+    "DOG_or_REST_live_validation"
+  ],
+  "required_candidate_fields": {
+    "run_id": "non_empty_string",
+    "market_id": "non_empty_string",
+    "proposed_notional": "non_negative_number",
+    "proposed_size": "non_negative_number",
+    "existing_total_notional": "non_negative_number",
+    "existing_market_notional": "non_negative_number",
+    "open_market_count": "non_negative_integer",
+    "account_equity": "positive_number",
+    "current_drawdown_pct": "probability",
+    "error_rate": "probability",
+    "data_generated_at_epoch_s": "number",
+    "posterior_confidence": "probability",
+    "safe_stop.active": "boolean",
+    "safe_stop.requires_manual_reset": "boolean",
+    "safe_stop.manual_reset_completed": "boolean"
+  },
+  "limits": {
+    "max_notional_per_order": 100.0,
+    "max_total_notional": 500.0,
+    "max_order_size": 10.0,
+    "max_open_markets": 3,
+    "max_market_concentration_pct": 0.4,
+    "max_drawdown_pct": 0.05,
+    "max_error_rate": 0.02,
+    "max_data_age_s": 300.0
+  },
+  "confidence_position_limits": [
+    {
+      "min_confidence": 0.75,
+      "max_notional": 100.0
+    },
+    {
+      "min_confidence": 0.65,
+      "max_notional": 50.0
+    },
+    {
+      "min_confidence": 0.0,
+      "max_notional": 0.0
+    }
+  ],
+  "fail_closed_cases": [
+    {
+      "case_id": "max_notional_breach",
+      "expected_reason": "max_notional_per_order_exceeded"
+    },
+    {
+      "case_id": "max_size_breach",
+      "expected_reason": "max_order_size_exceeded"
+    },
+    {
+      "case_id": "market_count_breach",
+      "expected_reason": "max_open_markets_exceeded"
+    },
+    {
+      "case_id": "concentration_breach",
+      "expected_reason": "market_concentration_exceeded"
+    },
+    {
+      "case_id": "drawdown_breach",
+      "expected_reason": "drawdown_limit_exceeded"
+    },
+    {
+      "case_id": "stale_data_safe_stop",
+      "expected_reason": "stale_data_safe_stop"
+    },
+    {
+      "case_id": "confidence_position_limit",
+      "expected_reason": "confidence_position_limit_exceeded"
+    },
+    {
+      "case_id": "manual_reset_required",
+      "expected_reason": "manual_reset_required_after_safe_stop"
+    }
+  ],
+  "entry_condition": "No paper-mode candidate may pass risk throttles unless fixture-only notional, size, market-count, concentration, drawdown, stale-data, confidence-to-position, error-rate, and manual-reset checks all pass. Passing this contract does not authorize live sizing or order placement."
+}

@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-05-02 (execution gating contract verification added)_
+_Last updated: 2026-05-02 (risk throttle contract verification added)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -29,6 +29,7 @@ It is a verification index, **not** a live-authorization packet.
 | Signal eligibility paper-mode contract | **PASS** | `signal_eligibility_contract.json` exists with a non-authorizing evaluator and negative fixtures proving stale posterior, missing provenance, low confidence, contradictory evidence, and invalid theorem assumption fail closed. |
 | Theorem-assumption signal mapping | **PASS** | `theorem_assumption_signal_mapping.json` maps every promoted signal theorem assumption to a named field, required pass value, fail-closed reason, and artifact location. |
 | Execution gating paper-mode contract | **PASS** | `execution_gating_contract.json` exists with a non-authorizing evaluator and negative fixtures proving missing artifact id, missing paper approval, default-off mode, no-trade skip, live-write request rejection, order-placement request rejection, and expired paper approval fail closed. |
+| Risk throttle paper-mode contract | **PASS** | `risk_throttle_contract.json` exists with a non-authorizing evaluator and negative fixtures proving max notional, size, market-count, concentration, drawdown, stale-data safe stop, confidence-to-position limits, and manual-reset requirements fail closed. |
 
 ## Verification rows
 
@@ -251,6 +252,17 @@ It is a verification index, **not** a live-authorization packet.
 - **Current status:** **PASS** — verified on 2026-05-02 (`Ran 9 tests in 0.001s`, `OK`).
 - **Boundary / caveat:** this satisfies B3 in paper mode only. It does not authorize live use, does not add an execution runner, and does not complete the broader theorem-to-contract implementation; B4-B8 remain exploratory/missing/blocked.
 
+### 12) Risk throttle paper-mode contract
+- **Claim surface:** paper-mode candidates must pass conservative fixture-only risk throttles before any broader paper-mode bundle can treat a candidate as risk-allowed.
+- **Command:**
+  ```bash
+  python3 -m unittest -q tests.test_risk_throttle_contract
+  ```
+- **Expected evidence:** `Ran 11 tests ... OK`; tests cover contract non-authorization, valid fixture candidate, max notional, max size, market count, concentration, drawdown, stale-data safe stop, confidence-to-position limit, manual reset requirement, and required negative-fixture enumeration.
+- **Pass rule:** unittest exits `0`; `docs/project-plan/contracts/risk_throttle_contract.json` remains paper-mode-only and non-authorizing, and numeric defaults remain conservative fixture-only placeholders rather than live sizing policy.
+- **Current status:** **PASS** — verified on 2026-05-02 (`Ran 11 tests in 0.001s`, `OK`).
+- **Boundary / caveat:** this satisfies B4 in paper mode only and captures B5's numeric-default decision as conservative fixture-only placeholders. It does not authorize live sizing, live use, order placement, or broader implementation; B6-B8 remain exploratory/missing/blocked.
+
 ## Persistence / restart / contention control surface
 The dedicated Phase 19 checklist remains the place to keep this verification surface fresh:
 - `scripts/phase19/run_phase19_state_reconcile.py --reset`
@@ -261,4 +273,4 @@ The dedicated Phase 19 checklist remains the place to keep this verification sur
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact artifact anchors and execution notes.
 
 ## Strongest current conclusion
-The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, the B2 theorem-assumption signal mapping, and the B3 execution-gating paper-mode contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.
+The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, the B2 theorem-assumption signal mapping, the B3 execution-gating paper-mode contract, and the B4 risk-throttle paper-mode contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.

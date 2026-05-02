@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Status Board
 
-_Last updated: 2026-05-02 (B1-B3 paper-mode contract gates satisfied)_
+_Last updated: 2026-05-02 (B1-B4 paper-mode contract gates satisfied)_
 
 ## Purpose
 This file is the current source of record for:
@@ -32,11 +32,12 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 - The approved DOG×PRISM architecture spike is now defined at `docs/project-plan/DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md` as paper/mock-only trace work against DOG's post-PIVOT baseline context.
 - DOG's PRISM contract mock result has been ingested at `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`: **STOP_OR_REFINE**. Reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation; current REST is **not** validated for PRISM live use.
 - PRISM↔DOG collaboration is now stood down by `docs/project-plan/PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md`; DOG artifacts are preserved, but PRISM is not spending active cycles on DOG integration or dependencies unless explicitly reauthorized later.
-- The paper-mode contract implementation readiness ledger is now defined at `docs/project-plan/PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`; B1-B3 signal eligibility, theorem mapping, and execution gating are now satisfied in paper mode, while broader implementation remains not satisfied.
+- The paper-mode contract implementation readiness ledger is now defined at `docs/project-plan/PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`; B1-B4 signal eligibility, theorem mapping, execution gating, and risk throttles are now satisfied in paper mode, while broader implementation remains not satisfied.
 - The contract-gate backlog/go-no-go checkpoint is now defined at `docs/project-plan/CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`: broader paper-mode implementation is **NO-GO**; bounded PRISM-only contract artifact slices are allowed; DOG-dependent work is deferred/blocked by the stand-down directive.
 - The signal eligibility contract artifact is now command-backed at `docs/project-plan/contracts/signal_eligibility_contract.json`, with evaluator `src/prism_director/trading/signal_eligibility.py` and tests `tests/test_signal_eligibility_contract.py`.
 - The theorem-assumption-to-field mapping for signal eligibility is now command-backed at `docs/project-plan/contracts/theorem_assumption_signal_mapping.json`, with static check `src/prism_director/trading/theorem_assumption_mapping.py` and tests `tests/test_theorem_assumption_mapping.py`.
 - The paper-mode execution-gating contract is now command-backed at `docs/project-plan/contracts/execution_gating_contract.json`, with evaluator `src/prism_director/trading/execution_gating.py` and tests `tests/test_execution_gating_contract.py`. It adds no order-placement or execution surface.
+- The paper-mode risk-throttle contract is now command-backed at `docs/project-plan/contracts/risk_throttle_contract.json`, with evaluator `src/prism_director/trading/risk_throttles.py` and tests `tests/test_risk_throttle_contract.py`. Its numeric defaults are conservative fixture-only placeholders, not live sizing policy.
 - The repo remains under explicit approval and paper-only governance semantics. Passing verification commands do **not** constitute live-trading authorization.
 
 ## Current truth surfaces / evidence anchors
@@ -55,6 +56,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 | Signal eligibility contract | [`./contracts/signal_eligibility_contract.json`](./contracts/signal_eligibility_contract.json) | Paper-mode posterior eligibility artifact fields and fail-closed negative fixtures | Live authorization or complete theorem-to-contract implementation |
 | Theorem assumption signal mapping | [`./contracts/theorem_assumption_signal_mapping.json`](./contracts/theorem_assumption_signal_mapping.json) | Static mapping from promoted theorem assumptions to signal eligibility fields, pass values, failure reasons, and artifact locations | Live authorization, DOG integration, or complete theorem-to-contract implementation |
 | Execution gating contract | [`./contracts/execution_gating_contract.json`](./contracts/execution_gating_contract.json) | Paper-mode execution gate fields and fail-closed negative fixtures for decision artifact linkage, approval/default-off semantics, no-trade skip, and live-write rejection | Order placement, live/write authorization, or new execution surface |
+| Risk throttle contract | [`./contracts/risk_throttle_contract.json`](./contracts/risk_throttle_contract.json) | Paper-mode risk throttle fields and fail-closed negative fixtures for notional, size, market-count, concentration, drawdown, stale data, confidence-to-position, error-rate, and manual reset checks | Live sizing policy, order placement, live/write authorization, or new execution surface |
 | Follow-up validation packet | [`../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md`](../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md) | Conservative follow-up validation context for the PRISM-authoritative path | Superseding this status board as current truth |
 | Fail-closed evidence | [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md) | Negative-path enforcement for missing posterior / artifact id / auth | State-hardening or live account provenance by itself |
 | Workflow reference | [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md) | Current mock-first / read-only workflow usage surface | Final readiness adjudication |
@@ -65,7 +67,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 3. **Authorization boundary:** nothing in this board, the verification matrix, or linked packets constitutes live-trading permission.
 4. **Future trading-pipeline gate:** when PRISM work expands into a broader trading pipeline, core PRISM theorem assumptions and guarantees must first be translated into explicit trading-pipeline contracts for signal eligibility, execution gating, risk throttles, monitoring invariants, and artifact requirements. No later expansion may bypass that mapping.
 5. **DOG×PRISM result caveat:** the current DOG×PRISM result is STOP_OR_REFINE in paper/mock mode. PRISM↔DOG collaboration is now stood down; preserved DOG artifacts do not validate current REST or any DOG transform for PRISM live use.
-6. **Contract implementation caveat:** B1-B3 signal eligibility, theorem-assumption mapping, and execution gating are satisfied in paper mode, but the broader contract implementation remains incomplete. Risk throttles are still missing; monitoring invariants and artifact requirements remain exploratory/missing for broader paper-mode implementation purposes.
+6. **Contract implementation caveat:** B1-B4 signal eligibility, theorem-assumption mapping, execution gating, and risk throttles are satisfied in paper mode, but the broader contract implementation remains incomplete. Monitoring invariants and artifact requirements remain exploratory/missing for broader paper-mode implementation purposes.
 
 ## Next 5 tasks
 | Priority | Task | Intended output |
@@ -74,7 +76,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 | 2 | Preserve Phase 19 freshness after any persistence-path change by rerunning the full four-command bundle | Reproducible, current state-hardening evidence instead of stale claims |
 | 3 | Keep the demo-write surface narrow by retaining routing through `scripts/run_prism_driven_demo_validation.py` or retiring the legacy wrapper entirely | No stray independent write-capable entrypoints |
 | 4 | Expand authenticated verification only through bounded read-only or already-governed paths | Fresh provenance without widening risk |
-| 5 | Continue with backlog item B4 in `CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`: define the paper-mode risk throttle contract and machine-readable throttle config | Risk throttles become the next command-backed paper-mode contract row |
+| 5 | Continue with backlog item B6 in `CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`: define the paper-mode monitoring invariant contract | Monitoring invariants become the next command-backed paper-mode contract row |
 
 ## Where to look first
 - Current truth source: [`./STATUS_BOARD.md`](./STATUS_BOARD.md)
@@ -88,6 +90,7 @@ Keep one honest current-truth layer: command-backed state-hardening evidence, co
 - Paper-mode signal eligibility contract: [`./contracts/signal_eligibility_contract.json`](./contracts/signal_eligibility_contract.json)
 - Theorem assumption signal mapping: [`./contracts/theorem_assumption_signal_mapping.json`](./contracts/theorem_assumption_signal_mapping.json)
 - Paper-mode execution gating contract: [`./contracts/execution_gating_contract.json`](./contracts/execution_gating_contract.json)
+- Paper-mode risk throttle contract: [`./contracts/risk_throttle_contract.json`](./contracts/risk_throttle_contract.json)
 - Paper-mode contract readiness ledger: [`./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`](./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md)
 - Contract-gate backlog/go-no-go checkpoint: [`./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`](./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md)
 - Current workflow surface: [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md)
