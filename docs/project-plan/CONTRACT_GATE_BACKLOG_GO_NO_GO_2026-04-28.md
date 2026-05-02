@@ -1,7 +1,7 @@
 # Contract-Gate Backlog and Go/No-Go Checkpoint — 2026-04-28
 
 ## Status
-`B1_DONE_BROADER_IMPLEMENTATION_NO_GO / PAPER_MODE_ONLY / NON_AUTHORIZING`
+`B1_B2_DONE_BROADER_IMPLEMENTATION_NO_GO / PAPER_MODE_ONLY / NON_AUTHORIZING`
 
 This backlog converts `PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md` into the next bounded actions that block any broader paper-mode contract implementation.
 
@@ -30,7 +30,7 @@ Current DOG result: **STOP_OR_REFINE**. Reciprocal-only matched REST on contract
 | ID | Blocking obligation | Gate class(es) | Owner lane | Current state | Verification requirement | Entry / unblock condition |
 |---|---|---|---|---|---|---|
 | B1 | Define `signal_eligibility_contract.json` or equivalent table-backed artifact with posterior schema, provenance, freshness/calibration, abstention, and theorem-assumption pass/fail fields. | Signal eligibility | PRISM-only | satisfied | `python3 -m unittest -q tests.test_signal_eligibility_contract` passes against `docs/project-plan/contracts/signal_eligibility_contract.json`; negative cases cover stale posterior, missing provenance, low confidence, contradictory evidence, and invalid theorem assumptions. | Keep green while future paper-mode signal claims route through the evaluator; no live/write authority follows. |
-| B2 | Map theorem assumptions into explicit signal eligibility checks rather than prose-only claims. | Signal eligibility, artifact requirements | PRISM-only | missing | Command or static check proves every promoted theorem assumption has a named field, pass/fail value, and artifact location. | No promoted theorem claim can enter a signal without a mapped eligibility field. |
+| B2 | Map theorem assumptions into explicit signal eligibility checks rather than prose-only claims. | Signal eligibility, artifact requirements | PRISM-only | satisfied | `python3 -m unittest -q tests.test_theorem_assumption_mapping` passes against `docs/project-plan/contracts/theorem_assumption_signal_mapping.json`; every promoted theorem assumption has a named field, required pass value, fail-closed reason, and artifact location. | Keep green; no promoted theorem claim may enter signal eligibility without the mapping check. |
 | B3 | Define paper-mode execution-gating contract for sanctioned path, `decision_artifact_id`, approval/default-off semantics, and negative cases. | Execution gating | PRISM-only | exploratory | Existing `tests.test_prism_execution_bypass_audit` must keep passing; add paper-mode negative tests for missing artifact id, missing approval, default-off mode, no-trade skip, and live-write request rejection. | Contract artifact exists and no new `create_order` callsites or execution runners appear. |
 | B4 | Define paper-mode risk throttle contract and machine-readable throttle config. | Risk throttles | PRISM-only | missing | Add tests/fixtures for max notional, size, market-count, concentration, drawdown, stale-data safe stop, confidence-to-position limits, and manual reset. | Throttle config and tests exist; failures are artifact-backed and non-live. |
 | B5 | Choose paper-mode risk-throttle numeric defaults where repo policy cannot infer safe values. | Risk throttles | external/user decision | missing | Record explicit paper-mode values or a decision to use conservative fixture-only placeholders. | User/chairman decision captured before claiming the risk-throttle row satisfied. |
@@ -42,9 +42,9 @@ Current DOG result: **STOP_OR_REFINE**. Reciprocal-only matched REST on contract
 | B11 | Defer any live/write, credentialed, or production execution expansion. | Execution gating, authorization boundary | defer | deferred | No verification beyond preserving absence of new live/write paths in this slice. | Only an explicit future authorization can move this out of defer; this backlog cannot. |
 
 ## Recommended next bounded slice
-Continue with **B2: theorem-assumption-to-field mapping**.
+Continue with **B3: paper-mode execution-gating contract**.
 
-Reason: B1 signal eligibility is now satisfied in paper mode. B2 is PRISM-only, non-live, and prevents theorem claims from entering signal eligibility as prose-only assertions.
+Reason: B1/B2 signal eligibility and theorem-assumption mapping are now satisfied in paper mode. B3 is the next PRISM-only gate row and must preserve the current sanctioned write-path audit surface.
 
 Minimum verification for the next slice remains:
 ```bash
@@ -60,4 +60,4 @@ git diff --check
 ```
 
 ## Current conclusion
-The contract-gate path is now actionable with B1 satisfied, but remains **NO-GO** for any broader paper-mode implementation until the remaining missing/exploratory backlog items are converted into command-backed artifacts. DOG-dependent work is deferred/blocked by the 2026-04-30 stand-down directive.
+The contract-gate path is now actionable with B1/B2 satisfied, but remains **NO-GO** for any broader paper-mode implementation until the remaining missing/exploratory backlog items are converted into command-backed artifacts. DOG-dependent work is deferred/blocked by the 2026-04-30 stand-down directive.

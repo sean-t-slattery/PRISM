@@ -27,7 +27,7 @@ Must define:
 - abstention conditions when posterior, market data, or provenance is missing;
 - theorem assumptions that must hold before a signal is eligible.
 
-Minimum output: `signal_eligibility_contract.json` or equivalent doc row with explicit pass/fail fields. Current paper-mode artifact: `docs/project-plan/contracts/signal_eligibility_contract.json` with evaluator `src/prism_director/trading/signal_eligibility.py` and tests `tests/test_signal_eligibility_contract.py`.
+Minimum output: `signal_eligibility_contract.json` or equivalent doc row with explicit pass/fail fields. Current paper-mode artifacts: `docs/project-plan/contracts/signal_eligibility_contract.json` and `docs/project-plan/contracts/theorem_assumption_signal_mapping.json`, with evaluators `src/prism_director/trading/signal_eligibility.py` / `src/prism_director/trading/theorem_assumption_mapping.py` and tests `tests/test_signal_eligibility_contract.py` / `tests/test_theorem_assumption_mapping.py`.
 
 ### 2) Execution gating contract
 Must define:
@@ -75,6 +75,6 @@ DOG/PRISM cross-collab can proceed only in one of two modes:
 - **Contracted mode:** each DOG-facing signal/execution/risk/monitor/artifact interface satisfies the five contract classes above and is referenced from the active truth layer.
 
 ## Current status
-`B1_SIGNAL_ELIGIBILITY_SATISFIED / DOG_STOOD_DOWN / BROADER_IMPLEMENTATION_NOT_YET_SATISFIED`.
+`B1_B2_SIGNAL_ELIGIBILITY_MAPPING_SATISFIED / DOG_STOOD_DOWN / BROADER_IMPLEMENTATION_NOT_YET_SATISFIED`.
 
-The gate is drafted, and the first approved DOG×PRISM paper/mock-only spike is closed in PRISM current truth as STOP_OR_REFINE via `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`. DOG's mock result did not justify promoting current REST: reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation. PRISM↔DOG collaboration is now stood down unless explicitly reauthorized. B1 signal eligibility is satisfied in paper mode via `docs/project-plan/contracts/signal_eligibility_contract.json`, but the broader implementation remains NO-GO: B2-B8 have not all mapped and verified concrete interfaces through the remaining contract classes. Until that mapping exists and is verified, broader work remains exploratory/paper-only and non-authorizing.
+The gate is drafted, and the first approved DOG×PRISM paper/mock-only spike is closed in PRISM current truth as STOP_OR_REFINE via `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`. DOG's mock result did not justify promoting current REST: reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation. PRISM↔DOG collaboration is now stood down unless explicitly reauthorized. B1 signal eligibility and B2 theorem-assumption mapping are satisfied in paper mode via `docs/project-plan/contracts/signal_eligibility_contract.json` and `docs/project-plan/contracts/theorem_assumption_signal_mapping.json`, but the broader implementation remains NO-GO: B3-B8 have not all mapped and verified concrete interfaces through the remaining contract classes. Until that mapping exists and is verified, broader work remains exploratory/paper-only and non-authorizing.

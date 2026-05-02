@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-04-30 (signal eligibility contract verification added)_
+_Last updated: 2026-04-30 (signal eligibility and theorem mapping verification added)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -27,6 +27,7 @@ It is a verification index, **not** a live-authorization packet.
 | Write-path authority narrowness audit | **PASS** | The audit now finds no unexpected write-capable entrypoints outside the sanctioned PRISM validation runner and connector implementation. |
 | DOG×PRISM mock-result ingestion | **PASS** | DOG's paper/mock result is ingested as STOP_OR_REFINE: reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation; no live/write authority is widened. |
 | Signal eligibility paper-mode contract | **PASS** | `signal_eligibility_contract.json` exists with a non-authorizing evaluator and negative fixtures proving stale posterior, missing provenance, low confidence, contradictory evidence, and invalid theorem assumption fail closed. |
+| Theorem-assumption signal mapping | **PASS** | `theorem_assumption_signal_mapping.json` maps every promoted signal theorem assumption to a named field, required pass value, fail-closed reason, and artifact location. |
 
 ## Verification rows
 
@@ -227,6 +228,17 @@ It is a verification index, **not** a live-authorization packet.
 - **Current status:** **PASS** — verified on 2026-04-30 (`Ran 8 tests in 0.001s`, `OK`).
 - **Boundary / caveat:** this satisfies B1 in paper mode only. It does not authorize live use and does not complete the broader theorem-to-contract implementation; B2-B8 remain missing/exploratory/blocked.
 
+### 10) Theorem-assumption signal mapping
+- **Claim surface:** promoted theorem assumptions for signal eligibility cannot remain prose-only; each has a mapped field, required pass value, fail-closed reason, and artifact location.
+- **Command:**
+  ```bash
+  python3 -m unittest -q tests.test_theorem_assumption_mapping
+  ```
+- **Expected evidence:** `Ran 4 tests ... OK`; tests cover non-authorization, complete mapping, missing mapping failure, and bad field mapping failure.
+- **Pass rule:** unittest exits `0`; `docs/project-plan/contracts/theorem_assumption_signal_mapping.json` maps exactly the evaluator's required theorem assumptions and remains paper-mode-only.
+- **Current status:** **PASS** — verified on 2026-04-30 (`Ran 4 tests in 0.001s`, `OK`).
+- **Boundary / caveat:** this satisfies B2 in paper mode only. It does not authorize live use and does not complete the broader theorem-to-contract implementation; B3-B8 remain exploratory/missing/blocked.
+
 ## Persistence / restart / contention control surface
 The dedicated Phase 19 checklist remains the place to keep this verification surface fresh:
 - `scripts/phase19/run_phase19_state_reconcile.py --reset`
@@ -237,4 +249,4 @@ The dedicated Phase 19 checklist remains the place to keep this verification sur
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact artifact anchors and execution notes.
 
 ## Strongest current conclusion
-The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, and the B1 signal eligibility paper-mode contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.
+The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, and the B2 theorem-assumption signal mapping. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.

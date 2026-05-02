@@ -1,0 +1,62 @@
+{
+  "schema_version": "prism-theorem-assumption-signal-mapping-v1",
+  "status": "paper_mode_mapping_artifact",
+  "owner_lane": "PRISM-only",
+  "mode": "paper_mode_only",
+  "non_authorizing": true,
+  "source_contract": "docs/project-plan/contracts/signal_eligibility_contract.json",
+  "target_contract_class": "signal_eligibility",
+  "standdown_note": "docs/project-plan/PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md",
+  "does_not_authorize": [
+    "credentials",
+    "live_reads",
+    "live_writes",
+    "order_placement",
+    "execution_runner_expansion",
+    "alternate_write_paths",
+    "DOG_or_REST_live_validation"
+  ],
+  "assumption_mappings": [
+    {
+      "assumption_id": "bounded_probability_space",
+      "promoted_claim": "Posterior probability values used for signal eligibility remain bounded in [0, 1].",
+      "signal_eligibility_field": "theorem_assumptions.bounded_probability_space",
+      "required_pass_value": true,
+      "field_contract_type": "boolean_true",
+      "failure_reason": "invalid_theorem_assumption:bounded_probability_space",
+      "artifact_location": "docs/project-plan/contracts/signal_eligibility_contract.json",
+      "checked_by": "src/prism_director/trading/signal_eligibility.py:evaluate_signal_eligibility"
+    },
+    {
+      "assumption_id": "positive_posterior_mass",
+      "promoted_claim": "Posterior construction has positive mass before any signal can be eligible.",
+      "signal_eligibility_field": "theorem_assumptions.positive_posterior_mass",
+      "required_pass_value": true,
+      "field_contract_type": "boolean_true",
+      "failure_reason": "invalid_theorem_assumption:positive_posterior_mass",
+      "artifact_location": "docs/project-plan/contracts/signal_eligibility_contract.json",
+      "checked_by": "src/prism_director/trading/signal_eligibility.py:evaluate_signal_eligibility"
+    },
+    {
+      "assumption_id": "finite_variance",
+      "promoted_claim": "Posterior variance is finite and within the paper-mode eligibility ceiling before a signal can be eligible.",
+      "signal_eligibility_field": "theorem_assumptions.finite_variance",
+      "required_pass_value": true,
+      "field_contract_type": "boolean_true",
+      "failure_reason": "invalid_theorem_assumption:finite_variance",
+      "artifact_location": "docs/project-plan/contracts/signal_eligibility_contract.json",
+      "checked_by": "src/prism_director/trading/signal_eligibility.py:evaluate_signal_eligibility"
+    },
+    {
+      "assumption_id": "evidence_exchangeability_scope_documented",
+      "promoted_claim": "The evidence scope supporting the posterior is documented before any exchangeability-like assumption can influence eligibility.",
+      "signal_eligibility_field": "theorem_assumptions.evidence_exchangeability_scope_documented",
+      "required_pass_value": true,
+      "field_contract_type": "boolean_true",
+      "failure_reason": "invalid_theorem_assumption:evidence_exchangeability_scope_documented",
+      "artifact_location": "docs/project-plan/contracts/signal_eligibility_contract.json",
+      "checked_by": "src/prism_director/trading/signal_eligibility.py:evaluate_signal_eligibility"
+    }
+  ],
+  "entry_condition": "No promoted theorem assumption may enter signal eligibility unless it has a mapped field, required pass value, artifact location, and fail-closed reason in this artifact."
+}
