@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-05-02 (risk throttle contract verification added)_
+_Last updated: 2026-05-02 (monitoring invariant contract verification added)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -263,6 +263,17 @@ It is a verification index, **not** a live-authorization packet.
 - **Current status:** **PASS** — verified on 2026-05-02 (`Ran 11 tests in 0.001s`, `OK`).
 - **Boundary / caveat:** this satisfies B4 in paper mode only and captures B5's numeric-default decision as conservative fixture-only placeholders. It does not authorize live sizing, live use, order placement, or broader implementation; B6-B8 remain exploratory/missing/blocked.
 
+### 13) Monitoring invariant paper-mode contract
+- **Claim surface:** paper-mode monitoring snapshots must distinguish heartbeat freshness, reconciliation, feed contradiction, alert thresholds, runtime degraded/blocked/unauthorized labels, and safe-stop/manual-reset disposition.
+- **Command:**
+  ```bash
+  python3 -m unittest -q tests.test_monitoring_invariant_contract
+  ```
+- **Expected evidence:** `Ran 11 tests ... OK`; tests cover contract non-authorization, valid snapshot, stale heartbeat, reconciliation mismatch, feed contradiction alert, degraded runtime, blocked runtime, unauthorized runtime, alert threshold, safe-stop/manual-reset disposition, and required negative-fixture enumeration.
+- **Pass rule:** unittest exits `0`; `docs/project-plan/contracts/monitoring_invariant_contract.json` remains paper-mode-only and non-authorizing, and the evaluator does not import/call exchange clients.
+- **Current status:** **PASS** — verified on 2026-05-02 (`Ran 11 tests in 0.001s`, `OK`).
+- **Boundary / caveat:** this satisfies B6 in paper mode only. It does not authorize live monitoring, live use, order placement, or broader implementation; B7-B8 remain exploratory/missing/blocked.
+
 ## Persistence / restart / contention control surface
 The dedicated Phase 19 checklist remains the place to keep this verification surface fresh:
 - `scripts/phase19/run_phase19_state_reconcile.py --reset`
@@ -273,4 +284,4 @@ The dedicated Phase 19 checklist remains the place to keep this verification sur
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact artifact anchors and execution notes.
 
 ## Strongest current conclusion
-The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, the B2 theorem-assumption signal mapping, the B3 execution-gating paper-mode contract, and the B4 risk-throttle paper-mode contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.
+The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, the B2 theorem-assumption signal mapping, the B3 execution-gating paper-mode contract, the B4 risk-throttle paper-mode contract, and the B6 monitoring-invariant paper-mode contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.

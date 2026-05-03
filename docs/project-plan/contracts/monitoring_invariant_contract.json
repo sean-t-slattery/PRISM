@@ -1,0 +1,95 @@
+{
+  "schema_version": "prism-monitoring-invariant-contract-v1",
+  "status": "paper_mode_contract_artifact",
+  "owner_lane": "PRISM-only",
+  "mode": "paper_mode_only",
+  "non_authorizing": true,
+  "target_contract_class": "monitoring_invariants",
+  "standdown_note": "docs/project-plan/PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md",
+  "source_gate": "docs/project-plan/THEOREM_TO_CONTRACT_GATE.md#4-monitoring-invariant-contract",
+  "does_not_authorize": [
+    "credentials",
+    "live_reads",
+    "live_writes",
+    "order_placement",
+    "execution_runner_expansion",
+    "alternate_write_paths",
+    "DOG_or_REST_live_validation"
+  ],
+  "required_snapshot_fields": {
+    "run_id": "non_empty_string",
+    "monitor_snapshot_id": "non_empty_string",
+    "heartbeat.last_seen_epoch_s": "number",
+    "reconciliation.status": "PASS",
+    "reconciliation.mismatch_count": "zero_integer",
+    "feed.last_update_epoch_s": "number",
+    "feed.contradiction_score": "probability",
+    "runtime.status": "OK_or_DEGRADED_or_BLOCKED_or_UNAUTHORIZED",
+    "alerts.error_rate": "probability",
+    "alerts.open_alert_count": "non_negative_integer",
+    "safe_stop.active": "boolean",
+    "safe_stop.requires_manual_reset": "boolean",
+    "safe_stop.manual_reset_completed": "boolean"
+  },
+  "thresholds": {
+    "max_heartbeat_age_s": 120.0,
+    "max_feed_age_s": 180.0,
+    "alert_contradiction_score": 0.2,
+    "safe_stop_contradiction_score": 0.5,
+    "alert_error_rate": 0.02,
+    "safe_stop_error_rate": 0.08,
+    "alert_open_alert_count": 1,
+    "safe_stop_open_alert_count": 3
+  },
+  "status_priority": [
+    "OK",
+    "DEGRADED",
+    "ALERT",
+    "BLOCKED",
+    "UNAUTHORIZED",
+    "SAFE_STOP"
+  ],
+  "fail_closed_cases": [
+    {
+      "case_id": "stale_heartbeat",
+      "expected_status": "BLOCKED",
+      "expected_reason": "stale_heartbeat"
+    },
+    {
+      "case_id": "reconciliation_mismatch",
+      "expected_status": "BLOCKED",
+      "expected_reason": "reconciliation_mismatch"
+    },
+    {
+      "case_id": "feed_contradiction",
+      "expected_status": "ALERT",
+      "expected_reason": "feed_contradiction_alert"
+    },
+    {
+      "case_id": "degraded_runtime",
+      "expected_status": "DEGRADED",
+      "expected_reason": "runtime_degraded"
+    },
+    {
+      "case_id": "blocked_runtime",
+      "expected_status": "BLOCKED",
+      "expected_reason": "runtime_blocked"
+    },
+    {
+      "case_id": "unauthorized_runtime",
+      "expected_status": "UNAUTHORIZED",
+      "expected_reason": "runtime_unauthorized"
+    },
+    {
+      "case_id": "alert_threshold",
+      "expected_status": "ALERT",
+      "expected_reason": "alert_threshold_exceeded"
+    },
+    {
+      "case_id": "safe_stop_transition",
+      "expected_status": "SAFE_STOP",
+      "expected_reason": "safe_stop_active"
+    }
+  ],
+  "entry_condition": "No broader paper-mode bundle may claim monitoring-invariant coverage unless heartbeat freshness, reconciliation, feed contradiction, alert thresholds, runtime degraded/blocked/unauthorized labels, and safe-stop/manual-reset disposition are all evaluated by this paper-mode non-authorizing contract."
+}
