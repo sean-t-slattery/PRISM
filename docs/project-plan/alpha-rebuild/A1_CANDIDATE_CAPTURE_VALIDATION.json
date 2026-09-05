@@ -1,0 +1,51 @@
+{
+  "artifact_count": 2358,
+  "artifact_hash_failures": [],
+  "artifact_type": "A1_SEED_PARTITION_VALIDATION",
+  "credentials_used": false,
+  "errors": [],
+  "generated_at": "2026-09-05T19:29:25.529253Z",
+  "manifest_path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T190901.152807Z-ab6e1893/AS_OF_VIEW_MANIFEST.json",
+  "manifest_sha256": "d40998d96bca24ff26470c5bda2ff504ee9ea81892de2209dcead54d9352ee6a",
+  "order_mutation_calls": 0,
+  "recalculated_quality": {
+    "a1_exit_failures": [
+      "resolution_linkage_incomplete"
+    ],
+    "a1_exit_gate": "NO_GO",
+    "artifact_type": "A1_DATA_QUALITY_REPORT",
+    "counts": {
+      "canonical_records": 3245,
+      "expected_quote_records": 1086,
+      "markets": 6,
+      "quote_records": 1086,
+      "raw_responses": 2354,
+      "request_failures": 0,
+      "resolved_markets": 0,
+      "snapshots": 181
+    },
+    "event_contract_violations": [],
+    "limitations": [
+      "REST quote and book snapshots lack a venue event timestamp; arrival time is retained as a declared client-receipt surrogate.",
+      "A seed-gate pass proves capture mechanics and lineage only, not cohort adequacy, model validity, alpha, or execution readiness."
+    ],
+    "quality": {
+      "crossed_quote_count": 0,
+      "duplicate_record_ids": 0,
+      "event_contract_violation_count": 0,
+      "observed_duration_seconds": 1204.820488,
+      "quote_record_fraction": 1.0,
+      "raw_hash_failure_count": 0,
+      "request_failure_fraction": 0.0,
+      "resolved_market_fraction": 0.0,
+      "two_sided_quote_fraction": 0.5
+    },
+    "raw_hash_failures": [],
+    "schema_version": "prism.a1.dataset_manifest.v1",
+    "seed_gate": "PASS",
+    "seed_gate_failures": []
+  },
+  "request_count": 2354,
+  "request_failures": 0,
+  "status": "PASS"
+}

@@ -1,0 +1,23 @@
+{
+  "artifact_type": "A1_CANDIDATE_CAPTURE_POINTER",
+  "recorded_at": "2026-09-05T19:29:25.529253Z",
+  "spec_id": "A1-KALSHI-PUBLIC-HIGH-NYC-DAILY-CANDIDATE-20260905R1",
+  "partition": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T190901.152807Z-ab6e1893",
+  "manifest": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T190901.152807Z-ab6e1893/AS_OF_VIEW_MANIFEST.json",
+  "manifest_sha256": "d40998d96bca24ff26470c5bda2ff504ee9ea81892de2209dcead54d9352ee6a",
+  "selected_event_ticker": "KXHIGHNY-26SEP05",
+  "market_count": 6,
+  "snapshot_count": 181,
+  "observed_duration_seconds": 1204.820488,
+  "canonical_record_count": 3245,
+  "quote_record_count": 1086,
+  "request_count": 2354,
+  "request_failures": 0,
+  "credentials_used": false,
+  "order_mutation_calls": 0,
+  "seed_gate": "PASS",
+  "a1_exit_gate": "NO_GO",
+  "a1_exit_failures": [
+    "resolution_linkage_incomplete"
+  ]
+}

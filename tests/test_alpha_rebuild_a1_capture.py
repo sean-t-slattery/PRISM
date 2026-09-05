@@ -18,6 +18,7 @@ SPEC_PATH = REPO_ROOT / "docs/project-plan/alpha-rebuild/A1_CAPTURE_SPEC.json"
 COHORT_SPEC_PATH = REPO_ROOT / "docs/project-plan/alpha-rebuild/A1_CAPTURE_SPEC_V2.json"
 RETRY_COHORT_SPEC_PATH = REPO_ROOT / "docs/project-plan/alpha-rebuild/A1_CAPTURE_SPEC_V3.json"
 SEED_POINTER_PATH = REPO_ROOT / "docs/project-plan/alpha-rebuild/A1_SEED_CAPTURE.json"
+CANDIDATE_POINTER_PATH = REPO_ROOT / "docs/project-plan/alpha-rebuild/A1_CANDIDATE_CAPTURE.json"
 
 
 def market(ticker: str, event: str, close_time: str, **overrides: object) -> dict[str, object]:
@@ -119,6 +120,20 @@ class TestA1Capture(unittest.TestCase):
         self.assertEqual(report["manifest_sha256"], pointer["manifest_sha256"])
         self.assertEqual(report["recalculated_quality"]["seed_gate"], "PASS")
         self.assertEqual(report["recalculated_quality"]["a1_exit_gate"], "NO_GO")
+
+    def test_checked_in_candidate_partition_revalidates_offline(self) -> None:
+        pointer = json.loads(CANDIDATE_POINTER_PATH.read_text(encoding="utf-8"))
+        manifest = REPO_ROOT / pointer["manifest"]
+        report = validate_partition_manifest(manifest, repo_root=REPO_ROOT)
+        self.assertEqual(report["status"], "PASS", report["errors"])
+        self.assertEqual(report["manifest_sha256"], pointer["manifest_sha256"])
+        quality = report["recalculated_quality"]
+        self.assertEqual(quality["seed_gate"], "PASS")
+        self.assertEqual(quality["a1_exit_gate"], "NO_GO")
+        self.assertGreaterEqual(
+            quality["quality"]["observed_duration_seconds"],
+            pointer["observed_duration_seconds"],
+        )
 
 
 if __name__ == "__main__":

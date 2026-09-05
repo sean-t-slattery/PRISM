@@ -1,0 +1,62 @@
+[
+  {
+    "event_ticker": "KXHIGHNY-26SEP05",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXHIGHNY-26SEP05-B79.5",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXHIGHNY-26SEP05",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXHIGHNY-26SEP05-B81.5",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXHIGHNY-26SEP05",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXHIGHNY-26SEP05-B83.5",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXHIGHNY-26SEP05",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXHIGHNY-26SEP05-B85.5",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXHIGHNY-26SEP05",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXHIGHNY-26SEP05-T79",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXHIGHNY-26SEP05",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXHIGHNY-26SEP05-T86",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  }
+]

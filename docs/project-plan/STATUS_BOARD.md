@@ -7,6 +7,7 @@ _2026-09-05 implementation update: working tree based on `fe6a6b52657772f89fdb4e
 _2026-09-05 authority and A1 start update: the user explicitly accepted the installed read/write credential for application-enforced read-only research. The venue least-privilege test remains **WAIVED, NOT PASSED**. Commit `14246344eafd34ae4456f42d4061329fbb3ed4d1` freezes the exception and production probe; an independent reviewer returned `PASS_WITH_EXCEPTION_FOR_A1_PUBLIC_READ_ONLY_DATA_FOUNDATION_ONLY`. A1 then captured a pre-registered, unauthenticated production REST seed partition. Its seed-quality gate passes, but A1 exit remains **NO-GO** pending the registered observation duration, complete resolution linkage, and independent review. No strategy, alpha, shadow, write, capital, or pilot state was promoted._
 _2026-09-05 economic-viability update: a dedicated Economic Viability Mastery Track has been added below. It treats prediction-market frictions as testable opportunities rather than as assumed alpha. The immediate A1 path is now concrete: the clean-tree, code-hashed candidate spec requires 181 five-second snapshots (at least 900 seconds), not the seed's five snapshots. This strengthens the data foundation only; no economic, model, readiness, or trading claim was promoted._
 _2026-09-05 A1 retry update: V2's public discovery request succeeded but produced no event within its pre-registered four-hour horizon; its raw payload and `SELECTION_RULE_NO_MATCH` failure are retained. V3 is a new, explicitly superseding non-price selection rule with a 12-hour maximum horizon and the same 900-second, clean-tree capture contract. This is a capture-spec revision only; it neither repairs nor discards V2 and does not promote a cohort, alpha, readiness, or trading state._
+_2026-09-05 A1 candidate-capture update: V3 captured `KXHIGHNY-26SEP05` over 1204.820488 seconds: 181 snapshots, six contracts, 2,354 successful unauthenticated GETs, 3,245 canonical records, 1,086 executable quotes, and zero request/hash/contract/duplicate/crossed-quote failures. The independent offline validator recomputed all 2,358 artifacts with the same `PASS` capture-quality result. A1 exit remains **NO-GO** solely because all six resolution labels are unavailable; no model, economic, readiness, or trading state was promoted._
 
 ## 1. Executive state
 
@@ -41,7 +42,7 @@ The current mathematical form is a research hypothesis, not a program premise. B
 |---|---|---|---|
 | Independent predictive alpha | **UNPROVEN** | No result demonstrates incremental, out-of-sample predictive information beyond executable market price | Cannot trade on a model claim |
 | Historical backtest validity | **INSUFFICIENT FOR PROMOTION** | Stage 7 selects from final posterior values, can substitute model probability for entry price, and explicitly lacks time-of-decision, spread, slippage, latency, and fill realism | Historical PnL is hypothesis-generation only |
-| Market and outcome dataset | **A1 IN PROGRESS / SEED PASS / EXIT NO-GO** | One canonical public-production seed partition now has immutable raw payloads, event/quote ledgers, arrival times, hashes, and an as-of manifest; its duration is only 32.021176 seconds and all ten resolution labels remain unavailable | May extend the frozen A1 capture only; no modelling, replay, or holdout claim |
+| Market and outcome dataset | **A1 IN PROGRESS / CANDIDATE CAPTURE-QUALITY PASS / EXIT NO-GO** | A six-contract public-production candidate now has immutable raw payloads, event/quote ledgers, arrival times, hashes, and an as-of manifest over 1204.820488 seconds; all six resolution labels remain unavailable | May append provenance-backed post-settlement labels and obtain independent review only; no modelling, replay, or holdout claim |
 | PRISM live decision | **NOT RESEARCH-LINKED** | The current demo runner can construct a decision artifact, but the audited real demo used zero tape observations, default prior settings, and disabled corrections | Artifact-linked order routing is not model validation |
 | Candidate selection | **HEURISTIC-TAINTED / RETIRED** | Historical legacy runners selected from spread/depth and constructed order side/price/size heuristically; their launchers are now retired and remain separate from alpha evidence | Legacy outcomes cannot validate PRISM |
 | Execution interface | **READ-ONLY / A0.2 EXITED FOR A1 UNDER EXCEPTION / OPERATIONAL NO-GO** | Mutation names are fail-closed stubs; demo read evidence and production public REST/401 evidence were independently reviewed. The key remains read+write and production account/WebSocket parity failed, so A1 must use unauthenticated public REST | Supports A1 public data collection only; A6-A8, account compatibility, mutation, and pilot claims remain blocked |
@@ -115,7 +116,7 @@ The epochs are sequential. Work may proceed within an epoch in parallel only whe
 | Epoch | Objective | Current state | Entry condition | Exit evidence | Hard stop / demotion condition |
 |---|---|---|---|---|---|
 | A0 — Containment and truth repair | Eliminate ambiguity about what can write, what historical results mean, and what evidence is current | **COMPLETE FOR A1 PUBLIC READ-ONLY ENTRY UNDER REVIEWED EXCEPTION** | This board accepted as current truth | Legacy launcher disposition, write-call graph, connector compatibility report, scope exception, independent adjudication | Any undocumented write path, mutable evidence, credential use outside the exception, or treating failed production account/WebSocket parity as proven |
-| A1 — Point-in-time data foundation | Build a canonical event, book, trade, resolution, and external-signal store | **IN PROGRESS — CAPTURE SPEC FROZEN; FIRST SEED PARTITION PASSES; EXIT NO-GO** | A0 research-path containment complete under the reviewed exception | Immutable partitions, schema registry, source timestamps, arrival timestamps, checksums, coverage/freshness/completeness reports | Missing as-of timestamps, untraceable revisions, unresolved clock/source ambiguity, or no resolution linkage |
+| A1 — Point-in-time data foundation | Build a canonical event, book, trade, resolution, and external-signal store | **IN PROGRESS — CANDIDATE CAPTURE-QUALITY PASSES; EXIT NO-GO** | A0 research-path containment complete under the reviewed exception | Immutable partitions, schema registry, source timestamps, arrival timestamps, checksums, coverage/freshness/completeness reports | Missing as-of timestamps, untraceable revisions, unresolved clock/source ambiguity, or no resolution linkage |
 | A2.0 — Core concept and mathematical validity | Establish PRISM as an empirically identifiable model candidate rather than an assumed source of truth | **NOT STARTED** | A1 data-quality gate passes for a frozen cohort | Model-semantics specification, assumption/rejection ledger, information-mechanism map, outcome-based benchmark design, and independent semantic review | A latent quantity has no observable/estimable meaning; the likelihood treats endogenous flow as independent outcome evidence without support; parameters cannot be identified as-of; or the claimed mechanism has no plausible testable route beyond price |
 | A2 — Research specification and market baseline | Define the exact forecast question and prove a fair market-price benchmark | **NOT STARTED** | A2.0 passed for the proposed model family | Strategy charter, market taxonomy, no-trade baseline, executable-price baseline, pre-registered splits, power plan | A strategy lacks an information source beyond price or cannot state its counterfactual baseline |
 | A3 — Model and calibration research | Establish whether a PRISM-derived model adds calibrated information beyond baseline | **NOT STARTED** | A2 charter frozen | Versioned model bundle, feature/parameter registry, calibration report, ablations, stability and sensitivity reports | No incremental forecast value, poor calibration, feature leakage, or dependence on one narrow regime |
@@ -296,6 +297,14 @@ for event `KXTEMPNYCH-26SEP0423`. The legacy candidate at
   violations, request failures, or raw-hash failures, and no credentials or
   mutations. A1 exit remains `NO_GO`: 32.021176 seconds is below the frozen
   900-second minimum and all ten resolution labels remain unavailable.
+- **A1 candidate capture:**
+  [`A1_CAPTURE_SPEC_V3.json`](alpha-rebuild/A1_CAPTURE_SPEC_V3.json) selected
+  `KXHIGHNY-26SEP05` by its non-price whole-event rule after V2's retained
+  no-match failure. [`A1_CANDIDATE_CAPTURE_VALIDATION.json`](alpha-rebuild/A1_CANDIDATE_CAPTURE_VALIDATION.json)
+  independently verifies all 2,358 artifacts: 181 snapshots over 1204.820488
+  seconds, six markets, 2,354 successful public GETs, 3,245 canonical records,
+  1,086 quotes, and zero request/hash/contract/duplicate/crossed-quote failures.
+  A1 exit remains `NO_GO` solely because 0/6 resolution labels are available.
 - **A2.0 evidence:**
   [`A2_SEMANTIC_GATE_STATUS.json`](alpha-rebuild/A2_SEMANTIC_GATE_STATUS.json)
   returns `BLOCKED_NONINDEPENDENT_REVIEW` with a `REVISE` verdict and no
@@ -316,10 +325,9 @@ for event `KXTEMPNYCH-26SEP0423`. The legacy candidate at
   three mutation names still fail-closed; the current full suite passes 101
   tests and `git diff --check` passes. Test-only timestamp/lockfile changes were
   restored.
-- **Next blocker:** extend the same pre-registered event capture across at least
-  900 seconds, append only post-settlement labels with source timestamps, freeze
-  the combined manifest/quality report, and obtain independent A1 review. A2.0
-  remains closed until that gate passes.
+- **Next blocker:** await settlement, append only provenance-backed labels with
+  source timestamps, freeze the combined manifest/quality report, and obtain
+  independent A1 review. A2.0 remains closed until that gate passes.
 - **A1 V2 retry evidence:** V2's discovery response at `2026-09-05T19:07:38Z`
   contained only New York daily-high events outside its four-hour window, so it
   retained an immutable `SELECTION_RULE_NO_MATCH` artifact rather than selecting
@@ -331,7 +339,7 @@ for event `KXTEMPNYCH-26SEP0423`. The legacy candidate at
 | ID | Blocker or dependency | Owner role | Current disposition | Release condition |
 |---|---|---|---|---|
 | AR-001 | The historical backtest is not time-causal/execution-faithful | Quant researcher + independent evaluator | **BLOCKING A3–A5** | New chronological walk-forward specification and audited replay replace it for all promotion claims |
-| AR-002 | No complete canonical point-in-time market/label dataset or as-of manifest | Data steward | **IN PROGRESS — SEED CAPTURE PASSES; DURATION + RESOLUTION BLOCK A1 EXIT** | Complete combined manifest, quality report, and reproducible event/quote/resolution cohort |
+| AR-002 | No complete canonical point-in-time market/label dataset or as-of manifest | Data steward | **IN PROGRESS — CANDIDATE CAPTURE-QUALITY PASSES; RESOLUTION + REVIEW BLOCK A1 EXIT** | Complete combined manifest, quality report, and reproducible event/quote/resolution cohort |
 | AR-003 | No demonstrated information source beyond market price | Quant researcher | **BLOCKING ALPHA** | Pre-registered incremental calibration and economic evidence versus price-only baseline |
 | AR-004 | Live decision defaults are not bound to a historical research artifact | Quant researcher + reliability/risk engineer | **BLOCKING A6+** | Frozen model bundle and required artifact linkage, with fail-closed rejection of defaults/missing lineage |
 | AR-005 | Legacy heuristic launchers and bypass-audit blind spots | Reliability/risk engineer | **CONTAINED; ALL WRITES REMAIN BLOCKED BY PROGRAM STATE** | Retired/non-executable launchers, AST/call-graph audit, and fail-closed connector stubs are in place; any future re-enablement requires a new reviewed source change after all gates and explicit user authority |
@@ -419,7 +427,7 @@ These are not interchangeable. Later work must not start merely because it is ea
 
 1. **A0.1 — COMPLETE (2026-09-05).** The inventory, retired-launcher dispositions, connector fail-closed stubs, and AST/call-graph check are recorded under `docs/project-plan/alpha-rebuild/`. The former regex-only audit is replaced.
 2. **A0.2 — COMPLETE FOR A1 PUBLIC READ-ONLY ENTRY UNDER EXCEPTION (2026-09-05).** Fixture/demo evidence, production public reads plus protected `401` evidence, the fail-closed exception validator, and independent review pass. Venue least privilege remains waived rather than passed; production account/WebSocket compatibility and all operational/write gates remain blocked.
-3. **A1.1 — IN PROGRESS; FIRST SEED PARTITION PASSES / EXIT NO-GO.** The canonical contract, pre-registered capture spec, immutable raw/event/quote/resolution/as-of artifacts, and offline validator now exist. Extend the event window to 900 seconds and capture settlement before independent review.
+3. **A1.1 — IN PROGRESS; CANDIDATE CAPTURE-QUALITY PASSES / EXIT NO-GO.** The canonical contract, V3 capture spec, immutable raw/event/quote/resolution/as-of artifacts, and offline validator now exist. The 1204.820488-second candidate meets duration; wait for settlement, append provenance-backed labels, then obtain independent review.
 4. **A1.2 — BASELINE AUDIT COMPLETE; CANONICAL CAPTURE IN PROGRESS.** The legacy resolved-posterior file remains ineligible. Only the new A1 public-data partitions may enter the eventual frozen cohort; do not tune a strategy.
 5. **A2.0.1 — PRE-A2 BLOCKING PACKET COMPLETE; EPOCH NOT STARTED.** The semantics/rejection packet shows that the current Beta–Binomial trade-flow interpretation and structural surrogate are candidates to test, not assumptions to preserve. Activate only after A1 passes.
 6. **A2.0.2 — OUTSTANDING INDEPENDENT REVIEW.** The authoring review is explicitly non-independent and returns `REVISE`; an independent reviewer must record a pass, revise, or retire decision after a frozen A1 cohort exists.
@@ -429,7 +437,7 @@ These are not interchangeable. Later work must not start merely because it is ea
 10. **A4.1 — Implement deterministic event-time replay and simulated ledger.** Include fee schedule versioning, queue/partial-fill/cancel rules, latency, market pause, order idempotency, and adverse-selection stress. Validate against real historical order/quote sequences where available.
 11. **A5.1 — Run the first independent walk-forward adjudication.** Freeze candidates before holdout, calculate forecast and economic metrics, compare with all baselines, and issue a single promote/revise/retire result.
 12. **A6.1 — Build shadow parity only if A5 earns it.** Feed the same frozen model bundle through read-only live data, log every abstention and candidate, reconcile against replay, and treat divergence as an engineering blocker—not as a reason to relax the model.
-13. **EV-0.1 — IN PROGRESS WITH A1.** Run the frozen 900-second, commit-bound public capture; preserve raw/source/arrival lineage and defer all economic inference until labels and review exist.
+13. **EV-0.1 — DATA CAPTURE COMPLETE / LABEL+REVIEW WAIT.** The 1204.820488-second public capture is immutable and independently hash-validated; preserve raw/source/arrival lineage and defer all economic inference until labels and review exist.
 14. **EV-1.1 — QUEUED AFTER A1 EXIT.** Create the source-and-rule atlas, then select between weather nowcast residuals and event-structure geometry using a pre-registered information mechanism rather than apparent spread or PnL.
 
 ## 13. Preserved infrastructure controls
