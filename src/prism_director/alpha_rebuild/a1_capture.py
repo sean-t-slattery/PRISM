@@ -99,6 +99,16 @@ def validate_capture_spec(spec: Mapping[str, Any]) -> list[str]:
             errors.append("invalid_snapshot_count")
         if not isinstance(collection.get("interval_seconds"), (int, float)) or collection.get("interval_seconds", -1) < 0:
             errors.append("invalid_interval_seconds")
+        minimum_duration = collection.get("minimum_collection_duration_seconds")
+        if minimum_duration is not None:
+            if not isinstance(minimum_duration, (int, float)) or minimum_duration < 0:
+                errors.append("invalid_minimum_collection_duration")
+            elif (
+                isinstance(collection.get("snapshot_count"), int)
+                and isinstance(collection.get("interval_seconds"), (int, float))
+                and (collection["snapshot_count"] - 1) * collection["interval_seconds"] < minimum_duration
+            ):
+                errors.append("snapshot_schedule_below_minimum_collection_duration")
         if collection.get("raw_revision_policy") != "WRITE_ONCE_NEW_PARTITION_PER_RUN":
             errors.append("raw_revision_policy_must_be_write_once")
     preregistration = spec.get("pre_registration")

@@ -46,6 +46,11 @@ class TestA1Capture(unittest.TestCase):
         cohort_spec = json.loads(COHORT_SPEC_PATH.read_text(encoding="utf-8"))
         self.assertEqual(validate_capture_spec(cohort_spec), [])
         self.assertTrue(cohort_spec["lineage"]["require_clean_source_tree_at_start"])
+        collection = cohort_spec["collection"]
+        self.assertGreaterEqual(
+            (collection["snapshot_count"] - 1) * collection["interval_seconds"],
+            collection["minimum_collection_duration_seconds"],
+        )
 
     def test_spec_rejects_authentication_or_price_selection(self) -> None:
         altered = copy.deepcopy(self.spec)

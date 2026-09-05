@@ -35,8 +35,9 @@
     "price_or_liquidity_used_for_selection": false
   },
   "collection": {
-    "snapshot_count": 5,
+    "snapshot_count": 181,
     "interval_seconds": 5,
+    "minimum_collection_duration_seconds": 900,
     "trade_limit_per_market_per_snapshot": 200,
     "rest_method_allowlist": [
       "GET"

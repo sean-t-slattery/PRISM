@@ -5,6 +5,7 @@ _Authority: this file is the current operating truth for the alpha rebuild. It s
 _2026-09-05 revision record: repository baseline `fe6a6b52657772f89fdb4e3add5c55b460ded21d`; no model, dataset, or evaluation artifact and no cohort were changed. A2.0/AR-010 were added to make core-concept validity a blocking gate; no alpha or readiness state was promoted._
 _2026-09-05 implementation update: working tree based on `fe6a6b52657772f89fdb4e3add5c55b460ded21d`. A0.1 containment is complete and command-backed. A0.2's offline V2 fixture suite passes; authenticated demo REST, lifecycle reconciliation, dedicated-host parity, a public orderbook WebSocket subscription, one bounded public 404 case, and an eight-scenario fail-closed retry/idempotency contract now pass. A0.2 nevertheless remains a **NO-GO** because the installed key is read+write rather than read-only scoped, production authenticated lifecycle parity is untested, broader authenticated/throttling error coverage is incomplete, and the idempotency contract lacks independent and later authorized venue validation. The A1 legacy-candidate audit and pre-A2 semantic packet are blocking evidence only; no model, eligible dataset, evaluation artifact, cohort, alpha, or readiness state was promoted._
 _2026-09-05 authority and A1 start update: the user explicitly accepted the installed read/write credential for application-enforced read-only research. The venue least-privilege test remains **WAIVED, NOT PASSED**. Commit `14246344eafd34ae4456f42d4061329fbb3ed4d1` freezes the exception and production probe; an independent reviewer returned `PASS_WITH_EXCEPTION_FOR_A1_PUBLIC_READ_ONLY_DATA_FOUNDATION_ONLY`. A1 then captured a pre-registered, unauthenticated production REST seed partition. Its seed-quality gate passes, but A1 exit remains **NO-GO** pending the registered observation duration, complete resolution linkage, and independent review. No strategy, alpha, shadow, write, capital, or pilot state was promoted._
+_2026-09-05 economic-viability update: a dedicated Economic Viability Mastery Track has been added below. It treats prediction-market frictions as testable opportunities rather than as assumed alpha. The immediate A1 path is now concrete: the clean-tree, code-hashed candidate spec requires 181 five-second snapshots (at least 900 seconds), not the seed's five snapshots. This strengthens the data foundation only; no economic, model, readiness, or trading claim was promoted._
 
 ## 1. Executive state
 
@@ -332,7 +333,45 @@ for event `KXTEMPNYCH-26SEP0423`. The legacy candidate at
 | AR-009 | DOG×PRISM work is not relevant to the current alpha proof and remains stood down | Program director | **DEFERRED** | Explicit reauthorization and an independently justified contribution to the alpha chain |
 | AR-010 | The current PRISM observation model and parameter semantics are not yet justified for prediction-market microstructure | Quant researcher + independent evaluator | **BLOCKING A2–A5** | A2.0 semantic review passes and the ensuing model earns outcome-based incremental evidence versus executable price |
 
-## 10. Promotion, revision, and retirement rules
+## 10. Economic Viability Mastery Track
+
+### Falsifiable opportunity thesis
+
+Prediction markets may contain exploitable frictions because their participant mix, market design, information-release cadence, and liquidity are not the same as those of mature institutional markets. That proposition is a **research hypothesis**, not evidence of a free edge. PRISM has no measured participant-class dataset and must not infer an institutional-flow absence from an order book or a few trades.
+
+The working target is narrower and falsifiable: identify a decision-time signal or an executable cross-contract discrepancy that produces a conservative positive lower confidence bound on net value *after* market price, fees, spread, queue position, fills, latency, and adverse selection. The price-only/no-trade baselines remain mandatory. The public [Kalshi API](https://docs.kalshi.com/welcome) exposes orderbook and trade information sufficient to construct the data foundation. A recent large-sample [Kalshi calibration study](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7355520) reports a strong aggregate price baseline; its authors disclose Kalshi employment, so it is a useful challenge benchmark rather than independent confirmation. Together these facts make empirical discrimination—not an assumption of broad inefficiency—the sensible route.
+
+### Creative milestone portfolio
+
+| ID | Exploration | Hypothesis to falsify | Required evidence before any promotion | Early kill condition |
+|---|---|---|---|---|
+| EV-0 | **Economic measurement spine** | An apparent opportunity can be measured with an as-of quote, rule, fee, external-input, and future label lineage | A1 cohort with complete event/quote/trade/resolution records, explicit gaps, and a market-by-market economics panel | Any missing decision-time input, label provenance, or executable quote demotes the observation to abstention |
+| EV-1 | **Information-release atlas** | A narrow class of markets reacts measurably but not instantly to a named public release | A2 charter mapping each market to resolution source, public source, release cadence, availability/arrival timestamps, and a pre-release price-only benchmark | The public input is unavailable or arrives no earlier than the market move, or the effect vanishes after the executable-price control |
+| EV-2 | **Weather nowcast residuals** | Timestamped official forecast revisions contain incremental information for weather contracts beyond the current executable price | Frozen weather-source archive, forecast-vintage reconciliation, calibration/ablation against price-only, and held-out net economics | No incremental calibration/log-loss value or no conservative net edge after costs and execution stress |
+| EV-3 | **Event-structure geometry** | Logically linked threshold/bucket contracts temporarily violate executable monotonicity, partition, or cross-event consistency bounds | Rule-validated payoff graph, fee-aware executable bounds, synchronized as-of books, and replayed queue/fill outcomes | A discrepancy cannot be locked after spreads/fees, rests too briefly to execute, or correlates with stale/asynchronous data |
+| EV-4 | **Attention and behavioral regimes** | Recurrent calendar, horizon, or low-attention regimes create stable forecast residuals rather than merely wider spreads | Pre-registered regime definitions, clustered chronological holdouts, capacity accounting, and comparison to simple outcome-trained baselines | The effect is a single regime/event artifact, disappears under clustering, or is absorbed by transaction costs |
+| EV-5 | **Liquidity-resiliency / maker economics** | Book replenishment, cancellation, and trade-sign patterns predict a passive fill whose expected value exceeds adverse selection | Message-quality orderbook history, fill-probability model, adverse-selection benchmark, and cancellation/latency stress | Spread capture is offset by adverse selection, queue uncertainty, cancellation risk, or unavailable orderbook history |
+| EV-6 | **Resolution-provenance edge screen** | A market whose named authoritative source has a predictable, time-stamped release can be forecast before the price fully incorporates it | Source-to-rule parser, archived release timestamps, independent resolution audit, and price-only residual test | Rule/source ambiguity, inaccessible timing, or post-release leakage; ambiguous markets are excluded rather than traded |
+| EV-7 | **Portfolio and capacity reality check** | Individually valid edges survive correlation, exposure concentration, and finite available depth | Correlated-event exposure model, capacity curve, tail-loss stress, and an independent rerun | Net benefit disappears at the smallest realistic scale or concentrates in one event family |
+
+### Current clear path and sequencing
+
+The clearest present path is **not** a live microstructure trade. It is the combination of EV-0 with the two best-identified candidate families: EV-2 weather nowcast residuals and EV-3 event-structure geometry. The new A1 candidate is deliberately a New York daily-high weather event, where externally timestamped forecast vintages and an ordinal threshold structure can later make both hypotheses testable. Kalshi documents public market data and orderbook/trade APIs; the board's A1 capture records their arrival-time limitations explicitly.
+
+The ordered action now is: (1) run the newly frozen 900-second public capture from a clean committed tree; (2) retain raw data and later append only post-settlement labels; (3) independently review the cohort; then (4) start A2.0/EV-1 with a source-and-rule atlas before any feature/model work. EV-2 through EV-7 are exploration queues, not permission to skip A1/A2.0, submit orders, or declare alpha.
+
+### Economic viability scorecard
+
+| Dimension | Current state | What changes it |
+|---|---|---|
+| Existence of a plausible mechanism | **HYPOTHESES REGISTERED** | A frozen, time-causal hypothesis with an observable information mechanism |
+| Data adequate to test net economics | **NO** | A1 exit with complete labels and an independently reviewed canonical cohort |
+| Incremental forecast value vs. executable price | **UNTESTED** | EV-2/EV-4/EV-6 held-out calibration and ablation evidence |
+| Executable relative-value opportunity | **UNTESTED** | EV-3 rule-valid, fee-aware bound violations that survive replay |
+| Fill-adjusted expected value / capacity | **UNTESTED** | EV-5/EV-7 fill, adverse-selection, and capacity evidence |
+| Trading viability | **NO-GO** | All A0–A6 gates and explicit user authorization; no single EV milestone suffices |
+
+## 11. Promotion, revision, and retirement rules
 
 ### Promote a candidate only when all are true
 
@@ -366,7 +405,7 @@ A revision starts a new model id and evaluation window. It may not inherit the o
 
 Retirement is a successful research outcome. The artifact remains in the hypothesis registry and prevents the same claim from re-entering under a renamed strategy without new evidence.
 
-## 11. Immediate ordered backlog
+## 12. Immediate ordered backlog
 
 These are not interchangeable. Later work must not start merely because it is easier to demonstrate.
 
@@ -382,8 +421,10 @@ These are not interchangeable. Later work must not start merely because it is ea
 10. **A4.1 — Implement deterministic event-time replay and simulated ledger.** Include fee schedule versioning, queue/partial-fill/cancel rules, latency, market pause, order idempotency, and adverse-selection stress. Validate against real historical order/quote sequences where available.
 11. **A5.1 — Run the first independent walk-forward adjudication.** Freeze candidates before holdout, calculate forecast and economic metrics, compare with all baselines, and issue a single promote/revise/retire result.
 12. **A6.1 — Build shadow parity only if A5 earns it.** Feed the same frozen model bundle through read-only live data, log every abstention and candidate, reconcile against replay, and treat divergence as an engineering blocker—not as a reason to relax the model.
+13. **EV-0.1 — IN PROGRESS WITH A1.** Run the frozen 900-second, commit-bound public capture; preserve raw/source/arrival lineage and defer all economic inference until labels and review exist.
+14. **EV-1.1 — QUEUED AFTER A1 EXIT.** Create the source-and-rule atlas, then select between weather nowcast residuals and event-structure geometry using a pre-registered information mechanism rather than apparent spread or PnL.
 
-## 12. Preserved infrastructure controls
+## 13. Preserved infrastructure controls
 
 The following are retained as prerequisites and must remain green, but are deliberately not represented as alpha progress:
 
@@ -396,7 +437,7 @@ The following are retained as prerequisites and must remain green, but are delib
 
 The legacy contract backlog is no longer the program’s alpha roadmap. It is a supporting-controls register. A passing paper-mode contract does not satisfy any epoch exit above unless it directly supplies the required alpha evidence.
 
-## 13. Status update protocol
+## 14. Status update protocol
 
 Every update to this board must include:
 
