@@ -1,0 +1,25 @@
+{
+  "artifact_type": "A1_CAPTURE_FAILURE",
+  "cohort_id": "20260905T190738.141487Z-fb61a029",
+  "credentials_used": false,
+  "detail": "no event satisfies the frozen A1 selection rule",
+  "failure_type": "SELECTION_RULE_NO_MATCH",
+  "order_mutation_calls": 0,
+  "raw_artifacts": [
+    {
+      "arrival_ts": "2026-09-05T19:07:38.321034Z",
+      "capture_id": "discovery_markets",
+      "elapsed_ms": 179.731,
+      "ingested_at": "2026-09-05T19:07:38.321675Z",
+      "method": "GET",
+      "payload_bytes": 39353,
+      "payload_sha256": "8003612b3e55c98c27b2f07d376b4f2e275ce6ef01b7622783fe1d01bb0bf69c",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T190738.141487Z-fb61a029/raw/0001_discovery_markets.json",
+      "request_started_at": "2026-09-05T19:07:38.141960Z",
+      "status": "PASS"
+    }
+  ],
+  "recorded_at": "2026-09-05T19:07:38.321853Z",
+  "schema_version": "prism.a1.dataset_manifest.v1",
+  "spec_id": "A1-KALSHI-PUBLIC-HIGH-NYC-DAILY-CANDIDATE-20260905"
+}

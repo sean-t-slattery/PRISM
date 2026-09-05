@@ -6,6 +6,7 @@ _2026-09-05 revision record: repository baseline `fe6a6b52657772f89fdb4e3add5c55
 _2026-09-05 implementation update: working tree based on `fe6a6b52657772f89fdb4e3add5c55b460ded21d`. A0.1 containment is complete and command-backed. A0.2's offline V2 fixture suite passes; authenticated demo REST, lifecycle reconciliation, dedicated-host parity, a public orderbook WebSocket subscription, one bounded public 404 case, and an eight-scenario fail-closed retry/idempotency contract now pass. A0.2 nevertheless remains a **NO-GO** because the installed key is read+write rather than read-only scoped, production authenticated lifecycle parity is untested, broader authenticated/throttling error coverage is incomplete, and the idempotency contract lacks independent and later authorized venue validation. The A1 legacy-candidate audit and pre-A2 semantic packet are blocking evidence only; no model, eligible dataset, evaluation artifact, cohort, alpha, or readiness state was promoted._
 _2026-09-05 authority and A1 start update: the user explicitly accepted the installed read/write credential for application-enforced read-only research. The venue least-privilege test remains **WAIVED, NOT PASSED**. Commit `14246344eafd34ae4456f42d4061329fbb3ed4d1` freezes the exception and production probe; an independent reviewer returned `PASS_WITH_EXCEPTION_FOR_A1_PUBLIC_READ_ONLY_DATA_FOUNDATION_ONLY`. A1 then captured a pre-registered, unauthenticated production REST seed partition. Its seed-quality gate passes, but A1 exit remains **NO-GO** pending the registered observation duration, complete resolution linkage, and independent review. No strategy, alpha, shadow, write, capital, or pilot state was promoted._
 _2026-09-05 economic-viability update: a dedicated Economic Viability Mastery Track has been added below. It treats prediction-market frictions as testable opportunities rather than as assumed alpha. The immediate A1 path is now concrete: the clean-tree, code-hashed candidate spec requires 181 five-second snapshots (at least 900 seconds), not the seed's five snapshots. This strengthens the data foundation only; no economic, model, readiness, or trading claim was promoted._
+_2026-09-05 A1 retry update: V2's public discovery request succeeded but produced no event within its pre-registered four-hour horizon; its raw payload and `SELECTION_RULE_NO_MATCH` failure are retained. V3 is a new, explicitly superseding non-price selection rule with a 12-hour maximum horizon and the same 900-second, clean-tree capture contract. This is a capture-spec revision only; it neither repairs nor discards V2 and does not promote a cohort, alpha, readiness, or trading state._
 
 ## 1. Executive state
 
@@ -319,6 +320,13 @@ for event `KXTEMPNYCH-26SEP0423`. The legacy candidate at
   900 seconds, append only post-settlement labels with source timestamps, freeze
   the combined manifest/quality report, and obtain independent A1 review. A2.0
   remains closed until that gate passes.
+- **A1 V2 retry evidence:** V2's discovery response at `2026-09-05T19:07:38Z`
+  contained only New York daily-high events outside its four-hour window, so it
+  retained an immutable `SELECTION_RULE_NO_MATCH` artifact rather than selecting
+  by price or relaxing the frozen rule in place. V3 preserves the raw failure,
+  uses the identical unauthenticated/read-only and 900-second contracts, and
+  changes only the maximum permitted close horizon to 12 hours. V3 must start
+  from the committed clean tree before it can create a candidate partition.
 
 | ID | Blocker or dependency | Owner role | Current disposition | Release condition |
 |---|---|---|---|---|

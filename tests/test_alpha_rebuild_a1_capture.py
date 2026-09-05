@@ -16,6 +16,7 @@ from src.prism_director.alpha_rebuild.a1_capture import (
 REPO_ROOT = Path(__file__).resolve().parents[1]
 SPEC_PATH = REPO_ROOT / "docs/project-plan/alpha-rebuild/A1_CAPTURE_SPEC.json"
 COHORT_SPEC_PATH = REPO_ROOT / "docs/project-plan/alpha-rebuild/A1_CAPTURE_SPEC_V2.json"
+RETRY_COHORT_SPEC_PATH = REPO_ROOT / "docs/project-plan/alpha-rebuild/A1_CAPTURE_SPEC_V3.json"
 SEED_POINTER_PATH = REPO_ROOT / "docs/project-plan/alpha-rebuild/A1_SEED_CAPTURE.json"
 
 
@@ -50,6 +51,13 @@ class TestA1Capture(unittest.TestCase):
         self.assertGreaterEqual(
             (collection["snapshot_count"] - 1) * collection["interval_seconds"],
             collection["minimum_collection_duration_seconds"],
+        )
+        retry_spec = json.loads(RETRY_COHORT_SPEC_PATH.read_text(encoding="utf-8"))
+        self.assertEqual(validate_capture_spec(retry_spec), [])
+        self.assertEqual(retry_spec["supersedes_spec_id"], cohort_spec["spec_id"])
+        self.assertGreater(
+            retry_spec["selection"]["maximum_seconds_to_close"],
+            cohort_spec["selection"]["maximum_seconds_to_close"],
         )
 
     def test_spec_rejects_authentication_or_price_selection(self) -> None:
