@@ -1,0 +1,46 @@
+{
+  "artifact_type": "A2_SEMANTIC_REVIEW",
+  "reviewer_role": "Program director / authoring review",
+  "reviewer_independent": false,
+  "verdict": "REVISE",
+  "scope": "Semantic and identifiability review of the current legacy PRISM Beta-flow candidate; no outcome fitting, model tuning, replay, or order activity.",
+  "findings": [
+    {
+      "id": "SR-01",
+      "finding": "q_str is a deterministic surrogate with default structural inputs that do not yet have a documented Kalshi observation model or as-of estimator.",
+      "disposition": "REVISE"
+    },
+    {
+      "id": "SR-02",
+      "finding": "p_ml, reliability, and pseudo-count defaults are not bound to an immutable outcome-trained model bundle.",
+      "disposition": "REVISE"
+    },
+    {
+      "id": "SR-03",
+      "finding": "The Beta-Binomial update treats endogenous YES/NO trade size as outcome evidence without establishing conditional information beyond executable price or dependence assumptions.",
+      "disposition": "REVISE"
+    },
+    {
+      "id": "SR-04",
+      "finding": "The current legacy cohort lacks arrival-time and executable-quote lineage, so it cannot adjudicate the observation model or price baseline.",
+      "disposition": "BLOCKED_BY_A1"
+    },
+    {
+      "id": "SR-05",
+      "finding": "Beta posterior variance and derived confidence omit parameter, selection, dependency, quote, and execution uncertainty.",
+      "disposition": "REVISE"
+    },
+    {
+      "id": "SR-06",
+      "finding": "This review is not independent and therefore cannot provide an A2.0 pass even if its conclusions were favorable.",
+      "disposition": "INDEPENDENT_REVIEW_REQUIRED"
+    }
+  ],
+  "required_before_pass": [
+    "A1-eligible frozen cohort",
+    "resolved parameter and likelihood semantics",
+    "pre-registered price-conditioned outcome tests",
+    "independent semantic reviewer with no model-tuning role"
+  ],
+  "promotion_effect": "NONE"
+}

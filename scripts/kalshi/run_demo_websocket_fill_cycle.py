@@ -62,6 +62,9 @@ def ws_probe(ticker: str) -> Dict[str, Any]:
 
 
 def main() -> None:
+    from src.prism_director.alpha_rebuild.write_boundary import assert_legacy_write_entrypoint_retired
+
+    assert_legacy_write_entrypoint_retired("scripts/kalshi/run_demo_websocket_fill_cycle.py")
     p = argparse.ArgumentParser(description="One websocket-assisted bounded demo fill cycle (buy then flatten if filled)")
     p.add_argument("--run-id", default=f"kalshi-demo-ws-fill-rerun-{now_id()}")
     p.add_argument("--out-root", default="runs")

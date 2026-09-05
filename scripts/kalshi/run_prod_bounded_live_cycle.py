@@ -37,6 +37,9 @@ def safe(fn, *a, **kw):
 
 
 def main() -> None:
+    from src.prism_director.alpha_rebuild.write_boundary import assert_legacy_write_entrypoint_retired
+
+    assert_legacy_write_entrypoint_retired("scripts/kalshi/run_prod_bounded_live_cycle.py")
     p = argparse.ArgumentParser(description="One bounded production live cycle (buy then flatten)")
     p.add_argument("--run-id", default=f"kalshi-live-bounded-cycle-{now_id()}")
     p.add_argument("--out-root", default="runs")

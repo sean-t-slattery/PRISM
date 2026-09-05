@@ -1,0 +1,102 @@
+{
+  "artifact_type": "MODEL_SEMANTICS_SPEC",
+  "model_family_id": "PRISM_LEGACY_BETA_FLOW_CANDIDATE_V0",
+  "outcome_definition": {
+    "symbol": "Y_m",
+    "meaning": "The binary resolved outcome for Kalshi market m, where 1 denotes the venue's final YES resolution and 0 denotes final NO resolution.",
+    "required_linkage": "Immutable market-to-resolution mapping with source, resolution timestamp, label-freeze timestamp, and ambiguity/exclusion reason."
+  },
+  "information_set": {
+    "symbol": "I_t",
+    "meaning": "Only raw market events, executable quote/book data, and separately justified external inputs whose source event time and arrival time are both no later than decision time t.",
+    "exclusions": [
+      "final posterior values",
+      "terminal prices",
+      "post-decision book snapshots",
+      "resolution labels",
+      "later source revisions",
+      "default values with no recorded data mapping"
+    ]
+  },
+  "forecast_target": {
+    "symbol": "q_t",
+    "meaning": "P(Y_m = 1 | I_t), calibrated on resolved outcomes; a decision may compare it only with the contemporaneously executable price under a frozen cost model.",
+    "current_state": "NOT_ESTABLISHED"
+  },
+  "price_baseline": {
+    "required": "Executable YES/NO ask (or a registered conservative quote proxy) captured in the same as-of view as q_t.",
+    "current_state": "MISSING_FROM_LEGACY_COHORT"
+  },
+  "terms": [
+    {
+      "id": "TERM-STRUCTURAL-SURROGATE",
+      "code_reference": "src/prism_director/trading/prism_decision.py:_compute_q_str_surrogate; src/capopm/structural_prior.py:compute_q_str",
+      "claimed_role": "Structural prior probability q_str for the resolved Kalshi YES outcome.",
+      "decision_time_mapping": "No mapped Kalshi source for S0, K, T, V0, kappa, theta, xi, rho, alpha, or lambda is frozen in the current decision path; defaults are injected.",
+      "identification_requirement": "Specify units and estimators for every term on a frozen cohort, then show that the mapping predicts outcomes beyond executable price.",
+      "observable_implication": "Changing a registered structural input produces a registered directional/out-of-sample forecast effect that survives price-baseline conditioning.",
+      "falsification_test": "Ablate the term in pre-registered chronological evaluation; retire it if its incremental calibration/economic contribution is indistinguishable from zero or unstable.",
+      "current_status": "REVISE"
+    },
+    {
+      "id": "TERM-ML-ANCHOR",
+      "code_reference": "src/prism_director/trading/prism_decision.py:mcfg and _compute_r_ml",
+      "claimed_role": "Outcome-informed ML prior anchor p_ml and effective pseudo-count strength n_ml.",
+      "decision_time_mapping": "Current values default to base_prob=0.5, bias=0, calibration=1, r_ml=0.6, n_ml_eff=20, n_ml_scale=1; no trained bundle or feature lineage is bound.",
+      "identification_requirement": "Immutable outcome-trained model bundle, training manifest, calibration map, and fit uncertainty must define p_ml and n_ml before use.",
+      "observable_implication": "A frozen ML anchor improves held-out calibrated forecast metrics versus executable-price-only baseline without using future or posterior-derived labels.",
+      "falsification_test": "Compare against no-trade, price-only, and regularized outcome-trained baselines under identical as-of data; retire if it cannot add robust incremental value.",
+      "current_status": "REVISE"
+    },
+    {
+      "id": "TERM-TRADEFLOW-LIKELIHOOD",
+      "code_reference": "src/capopm/likelihood.py:beta_binomial_update; src/prism_director/trading/prism_decision.py:_extract_trades",
+      "claimed_role": "YES-side traded size y out of total size n is treated as Beta-Binomial evidence for Y_m.",
+      "decision_time_mapping": "Raw trade messages need side semantics, event time, arrival time, correction/cancel handling, and deduplication; the current legacy cohort has none of these as a complete ledger.",
+      "identification_requirement": "Demonstrate why endogenous trade flow conditional on contemporaneous executable price is conditionally informative about final outcome, including serial and cross-market dependence.",
+      "observable_implication": "Residualized trade-flow features improve out-of-sample outcome calibration after conditioning on price and do not merely reproduce market microstructure.",
+      "falsification_test": "Run a pre-registered conditional outcome model with price-only and residual-flow ablations; retire the likelihood interpretation if residual contribution is absent, unstable, or explained by timing leakage.",
+      "current_status": "REVISE"
+    },
+    {
+      "id": "TERM-PRIOR-STRENGTH",
+      "code_reference": "src/prism_director/trading/prism_decision.py:pcfg; src/capopm/hybrid_prior.py",
+      "claimed_role": "n_str and n_ml act as pseudo-count/evidence-strength parameters in the fused prior.",
+      "decision_time_mapping": "Current fixed defaults have no unit, estimator, historical fit procedure, or sensitivity range tied to a frozen cohort.",
+      "identification_requirement": "Give each pseudo-count a probabilistic interpretation, estimator or fixed rationale, and registered range before any outcome evaluation.",
+      "observable_implication": "Parameter estimates are stable across registered training windows and uncertainty reflects their estimation error.",
+      "falsification_test": "Sensitivity and posterior-predictive checks reject a fixed setting when it is non-identifiable, regime-specific without justification, or materially changes the claimed result.",
+      "current_status": "REVISE"
+    },
+    {
+      "id": "TERM-BEHAVIORAL-CORRECTION",
+      "code_reference": "src/capopm/corrections/stage1_behavioral.py:apply_behavioral_weights",
+      "claimed_role": "Reweights trade observations for behavioral/microstructure effects.",
+      "decision_time_mapping": "Current decision path disables it by default; no validated data-generating relationship or as-of feature registry is present.",
+      "identification_requirement": "Every weight must have a causal/time-available feature definition and be learned or fixed under a registered rule.",
+      "observable_implication": "Correction improves residual outcome calibration without exploiting post-decision tape or inducing selection bias.",
+      "falsification_test": "Ablation and temporal perturbation must show robust improvement versus an uncorrected, price-conditioned baseline; otherwise retire the correction.",
+      "current_status": "REVISE"
+    },
+    {
+      "id": "TERM-STRUCTURAL-OFFSETS",
+      "code_reference": "src/capopm/corrections/stage2_structural.py:apply_linear_offsets and mixture_posterior_params",
+      "claimed_role": "Adds offsets or regime corrections to pseudo-counts/posteriors.",
+      "decision_time_mapping": "Current decision path disables it by default; offsets/regime weights have no frozen observation model or estimator for Kalshi data.",
+      "identification_requirement": "Define each offset/regime input, unit, prior, and identifiability argument using only A1-eligible data.",
+      "observable_implication": "A regime model earns predictive residual information on unseen regimes, not merely a better in-sample posterior fit.",
+      "falsification_test": "Require pre-registered regime holdouts and stability analysis; retire if weights collapse, clamp, or fail to generalize.",
+      "current_status": "REVISE"
+    },
+    {
+      "id": "TERM-POSTERIOR-UNCERTAINTY",
+      "code_reference": "src/prism_director/trading/prism_decision.py:posterior_var and confidence",
+      "claimed_role": "Conjugate Beta variance is transformed into a confidence score and sizing scale.",
+      "decision_time_mapping": "The calculation uses only current posterior parameters, but excludes model estimation, dependence, selection, quote, latency, and execution uncertainty.",
+      "identification_requirement": "Calibrate predictive interval coverage and propagate model/data/execution uncertainty on frozen chronological data.",
+      "observable_implication": "Prediction intervals achieve registered empirical coverage across market and regime strata.",
+      "falsification_test": "If coverage fails or uncertainty is materially understated under dependence/cost stress, retire the confidence/sizing interpretation.",
+      "current_status": "REVISE"
+    }
+  ]
+}

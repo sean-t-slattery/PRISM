@@ -1,0 +1,33 @@
+{
+  "version": "2026-09-05.1",
+  "source_roots": [
+    "src",
+    "scripts",
+    "tests"
+  ],
+  "ignored_directories": [
+    ".git",
+    ".venv",
+    "node_modules",
+    "__pycache__",
+    "archive",
+    "external"
+  ],
+  "connector_mutation_stub": "src/prism_kalshi_live/connectors/kalshi_rest.py",
+  "non_venue_http_mutation_allowlist": [
+    "src/capopm/realdata/databento/transport.py"
+  ],
+  "test_only_paths": [
+    "tests/test_kalshi_live_connector.py",
+    "tests/test_kalshi_order_endpoint_paths.py"
+  ],
+  "retired_entrypoints": [
+    "scripts/kalshi/run_demo_corrected_trade_cycle.py",
+    "scripts/kalshi/run_demo_stage_d_program.py",
+    "scripts/kalshi/run_demo_websocket_fill_cycle.py",
+    "scripts/kalshi/run_demo_write_validation.py",
+    "scripts/kalshi/run_prod_bounded_live_cycle.py",
+    "scripts/kalshi/run_restricted_demo_campaign.py",
+    "scripts/kalshi/run_unrestricted_demo_ladder.py"
+  ]
+}

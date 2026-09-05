@@ -1,109 +1,395 @@
-# PRISM / PRISM-KALSHI Status Board
+# PRISM / PRISM-KALSHI Alpha Rebuild Status Board
 
-_Last updated: 2026-05-02 (B1-B6 paper-mode contract gates satisfied)_
+_Last updated: 2026-09-05_
+_Authority: this file is the current operating truth for the alpha rebuild. It supersedes the prior readiness-oriented status-board objective, while preserving its paper-only and explicit-approval boundary._
+_2026-09-05 revision record: repository baseline `fe6a6b52657772f89fdb4e3add5c55b460ded21d`; no model, dataset, or evaluation artifact and no cohort were changed. A2.0/AR-010 were added to make core-concept validity a blocking gate; no alpha or readiness state was promoted._
+_2026-09-05 implementation update: working tree based on `fe6a6b52657772f89fdb4e3add5c55b460ded21d`. A0.1 containment is complete and command-backed. A0.2's offline V2 fixture suite passes; authenticated demo REST, lifecycle reconciliation, dedicated-host parity, a public orderbook WebSocket subscription, one bounded public 404 case, and an eight-scenario fail-closed retry/idempotency contract now pass. A0.2 nevertheless remains a **NO-GO** because the installed key is read+write rather than read-only scoped, production authenticated lifecycle parity is untested, broader authenticated/throttling error coverage is incomplete, and the idempotency contract lacks independent and later authorized venue validation. The A1 legacy-candidate audit and pre-A2 semantic packet are blocking evidence only; no model, eligible dataset, evaluation artifact, cohort, alpha, or readiness state was promoted._
 
-## Purpose
-This file is the current source of record for:
-- the active objective,
-- the strongest supported current claims,
-- the caveats that still matter,
-- and the next five tasks.
+## 1. Executive state
 
-It is a status board, **not** a live-authorization packet. Nothing here overrides the repo's paper-only / explicit-approval boundary.
+### Program decision
 
-## Active objective
-Keep one honest current-truth layer: command-backed state-hardening evidence, command-backed read-only provenance, a narrow audited demo-write authority surface, and a non-authorizing theorem-to-contract gate for any broader trading-pipeline expansion.
+`ALPHA_REBUILD / RESEARCH_AND_READ_ONLY_ONLY / NO_STRATEGY_PROMOTED / NO_LIVE_OR_DEMO_WRITE_EXPANSION`
 
-## Current operating truth
-- PRISM research, synthetic validation, and PRISM-KALSHI workflow code are present and materially implemented.
-- The in-scope PRISM-driven trade path is constrained by PRISM decision artifacts rather than spread/depth heuristics alone.
-- Shadow-mode and follow-up validation still show posterior-driven `TRADE` and `NO_TRADE` outcomes in the current path.
-- Fail-closed behavior remains documented for missing posterior, missing `decision_artifact_id`, missing auth, and no-trade execution skip semantics.
-- Fresh 2026-04-24/2026-04-25 UTC Phase 19 state-hardening evidence is now green across all required harnesses:
-  - `python3 scripts/phase19/run_phase19_state_reconcile.py --reset`
-  - `python3 scripts/phase19/run_phase19_validation_scenarios.py`
-  - `python3 scripts/phase19/run_phase19_adversarial_scenarios.py`
-  - `python3 scripts/phase19/run_phase19_multiprocess_contention.py`
-- The old “Phase 19 blocked” language is stale and has been removed from the current truth surfaces because fresh artifacts now show `PASS` with zero reconciliation mismatches.
-- Authenticated production read-only proof was freshly rerun in this session via `python3 scripts/kalshi/run_prod_read_only_verification.py`, with artifact output under `runs/kalshi-prod-readonly-20260425T030251Z/kalshi_prod_read_only/`.
-- The write-path authority audit now passes after routing the legacy `scripts/kalshi/run_demo_write_validation.py` entrypoint through the sanctioned PRISM-driven runner instead of leaving it as an independent write surface.
-- Historical packets that preserved old missing-auth, remote-push, file-permission, and write-path-audit blocker language have now been explicitly demoted by `docs/project-plan/HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`; they remain chronology only and do not override this board or the verification matrix.
-- The future trading-pipeline theorem-to-contract gate is now drafted at `docs/project-plan/THEOREM_TO_CONTRACT_GATE.md`; it is a required mapping gate, not authorization to widen live/write scope.
-- The approved DOG×PRISM architecture spike is now defined at `docs/project-plan/DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md` as paper/mock-only trace work against DOG's post-PIVOT baseline context.
-- DOG's PRISM contract mock result has been ingested at `docs/project-plan/DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`: **STOP_OR_REFINE**. Reciprocal-only matched REST on contract classification and false-pass risk while running faster and producing a more stable representation; current REST is **not** validated for PRISM live use.
-- PRISM↔DOG collaboration is now stood down by `docs/project-plan/PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md`; DOG artifacts are preserved, but PRISM is not spending active cycles on DOG integration or dependencies unless explicitly reauthorized later.
-- The paper-mode contract implementation readiness ledger is now defined at `docs/project-plan/PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`; B1-B6 signal eligibility, theorem mapping, execution gating, risk throttles, and monitoring invariants are now satisfied in paper mode, while broader implementation remains not satisfied.
-- The contract-gate backlog/go-no-go checkpoint is now defined at `docs/project-plan/CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`: broader paper-mode implementation is **NO-GO**; bounded PRISM-only contract artifact slices are allowed; DOG-dependent work is deferred/blocked by the stand-down directive.
-- The signal eligibility contract artifact is now command-backed at `docs/project-plan/contracts/signal_eligibility_contract.json`, with evaluator `src/prism_director/trading/signal_eligibility.py` and tests `tests/test_signal_eligibility_contract.py`.
-- The theorem-assumption-to-field mapping for signal eligibility is now command-backed at `docs/project-plan/contracts/theorem_assumption_signal_mapping.json`, with static check `src/prism_director/trading/theorem_assumption_mapping.py` and tests `tests/test_theorem_assumption_mapping.py`.
-- The paper-mode execution-gating contract is now command-backed at `docs/project-plan/contracts/execution_gating_contract.json`, with evaluator `src/prism_director/trading/execution_gating.py` and tests `tests/test_execution_gating_contract.py`. It adds no order-placement or execution surface.
-- The paper-mode risk-throttle contract is now command-backed at `docs/project-plan/contracts/risk_throttle_contract.json`, with evaluator `src/prism_director/trading/risk_throttles.py` and tests `tests/test_risk_throttle_contract.py`. Its numeric defaults are conservative fixture-only placeholders, not live sizing policy.
-- The paper-mode monitoring-invariant contract is now command-backed at `docs/project-plan/contracts/monitoring_invariant_contract.json`, with evaluator `src/prism_director/trading/monitoring_invariants.py` and tests `tests/test_monitoring_invariant_contract.py`. It distinguishes OK, DEGRADED, ALERT, BLOCKED, UNAUTHORIZED, and SAFE_STOP dispositions without live/write authority.
-- The repo remains under explicit approval and paper-only governance semantics. Passing verification commands do **not** constitute live-trading authorization.
+PRISM is **not currently a viable trading system or a validated source of alpha**. It is a repository with useful Bayesian research components, partial exchange connectivity, a bounded order-control path, and paper-mode governance contracts. Those pieces do not yet form a time-causal, cost-aware, statistically supported trading process.
 
-## Current truth surfaces / evidence anchors
-| Area | Current reference | Supports | Does **not** support |
+The program is therefore being reset around one falsifiable question:
+
+> Does a pre-specified PRISM-derived forecast contain calibrated information beyond the contemporaneously executable Kalshi price, sufficient to overcome all trading costs and implementation shortfall on unseen data?
+
+Until that question is answered affirmatively under the gates in this board, every model is research-only. A completed fill, a passing control test, a simulator PnL result, a dashboard, or a posterior artifact is **not** an alpha claim and is **not** permission to trade.
+
+The current mathematical form is a research hypothesis, not a program premise. Before the program develops or tunes any PRISM model, it must establish what each quantity means, how it is observed or estimated at decision time, why its likelihood is appropriate for market data, and what result would reject it. A mathematically valid update under the wrong observation model is not valid trading evidence.
+
+### What the rebuild is—and is not
+
+| This rebuild is | This rebuild is not |
+|---|---|
+| An evidence program to discover, quantify, and either validate or reject a narrowly defined information advantage | A project to make old backtests look live-ready |
+| A time-causal research and simulation system with an auditable research-to-execution lineage | A demo-order, fill-and-flatten, or API-readiness campaign |
+| A staged path that can terminate a failed model family honestly | A commitment to preserve PRISM’s present mathematical form regardless of results |
+| A controlled route to an explicitly authorized pilot only after independent evidence exists | An authorization packet, capital allocation, or instruction to send orders |
+
+## 2. Current factual assessment
+
+### Current capability map
+
+| Capability | Current state | Why that state is assigned | Promotion consequence |
 |---|---|---|---|
-| Status board | [`./STATUS_BOARD.md`](./STATUS_BOARD.md) | Current high-level repo truth and active caveats | Live authorization |
-| Verification matrix | [`./VERIFICATION_MATRIX.md`](./VERIFICATION_MATRIX.md) | Exact command -> artifact -> pass-rule mapping for current promoted claims | Permission to widen scope beyond documented governance |
-| Persistence / contention checklist | [`./PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) | Current Phase 19 state-hardening command set and artifact anchors | Distributed-storage proof across hosts |
-| Historical packet supersession | [`./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`](./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md) | Demotion of specific old blocker packets to historical-only status | Replacing this board or the verification matrix |
-| Theorem-to-contract gate | [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md) | Required mapping classes before broader trading-pipeline / DOG-facing PRISM authority claims | Live/write authorization or satisfied integration proof by itself |
-| DOG×PRISM architecture spike plan | [`./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`](./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md) | Paper/mock-only trace families and joint baseline protocol for DOG post-PIVOT stress work | Production use, live/write authority, or a satisfied contract gate |
-| DOG×PRISM mock evaluation note | [`./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`](./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md) | PRISM-side ingestion of DOG's STOP_OR_REFINE paper/mock result | REST validation, production use, live/write authority, or a satisfied contract gate |
-| PRISM↔DOG stand-down note | [`./PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md`](./PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md) | Preserves DOG artifacts while cancelling active PRISM↔DOG dependency work | Future DOG integration without explicit reauthorization |
-| Paper-mode contract readiness ledger | [`./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`](./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md) | Compact missing/exploratory/satisfied ledger for the five theorem-to-contract gate classes | Authorization, implementation completion, or validation of DOG/REST for live use |
-| Contract-gate backlog/go-no-go | [`./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`](./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md) | Owner-laned backlog and go/no-go checkpoint for missing/exploratory contract obligations | Implementation completion, live/write authority, or DOG validation |
-| Signal eligibility contract | [`./contracts/signal_eligibility_contract.json`](./contracts/signal_eligibility_contract.json) | Paper-mode posterior eligibility artifact fields and fail-closed negative fixtures | Live authorization or complete theorem-to-contract implementation |
-| Theorem assumption signal mapping | [`./contracts/theorem_assumption_signal_mapping.json`](./contracts/theorem_assumption_signal_mapping.json) | Static mapping from promoted theorem assumptions to signal eligibility fields, pass values, failure reasons, and artifact locations | Live authorization, DOG integration, or complete theorem-to-contract implementation |
-| Execution gating contract | [`./contracts/execution_gating_contract.json`](./contracts/execution_gating_contract.json) | Paper-mode execution gate fields and fail-closed negative fixtures for decision artifact linkage, approval/default-off semantics, no-trade skip, and live-write rejection | Order placement, live/write authorization, or new execution surface |
-| Risk throttle contract | [`./contracts/risk_throttle_contract.json`](./contracts/risk_throttle_contract.json) | Paper-mode risk throttle fields and fail-closed negative fixtures for notional, size, market-count, concentration, drawdown, stale data, confidence-to-position, error-rate, and manual reset checks | Live sizing policy, order placement, live/write authorization, or new execution surface |
-| Monitoring invariant contract | [`./contracts/monitoring_invariant_contract.json`](./contracts/monitoring_invariant_contract.json) | Paper-mode monitoring invariant fields and fail-closed/degraded fixtures for heartbeat, reconciliation, feed contradiction, alert thresholds, runtime labels, and safe-stop disposition | Live monitoring authority, live/write authorization, or new execution surface |
-| Follow-up validation packet | [`../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md`](../../PRISM_OVERHAUL_FOLLOWUP_FINAL_VALIDATION_PACKET.md) | Conservative follow-up validation context for the PRISM-authoritative path | Superseding this status board as current truth |
-| Fail-closed evidence | [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md) | Negative-path enforcement for missing posterior / artifact id / auth | State-hardening or live account provenance by itself |
-| Workflow reference | [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md) | Current mock-first / read-only workflow usage surface | Final readiness adjudication |
+| Independent predictive alpha | **UNPROVEN** | No result demonstrates incremental, out-of-sample predictive information beyond executable market price | Cannot trade on a model claim |
+| Historical backtest validity | **INSUFFICIENT FOR PROMOTION** | Stage 7 selects from final posterior values, can substitute model probability for entry price, and explicitly lacks time-of-decision, spread, slippage, latency, and fill realism | Historical PnL is hypothesis-generation only |
+| Market and outcome dataset | **PARTIAL** | Resolved labels and some market artifacts exist, but no canonical, complete, timestamped event/quote/trade/resolution store with as-of lineage is established | No causal replay or robust holdout evaluation |
+| PRISM live decision | **NOT RESEARCH-LINKED** | The current demo runner can construct a decision artifact, but the audited real demo used zero tape observations, default prior settings, and disabled corrections | Artifact-linked order routing is not model validation |
+| Candidate selection | **HEURISTIC-TAINTED / RETIRED** | Historical legacy runners selected from spread/depth and constructed order side/price/size heuristically; their launchers are now retired and remain separate from alpha evidence | Legacy outcomes cannot validate PRISM |
+| Execution interface | **READ-ONLY / DEMO RUNTIME PARTIAL / A0.2 NO-GO** | Mutation names are fail-closed stubs; fixtures pass, and redacted demo REST/WebSocket plus account reconciliation evidence passes, but the available key has write scope and authenticated production/idempotency/error coverage is absent | May support further read-only conformance work only; must not be relied on for A1 exit or a pilot |
+| State, reconciliation, and fail-closed controls | **PARTIAL / PAPER-MODE PROVEN** | Phase 19 and negative-path controls have meaningful verification evidence; current risk/execution contracts explicitly remain paper-only and non-authorizing | Necessary engineering foundation, not a trading green light |
+| Legacy write-surface containment | **CONTAINED / MUTATIONS RETIRED** | Legacy launchers now exit before setup, connector mutation names are fail-closed stubs, and an AST/call-graph audit replaces the regex-only check | Does not establish current API compatibility, an execution path, or authority to trade |
+| Live or demo trading authorization | **NOT APPROVED** | The alpha proof chain, current API compatibility proof, and an explicit external risk decision are absent | All agents remain read-only/offline unless explicitly reauthorized |
 
-## Active caveats
-1. **Evidence-depth caveat:** longer-horizon paper-mode evidence is still thinner than the strongest imaginable readiness language, so current claims stay narrow and artifact-bound.
-2. **Historical packet sprawl:** the known stale current-blocker packets have been explicitly demoted, but older top-level packets still exist as chronology; this board and the verification matrix remain the active truth layer.
-3. **Authorization boundary:** nothing in this board, the verification matrix, or linked packets constitutes live-trading permission.
-4. **Future trading-pipeline gate:** when PRISM work expands into a broader trading pipeline, core PRISM theorem assumptions and guarantees must first be translated into explicit trading-pipeline contracts for signal eligibility, execution gating, risk throttles, monitoring invariants, and artifact requirements. No later expansion may bypass that mapping.
-5. **DOG×PRISM result caveat:** the current DOG×PRISM result is STOP_OR_REFINE in paper/mock mode. PRISM↔DOG collaboration is now stood down; preserved DOG artifacts do not validate current REST or any DOG transform for PRISM live use.
-6. **Contract implementation caveat:** B1-B6 signal eligibility, theorem-assumption mapping, execution gating, risk throttles, and monitoring invariants are satisfied in paper mode, but the broader contract implementation remains incomplete. Artifact requirements and the full bundle runner remain exploratory/missing for broader paper-mode implementation purposes.
+### Evidence supporting the reset
 
-## Next 5 tasks
-| Priority | Task | Intended output |
+- `Phase 4/PHASE4_TRADE_PLACEMENT_POSTMORTEM.md` documents low support, regime concentration, incomplete candidate continuity, and shallow deployment-transfer evidence despite strong-looking simulation outputs.
+- `src/prism_director/stage7/backtest.py` uses `p_final` to decide and allows model-probability-derived entry fallback. Its own generated limitations state that time-indexed signals and realistic execution modelling are absent.
+- `src/prism_director/trading/prism_decision.py` is a genuine decision-artifact seam, but its defaults are not a frozen research model. `scripts/run_prism_driven_demo_validation.py` currently passes only a notional cap into that decision builder.
+- `scripts/kalshi/run_demo_websocket_fill_cycle.py`, `scripts/kalshi/run_unrestricted_demo_ladder.py`, and `scripts/kalshi/run_restricted_demo_campaign.py` were tracked legacy heuristic execution paths despite historical closeout language that called them absent from the active surface; they are now retained only as guarded retired entrypoints.
+- `src/prism_director/trading/execution_gating.py` and `src/prism_director/trading/risk_throttles.py` describe their own contracts as paper-only and non-authorizing.
+- `src/prism_kalshi_live/connectors/kalshi_rest.py` requires a current API compatibility review and V2 migration test against the official Kalshi interface before it can support any future pilot. The official documentation, not an old repository response, is authoritative for the current API contract.
+
+## 3. Non-negotiable proof chain
+
+No result may skip a link in this chain. A later green link cannot repair an earlier missing or red link.
+
+```text
+economic hypothesis
+    -> point-in-time data and labels
+    -> model semantics, identifiability, and falsification plan
+    -> leakage-safe feature construction
+    -> market-price baseline comparison
+    -> calibrated forecast / uncertainty estimate
+    -> executable-price, fee, and fill simulation
+    -> independent walk-forward evaluation
+    -> shadow decision logging and reconciliation
+    -> explicitly authorized, bounded pilot
+```
+
+### The economic decision rule
+
+For each decision time `t`, the system must estimate a probability `q_t` using only data available at or before `t` and make no trade unless a conservative lower bound on net edge is positive:
+
+```text
+YES: lower_confidence_bound(q_t - executable_yes_ask_t - all_costs_t) > 0
+ NO: lower_confidence_bound((1 - q_t) - executable_no_ask_t - all_costs_t) > 0
+```
+
+`all_costs_t` includes venue fees, bid/ask spread, expected slippage, partial-fill/cancel effects, latency, adverse-selection allowance, and any strategy-specific carrying or settlement cost. The exact uncertainty method, costs, and thresholds must be pre-registered before each held-out evaluation. They must not be selected after seeing PnL.
+
+A posterior mean alone is insufficient. It must be calibrated, incremental to the market baseline, stable under perturbation, and linked to an executable quote and a frozen model/data artifact.
+
+## 4. Program boundaries and authority
+
+### Permitted now
+
+- Read-only market-data collection with approved credentials and explicit data lineage.
+- Historical-data ingestion, normalization, replay, simulation, model research, calibration, and independent audit.
+- Read-only API migration checks, mock tests, state/reconciliation work, documentation, and safety hardening.
+- Retiring or disabling legacy write surfaces and making existing controls stricter.
+
+### Not permitted now
+
+- New demo or production order placement in the name of alpha validation.
+- Capital allocation, autonomous strategy promotion, broad market scanning for execution, or expansion of write-capable scripts.
+- Treating fixture thresholds, demo fills, synthetic performance, or paper-mode contract checks as evidence that a strategy should trade.
+- DOG integration, cross-domain expansion, or new model families that bypass the alpha proof chain.
+
+### Human authority required before any later pilot
+
+Only the user may authorize all of the following together: a capital/risk envelope, permitted markets, credential scope, a production or demo write boundary, emergency-stop authority, and the gate-specific evidence review. No agent, test, status label, or model artifact can supply that authorization.
+
+## 5. Alpha-rebuild release epochs
+
+The epochs are sequential. Work may proceed within an epoch in parallel only when it cannot alter another lane’s raw data, frozen evaluation set, or acceptance decision.
+
+| Epoch | Objective | Current state | Entry condition | Exit evidence | Hard stop / demotion condition |
+|---|---|---|---|---|---|
+| A0 — Containment and truth repair | Eliminate ambiguity about what can write, what historical results mean, and what evidence is current | **IN PROGRESS — A0.1 COMPLETE; A0.2 FIXTURE + DEMO RUNTIME PARTIAL / NO-GO** | This board accepted as current truth | Legacy launcher disposition, write-call graph, connector compatibility report, supersession record | Any unbounded/undocumented write path, mutable historical evidence, overprivileged runtime credential, or unresolved production API mismatch |
+| A1 — Point-in-time data foundation | Build a canonical event, book, trade, resolution, and external-signal store | **NOT STARTED** | A0 containment complete | Immutable partitions, schema registry, source timestamps, arrival timestamps, checksums, coverage/freshness/completeness reports | Missing as-of timestamps, untraceable revisions, unresolved clock/source ambiguity, or no resolution linkage |
+| A2.0 — Core concept and mathematical validity | Establish PRISM as an empirically identifiable model candidate rather than an assumed source of truth | **NOT STARTED** | A1 data-quality gate passes for a frozen cohort | Model-semantics specification, assumption/rejection ledger, information-mechanism map, outcome-based benchmark design, and independent semantic review | A latent quantity has no observable/estimable meaning; the likelihood treats endogenous flow as independent outcome evidence without support; parameters cannot be identified as-of; or the claimed mechanism has no plausible testable route beyond price |
+| A2 — Research specification and market baseline | Define the exact forecast question and prove a fair market-price benchmark | **NOT STARTED** | A2.0 passed for the proposed model family | Strategy charter, market taxonomy, no-trade baseline, executable-price baseline, pre-registered splits, power plan | A strategy lacks an information source beyond price or cannot state its counterfactual baseline |
+| A3 — Model and calibration research | Establish whether a PRISM-derived model adds calibrated information beyond baseline | **NOT STARTED** | A2 charter frozen | Versioned model bundle, feature/parameter registry, calibration report, ablations, stability and sensitivity reports | No incremental forecast value, poor calibration, feature leakage, or dependence on one narrow regime |
+| A4 — Execution-faithful replay | Estimate net economics using event-time market mechanics rather than terminal-price proxies | **NOT STARTED** | A3 has at least one frozen candidate | Deterministic replay engine, order/queue assumptions, fees, latency, cancel/partial-fill logic, reconciled simulated ledger | Any result depends on model-priced fills, future quotes, ignored fees, or unvalidated fill assumptions |
+| A5 — Independent walk-forward adjudication | Test frozen candidates on untouched chronological data | **NOT STARTED** | A4 simulator audited | Holdout manifest, per-decision log, baseline comparison, calibrated forecast metrics, net-PnL uncertainty, regime and cost sensitivity | Net result is not robustly positive after costs and uncertainty, or advantage does not exceed baseline |
+| A6 — Shadow operations | Observe decisions and simulated fills from the frozen live-equivalent pipeline without orders | **NOT STARTED** | A5 passes independent review | Read-only feed health, decision/fill shadow log, replay parity, reconciliation, stale-data and fail-closed drills | Feed/replay divergence, missing lineage, API incompatibility, or control-plane failure |
+| A7 — Controlled pilot proposal | Assemble a reviewable request for a narrowly bounded, explicitly authorized pilot | **LOCKED** | A0–A6 green and user authority obtained | Pilot packet, risk limits derived from evidence, current API conformance, runbook, independent signoff | Any missing user authorization or stale evidence returns program to A6/A0 as appropriate |
+| A8 — Pilot learning loop | Measure real implementation shortfall and decide retain, revise, or retire | **LOCKED** | A7 explicitly authorized | Venue-reconciled ledger, realized cost and fill analysis, model-vs-market attribution, post-pilot independent review | Any risk breach, unreconciled state, execution shortfall that eliminates edge, or statistical failure |
+
+## 6. Required research artifacts
+
+Every artifact below must be immutable once an evaluation window is frozen. Revisions create a new artifact id; they never overwrite or silently relabel an old result.
+
+### A. Data and lineage artifacts
+
+- `DATASET_MANIFEST`: source, entitlement, instrument universe, retrieval time, source event time, arrival time, schema version, hash, revision policy, and resolution source.
+- `MARKET_EVENT_LEDGER`: append-only trades, L1/L2 quote changes, auctions/halts, order lifecycle events, and explicit gaps.
+- `RESOLUTION_LINKAGE`: market-to-outcome mapping, resolution timestamp, source, ambiguity/exclusion reason, and label freeze time.
+- `DATA_QUALITY_REPORT`: duplicate rate, missingness, crossed/stale quote rate, clock skew, endpoint errors, coverage by market and regime, and reconciliation with raw source counts.
+- `AS_OF_VIEW_MANIFEST`: exact data cutoff and query lineage used by every feature/decision run.
+
+### B. Model and strategy artifacts
+
+- `MODEL_SEMANTICS_SPEC`: defines the resolved outcome `Y_m`, decision-time information set `I_t`, forecast target `q_t = P(Y_m = 1 | I_t)`, every latent quantity, its units, source/arrival-time availability, estimation procedure, likelihood, parameter-identification argument, and uncertainty treatment. It must state why any quote, book, or trade-flow term supplies information after conditioning on the executable market price.
+- `ASSUMPTION_AND_REJECTION_LEDGER`: for each prior, pseudo-count, correction, independence/dependence claim, structural mapping, and execution assumption: its rationale, observable implication, pre-specified test, owner, result, and revise/retire action if it fails.
+- `RESEARCH_CHARTER`: the hypothesis, eligible market class, decision horizon, entry/exit rules, feature set, target definition, baseline, cost model, primary metric, stopping rule, and split plan.
+- `MODEL_BUNDLE`: immutable code revision, parameters, priors, calibration map, correction settings, feature definitions, training data manifest, and model hash.
+- `DECISION_RECORD`: market, decision timestamp, full as-of data pointer, executable bid/ask/depth, `q_t`, uncertainty, baseline forecast, net-edge calculation, no-trade reason or order intent, and model bundle id.
+- `CALIBRATION_AND_ABLATION_REPORT`: Brier/log-loss, calibration curve, interval coverage, conditional calibration by market/regime, and incremental result versus price-only and simpler baselines.
+- `ROBUSTNESS_REPORT`: sensitivity to data gaps, latency, fee schedule, spread, fill assumptions, feature removal, parameter perturbation, market exclusions, and regime changes.
+
+### C. Execution and evaluation artifacts
+
+- `REPLAY_SPEC` and `REPLAY_RESULT`: deterministic event ordering, order priority/queue model, latency profile, fill/cancel rules, fee schedule version, and full simulated ledger.
+- `WALK_FORWARD_MANIFEST`: pre-registered train/tune/holdout windows, embargo/purge rules, frozen candidate list, and power calculation.
+- `ADJUDICATION_REPORT`: primary and secondary results, uncertainty intervals, multiplicity treatment, baseline comparison, economic attribution, and a single promote/revise/retire conclusion.
+- `SHADOW_PARITY_REPORT`: live read-only decisions compared to the same frozen replay implementation, including data lateness, missing events, and calculation mismatches.
+- `VENUE_RECONCILIATION_REPORT` for any authorized pilot: source-of-truth orders, fills, positions, fees, cash, exposures, and incident resolution.
+
+## 7. Research integrity rules
+
+### Time causality and leakage
+
+1. A feature is usable only if its source event time **and** arrival time precede the decision timestamp.
+2. Training, tuning, and test windows are chronological. Related contracts, events, and resolution clusters require embargo/purge rules to prevent information bleed.
+3. Resolution labels are unavailable to the decision process and may enter only after the label-freeze rule defined in the charter.
+4. Final posterior values, terminal prices, post-decision quote snapshots, and future revisions may not determine an earlier decision or its assumed entry.
+5. A missing quote, missing tape, stale event, unknown fee, or unlinked resolution is a failed/abstained observation—not a value to fill with a model estimate.
+
+### Core-concept and mathematical validity
+
+1. A posterior is an outcome forecast only when its prior, likelihood, and conditioning information correspond to a documented data-generating claim. Correct Beta–Binomial arithmetic does not establish that market-side trade volume is independent evidence about the eventual outcome.
+2. The executable market price is the mandatory reference point. A PRISM term may claim alpha only by demonstrating predictive residual information after conditioning on that price at the same decision time; it may not count the market's own information twice as an independent signal.
+3. Every prior strength, pseudo-count, correction, structural parameter, and regime weight must have a unit, a time-causal input mapping, an estimator or declared fixed rationale, and a registered sensitivity range. Untestable defaults are not permitted in an alpha candidate.
+4. The model family must begin with the simplest falsifiable competitors: no trade, executable-price-only, and simple outcome-trained regularized/state models. A model trained to reproduce a PRISM posterior is a descriptive diagnostic, not an alpha baseline.
+5. Posterior uncertainty must be checked against outcome calibration and must account for parameter estimation, serial/cross-market dependence, model selection, and execution uncertainty. A conjugate posterior variance alone is not a trade-risk estimate.
+6. More mathematical complexity is not progress by itself. A more elaborate structural, point-process, regime, or Bayesian model may enter only through a new charter and only if it isolates a measurable information mechanism that simpler models miss.
+
+### Benchmark discipline
+
+1. The price-only benchmark is mandatory. At minimum it must use the executable YES/NO ask or a documented, conservative quote proxy at the same decision time.
+2. Every PRISM candidate must be compared with a no-trade policy and simpler non-PRISM baselines under identical data, timing, and execution assumptions.
+3. A forecast improvement that does not survive fees, spread, fill uncertainty, and adverse selection is not a tradeable improvement.
+4. Model selection happens only in training/tuning windows. The chosen specification is frozen before holdout evaluation.
+
+### Evidence and reporting discipline
+
+1. The primary result is net, cost-adjusted, uncertainty-qualified performance versus baseline—not raw hit rate, gross return, demo fill count, or best single run.
+2. Effective sample size and required duration are set by the registered power analysis, accounting for market/event correlation. No convenient fixed trade count can substitute.
+3. Every green claim must state its cohort, time window, model id, baseline, cost assumptions, and data/fill coverage.
+4. Any changed source schema, fee table, connector version, model bundle, universe rule, or replay assumption invalidates the affected claim until rerun.
+
+## 8. Agentic operating workflow
+
+Agents work by role and evidence contract, not by narrative phase ownership. A single worker may perform several roles only when an independent reviewer reruns the frozen artifact and writes the adjudication. No role may self-promote its own result.
+
+| Role | Mandate | May change | Must not do | Required handoff |
+|---|---|---|---|---|
+| Program director | Maintains truth hierarchy, sequencing, dependencies, and promotion decisions | Status board, backlog, artifact references | Tune a candidate and certify it alone; authorize capital or writes | Epoch decision with evidence links and unresolved risks |
+| Data steward | Captures, normalizes, validates, and versions source data | Ingestion, schemas, quality checks, manifests | Alter raw data to repair a result; infer labels without provenance | Dataset + as-of manifest and quality report |
+| Quant researcher | States hypotheses and builds model candidates | Feature/model code, charter drafts, training outputs | Touch holdout results while tuning; choose post-hoc metrics | Frozen model bundle, expected mechanism, and ablation plan |
+| Execution scientist | Builds replay, fee, latency, fill, and impact assumptions | Simulator and replay specifications | Invent favorable fills; use future quotes; call live order APIs | Deterministic replay results and assumption stress report |
+| Independent evaluator | Runs holdouts, baseline comparisons, power checks, and adjudication | Evaluation code, reports, decision records | Modify raw inputs or model bundle during adjudication | Promote/revise/retire report with reproducible command lineage |
+| Reliability/risk engineer | Owns connector conformance, state, reconciliation, limits, and safe stop | Read-only connector, ledger, monitoring, incident tests | Define alpha or override model controls | Operational readiness report with fail-closed evidence |
+| Governance/documentation reviewer | Ensures claims reflect artifacts and stale claims are demoted | Truth surfaces, linkage checks, release notes | Upgrade strategy status from prose alone | Claim-to-artifact audit |
+
+### Required workflow for every material task
+
+1. Open or update a backlog item with epoch, role, hypothesis/dependency, input artifact ids, output artifact ids, and acceptance test.
+2. Work in an isolated branch or clearly bounded change set; never modify frozen raw data or adjudicated outputs.
+3. Run the task’s negative tests and integrity checks before handoff.
+4. Emit machine-readable output plus a short human explanation of what changed, what did not, and what could invalidate it.
+5. An independent role verifies any claimed epoch exit. The program director updates this board only after that verification.
+6. Failed results are retained, indexed, and used to update the hypothesis registry; they are never deleted or silently relabeled.
+
+### Cadence after A1 begins
+
+| Cadence | Required activity | Output |
 |---|---|---|
-| 1 | Use `HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md` as the packet-demotion index during future cleanup | No old packet can silently outrank the current truth layer |
-| 2 | Preserve Phase 19 freshness after any persistence-path change by rerunning the full four-command bundle | Reproducible, current state-hardening evidence instead of stale claims |
-| 3 | Keep the demo-write surface narrow by retaining routing through `scripts/run_prism_driven_demo_validation.py` or retiring the legacy wrapper entirely | No stray independent write-capable entrypoints |
-| 4 | Expand authenticated verification only through bounded read-only or already-governed paths | Fresh provenance without widening risk |
-| 5 | Continue with backlog item B7 in `CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`: define the implementation-facing artifact manifest schema | Artifact requirements become the next command-backed paper-mode contract row |
+| Continuous / every ingest | Schema, timestamp, duplication, gap, and source-lag checks | Data-quality events and updated dataset manifest |
+| Per model run | As-of snapshot, model bundle, decision records, and replay result | Immutable experiment directory |
+| Weekly | Frozen-cohort evaluation review; source/API/fee drift review; status update only if evidence changed | Weekly alpha evidence digest and delta from prior week |
+| Monthly | Independent model-family adjudication and hypothesis-retirement review | Promote/revise/retire register |
+| On any connector, data, fee, or schema change | Reconciliation and affected replay rerun before claims continue | Compatibility report and claim invalidation/revalidation record |
 
-## Where to look first
-- Current truth source: [`./STATUS_BOARD.md`](./STATUS_BOARD.md)
-- Exact verification rows: [`./VERIFICATION_MATRIX.md`](./VERIFICATION_MATRIX.md)
-- Phase 19 command surface: [`./PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md)
-- Historical packet demotion: [`./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md`](./HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md)
-- Future expansion gate: [`./THEOREM_TO_CONTRACT_GATE.md`](./THEOREM_TO_CONTRACT_GATE.md)
-- DOG×PRISM paper/mock spike plan: [`./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md`](./DOG_PRISM_ARCHITECTURE_SPIKE_PLAN_2026-04-28.md)
-- DOG×PRISM mock evaluation note: [`./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md`](./DOG_PRISM_CONTRACT_MOCK_EVALUATION_NOTE_2026-04-28.md)
-- PRISM↔DOG stand-down note: [`./PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md`](./PRISM_DOG_STANDDOWN_NOTE_2026-04-30.md)
-- Paper-mode signal eligibility contract: [`./contracts/signal_eligibility_contract.json`](./contracts/signal_eligibility_contract.json)
-- Theorem assumption signal mapping: [`./contracts/theorem_assumption_signal_mapping.json`](./contracts/theorem_assumption_signal_mapping.json)
-- Paper-mode execution gating contract: [`./contracts/execution_gating_contract.json`](./contracts/execution_gating_contract.json)
-- Paper-mode risk throttle contract: [`./contracts/risk_throttle_contract.json`](./contracts/risk_throttle_contract.json)
-- Paper-mode monitoring invariant contract: [`./contracts/monitoring_invariant_contract.json`](./contracts/monitoring_invariant_contract.json)
-- Paper-mode contract readiness ledger: [`./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md`](./PAPER_MODE_CONTRACT_IMPLEMENTATION_READINESS_LEDGER_2026-04-28.md)
-- Contract-gate backlog/go-no-go checkpoint: [`./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md`](./CONTRACT_GATE_BACKLOG_GO_NO_GO_2026-04-28.md)
-- Current workflow surface: [`../LIVE_KALSHI_WORKFLOW.md`](../LIVE_KALSHI_WORKFLOW.md)
-- Current read-only provenance note: [`../../PRODUCTION_READ_ONLY_VERIFICATION.md`](../../PRODUCTION_READ_ONLY_VERIFICATION.md)
-- Fail-closed evidence: [`../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md`](../../PRISM_FAIL_CLOSED_ENFORCEMENT_RESULTS.md)
+## 9. Current blockers, dependencies, and decisions
 
-## Repo landing status
-- `origin/main` sync state is not treated as a standing blocker unless a fresh command demonstrates it.
-- The earlier auth/push blocker remains historical context only.
-- If remote sync or auth fails in a future slice, record it as a fresh operational blocker with its command output and timestamp rather than preserving stale language.
+### 2026-09-05 execution update
 
-## Claim strengthened by this file
-The repo now has one explicit current-truth board whose promoted claims are backed by fresh command outputs and artifact paths instead of stale blocker language.
+**Code base:** `fe6a6b52657772f89fdb4e3add5c55b460ded21d` plus the uncommitted alpha-rebuild containment change set.
+**Cohort affected:** none. The only assessed legacy candidate is
+`data/remediation/block_b/remediated_resolved_dataset.csv`; it is explicitly
+not an eligible A1 cohort.
+
+- **Moved:** A0.1 is complete. The retired entrypoints and connector mutation
+  methods now fail closed, and
+  [`A0_WRITE_SURFACE_AUDIT.json`](alpha-rebuild/A0_WRITE_SURFACE_AUDIT.json)
+  records a passing AST/call-graph audit. The disposition procedure covers all
+  matching historical run artifacts in
+  [`A0_WRITE_SURFACE_INVENTORY.md`](alpha-rebuild/A0_WRITE_SURFACE_INVENTORY.md).
+- **A0.2 offline result:**
+  [`A0_KALSHI_V2_READONLY_CONFORMANCE.json`](alpha-rebuild/A0_KALSHI_V2_READONLY_CONFORMANCE.json)
+  records a passing 10-fixture V2 corpus for markets, orderbook, trades,
+  orders, fills, positions, and WebSocket shapes. The connector transport now
+  rejects non-GET requests before URL/network construction, uses the documented
+  trades query names, and prefers canonical V2 fields/`ts_ms` on the polling
+  adapter.
+- **A0.2 runtime result:**
+  [`A0_KALSHI_V2_RUNTIME_CONFORMANCE.json`](alpha-rebuild/A0_KALSHI_V2_RUNTIME_CONFORMANCE.json)
+  records successful authenticated demo REST reads on the configured and
+  recommended hosts, complete captured-account pagination, a 154-order / 219-fill
+  `order_id` reconciliation with no mismatches, parseable fee fields, and an
+  authenticated TLS 1.3 WebSocket subscription followed by an orderbook
+  snapshot. Raw account payloads are private mode-0600 files under the
+  git-ignored `.openclaw` directory; the reviewable artifact contains only
+  schemas, counts, timestamps, hashes, and hashed identifiers. The REST client
+  now has an explicit no-auth mode for public probes and refuses to send auth
+  headers outside official Kalshi V2 hosts.
+- **A0.2 retry/idempotency result:**
+  [`A0_IDEMPOTENCY_AND_RETRY_CONTRACT.json`](alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_CONTRACT.json)
+  passes eight offline scenarios for acknowledged, rejected, proven-unsent, and
+  ambiguous future submission outcomes. Every branch permits only read,
+  reconcile, halt, manual-review, or fresh-external-gate actions; none permits
+  automatic mutation; the command result is frozen in
+  [`A0_IDEMPOTENCY_AND_RETRY_VALIDATION.json`](alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_VALIDATION.json).
+  This is a fail-closed design contract, not venue
+  idempotency evidence.
+- **Did not move:** A0 does not exit. The
+  [`A0_KALSHI_V2_COMPATIBILITY_REPORT.md`](alpha-rebuild/A0_KALSHI_V2_COMPATIBILITY_REPORT.md)
+  and
+  [`A0_KALSHI_V2_RUNTIME_CONFORMANCE_REPORT.md`](alpha-rebuild/A0_KALSHI_V2_RUNTIME_CONFORMANCE_REPORT.md)
+  identify the remaining release failures: the active credential advertises
+  `read` and `write`, no production-scoped read-only credential was available,
+  only the public 404 branch of runtime error taxonomy was exercised, and the
+  retry/idempotency contract lacks independent and later authorized venue
+  validation. The runtime capture is A0 integration evidence, not an A1
+  cohort; no production compatibility, shadow, or pilot readiness is claimed.
+- **A1 evidence:**
+  [`A1_LEGACY_CANDIDATE_QUALITY_AUDIT.json`](alpha-rebuild/A1_LEGACY_CANDIDATE_QUALITY_AUDIT.json)
+  records zero arrival timestamps and zero executable-quote rows for the
+  legacy file. It remains historical context, not training, tuning, replay, or
+  holdout data.
+- **A2.0 evidence:**
+  [`A2_SEMANTIC_GATE_STATUS.json`](alpha-rebuild/A2_SEMANTIC_GATE_STATUS.json)
+  returns `BLOCKED_NONINDEPENDENT_REVIEW` with a `REVISE` verdict and no
+  promotion effect. It is a pre-A2 truth-repair assessment, not an A2 epoch
+  start.
+- **Invalidations:** connector code changed to hard-disable mutations, construct
+  documented signing headers, separate authenticated from unauthenticated
+  public probes, allowlist credential destinations, and add a bounded
+  subscription-only WebSocket probe. This invalidates no positive
+  alpha/evaluation claim because none exists. Private A0 response captures were
+  added, but no eligible raw-data partition, fee model, strategy, or evaluation
+  result changed; existing legacy demo/live runs remain chronology only.
+- **Verification:** the regenerated AST/call-graph audit, 10-fixture read-only
+  conformance suite, and eight-scenario retry-contract validator all return
+  `PASS`; `PYTHONPATH=/tmp/prism-alpha-rebuild-deps python3 -m unittest
+  discover -s tests` passes 91 tests, and `git diff --check` is clean. Test-only
+  timestamp/lockfile regeneration was restored after the suite.
+- **Next blocker:** provision and approve a read-only-scoped credential, then
+  rerun the same bounded integration against the required authenticated
+  production environment and obtain independent review of the remaining
+  error/idempotency evidence. Only
+  after independent review of that evidence can A0.2 exit and A1 capture an
+  eligible point-in-time cohort.
+
+| ID | Blocker or dependency | Owner role | Current disposition | Release condition |
+|---|---|---|---|---|
+| AR-001 | The historical backtest is not time-causal/execution-faithful | Quant researcher + independent evaluator | **BLOCKING A3–A5** | New chronological walk-forward specification and audited replay replace it for all promotion claims |
+| AR-002 | No canonical point-in-time market/label dataset or as-of manifest | Data steward | **BLOCKING A1 onward** | Complete manifest, quality report, and reproducible event/quote/resolution cohort |
+| AR-003 | No demonstrated information source beyond market price | Quant researcher | **BLOCKING ALPHA** | Pre-registered incremental calibration and economic evidence versus price-only baseline |
+| AR-004 | Live decision defaults are not bound to a historical research artifact | Quant researcher + reliability/risk engineer | **BLOCKING A6+** | Frozen model bundle and required artifact linkage, with fail-closed rejection of defaults/missing lineage |
+| AR-005 | Legacy heuristic launchers and bypass-audit blind spots | Reliability/risk engineer | **CONTAINED; ALL WRITES REMAIN BLOCKED BY PROGRAM STATE** | Retired/non-executable launchers, AST/call-graph audit, and fail-closed connector stubs are in place; any future re-enablement requires a new reviewed source change after all gates and explicit user authority |
+| AR-006 | Kalshi current API/order-lifecycle compatibility is unverified | Reliability/risk engineer | **FIXTURE + DEMO REST/WS/RECONCILIATION + PUBLIC 404 + OFFLINE IDEMPOTENCY CONTRACT PASS; LEAST-PRIVILEGE, PRODUCTION AUTH, BROADER ERRORS, AND INDEPENDENT/LIVE REVIEW BLOCKING** | Official V2 fixture suite, separately scoped read-only integration proof, idempotency, and reconciliation tests |
+| AR-007 | Cost, queue, latency, partial-fill, and adverse-selection model absent | Execution scientist | **BLOCKING A4+** | Audited replay spec with stress ranges grounded in captured market data |
+| AR-008 | Pilot authority, data entitlements, credential scope, and capital/risk envelope are external decisions | User | **LOCKED BY DESIGN** | Explicit scoped authorization after A0–A6 evidence review |
+| AR-009 | DOG×PRISM work is not relevant to the current alpha proof and remains stood down | Program director | **DEFERRED** | Explicit reauthorization and an independently justified contribution to the alpha chain |
+| AR-010 | The current PRISM observation model and parameter semantics are not yet justified for prediction-market microstructure | Quant researcher + independent evaluator | **BLOCKING A2–A5** | A2.0 semantic review passes and the ensuing model earns outcome-based incremental evidence versus executable price |
+
+## 10. Promotion, revision, and retirement rules
+
+### Promote a candidate only when all are true
+
+1. Its hypothesis and evaluation plan were frozen before held-out data was examined.
+2. Its forecasts are calibrated and demonstrate incremental value over the executable market-price baseline across the defined eligible cohort.
+3. Its net results remain favorable under conservative, data-grounded fee, spread, latency, fill, and adverse-selection assumptions.
+4. Its effect is not confined to a single market, event, narrow liquidity pocket, or unregistered parameter choice unless the charter explicitly limits the strategy to that stable niche and the holdout supports it.
+5. The result meets pre-registered uncertainty/power criteria and survives independent rerun.
+6. The full model/data/decision/replay lineage is immutable and complete.
+7. Reliability controls and current API compatibility are green for the relevant read-only/shadow stage.
+8. Its A2.0 model-semantics specification remains supported: no material prior, likelihood, parameter, or information-mechanism assumption has failed without the candidate being revised and re-evaluated.
+
+### Revise a candidate when
+
+- forecasts add information but fail calibration, cost, capacity, or execution robustness;
+- an identified data or simulator assumption is testable and the registered result is explicitly labelled provisional; or
+- a market-specific niche shows promise but lacks sufficient independent evidence.
+
+Replacing a likelihood, changing the interpretation or strength of a prior/pseudo-count, adding a correction stage, or changing how market price and flow are conditioned is a new model family—not a parameter tweak. It requires a new A2.0 review, model id, and evaluation window.
+
+A revision starts a new model id and evaluation window. It may not inherit the old candidate’s status.
+
+### Retire a candidate or model family when
+
+- it fails its primary held-out net metric or cannot beat the price-only/no-trade baseline after costs;
+- apparent gains disappear under reasonable data/fee/fill/latency stress;
+- it depends on leakage, inaccessible features, unstable source semantics, or non-reproducible preprocessing;
+- its posterior assumptions cannot be empirically calibrated; or
+- its claimed observation model cannot distinguish outcome information from endogenous market activity, or cannot show residual value beyond executable price; or
+- the mechanism is indistinguishable from hindsight or selection bias.
+
+Retirement is a successful research outcome. The artifact remains in the hypothesis registry and prevents the same claim from re-entering under a renamed strategy without new evidence.
+
+## 11. Immediate ordered backlog
+
+These are not interchangeable. Later work must not start merely because it is easier to demonstrate.
+
+1. **A0.1 — COMPLETE (2026-09-05).** The inventory, retired-launcher dispositions, connector fail-closed stubs, and AST/call-graph check are recorded under `docs/project-plan/alpha-rebuild/`. The former regex-only audit is replaced.
+2. **A0.2 — OFFLINE + DEMO RUNTIME PARTIAL / NO-GO.** Synthetic/redacted fixture conformance, authenticated demo REST on shared and recommended hosts, account order/fill/fee reconciliation, pagination, an authenticated public orderbook WebSocket snapshot, a credential-free public 404, and eight fail-closed offline retry/idempotency scenarios pass; zero mutations occurred. A0.2 cannot exit until a read-only-scoped key replaces the current read+write key, authenticated production parity is captured, and broader error plus independent idempotency evidence is reviewed.
+3. **A1.1 — SPECIFICATION COMPLETE; EPOCH NOT STARTED.** The canonical event schema and retention contract are published, but A1 cannot begin until A0.2 clears.
+4. **A1.2 — BASELINE AUDIT COMPLETE; EPOCH NOT STARTED.** The legacy resolved-posterior file fails the quality gate. Build an eligible canonical cohort only after A0.2; do not tune a strategy.
+5. **A2.0.1 — PRE-A2 BLOCKING PACKET COMPLETE; EPOCH NOT STARTED.** The semantics/rejection packet shows that the current Beta–Binomial trade-flow interpretation and structural surrogate are candidates to test, not assumptions to preserve. Activate only after A1 passes.
+6. **A2.0.2 — OUTSTANDING INDEPENDENT REVIEW.** The authoring review is explicitly non-independent and returns `REVISE`; an independent reviewer must record a pass, revise, or retire decision after a frozen A1 cohort exists.
+7. **A2.1 — Publish the first research charter.** Select one narrowly defined market class and horizon, state the information mechanism, define price-only/no-trade baselines, declare all costs, and register train/tune/holdout/power rules before modelling.
+8. **A2.2 — Implement the outcome-based benchmark suite.** The baseline must use the same as-of data and executable price semantics as every PRISM candidate. Include no-trade, executable-price-only, and simple outcome-trained non-PRISM models; no final-posterior or model-price entry fallback is permitted.
+9. **A3.1 — Re-express PRISM as an empirically testable model family.** Make priors, correction stages, feature mappings, pseudo-count strength, likelihood choice, and uncertainty calibration explicit, versioned, and ablatable. Add complexity only to test a specific residual information mechanism. If a component cannot add measurable value over baseline, retire it.
+10. **A4.1 — Implement deterministic event-time replay and simulated ledger.** Include fee schedule versioning, queue/partial-fill/cancel rules, latency, market pause, order idempotency, and adverse-selection stress. Validate against real historical order/quote sequences where available.
+11. **A5.1 — Run the first independent walk-forward adjudication.** Freeze candidates before holdout, calculate forecast and economic metrics, compare with all baselines, and issue a single promote/revise/retire result.
+12. **A6.1 — Build shadow parity only if A5 earns it.** Feed the same frozen model bundle through read-only live data, log every abstention and candidate, reconcile against replay, and treat divergence as an engineering blocker—not as a reason to relax the model.
+
+## 12. Preserved infrastructure controls
+
+The following are retained as prerequisites and must remain green, but are deliberately not represented as alpha progress:
+
+- Phase 19 persistence, reconciliation, adversarial, restart, and contention evidence.
+- Router/schema isolation, secret handling, and fail-closed behavior.
+- Paper-mode signal eligibility, theorem-assumption mapping, execution-gating, risk-throttle, and monitoring-invariant contracts.
+- `docs/project-plan/VERIFICATION_MATRIX.md` for exact existing control verification.
+- `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md` for state-hardening command lineage.
+- `docs/project-plan/HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md` for chronology and demoted stale packets.
+
+The legacy contract backlog is no longer the program’s alpha roadmap. It is a supporting-controls register. A passing paper-mode contract does not satisfy any epoch exit above unless it directly supplies the required alpha evidence.
+
+## 13. Status update protocol
+
+Every update to this board must include:
+
+1. Date, code revision, artifact ids, and exact cohorts affected.
+2. What moved state and which gate rule was satisfied or failed.
+3. What did **not** become proven.
+4. Changes to data source, API, fee, model, execution, or risk assumptions that invalidate prior results.
+5. The next blocker in dependency order.
+
+Never update this board merely because a new document exists, an agent completed a task, a demo order filled, or a test passes. Update it only when an evidence-backed gate state changes.
+
+## 14. Current conclusion
+
+PRISM’s realistic opportunity is to become a disciplined market-decision research and operating framework. Its present mathematical core is a candidate model family, not a validated theory of prediction-market information. Whether any version can become a trading strategy is an open empirical question, not a software-completion question.
+
+The first months of work are therefore designed to make failure cheap, visible, and final if the model has no incremental edge. If the model survives the full proof chain, the same artifacts will support an honest, tightly bounded pilot request. Until then, the correct posture is **deep research, strict containment, and no trading claim**.

@@ -179,6 +179,9 @@ def run_cycle(run_id: str, cand: Dict[str, Any], count: int, approval_token: str
 
 
 def main() -> None:
+    from src.prism_director.alpha_rebuild.write_boundary import assert_legacy_write_entrypoint_retired
+
+    assert_legacy_write_entrypoint_retired("scripts/kalshi/run_unrestricted_demo_ladder.py")
     p = argparse.ArgumentParser(description="Unrestricted-demo progressive expansion ladder")
     p.add_argument("--run-id", default=f"kalshi-demo-unrestricted-ladder-{now_id()}")
     p.add_argument("--out-root", default="runs")

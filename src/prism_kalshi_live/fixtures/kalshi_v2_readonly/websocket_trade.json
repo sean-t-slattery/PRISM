@@ -1,0 +1,33 @@
+{
+  "schema_version": "prism.kalshi.v2.readonly.fixture.v1",
+  "fixture_id": "kalshi-v2-websocket-trade-documented-shape-001",
+  "endpoint": "websocket_trade",
+  "provenance": "DOCUMENTED_SHAPE_SYNTHETIC_NON_VENUE_CAPTURE",
+  "source_url": "https://docs.kalshi.com/websockets/public-trades",
+  "source_checked_at": "2026-09-05T00:00:00Z",
+  "arrival_ts": "2026-09-05T00:00:08Z",
+  "request": {
+    "transport": "websocket",
+    "method": "GET",
+    "path": "/trade-api/ws/v2",
+    "channel": "trade"
+  },
+  "response": {
+    "type": "trade",
+    "sid": 11,
+    "seq": 2,
+    "msg": {
+      "trade_id": "fixture-trade-002",
+      "market_ticker": "PRISM-FIXTURE-TEST",
+      "yes_price_dollars": "0.3600",
+      "no_price_dollars": "0.6400",
+      "count_fp": "136.00",
+      "taker_side": "no",
+      "taker_outcome_side": "no",
+      "taker_book_side": "ask",
+      "is_block_trade": false,
+      "ts": 1788566404,
+      "ts_ms": 1788566404000
+    }
+  }
+}

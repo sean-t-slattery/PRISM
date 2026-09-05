@@ -1,0 +1,96 @@
+{
+  "artifact_type": "ASSUMPTION_AND_REJECTION_LEDGER",
+  "model_family_id": "PRISM_LEGACY_BETA_FLOW_CANDIDATE_V0",
+  "entries": [
+    {
+      "id": "AR10-01",
+      "claim": "The Kalshi resolved YES outcome is the target represented by q_str.",
+      "owner_role": "Quant researcher",
+      "observable_implication": "A one-to-one, timestamped market-resolution map exists for every retained observation.",
+      "pre_registered_test": "Resolution-linkage completeness and ambiguity audit on the frozen A1 cohort.",
+      "required_data": "RESOLUTION_LINKAGE plus canonical market identifiers.",
+      "current_status": "UNAVAILABLE",
+      "failure_action": "Exclude unmapped/ambiguous markets; do not infer labels."
+    },
+    {
+      "id": "AR10-02",
+      "claim": "Structural inputs S0, K, T, V0, kappa, theta, xi, rho, alpha, and lambda have a Kalshi-specific outcome-forecast meaning.",
+      "owner_role": "Quant researcher",
+      "observable_implication": "Each term has units, as-of source mapping, estimator/fixed rationale, and registered sensitivity range.",
+      "pre_registered_test": "Term-by-term semantics and identifiability review before model fitting.",
+      "required_data": "A1 manifest, model-semantics specification, and parameter registry.",
+      "current_status": "REVISE",
+      "failure_action": "Retire the structural surrogate from the candidate family or replace it as a new model family."
+    },
+    {
+      "id": "AR10-03",
+      "claim": "The p_ml/r_ml/n_ml values are outcome-informed rather than arbitrary defaults.",
+      "owner_role": "Quant researcher",
+      "observable_implication": "An immutable trained model bundle and calibration record reproduce the values using only train-window data.",
+      "pre_registered_test": "Bundle reproducibility and chronological calibration evaluation.",
+      "required_data": "Outcome-labeled A1 cohort and MODEL_BUNDLE.",
+      "current_status": "UNAVAILABLE",
+      "failure_action": "Use no ML-anchor alpha claim; retain only explicit no-trade/price baselines."
+    },
+    {
+      "id": "AR10-04",
+      "claim": "YES/NO trade size is conditionally informative about eventual Y after executable price is known.",
+      "owner_role": "Quant researcher",
+      "observable_implication": "Residual flow features improve held-out outcome metrics after price conditioning and remain stable under timing/market exclusions.",
+      "pre_registered_test": "Price-conditioned, chronological residual-information ablation versus no-trade and price-only benchmarks.",
+      "required_data": "Timestamped trade, quote, and outcome ledger with arrival times.",
+      "current_status": "REVISE",
+      "failure_action": "Retire the Beta-Binomial trade-flow likelihood as an outcome-evidence model."
+    },
+    {
+      "id": "AR10-05",
+      "claim": "Trade observations can be treated as independent Binomial evidence at the chosen aggregation level.",
+      "owner_role": "Quant researcher",
+      "observable_implication": "Residual dependence, market/event clustering, and order splitting do not make the effective sample size materially smaller than the assumed count.",
+      "pre_registered_test": "Dependence diagnostics, block/bootstrap uncertainty, and sensitivity to aggregation window.",
+      "required_data": "Event-time trade ledger and market/event cluster labels.",
+      "current_status": "UNTESTED",
+      "failure_action": "Replace conjugate uncertainty with a model that accounts for observed dependence or retire the claim."
+    },
+    {
+      "id": "AR10-06",
+      "claim": "Pseudo-count strengths and correction offsets are identifiable and not post-hoc tuning levers.",
+      "owner_role": "Quant researcher",
+      "observable_implication": "Registered estimators/ranges are stable across training periods and do not require holdout inspection.",
+      "pre_registered_test": "Training-only sensitivity/identifiability analysis with frozen parameter registry.",
+      "required_data": "A1 cohort, pre-registered split manifest, and parameter registry.",
+      "current_status": "REVISE",
+      "failure_action": "Fix a defensible value with an explicit rationale or retire the affected component."
+    },
+    {
+      "id": "AR10-07",
+      "claim": "Conjugate posterior variance measures the uncertainty relevant to a trading decision.",
+      "owner_role": "Independent evaluator",
+      "observable_implication": "Forecast intervals achieve registered coverage after parameter, dependence, selection, and execution uncertainty are included.",
+      "pre_registered_test": "Chronological interval-calibration and uncertainty stress report.",
+      "required_data": "Frozen model bundle, decision records, outcomes, and replay assumptions.",
+      "current_status": "UNTESTED",
+      "failure_action": "Remove confidence/sizing interpretation and re-estimate uncertainty."
+    },
+    {
+      "id": "AR10-08",
+      "claim": "Fallback asks derived from the opposite bid are executable price observations.",
+      "owner_role": "Execution scientist",
+      "observable_implication": "Fallback and direct quotes agree under a documented conservative convention across the eligible cohort.",
+      "pre_registered_test": "Direct-versus-derived quote comparison with stale/crossed-book exclusions.",
+      "required_data": "L1/L2 executable quote ledger.",
+      "current_status": "UNAVAILABLE",
+      "failure_action": "Abstain whenever direct required quote data is unavailable."
+    },
+    {
+      "id": "AR10-09",
+      "claim": "Legacy final posterior outputs can serve as decisions at their stored timestamp.",
+      "owner_role": "Independent evaluator",
+      "observable_implication": "Every posterior is reproducible from an as-of manifest with no final/revised data.",
+      "pre_registered_test": "As-of replay parity audit.",
+      "required_data": "Canonical event ledger, as-of manifests, and immutable model bundle.",
+      "current_status": "RETIRE",
+      "failure_action": "Treat legacy outputs as historical descriptive context only."
+    }
+  ]
+}

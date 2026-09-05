@@ -1,7 +1,8 @@
 """Kalshi REST client.
 
-Default posture is read-first and fail-closed. This module now supports
-bounded write endpoints used by PRISM-driven demo validation harnesses.
+Default posture is read-first and fail-closed.  The historical bounded-write
+methods remain as explicit, retired API stubs so callers fail before a request
+is constructed while the alpha-rebuild program is research/read-only.
 
 Implementation notes:
 - Uses stdlib urllib (no third-party deps)
@@ -23,9 +24,40 @@ import urllib.request
 from dataclasses import dataclass
 from typing import Any, Dict, Mapping, Optional
 
+from src.prism_director.alpha_rebuild.write_boundary import raise_write_surface_retired
+
 
 class KalshiRestError(RuntimeError):
     pass
+
+
+TRUSTED_KALSHI_REST_HOSTS = frozenset(
+    {
+        "external-api.kalshi.com",
+        "api.elections.kalshi.com",
+        "external-api.demo.kalshi.co",
+        "demo-api.kalshi.co",
+    }
+)
+
+
+def _validate_base_url(base_url: str, *, authenticated: bool) -> None:
+    """Reject unsafe transport or credential destinations before a request.
+
+    Public fixture tests may use an arbitrary HTTPS host with authentication
+    disabled.  Runtime credentials, however, may only be sent to the official
+    Kalshi Trade API hosts and the canonical V2 base path.
+    """
+
+    parsed = urllib.parse.urlparse(base_url)
+    if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+        raise KalshiRestError("Kalshi REST base URL must be an HTTPS URL without embedded credentials")
+    if not authenticated:
+        return
+    if parsed.hostname.lower() not in TRUSTED_KALSHI_REST_HOSTS:
+        raise KalshiRestError("Refusing to send Kalshi authentication headers to an untrusted host")
+    if parsed.path.rstrip("/") != "/trade-api/v2":
+        raise KalshiRestError("Authenticated Kalshi REST base URL must end with /trade-api/v2")
 
 
 def _env_float(name: str, default: float) -> float:
@@ -115,6 +147,37 @@ def _auth_headers_for_request(*, method: str, path: str, base_url: str, require:
     return headers
 
 
+def _auth_headers_from_env(*, require: bool = False, method: str = "GET", path_without_query: str = "/") -> Dict[str, str]:
+    """Compatibility wrapper for the documented key-id/private-key auth flow.
+
+    It is intentionally limited to header construction and is used by the
+    read-only client path.  ``path_without_query`` must already be the complete
+    URL path that Kalshi expects in the signature (for example
+    ``/trade-api/v2/markets``); it is never a venue mutation authorization.
+    """
+
+    env = os.environ.get("KALSHI_ENV", "").strip().lower()
+    key_id = os.environ.get("KALSHI_DEMO_API_KEY_ID") if env == "demo" else os.environ.get("KALSHI_KEY_ID")
+    private_key_path = (
+        os.environ.get("KALSHI_DEMO_PRIVATE_KEY_PATH") if env == "demo" else os.environ.get("KALSHI_PRIVATE_KEY_PATH")
+    )
+    clean_path = path_without_query.split("?", 1)[0]
+    if key_id and private_key_path:
+        ts = str(int(time.time() * 1000))
+        sig = _sign_request(private_key_path, f"{ts}{method.upper()}{clean_path}")
+        return {
+            "KALSHI-ACCESS-KEY": key_id,
+            "KALSHI-ACCESS-TIMESTAMP": ts,
+            "KALSHI-ACCESS-SIGNATURE": sig,
+        }
+    if require:
+        raise KalshiRestError(
+            "Missing key-id/private-key credentials for the selected Kalshi environment. "
+            "This read-only client does not accept a runtime write authorization."
+        )
+    return {}
+
+
 @dataclass
 class KalshiRestClient:
     base_url: str = ""
@@ -122,14 +185,27 @@ class KalshiRestClient:
     max_retries: int = 4
     backoff_s: float = 0.5
     require_auth: bool = False
+    use_auth: bool = True
 
     def __post_init__(self) -> None:
         if not self.base_url:
             self.base_url = _base_url().rstrip("/")
+        _validate_base_url(self.base_url, authenticated=False)
+        if self.require_auth and not self.use_auth:
+            raise KalshiRestError("require_auth=True is incompatible with use_auth=False")
         self.timeout_s = _env_float("KALSHI_TIMEOUT_S", self.timeout_s)
 
     def ensure_auth(self) -> None:
-        _auth_headers_for_request(method="GET", path="/portfolio/balance", base_url=self.base_url, require=self.require_auth)
+        if not self.use_auth:
+            if self.require_auth:
+                raise KalshiRestError("Authentication is required but disabled for this client")
+            return
+        _validate_base_url(self.base_url, authenticated=True)
+        _auth_headers_from_env(
+            method="GET",
+            path_without_query=_signing_path(self.base_url, "/portfolio/balance"),
+            require=self.require_auth,
+        )
 
     def _request_json(
         self,
@@ -142,16 +218,31 @@ class KalshiRestClient:
         if not path.startswith("/"):
             path = "/" + path
         method_u = method.upper().strip()
+        # The alpha-rebuild connector is transport-level read-only as well as
+        # API-level read-only.  A stale caller cannot bypass the retired public
+        # mutation methods by invoking this private helper with a different
+        # verb or a request body.
+        if method_u != "GET" or body is not None:
+            raise_write_surface_retired(f"transport_{method_u}")
         url = self.base_url.rstrip("/") + path
         if params:
             q = urllib.parse.urlencode({k: v for k, v in params.items() if v is not None})
             if q:
                 url = url + "?" + q
 
+        auth_headers: Dict[str, str] = {}
+        if self.use_auth:
+            _validate_base_url(self.base_url, authenticated=True)
+            auth_headers = _auth_headers_from_env(
+                method=method_u,
+                path_without_query=_signing_path(self.base_url, path),
+                require=self.require_auth,
+            )
+
         headers = {
             "Accept": "application/json",
             "Content-Type": "application/json",
-            **_auth_headers_for_request(method=method_u, path=path, base_url=self.base_url, require=self.require_auth),
+            **auth_headers,
         }
 
         data_bytes = None
@@ -248,8 +339,15 @@ class KalshiRestClient:
         return m
 
     def get_trades(self, *, market_id: str, since: Optional[float] = None, limit: int = 200) -> Dict[str, Any]:
+        """Get a market's public trades using current V2 query names.
+
+        ``market_id`` remains the local caller-facing name for compatibility,
+        but it is a Kalshi market ticker at the API boundary.  The V2 contract
+        names the filter ``ticker`` and the lower time bound ``min_ts``.
+        """
+
         path = "/markets/trades"
-        params = {"market_ticker": market_id, "since": since, "limit": limit}
+        params = {"ticker": market_id, "min_ts": since, "limit": limit}
         return self._request_json(path, params=params, method="GET")
 
     def get_orderbook(self, *, market_id: str) -> Dict[str, Any]:
@@ -273,19 +371,26 @@ class KalshiRestClient:
     def get_user_data_timestamp(self) -> Dict[str, Any]:
         return self._request_json("/exchange/user_data_timestamp", method="GET")
 
-    # --- Write endpoints (bounded execution harnesses) ---
+    def get_exchange_status(self) -> Dict[str, Any]:
+        return self._request_json("/exchange/status", method="GET")
+
+    def get_api_keys(self) -> Dict[str, Any]:
+        return self._request_json("/api_keys", method="GET")
+
+    # --- Retired mutation endpoints ---
+    #
+    # These names are intentionally retained to make stale callers fail loudly
+    # rather than silently falling back to a different API route.  They cannot
+    # issue HTTP mutations; re-enablement requires a reviewed source change,
+    # not an environment variable or a token-shaped CLI argument.
     def create_order(self, payload: Mapping[str, Any]) -> Dict[str, Any]:
-        require_artifact = os.environ.get("PRISM_REQUIRE_DECISION_ARTIFACT", "1") == "1"
-        artifact_id = payload.get("decision_artifact_id")
-        if require_artifact and not artifact_id:
-            raise KalshiRestError("create_order blocked: missing decision_artifact_id")
-        body = dict(payload)
-        # artifact id is local control-plane metadata; do not send to venue API schema.
-        body.pop("decision_artifact_id", None)
-        return self._request_json("/portfolio/orders", method="POST", body=body)
+        del payload
+        raise_write_surface_retired("create_order")
 
     def cancel_order(self, order_id: str) -> Dict[str, Any]:
-        return self._request_json(f"/portfolio/orders/{order_id}", method="DELETE")
+        del order_id
+        raise_write_surface_retired("cancel_order")
 
     def decrease_order(self, order_id: str, payload: Mapping[str, Any]) -> Dict[str, Any]:
-        return self._request_json(f"/portfolio/orders/{order_id}/decrease", method="POST", body=payload)
+        del order_id, payload
+        raise_write_surface_retired("decrease_order")

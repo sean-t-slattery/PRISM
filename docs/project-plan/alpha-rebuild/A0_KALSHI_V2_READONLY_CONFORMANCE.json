@@ -1,0 +1,134 @@
+{
+  "artifact_type": "A0_KALSHI_V2_READONLY_FIXTURE_CONFORMANCE",
+  "endpoint_counts": {
+    "fills": 1,
+    "markets": 1,
+    "order": 1,
+    "orderbook": 1,
+    "orders": 1,
+    "positions": 1,
+    "trades": 1,
+    "websocket_orderbook_delta": 1,
+    "websocket_orderbook_snapshot": 1,
+    "websocket_trade": 1
+  },
+  "failures": [],
+  "fixture_directory": "src/prism_kalshi_live/fixtures/kalshi_v2_readonly",
+  "fixtures": [
+    {
+      "cursor": "fixture-fills-next",
+      "endpoint": "fills",
+      "fixture_id": "kalshi-v2-fills-documented-shape-001",
+      "path": "/trade-api/v2/portfolio/fills",
+      "payload_sha256": "3cffb25da08cf580cc09d00e2d1b95f11f2627cbdf2eaac0664f2bad3613740d",
+      "record_count": 1,
+      "source_ts_ms": null
+    },
+    {
+      "cursor": "fixture-markets-next",
+      "endpoint": "markets",
+      "fixture_id": "kalshi-v2-markets-documented-shape-001",
+      "path": "/trade-api/v2/markets",
+      "payload_sha256": "125317e894b3bb0fb4586ddfbbe23d48fd35a0226baab12c41a670d7734c6570",
+      "record_count": 1,
+      "source_ts_ms": null
+    },
+    {
+      "cursor": null,
+      "endpoint": "order",
+      "fixture_id": "kalshi-v2-order-documented-shape-001",
+      "path": "/trade-api/v2/portfolio/orders/fixture-order-executed",
+      "payload_sha256": "9e61ceca3a62949a84b21bac794dd93785d920f5afc310db3122593ff1d38dcb",
+      "record_count": 1,
+      "source_ts_ms": null
+    },
+    {
+      "cursor": null,
+      "endpoint": "orderbook",
+      "fixture_id": "kalshi-v2-orderbook-documented-shape-001",
+      "path": "/trade-api/v2/markets/PRISM-FIXTURE-TEST/orderbook",
+      "payload_sha256": "bd4402273631c82ed5371955c5caf2e70dff26ea4309d0a680f435a3476b3639",
+      "record_count": 1,
+      "source_ts_ms": null
+    },
+    {
+      "cursor": "fixture-orders-next",
+      "endpoint": "orders",
+      "fixture_id": "kalshi-v2-orders-documented-shape-001",
+      "path": "/trade-api/v2/portfolio/orders",
+      "payload_sha256": "5b0b8f426cf712d124f1ff487df600f73f9d133876d5e54c1393b2a1b048b2d7",
+      "record_count": 2,
+      "source_ts_ms": null
+    },
+    {
+      "cursor": "",
+      "endpoint": "positions",
+      "fixture_id": "kalshi-v2-positions-documented-shape-001",
+      "path": "/trade-api/v2/portfolio/positions",
+      "payload_sha256": "2e58b1b994023b58292091d6fb9bc2c7a9fcd5c6c5731daf590618c6046e0b51",
+      "record_count": 2,
+      "source_ts_ms": null
+    },
+    {
+      "cursor": "fixture-trades-next",
+      "endpoint": "trades",
+      "fixture_id": "kalshi-v2-trades-documented-shape-001",
+      "path": "/trade-api/v2/markets/trades",
+      "payload_sha256": "c5b02899b89756218541f3b6a64ad77301d4a516fd964b3a4523f5cf337a63d4",
+      "record_count": 1,
+      "source_ts_ms": null
+    },
+    {
+      "cursor": null,
+      "endpoint": "websocket_orderbook_delta",
+      "fixture_id": "kalshi-v2-websocket-orderbook-delta-documented-shape-001",
+      "path": "/trade-api/ws/v2",
+      "payload_sha256": "ad2fba1c7f38384f8dd6f948a26e427aa9ee2066ffe6466c34cd1835f908b14e",
+      "record_count": 1,
+      "source_ts_ms": 1788566404000
+    },
+    {
+      "cursor": null,
+      "endpoint": "websocket_orderbook_snapshot",
+      "fixture_id": "kalshi-v2-websocket-orderbook-snapshot-documented-shape-001",
+      "path": "/trade-api/ws/v2",
+      "payload_sha256": "51042ddef599b711ed4c408a5ca5c70daa25d8a9e4c1ee9f1d4f2f6d3d8c7243",
+      "record_count": 1,
+      "source_ts_ms": null
+    },
+    {
+      "cursor": null,
+      "endpoint": "websocket_trade",
+      "fixture_id": "kalshi-v2-websocket-trade-documented-shape-001",
+      "path": "/trade-api/ws/v2",
+      "payload_sha256": "a5ee42f5870b1f3306e1a3d4beabee74b256679fc21abbff13aaabab89cc4691",
+      "record_count": 1,
+      "source_ts_ms": 1788566404000
+    }
+  ],
+  "generated_at": "2026-09-05T01:53:56.631019Z",
+  "lifecycle": {
+    "fill_order_ids": [
+      "fixture-order-executed"
+    ],
+    "invalid_order_statuses": [],
+    "join_key": "order_id",
+    "order_ids": [
+      "fixture-order-executed",
+      "fixture-order-resting"
+    ],
+    "unmatched_fill_order_ids": []
+  },
+  "limitations": [
+    "All fixtures are synthetic/redacted documented-shape examples, not responses captured from a Kalshi host.",
+    "A passing fixture audit does not prove credentials, host reachability, TLS, clock tolerance, pagination behavior, websocket health, balances, positions, fills, fees, idempotency, reconciliation, or permission to submit an order.",
+    "The transport boundary remains read-only: only GET fixture requests are accepted and all order mutation methods remain retired."
+  ],
+  "schema_version": "prism.kalshi.v2.readonly.fixture.v1",
+  "summary": {
+    "endpoint_count": 10,
+    "failure_count": 0,
+    "fixture_count": 10,
+    "status": "PASS"
+  }
+}

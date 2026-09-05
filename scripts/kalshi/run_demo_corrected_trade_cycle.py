@@ -54,6 +54,9 @@ def _safe_call(fn, *a, **kw):
 
 
 def main() -> None:
+    from src.prism_director.alpha_rebuild.write_boundary import assert_legacy_write_entrypoint_retired
+
+    assert_legacy_write_entrypoint_retired("scripts/kalshi/run_demo_corrected_trade_cycle.py")
     p = argparse.ArgumentParser(description="One bounded corrected demo trade cycle: buy then immediate sell-to-flatten")
     p.add_argument("--run-id", default=f"kalshi-demo-corrected-rerun-{now_id()}")
     p.add_argument("--out-root", default="runs")

@@ -11,6 +11,8 @@ from typing import Any, Dict, List
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PRISM_RUNNER = REPO_ROOT / "scripts" / "run_prism_driven_demo_validation.py"
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
 
 def now_id() -> str:
@@ -49,6 +51,9 @@ def build_delegate_command(args: argparse.Namespace) -> List[str]:
 
 
 def main() -> None:
+    from src.prism_director.alpha_rebuild.write_boundary import assert_legacy_write_entrypoint_retired
+
+    assert_legacy_write_entrypoint_retired("scripts/kalshi/run_demo_write_validation.py")
     p = argparse.ArgumentParser(
         description=(
             "Compatibility wrapper for legacy demo-write validation. "

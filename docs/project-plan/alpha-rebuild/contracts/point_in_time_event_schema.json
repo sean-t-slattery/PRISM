@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "prism.pit.event.v1",
+  "title": "PRISM canonical point-in-time market event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "schema_version",
+    "source",
+    "event_type",
+    "market_ticker",
+    "source_event_ts",
+    "arrival_ts",
+    "ingested_at",
+    "source_sequence",
+    "payload_sha256",
+    "raw_payload_ref"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": "prism.pit.event.v1"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "enum": [
+        "quote",
+        "trade",
+        "book",
+        "market_lifecycle",
+        "resolution",
+        "gap"
+      ]
+    },
+    "market_ticker": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_event_ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "arrival_ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "ingested_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_sequence": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "payload_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "raw_payload_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_payload": {
+      "type": "object"
+    },
+    "resolution_label": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": [
+        0,
+        1,
+        null
+      ]
+    },
+    "resolution_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "resolution_ts": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    }
+  }
+}

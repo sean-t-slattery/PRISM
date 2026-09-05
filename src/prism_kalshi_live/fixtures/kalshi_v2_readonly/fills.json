@@ -1,0 +1,36 @@
+{
+  "schema_version": "prism.kalshi.v2.readonly.fixture.v1",
+  "fixture_id": "kalshi-v2-fills-documented-shape-001",
+  "endpoint": "fills",
+  "provenance": "DOCUMENTED_SHAPE_SYNTHETIC_NON_VENUE_CAPTURE",
+  "source_url": "https://docs.kalshi.com/api-reference/portfolio/get-fills",
+  "source_checked_at": "2026-09-05T00:00:00Z",
+  "arrival_ts": "2026-09-05T00:00:06Z",
+  "request": {
+    "transport": "rest",
+    "method": "GET",
+    "path": "/trade-api/v2/portfolio/fills"
+  },
+  "response": {
+    "fills": [
+      {
+        "fill_id": "fixture-fill-001",
+        "exchange_index": 0,
+        "trade_id": "fixture-trade-001",
+        "order_id": "fixture-order-executed",
+        "ticker": "PRISM-FIXTURE-TEST",
+        "market_ticker": "PRISM-FIXTURE-TEST",
+        "outcome_side": "yes",
+        "book_side": "bid",
+        "count_fp": "10.00",
+        "yes_price_dollars": "0.5600",
+        "no_price_dollars": "0.4400",
+        "is_taker": true,
+        "fee_cost": "0.0700",
+        "created_time": "2026-09-05T00:00:03Z",
+        "ts": 1788566403
+      }
+    ],
+    "cursor": "fixture-fills-next"
+  }
+}

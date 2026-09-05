@@ -1,0 +1,19 @@
+{
+  "artifact_type": "A2_SEMANTIC_GATE_STATUS",
+  "blocking_ledger_entries": [
+    "AR10-01",
+    "AR10-02",
+    "AR10-03",
+    "AR10-04",
+    "AR10-05",
+    "AR10-06",
+    "AR10-07",
+    "AR10-08",
+    "AR10-09"
+  ],
+  "promotion_effect": "NONE",
+  "review_verdict": "REVISE",
+  "reviewer_independent": false,
+  "schema_errors": [],
+  "state": "BLOCKED_NONINDEPENDENT_REVIEW"
+}

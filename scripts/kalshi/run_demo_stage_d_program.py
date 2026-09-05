@@ -38,6 +38,9 @@ def cycle_ok(cycle_json: Dict[str, Any]) -> bool:
 
 
 def main() -> None:
+    from src.prism_director.alpha_rebuild.write_boundary import assert_legacy_write_entrypoint_retired
+
+    assert_legacy_write_entrypoint_retired("scripts/kalshi/run_demo_stage_d_program.py")
     p = argparse.ArgumentParser(description="Stage D full proof program")
     p.add_argument("--run-id", default=f"kalshi-demo-stage-d-{now_id()}")
     p.add_argument("--out-root", default="runs")

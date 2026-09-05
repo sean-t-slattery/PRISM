@@ -1,0 +1,20 @@
+{
+  "schema_version": "prism.kalshi.v2.readonly.fixture.manifest.v1",
+  "fixture_schema_version": "prism.kalshi.v2.readonly.fixture.v1",
+  "title": "Kalshi Trade API V2 read-only documented-shape fixture corpus",
+  "source_checked_at": "2026-09-05T00:00:00Z",
+  "provenance": "DOCUMENTED_SHAPE_SYNTHETIC_NON_VENUE_CAPTURE",
+  "purpose": "Offline contract conformance only. This corpus contains no credentialed, live, or demo API response.",
+  "fixtures": [
+    "markets.json",
+    "orderbook.json",
+    "trades.json",
+    "orders.json",
+    "order.json",
+    "fills.json",
+    "positions.json",
+    "websocket_trade.json",
+    "websocket_orderbook_snapshot.json",
+    "websocket_orderbook_delta.json"
+  ]
+}

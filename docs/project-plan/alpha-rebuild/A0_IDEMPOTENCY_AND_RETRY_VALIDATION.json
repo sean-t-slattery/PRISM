@@ -1,0 +1,11 @@
+{
+  "artifact_type": "A0_IDEMPOTENCY_AND_RETRY_CONTRACT_VALIDATION",
+  "contract": "docs/project-plan/alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_CONTRACT.json",
+  "contract_sha256": "bd8585cc87f8989c9310cc4813a4739c7020bef559e1b50f52041c0f217b4401",
+  "errors": [],
+  "generated_at": "2026-09-05T01:53:56.663638Z",
+  "live_mutation_validation": "NOT_RUN_NO_AUTHORITY",
+  "promotion_effect": "NONE",
+  "scenario_count": 8,
+  "status": "PASS"
+}

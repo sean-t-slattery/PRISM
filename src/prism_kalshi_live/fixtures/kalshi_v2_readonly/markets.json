@@ -1,0 +1,39 @@
+{
+  "schema_version": "prism.kalshi.v2.readonly.fixture.v1",
+  "fixture_id": "kalshi-v2-markets-documented-shape-001",
+  "endpoint": "markets",
+  "provenance": "DOCUMENTED_SHAPE_SYNTHETIC_NON_VENUE_CAPTURE",
+  "source_url": "https://docs.kalshi.com/api-reference/market/get-markets",
+  "source_checked_at": "2026-09-05T00:00:00Z",
+  "arrival_ts": "2026-09-05T00:00:01Z",
+  "request": {
+    "transport": "rest",
+    "method": "GET",
+    "path": "/trade-api/v2/markets"
+  },
+  "response": {
+    "markets": [
+      {
+        "ticker": "PRISM-FIXTURE-TEST",
+        "event_ticker": "PRISM-FIXTURE-EVENT",
+        "market_type": "binary",
+        "created_time": "2026-09-01T00:00:00Z",
+        "updated_time": "2026-09-05T00:00:00Z",
+        "open_time": "2026-09-02T00:00:00Z",
+        "close_time": "2026-09-10T00:00:00Z",
+        "status": "open",
+        "yes_bid_dollars": "0.4500",
+        "yes_bid_size_fp": "10.00",
+        "yes_ask_dollars": "0.5500",
+        "yes_ask_size_fp": "12.00",
+        "no_bid_dollars": "0.4500",
+        "no_ask_dollars": "0.5500",
+        "last_price_dollars": "0.5000",
+        "volume_fp": "100.00",
+        "price_level_structure": "flat",
+        "exchange_index": 0
+      }
+    ],
+    "cursor": "fixture-markets-next"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "prism.kalshi.v2.readonly.fixture.v1",
+  "fixture_id": "kalshi-v2-orderbook-documented-shape-001",
+  "endpoint": "orderbook",
+  "provenance": "DOCUMENTED_SHAPE_SYNTHETIC_NON_VENUE_CAPTURE",
+  "source_url": "https://docs.kalshi.com/api-reference/market/get-market-orderbook",
+  "source_checked_at": "2026-09-05T00:00:00Z",
+  "arrival_ts": "2026-09-05T00:00:02Z",
+  "request": {
+    "transport": "rest",
+    "method": "GET",
+    "path": "/trade-api/v2/markets/PRISM-FIXTURE-TEST/orderbook"
+  },
+  "response": {
+    "orderbook_fp": {
+      "yes_dollars": [
+        [
+          "0.4500",
+          "10.00"
+        ]
+      ],
+      "no_dollars": [
+        [
+          "0.4500",
+          "12.00"
+        ]
+      ]
+    }
+  }
+}

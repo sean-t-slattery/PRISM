@@ -1,0 +1,712 @@
+{
+  "artifact_type": "A0_KALSHI_V2_RUNTIME_READONLY_CONFORMANCE",
+  "code": {
+    "git_head": "fe6a6b52657772f89fdb4e3add5c55b460ded21d",
+    "source_file_sha256": {
+      "rest_connector": "0cb6b07ec8d48b071b44eef4050332f4ae8653068c718f60e158a91dffb2fe3a",
+      "runtime_probe": "76612b0f9ea3cf62225819297adfe509ccf945d4f1efb05ffdf603fbf9f901cb",
+      "websocket_probe": "31eb6aedc996c4bf47384b15db4bac456ce923b90c36ff0cb43be918350242d6"
+    },
+    "working_tree_note": "Runtime evidence was produced from the stated git HEAD plus the uncommitted alpha-rebuild change set."
+  },
+  "credential": {
+    "active_key_found_in_account_listing": true,
+    "active_key_scopes": [
+      "read",
+      "write"
+    ],
+    "identifiers_redacted": true,
+    "key_id_configured": true,
+    "least_privilege": "FAIL_WRITE_SCOPE_PRESENT",
+    "private_key_mode_octal": "0600",
+    "private_key_path_configured": true,
+    "private_key_readable": true,
+    "variable_family": "KALSHI_*"
+  },
+  "gates": {
+    "a0_2_exit": "NO_GO",
+    "account_lifecycle_reconciliation": "PASS",
+    "authenticated_websocket_subscription": "PASS",
+    "configured_environment_rest_host_auth": "PASS",
+    "credential_least_privilege": "FAIL_WRITE_SCOPE_PRESENT",
+    "production_authenticated_lifecycle": "NOT_RUN_WITH_PRODUCTION_CREDENTIAL",
+    "public_not_found_error_contract": "PASS"
+  },
+  "generated_at": "2026-09-05T01:47:42.758758Z",
+  "lifecycle_reconciliation": {
+    "fill_count_mismatch_order_id_hashes": [],
+    "fill_join_key": "order_id",
+    "fills_observed": 219,
+    "identifiers_redacted": true,
+    "invalid_fee_fill_id_hashes": [],
+    "matched_fill_order_ids": 154,
+    "order_status_counts": {
+      "executed": 154
+    },
+    "orders_observed": 154,
+    "pagination_complete": true,
+    "pagination_terminal_state": {
+      "fills": "EMPTY_CURSOR",
+      "orders": "EMPTY_CURSOR",
+      "positions": "EMPTY_CURSOR"
+    },
+    "positions_observed": 0,
+    "status": "PASS",
+    "unmatched_fill_order_id_hashes": []
+  },
+  "limitations": [
+    "Successful reads do not authorize order creation, amendment, decrease, cancellation, or a trading pilot.",
+    "The active credential must be read-only scoped before this evidence can satisfy the least-privilege gate.",
+    "A demo credential does not establish authenticated production lifecycle compatibility.",
+    "The private raw capture is local evidence, not an eligible A1 cohort and not an alpha artifact.",
+    "REST snapshots are not atomic; the user-data timestamp bounds freshness but cannot eliminate inter-request state changes.",
+    "Only a harmless public not-found response was exercised; authentication, throttling, retry-after, and server-error behavior remain untested at runtime."
+  ],
+  "market_pagination_probe": {
+    "maximum_pages": 2,
+    "records_observed": 4,
+    "terminal_state": "MAX_PAGES_WITH_CURSOR_REMAINING"
+  },
+  "official_references": [
+    "https://docs.kalshi.com/getting_started/api_environments",
+    "https://docs.kalshi.com/getting_started/quick_start_authenticated_requests",
+    "https://docs.kalshi.com/api-reference/market/get-markets",
+    "https://docs.kalshi.com/api-reference/market/get-market-orderbook",
+    "https://docs.kalshi.com/api-reference/market/get-trades",
+    "https://docs.kalshi.com/api-reference/orders/get-orders",
+    "https://docs.kalshi.com/api-reference/portfolio/get-fills",
+    "https://docs.kalshi.com/api-reference/portfolio/get-positions",
+    "https://docs.kalshi.com/api-reference/exchange/get-user-data-timestamp",
+    "https://docs.kalshi.com/websockets/orderbook-updates"
+  ],
+  "program_boundary": {
+    "connector_mutation_surface": "RETIRED_FAIL_CLOSED",
+    "order_mutation_calls": 0,
+    "rest_method_allowlist": [
+      "GET"
+    ],
+    "websocket_application_command_allowlist": [
+      "subscribe"
+    ],
+    "websocket_channel": "orderbook_delta"
+  },
+  "raw_capture": {
+    "directory_mode": "0700",
+    "file_mode": "0600",
+    "manifest_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/manifest.json",
+    "manifest_sha256": "a4517b648da0d455f9fa0ac098e732161c84511d172b90d6665e7098aa16d8ca",
+    "version_control": "IGNORED_BY_.gitignore_.openclaw_rule"
+  },
+  "rest_checks": [
+    {
+      "arrival_ts": "2026-09-05T01:47:40.289749Z",
+      "capture_id": "configured_exchange_status",
+      "cursor_has_more": null,
+      "cursor_present": false,
+      "elapsed_ms": 171.781,
+      "ingested_at": "2026-09-05T01:47:40.290234Z",
+      "method": "GET",
+      "payload_bytes": 632,
+      "payload_sha256": "8d8364a8c08e3bb2397f823c4146339a661bef2e2e54603f5832588a8fb23b73",
+      "raw_file_sha256": "ec92c3b30518dbd63523f74ac42c308855b0222edf75f55aa7670eff3cc0300f",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/01_configured_exchange_status.json",
+      "record_groups": {},
+      "request": {
+        "params": {},
+        "path": "/exchange/status"
+      },
+      "started_at": "2026-09-05T01:47:40.117969Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "exchange_active",
+        "exchange_index_statuses",
+        "intra_exchange_transfers_active",
+        "trading_active"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:40.425534Z",
+      "capture_id": "configured_markets_page_1",
+      "cursor_has_more": true,
+      "cursor_present": true,
+      "elapsed_ms": 135.016,
+      "ingested_at": "2026-09-05T01:47:40.425862Z",
+      "method": "GET",
+      "payload_bytes": 4557,
+      "payload_sha256": "f1a935d041497286e68c09c374d4123acb5cadd04bbe4f00b5d98de24bcb715c",
+      "raw_file_sha256": "34204767cf6a32b02bac86d661223abb87bc7ed1b0f0d3507405873782208dc2",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/02_configured_markets_page_1.json",
+      "record_groups": {
+        "markets": {
+          "count": 2,
+          "field_union": [
+            "can_close_early",
+            "close_time",
+            "created_time",
+            "custom_strike",
+            "event_ticker",
+            "exchange_index",
+            "expected_expiration_time",
+            "expiration_time",
+            "expiration_value",
+            "is_provisional",
+            "last_price_dollars",
+            "latest_expiration_time",
+            "liquidity_dollars",
+            "market_type",
+            "mve_collection_ticker",
+            "mve_selected_legs",
+            "no_ask_dollars",
+            "no_bid_dollars",
+            "no_sub_title",
+            "notional_value_dollars",
+            "open_interest_fp",
+            "open_time",
+            "previous_price_dollars",
+            "previous_yes_ask_dollars",
+            "previous_yes_bid_dollars",
+            "price_level_structure",
+            "price_ranges",
+            "result",
+            "rules_primary",
+            "rules_secondary",
+            "settlement_timer_seconds",
+            "status",
+            "strike_type",
+            "ticker",
+            "title",
+            "updated_time",
+            "volume_24h_fp",
+            "volume_fp",
+            "yes_ask_dollars",
+            "yes_ask_size_fp",
+            "yes_bid_dollars",
+            "yes_bid_size_fp",
+            "yes_sub_title"
+          ]
+        }
+      },
+      "request": {
+        "params": {
+          "cursor_supplied": false,
+          "keys": [
+            "limit",
+            "status"
+          ],
+          "limit": 2
+        },
+        "path": "/markets"
+      },
+      "started_at": "2026-09-05T01:47:40.290522Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "cursor",
+        "markets"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:40.556005Z",
+      "capture_id": "configured_markets_page_2",
+      "cursor_has_more": true,
+      "cursor_present": true,
+      "elapsed_ms": 130.036,
+      "ingested_at": "2026-09-05T01:47:40.556274Z",
+      "method": "GET",
+      "payload_bytes": 4551,
+      "payload_sha256": "e882a7f9070e918307976a779e969fa57908b41e43d861e6b1816d9b043a3869",
+      "raw_file_sha256": "22265665343ce73b938bb740744cff76be4dfbf01b96489d5d4cc990bab2cf2e",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/03_configured_markets_page_2.json",
+      "record_groups": {
+        "markets": {
+          "count": 2,
+          "field_union": [
+            "can_close_early",
+            "close_time",
+            "created_time",
+            "custom_strike",
+            "event_ticker",
+            "exchange_index",
+            "expected_expiration_time",
+            "expiration_time",
+            "expiration_value",
+            "last_price_dollars",
+            "latest_expiration_time",
+            "liquidity_dollars",
+            "market_type",
+            "mve_collection_ticker",
+            "mve_selected_legs",
+            "no_ask_dollars",
+            "no_bid_dollars",
+            "no_sub_title",
+            "notional_value_dollars",
+            "open_interest_fp",
+            "open_time",
+            "previous_price_dollars",
+            "previous_yes_ask_dollars",
+            "previous_yes_bid_dollars",
+            "price_level_structure",
+            "price_ranges",
+            "result",
+            "rules_primary",
+            "rules_secondary",
+            "settlement_timer_seconds",
+            "status",
+            "strike_type",
+            "ticker",
+            "title",
+            "updated_time",
+            "volume_24h_fp",
+            "volume_fp",
+            "yes_ask_dollars",
+            "yes_ask_size_fp",
+            "yes_bid_dollars",
+            "yes_bid_size_fp",
+            "yes_sub_title"
+          ]
+        }
+      },
+      "request": {
+        "params": {
+          "cursor_supplied": true,
+          "keys": [
+            "cursor",
+            "limit",
+            "status"
+          ],
+          "limit": 2
+        },
+        "path": "/markets"
+      },
+      "started_at": "2026-09-05T01:47:40.425978Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "cursor",
+        "markets"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:40.697025Z",
+      "capture_id": "configured_orderbook",
+      "cursor_has_more": null,
+      "cursor_present": false,
+      "elapsed_ms": 140.666,
+      "ingested_at": "2026-09-05T01:47:40.698784Z",
+      "method": "GET",
+      "payload_bytes": 51,
+      "payload_sha256": "e07d09f130e604a9e1acfc736fb57cbdfc33d8a5a253466a0cbd5c98cf6c9f74",
+      "raw_file_sha256": "66505e890cfc9abf475e3b66d821d3fd2238777fb9108fa1308374e4b5ca7db3",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/04_configured_orderbook.json",
+      "record_groups": {},
+      "request": {
+        "path_template": "/markets/{ticker}/orderbook",
+        "ticker_sha256": "63a9aaf449532de21205b1ede83f10731adb48cb0099f60189c2019ebda5041d"
+      },
+      "started_at": "2026-09-05T01:47:40.556368Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "orderbook_fp"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:40.850712Z",
+      "capture_id": "configured_trades",
+      "cursor_has_more": false,
+      "cursor_present": true,
+      "elapsed_ms": 151.843,
+      "ingested_at": "2026-09-05T01:47:40.850925Z",
+      "method": "GET",
+      "payload_bytes": 355,
+      "payload_sha256": "f1165b226e9edb3d0215423ad463b6e58ac35ee3a60ff0b5cf40b009f57607c4",
+      "raw_file_sha256": "e9add9469bca9f6e6251d17d16df96a754d46f0d070e0ea71a9f91f525fe86f5",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/05_configured_trades.json",
+      "record_groups": {
+        "trades": {
+          "count": 1,
+          "field_union": [
+            "count_fp",
+            "created_time",
+            "is_block_trade",
+            "no_price_dollars",
+            "taker_book_side",
+            "taker_outcome_side",
+            "taker_side",
+            "ticker",
+            "trade_id",
+            "yes_price_dollars"
+          ]
+        }
+      },
+      "request": {
+        "limit": 10,
+        "path": "/markets/trades",
+        "ticker_sha256": "63a9aaf449532de21205b1ede83f10731adb48cb0099f60189c2019ebda5041d"
+      },
+      "started_at": "2026-09-05T01:47:40.698884Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "cursor",
+        "trades"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:41.135354Z",
+      "capture_id": "production_public_exchange_status",
+      "cursor_has_more": null,
+      "cursor_present": false,
+      "elapsed_ms": 135.935,
+      "ingested_at": "2026-09-05T01:47:41.135534Z",
+      "method": "GET",
+      "payload_bytes": 637,
+      "payload_sha256": "338e4e031b0569e62a71854935ce6479a5ea9f7cf6e320a24791c324bdd8ef02",
+      "raw_file_sha256": "7aa9e3eac71ab4b38ad91d728ab2ebd07d900932512ed7e330cbfa36c5e7a80f",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/06_production_public_exchange_status.json",
+      "record_groups": {},
+      "request": {
+        "authentication": "disabled",
+        "params": {},
+        "path": "/exchange/status"
+      },
+      "started_at": "2026-09-05T01:47:40.999430Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "exchange_active",
+        "exchange_index_statuses",
+        "intra_exchange_transfers_active",
+        "trading_active"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:41.277853Z",
+      "capture_id": "configured_user_data_timestamp",
+      "cursor_has_more": null,
+      "cursor_present": false,
+      "elapsed_ms": 142.329,
+      "ingested_at": "2026-09-05T01:47:41.278343Z",
+      "method": "GET",
+      "payload_bytes": 43,
+      "payload_sha256": "9391c88b79b6b7fe169834c952c243b7f47edacea1b10c5d4bd5429893ca6397",
+      "raw_file_sha256": "af1edeade675db11ffec1e01b2a4f862a67dbbd1a245fed10589f225285d0fa0",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/07_configured_user_data_timestamp.json",
+      "record_groups": {},
+      "request": {
+        "params": {},
+        "path": "/exchange/user_data_timestamp"
+      },
+      "started_at": "2026-09-05T01:47:41.135608Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "as_of_time"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:41.424089Z",
+      "capture_id": "configured_balance",
+      "cursor_has_more": null,
+      "cursor_present": false,
+      "elapsed_ms": 145.681,
+      "ingested_at": "2026-09-05T01:47:41.424247Z",
+      "method": "GET",
+      "payload_bytes": 280,
+      "payload_sha256": "0f64b3e7217f301104fe5892707ef994be66b10fd16830f31424014ab5b078c8",
+      "raw_file_sha256": "be69c7ba49cc81a8662b546ce361726e479694d0ef062d948ef9ab31a4bf6917",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/08_configured_balance.json",
+      "record_groups": {},
+      "request": {
+        "params": {},
+        "path": "/portfolio/balance"
+      },
+      "started_at": "2026-09-05T01:47:41.278419Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "balance",
+        "balance_breakdown",
+        "balance_dollars",
+        "portfolio_value",
+        "updated_ts"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:41.607459Z",
+      "capture_id": "configured_orders_page_1",
+      "cursor_has_more": false,
+      "cursor_present": true,
+      "elapsed_ms": 183.164,
+      "ingested_at": "2026-09-05T01:47:41.610003Z",
+      "method": "GET",
+      "payload_bytes": 109069,
+      "payload_sha256": "7bf8a518c139a26ade1510b24e3d51d4a567740320d22f7be4af97383957dd61",
+      "raw_file_sha256": "aea051a517a9f54367ff006ac6e5aa46271e94dbdd0750fc8f98aac481b4b984",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/09_configured_orders_page_1.json",
+      "record_groups": {
+        "orders": {
+          "count": 154,
+          "field_union": [
+            "action",
+            "book_side",
+            "client_order_id",
+            "created_time",
+            "exchange_index",
+            "fill_count_fp",
+            "initial_count_fp",
+            "last_update_time",
+            "maker_fees_dollars",
+            "maker_fill_cost_dollars",
+            "no_price_dollars",
+            "order_id",
+            "outcome_side",
+            "remaining_count_fp",
+            "side",
+            "status",
+            "subaccount_number",
+            "taker_fees_dollars",
+            "taker_fill_cost_dollars",
+            "ticker",
+            "type",
+            "user_id",
+            "yes_price_dollars"
+          ]
+        }
+      },
+      "request": {
+        "params": {
+          "cursor_supplied": false,
+          "keys": [
+            "limit"
+          ],
+          "limit": 1000
+        },
+        "path": "/portfolio/orders"
+      },
+      "started_at": "2026-09-05T01:47:41.424308Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "cursor",
+        "orders"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:41.811090Z",
+      "capture_id": "configured_fills_page_1",
+      "cursor_has_more": false,
+      "cursor_present": true,
+      "elapsed_ms": 200.563,
+      "ingested_at": "2026-09-05T01:47:41.814375Z",
+      "method": "GET",
+      "payload_bytes": 114235,
+      "payload_sha256": "97375166c48fa031f87e9d96130dd39462281effed27fdfa25891c976482ae97",
+      "raw_file_sha256": "52cfb1a251a020f1484542458c799a31384211e2e6b1fd139f6381893aebc5ee",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/10_configured_fills_page_1.json",
+      "record_groups": {
+        "fills": {
+          "count": 219,
+          "field_union": [
+            "action",
+            "book_side",
+            "count_fp",
+            "created_time",
+            "exchange_index",
+            "fee_cost",
+            "fill_id",
+            "is_taker",
+            "market_ticker",
+            "no_price_dollars",
+            "order_id",
+            "outcome_side",
+            "side",
+            "subaccount_number",
+            "ticker",
+            "trade_id",
+            "ts",
+            "yes_price_dollars"
+          ]
+        }
+      },
+      "request": {
+        "params": {
+          "cursor_supplied": false,
+          "keys": [
+            "limit"
+          ],
+          "limit": 1000
+        },
+        "path": "/portfolio/fills"
+      },
+      "started_at": "2026-09-05T01:47:41.610535Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "cursor",
+        "fills"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:41.958117Z",
+      "capture_id": "configured_positions_page_1",
+      "cursor_has_more": false,
+      "cursor_present": true,
+      "elapsed_ms": 143.177,
+      "ingested_at": "2026-09-05T01:47:41.958318Z",
+      "method": "GET",
+      "payload_bytes": 56,
+      "payload_sha256": "f41f53e3ea054c08cf55db57549181963aea0d13dd19e3f431f24c28eb01c8e4",
+      "raw_file_sha256": "0fe79f1b60d901cfc186c4862ec899a6bfbbc66c48d14722e0e1302a5bb48cdd",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/11_configured_positions_page_1.json",
+      "record_groups": {
+        "event_positions": {
+          "count": 0,
+          "field_union": []
+        },
+        "market_positions": {
+          "count": 0,
+          "field_union": []
+        }
+      },
+      "request": {
+        "params": {
+          "cursor_supplied": false,
+          "keys": [
+            "limit"
+          ],
+          "limit": 1000
+        },
+        "path": "/portfolio/positions"
+      },
+      "started_at": "2026-09-05T01:47:41.814948Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "cursor",
+        "event_positions",
+        "market_positions"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:42.097878Z",
+      "capture_id": "configured_api_keys",
+      "cursor_has_more": null,
+      "cursor_present": false,
+      "elapsed_ms": 139.466,
+      "ingested_at": "2026-09-05T01:47:42.098136Z",
+      "method": "GET",
+      "payload_bytes": 296,
+      "payload_sha256": "549190a5e35a459973a3bcf8612811f5bc79d08295e31cf4898bfcc9706e29ce",
+      "raw_file_sha256": "4ba1d10edc1d73bc1bdb6b795430ee53260b137c5782e2d8e046df07cef4fa20",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/12_configured_api_keys.json",
+      "record_groups": {
+        "api_keys": {
+          "count": 3,
+          "field_union": [
+            "api_key_id",
+            "name",
+            "scopes"
+          ]
+        }
+      },
+      "request": {
+        "params": {},
+        "path": "/api_keys"
+      },
+      "started_at": "2026-09-05T01:47:41.958426Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "api_keys"
+      ]
+    },
+    {
+      "arrival_ts": "2026-09-05T01:47:42.402254Z",
+      "capture_id": "dedicated_host_user_data_timestamp",
+      "cursor_has_more": null,
+      "cursor_present": false,
+      "elapsed_ms": 303.934,
+      "ingested_at": "2026-09-05T01:47:42.402438Z",
+      "method": "GET",
+      "payload_bytes": 44,
+      "payload_sha256": "7cb64b78fb753126a21137e27d0de838ca1e7de93525a1f4953ef844ffdd45e7",
+      "raw_file_sha256": "33ffe88dee5e0f6c7ac79eb22c862cab0ee2b328215b4a271eec389db00522e2",
+      "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/13_dedicated_host_user_data_timestamp.json",
+      "record_groups": {},
+      "request": {
+        "host_role": "recommended",
+        "params": {},
+        "path": "/exchange/user_data_timestamp"
+      },
+      "started_at": "2026-09-05T01:47:42.098357Z",
+      "status": "PASS",
+      "top_level_fields": [
+        "as_of_time"
+      ]
+    }
+  ],
+  "runtime_error_taxonomy": {
+    "arrival_ts": "2026-09-05T01:47:40.999404Z",
+    "case": "public_nonexistent_endpoint",
+    "detail_redacted": true,
+    "elapsed_ms": 148.364,
+    "error_type": "KalshiRestError",
+    "expected_statuses": [
+      400,
+      404
+    ],
+    "http_status": 404,
+    "method": "GET",
+    "path_sha256": "ca396fdbabe2ae53367c710e2797f7f9b59cb9ad5022f12eedd07204cd88557c",
+    "started_at": "2026-09-05T01:47:40.851051Z",
+    "status": "PASS"
+  },
+  "schema_version": "prism.kalshi.v2.runtime.readonly.v1",
+  "target": {
+    "configured_base_path": "/trade-api/v2",
+    "configured_environment": "demo",
+    "configured_host": "demo-api.kalshi.co",
+    "identifiers_redacted": true,
+    "production_public_host_checked": "external-api.kalshi.com",
+    "recommended_rest_host": "external-api.demo.kalshi.co"
+  },
+  "verdict": "PARTIAL_RUNTIME_EVIDENCE_A0_2_REMAINS_NO_GO",
+  "websocket_check": {
+    "arrival_ts": "2026-09-05T01:47:42.754447Z",
+    "capture_id": "dedicated_websocket_orderbook",
+    "cipher": "TLS_AES_128_GCM_SHA256",
+    "cursor_has_more": null,
+    "cursor_present": false,
+    "elapsed_ms": 351.961,
+    "ingested_at": "2026-09-05T01:47:42.755756Z",
+    "message_types": [
+      "subscribed",
+      "orderbook_snapshot"
+    ],
+    "method": "GET",
+    "payload_bytes": 1287,
+    "payload_sha256": "bd437a55944c37cb2399993b18a525c6942079de0988442a7fe8e91dd0518618",
+    "raw_file_sha256": "1a9dc47fb3790f43664703de4305be113a21322e7856f70bb2cd16348dab8f6a",
+    "raw_payload_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/14_dedicated_websocket_orderbook.json",
+    "record_groups": {},
+    "request": {
+      "application_command": "subscribe",
+      "channel": "orderbook_delta",
+      "path": "/trade-api/ws/v2",
+      "ticker_sha256": "63a9aaf449532de21205b1ede83f10731adb48cb0099f60189c2019ebda5041d"
+    },
+    "snapshot_received": true,
+    "started_at": "2026-09-05T01:47:42.402504Z",
+    "status": "PASS",
+    "subscription_confirmed": true,
+    "tls_version": "TLSv1.3",
+    "top_level_fields": [
+      "artifact_type",
+      "channel",
+      "cipher",
+      "completed_at",
+      "elapsed_ms",
+      "market_ticker_sha256",
+      "message_types",
+      "messages",
+      "outbound_application_commands",
+      "signed_path",
+      "snapshot_received",
+      "started_at",
+      "subscription_confirmed",
+      "tls_version",
+      "upgrade_headers",
+      "ws_url"
+    ]
+  }
+}

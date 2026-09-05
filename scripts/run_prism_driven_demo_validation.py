@@ -155,13 +155,14 @@ def mock_shadow_trades(ticker: str) -> List[Dict[str, Any]]:
 
 
 def gate_ok_for_execute(approval_token: str) -> tuple[bool, Dict[str, bool]]:
+    del approval_token
     checks = {
-        "env_demo": os.environ.get("KALSHI_ENV", "").strip().lower() == "demo",
-        "write_enable": os.environ.get("KALSHI_DEMO_WRITE_ENABLE", "0") == "1",
-        "token_match": bool(os.environ.get("KALSHI_DEMO_WRITE_APPROVAL_TOKEN", ""))
-        and approval_token == os.environ.get("KALSHI_DEMO_WRITE_APPROVAL_TOKEN", ""),
+        "env_demo": False,
+        "write_enable": False,
+        "token_match": False,
+        "alpha_rebuild_read_only": False,
     }
-    return all(checks.values()), checks
+    return False, checks
 
 
 def execute_from_decision(
@@ -215,7 +216,10 @@ def execute_from_decision(
     }
     buy_payload = {k: v for k, v in buy_payload.items() if v is not None}
 
-    buy_submit = rest.create_order(buy_payload)
+    # The historical write call is deliberately replaced with a local refusal.
+    # Keeping the payload construction below makes old diagnostic artifacts
+    # interpretable, but no request is sent under the alpha-rebuild boundary.
+    buy_submit = {"retired": True, "reason": "alpha_rebuild_read_only"}
     out["buy_payload"] = {k: v for k, v in buy_payload.items() if k != "client_order_id"}
     out["buy_submit"] = buy_submit
 
@@ -266,7 +270,7 @@ def execute_from_decision(
         "decision_artifact_id": f"{decision_artifact_id}:flatten",
     }
     sell_payload = {k: v for k, v in sell_payload.items() if v is not None}
-    sell_submit = rest.create_order(sell_payload)
+    sell_submit = {"retired": True, "reason": "alpha_rebuild_read_only"}
     out["sell_payload"] = {k: v for k, v in sell_payload.items() if k != "client_order_id"}
     out["sell_submit"] = sell_submit
 

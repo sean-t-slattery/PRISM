@@ -1,0 +1,59 @@
+{
+  "artifact_type": "A1_LEGACY_CANDIDATE_QUALITY_AUDIT",
+  "candidate": {
+    "arrival_timestamp_present": 0,
+    "columns": [
+      "market_id",
+      "timestamp",
+      "p_final",
+      "posterior_lower",
+      "posterior_upper",
+      "source_kind",
+      "source_file",
+      "model_version",
+      "lookup_ok",
+      "lookup_error",
+      "status",
+      "close_time",
+      "raw_result",
+      "resolved_label"
+    ],
+    "eligible": false,
+    "executable_quote_fields_present": 0,
+    "missing_canonical_fields": [
+      "record_id",
+      "schema_version",
+      "event_type",
+      "arrival_ts",
+      "ingested_at",
+      "source_sequence",
+      "payload_sha256"
+    ],
+    "path": "data/remediation/block_b/remediated_resolved_dataset.csv",
+    "required_cohort_components_missing": [
+      "market_event_ledger",
+      "executable_quote_ledger",
+      "resolution_linkage",
+      "as_of_view_manifest"
+    ],
+    "resolution_labels_present": 45,
+    "rows": 45,
+    "sha256": "119580cce74516994b4ca014ea20c02b4be711cf19e1d17f6e0f37c7c9f2a9a7",
+    "source_event_timestamp_present": 45
+  },
+  "conclusion": "This legacy posterior/resolution file is preserved as historical context only and is not an eligible research cohort.",
+  "eligibility": "NOT_ELIGIBLE",
+  "hard_failures": [
+    "missing_canonical_event_fields",
+    "missing_arrival_timestamps",
+    "missing_executable_quotes",
+    "missing_required_cohort_artifacts"
+  ],
+  "next_required_artifacts": [
+    "market_event_ledger",
+    "executable_quote_ledger",
+    "resolution_linkage",
+    "as_of_view_manifest"
+  ],
+  "schema_version": "prism.pit.event.v1"
+}

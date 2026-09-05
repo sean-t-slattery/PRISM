@@ -57,11 +57,17 @@ class KalshiPollingStreamer:
             trades = data.get("trades") or data.get("data") or []
             # Normalize each trade to a PRISM event dict.
             for tr in trades:
-                # Best-effort field mapping; depends on Kalshi API shape.
-                t = tr.get("ts") or tr.get("timestamp") or tr.get("time") or now
-                side = tr.get("side") or tr.get("yes_no")
-                price = tr.get("price")
-                qty = tr.get("quantity") or tr.get("qty") or tr.get("count")
+                # Prefer the current V2 fixed-point/canonical direction
+                # fields while retaining legacy fallbacks for historical
+                # fixtures.  ``ts_ms`` wins whenever it is supplied.
+                ts_ms = tr.get("ts_ms")
+                if isinstance(ts_ms, (int, float)) and not isinstance(ts_ms, bool):
+                    t = float(ts_ms) / 1000.0
+                else:
+                    t = tr.get("ts") or tr.get("timestamp") or tr.get("time") or now
+                side = tr.get("taker_outcome_side") or tr.get("outcome_side") or tr.get("side") or tr.get("yes_no")
+                price = tr.get("yes_price_dollars") or tr.get("price")
+                qty = tr.get("count_fp") or tr.get("quantity") or tr.get("qty") or tr.get("count")
                 ev = {
                     "type": "trade",
                     "t": float(t) if isinstance(t, (int, float)) else now,

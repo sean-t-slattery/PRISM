@@ -73,6 +73,9 @@ def select_candidate(client: KalshiRestClient, allowlist: List[str], max_notiona
 
 
 def main() -> None:
+    from src.prism_director.alpha_rebuild.write_boundary import assert_legacy_write_entrypoint_retired
+
+    assert_legacy_write_entrypoint_retired("scripts/kalshi/run_restricted_demo_campaign.py")
     p = argparse.ArgumentParser(description="Run repeated bounded demo campaign with dynamic fillable market selection")
     p.add_argument("--run-id", default=f"kalshi-demo-restricted-campaign-{now_id()}")
     p.add_argument("--out-root", default="runs")

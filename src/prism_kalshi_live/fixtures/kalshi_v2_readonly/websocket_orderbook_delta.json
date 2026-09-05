@@ -1,0 +1,29 @@
+{
+  "schema_version": "prism.kalshi.v2.readonly.fixture.v1",
+  "fixture_id": "kalshi-v2-websocket-orderbook-delta-documented-shape-001",
+  "endpoint": "websocket_orderbook_delta",
+  "provenance": "DOCUMENTED_SHAPE_SYNTHETIC_NON_VENUE_CAPTURE",
+  "source_url": "https://docs.kalshi.com/websockets/orderbook-updates",
+  "source_checked_at": "2026-09-05T00:00:00Z",
+  "arrival_ts": "2026-09-05T00:00:10Z",
+  "request": {
+    "transport": "websocket",
+    "method": "GET",
+    "path": "/trade-api/ws/v2",
+    "channel": "orderbook_delta"
+  },
+  "response": {
+    "type": "orderbook_delta",
+    "sid": 2,
+    "seq": 3,
+    "msg": {
+      "market_ticker": "PRISM-FIXTURE-TEST",
+      "market_id": "fixture-market-id-001",
+      "price_dollars": "0.4500",
+      "delta_fp": "-5.00",
+      "side": "yes",
+      "ts": "2026-09-05T00:00:04Z",
+      "ts_ms": 1788566404000
+    }
+  }
+}

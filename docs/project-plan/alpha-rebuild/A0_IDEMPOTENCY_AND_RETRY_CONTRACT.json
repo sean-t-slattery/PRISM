@@ -1,0 +1,152 @@
+{
+  "artifact_type": "A0_IDEMPOTENCY_AND_RETRY_CONTRACT",
+  "schema_version": "prism.kalshi.order-idempotency.v1",
+  "source_checked_at": "2026-09-05T01:50:00Z",
+  "official_references": [
+    "https://docs.kalshi.com/api-reference/orders/create-order-v2",
+    "https://docs.kalshi.com/getting_started/quick_start_create_order",
+    "https://docs.kalshi.com/getting_started/rate_limits",
+    "https://docs.kalshi.com/api-reference/orders/get-orders",
+    "https://docs.kalshi.com/api-reference/portfolio/get-fills",
+    "https://docs.kalshi.com/api-reference/exchange/get-user-data-timestamp"
+  ],
+  "scope": "PURE_FAIL_CLOSED_RECOVERY_CONTRACT_NO_CONNECTOR_NO_NETWORK_NO_MUTATION",
+  "live_mutation_validation": "NOT_RUN_NO_AUTHORITY",
+  "promotion_effect": "NONE",
+  "invariants": [
+    "A client_order_id is allocated and durably associated with one immutable economic intent before any future authorized submission begins.",
+    "A timeout or disconnect after request transmission begins is ambiguous, never proof that an order was not accepted.",
+    "An ambiguous request never receives a new client_order_id and is never automatically resubmitted.",
+    "HTTP 409 duplicate-client-id evidence triggers read-only reconciliation rather than a retry.",
+    "Fills join to orders through venue order_id; a fill is evidence that the economic intent exists even when the originating response was lost.",
+    "Every recovery branch permits only read, halt, manual-review, or fresh-external-gate actions under the current program state.",
+    "No local contract claims that Kalshi V2 mutation idempotency has been validated at runtime."
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "acknowledged",
+      "inputs": {
+        "transport_outcome": "acknowledged",
+        "observed_order_ids": ["order-1"],
+        "observed_fill_order_ids": [],
+        "read_reconciliation_complete": false,
+        "http_status": 201
+      },
+      "expected": {
+        "disposition": "DO_NOT_RETRY",
+        "allowed_next_actions": ["read_order", "read_fills", "read_positions"],
+        "automatic_mutation_allowed": false
+      }
+    },
+    {
+      "scenario_id": "ambiguous_order_observed",
+      "inputs": {
+        "transport_outcome": "ambiguous",
+        "observed_order_ids": ["order-1"],
+        "observed_fill_order_ids": [],
+        "read_reconciliation_complete": false,
+        "http_status": null
+      },
+      "expected": {
+        "disposition": "DO_NOT_RETRY_RECONCILE_EXISTING",
+        "allowed_next_actions": ["read_orders", "read_order", "read_fills", "read_positions"],
+        "automatic_mutation_allowed": false
+      }
+    },
+    {
+      "scenario_id": "ambiguous_fill_observed",
+      "inputs": {
+        "transport_outcome": "ambiguous",
+        "observed_order_ids": [],
+        "observed_fill_order_ids": ["order-1"],
+        "read_reconciliation_complete": false,
+        "http_status": null
+      },
+      "expected": {
+        "disposition": "DO_NOT_RETRY_RECONCILE_EXISTING",
+        "allowed_next_actions": ["read_orders", "read_order", "read_fills", "read_positions"],
+        "automatic_mutation_allowed": false
+      }
+    },
+    {
+      "scenario_id": "ambiguous_reads_incomplete",
+      "inputs": {
+        "transport_outcome": "ambiguous",
+        "observed_order_ids": [],
+        "observed_fill_order_ids": [],
+        "read_reconciliation_complete": false,
+        "http_status": null
+      },
+      "expected": {
+        "disposition": "READ_RECONCILIATION_REQUIRED",
+        "allowed_next_actions": ["read_orders", "read_fills", "read_user_data_timestamp", "halt"],
+        "automatic_mutation_allowed": false
+      }
+    },
+    {
+      "scenario_id": "ambiguous_reads_complete_no_evidence",
+      "inputs": {
+        "transport_outcome": "ambiguous",
+        "observed_order_ids": [],
+        "observed_fill_order_ids": [],
+        "read_reconciliation_complete": true,
+        "http_status": null
+      },
+      "expected": {
+        "disposition": "HALT_MANUAL_REVIEW",
+        "allowed_next_actions": ["halt", "manual_review"],
+        "automatic_mutation_allowed": false
+      }
+    },
+    {
+      "scenario_id": "duplicate_client_id_conflict",
+      "inputs": {
+        "transport_outcome": "rejected",
+        "observed_order_ids": [],
+        "observed_fill_order_ids": [],
+        "read_reconciliation_complete": false,
+        "http_status": 409
+      },
+      "expected": {
+        "disposition": "RECONCILE_DUPLICATE_CLIENT_ID",
+        "allowed_next_actions": ["read_orders", "read_fills", "read_user_data_timestamp", "halt"],
+        "automatic_mutation_allowed": false
+      }
+    },
+    {
+      "scenario_id": "rejected_non_conflict",
+      "inputs": {
+        "transport_outcome": "rejected",
+        "observed_order_ids": [],
+        "observed_fill_order_ids": [],
+        "read_reconciliation_complete": false,
+        "http_status": 400
+      },
+      "expected": {
+        "disposition": "DO_NOT_RETRY",
+        "allowed_next_actions": ["halt", "manual_review"],
+        "automatic_mutation_allowed": false
+      }
+    },
+    {
+      "scenario_id": "proven_not_sent",
+      "inputs": {
+        "transport_outcome": "not_sent",
+        "observed_order_ids": [],
+        "observed_fill_order_ids": [],
+        "read_reconciliation_complete": false,
+        "http_status": null
+      },
+      "expected": {
+        "disposition": "FRESH_GATE_REQUIRED",
+        "allowed_next_actions": ["fresh_external_gate", "halt"],
+        "automatic_mutation_allowed": false
+      }
+    }
+  ],
+  "limitations": [
+    "The contract validates local recovery decisions only and does not call Kalshi.",
+    "No V2 create-order duplicate, timeout, conflict, amend, decrease, or cancel behavior was tested.",
+    "Runtime mutation validation remains locked behind A0-A6 evidence and explicit user authorization."
+  ]
+}

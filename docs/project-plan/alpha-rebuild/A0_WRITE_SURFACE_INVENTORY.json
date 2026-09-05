@@ -1,0 +1,600 @@
+{
+  "artifact_type": "A0_WRITE_SURFACE_INVENTORY",
+  "connector_methods": [
+    {
+      "disposition": "RETIRED_FAIL_CLOSED_STUBS",
+      "methods": [
+        "create_order",
+        "cancel_order",
+        "decrease_order"
+      ],
+      "path": "src/prism_kalshi_live/connectors/kalshi_rest.py"
+    }
+  ],
+  "historical_run_count": 138,
+  "historical_run_rule": "Every listed run is chronology only; no run promotes alpha, API compatibility, or write authority.",
+  "historical_runs": [
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-auth-20260319T1925Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-auth-20260319T1930Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-auth-20260319T2000Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-auth-20260319T2042Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-auth-20260319T2124Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-auth-20260319T2230Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-auth-diagnose-20260319T1956Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z-A_universe_open_small-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z-A_universe_open_small-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z-A_universe_open_small-c3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z-B_universe_open_medium-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z-B_universe_open_medium-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z-B_universe_open_medium-c3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z-C_universe_open_large-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z-C_universe_open_large-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0104Z-C_universe_open_large-c3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z-A_universe_open_small-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z-A_universe_open_small-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z-A_universe_open_small-c3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z-B_universe_open_medium-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z-B_universe_open_medium-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z-B_universe_open_medium-c3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z-C_universe_open_large-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z-C_universe_open_large-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T0112Z-C_universe_open_large-c3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T2139Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T2139Z-A_universe_open_small-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T2139Z-B_universe_open_medium-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260320T2139Z-C_universe_open_large-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z-A_universe_open_small-c1-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z-A_universe_open_small-c2-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z-A_universe_open_small-c3-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z-B_universe_open_medium-c1-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z-B_universe_open_medium-c2-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z-B_universe_open_medium-c3-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z-C_universe_open_large-c1-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z-C_universe_open_large-c2-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T0026Z-C_universe_open_large-c3-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z-A_universe_open_small-c1-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z-A_universe_open_small-c2-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z-A_universe_open_small-c3-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z-B_universe_open_medium-c1-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z-B_universe_open_medium-c2-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z-B_universe_open_medium-c3-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z-C_universe_open_large-c1-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z-C_universe_open_large-c2-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1801Z-C_universe_open_large-c3-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c1-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c1-a2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c1-a3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c1-a4"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c1-a5"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c2-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c2-a2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c2-a3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c2-a4"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c2-a5"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c3-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c3-a1-retry"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c3-a3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c3-a3-retry"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-A_universe_open_small-c3-a5"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-B_universe_open_medium-c1-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-B_universe_open_medium-c1-a1-retry"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-B_universe_open_medium-c1-a3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-B_universe_open_medium-c1-a3-retry"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-B_universe_open_medium-c1-a5"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-B_universe_open_medium-c2-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-B_universe_open_medium-c3-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-C_universe_open_large-c1-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-C_universe_open_large-c1-a1-retry"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-C_universe_open_large-c2-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-autonomous-session-20260321T1955Z-C_universe_open_large-c3-a1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-corrected-rerun-20260319T2126Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-lifecycle-diagnostic-20260319T2100Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-lifecycle-readprobe-20260319T2100Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-ops-resume-20260320T0028Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-ops-resume-20260320T0028Z-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-readonly-20260319T1930Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-readonly-20260319T2000Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-readonly-20260319T2051Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-readonly-20260319T2127Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-readonly-20260319T2233Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-readonly-20260319T2310Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-restricted-campaign-20260319T2325Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-restricted-extra-20260320T0020Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z-d1-1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z-d1-1-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z-d1-2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z-d1-2-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z-d2-resume"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z-d2-resume-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z-d2-resume-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z-d4-defaultoff"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stage-d-20260320T0035Z-d4-neg"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-stageb-fillproof-20260319T2300Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-ui-api-diagnostic-20260319T2220Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-ui-api-reconcile-20260319T2218Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-A_universe_open_small-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-A_universe_open_small-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-A_universe_open_small-c3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-B_universe_open_medium-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-B_universe_open_medium-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-B_universe_open_medium-c2-retry"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-B_universe_open_medium-c3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-C_universe_open_large-c1"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-C_universe_open_large-c2"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-unrestricted-ladder-20260320T0045Z-C_universe_open_large-c3"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-write-gate-neg-20260319T2043Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-write-gate-neg-20260319T2124Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-write-gate-neg-20260319T2230Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-write-validate-20260319T2045Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-write-validate-20260319T2050Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-writegate-20260319T1931Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-writegate-20260319T2001Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-writegate-20260319T2053Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-writegate-20260319T2127Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-writegate-20260319T2222Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-writegate-20260319T2233Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-writegate-20260319T2310Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-writegate-20260320T0107Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-ws-fill-rerun-20260319T2231Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-demo-ws-fill-rerun-20260319T2249Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-prod-live-gatecheck-20260320T0025Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-prod-live-pilot-20260320T0010Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-prod-live-pilot-20260320T0015Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-prod-readonly-20260319T2340Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-prod-readonly-20260425T030251Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-prod-shadow-20260319T2340Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/kalshi-prod-shadow-20260319T2348Z"
+    },
+    {
+      "disposition": "HISTORICAL_ONLY_NO_ALPHA_OR_READINESS_CLAIM",
+      "path": "runs/prism-overhaul-real-demo-20260323T0144Z"
+    }
+  ],
+  "legacy_entrypoints": [
+    "scripts/kalshi/run_demo_corrected_trade_cycle.py",
+    "scripts/kalshi/run_demo_stage_d_program.py",
+    "scripts/kalshi/run_demo_websocket_fill_cycle.py",
+    "scripts/kalshi/run_demo_write_validation.py",
+    "scripts/kalshi/run_prod_bounded_live_cycle.py",
+    "scripts/kalshi/run_restricted_demo_campaign.py",
+    "scripts/kalshi/run_unrestricted_demo_ladder.py"
+  ],
+  "program_state": "ALPHA_REBUILD_RESEARCH_AND_READ_ONLY",
+  "read_only_or_test_only_entrypoints": [
+    "scripts/alpha_rebuild/probe_kalshi_v2_readonly_runtime.py",
+    "scripts/alpha_rebuild/validate_idempotency_contract.py",
+    "scripts/alpha_rebuild/validate_kalshi_v2_readonly_contract.py",
+    "scripts/run_prism_driven_demo_validation.py",
+    "scripts/kalshi/run_demo_write_smoke_gated.py",
+    "scripts/kalshi/run_demo_write_gate_negative_tests.py",
+    "scripts/kalshi/run_demo_auth_diagnose.py",
+    "scripts/kalshi/run_demo_auth_verification.py",
+    "scripts/kalshi/run_demo_read_only_smoke.py",
+    "scripts/kalshi/run_prod_read_only_verification.py",
+    "scripts/kalshi/run_prod_shadow_mode.py"
+  ],
+  "retired_environment_switches": [
+    "KALSHI_DEMO_WRITE_ENABLE",
+    "KALSHI_DEMO_WRITE_APPROVAL_TOKEN",
+    "KALSHI_LIVE_WRITE_ENABLE",
+    "KALSHI_LIVE_WRITE_APPROVAL_TOKEN",
+    "PRISM_REQUIRE_DECISION_ARTIFACT"
+  ]
+}

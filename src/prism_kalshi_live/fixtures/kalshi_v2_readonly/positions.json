@@ -1,0 +1,39 @@
+{
+  "schema_version": "prism.kalshi.v2.readonly.fixture.v1",
+  "fixture_id": "kalshi-v2-positions-documented-shape-001",
+  "endpoint": "positions",
+  "provenance": "DOCUMENTED_SHAPE_SYNTHETIC_NON_VENUE_CAPTURE",
+  "source_url": "https://docs.kalshi.com/api-reference/portfolio/get-positions",
+  "source_checked_at": "2026-09-05T00:00:00Z",
+  "arrival_ts": "2026-09-05T00:00:07Z",
+  "request": {
+    "transport": "rest",
+    "method": "GET",
+    "path": "/trade-api/v2/portfolio/positions"
+  },
+  "response": {
+    "market_positions": [
+      {
+        "ticker": "PRISM-FIXTURE-TEST",
+        "total_traded_dollars": "5.6000",
+        "position_fp": "10.00",
+        "market_exposure_dollars": "10.0000",
+        "realized_pnl_dollars": "0.0000",
+        "resting_orders_count": 0,
+        "fees_paid_dollars": "0.0700",
+        "last_updated_ts": "2026-09-05T00:00:03Z"
+      }
+    ],
+    "event_positions": [
+      {
+        "event_ticker": "PRISM-FIXTURE-EVENT",
+        "total_cost_dollars": "5.6000",
+        "total_cost_shares_fp": "10.00",
+        "event_exposure_dollars": "10.0000",
+        "realized_pnl_dollars": "0.0000",
+        "fees_paid_dollars": "0.0700"
+      }
+    ],
+    "cursor": ""
+  }
+}

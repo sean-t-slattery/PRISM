@@ -1,0 +1,33 @@
+{
+  "schema_version": "prism.kalshi.v2.readonly.fixture.v1",
+  "fixture_id": "kalshi-v2-order-documented-shape-001",
+  "endpoint": "order",
+  "provenance": "DOCUMENTED_SHAPE_SYNTHETIC_NON_VENUE_CAPTURE",
+  "source_url": "https://docs.kalshi.com/api-reference/orders/get-order",
+  "source_checked_at": "2026-09-05T00:00:00Z",
+  "arrival_ts": "2026-09-05T00:00:05Z",
+  "request": {
+    "transport": "rest",
+    "method": "GET",
+    "path": "/trade-api/v2/portfolio/orders/fixture-order-executed"
+  },
+  "response": {
+    "order": {
+      "order_id": "fixture-order-executed",
+      "user_id": "redacted",
+      "client_order_id": "fixture-client-executed",
+      "ticker": "PRISM-FIXTURE-TEST",
+      "outcome_side": "yes",
+      "book_side": "bid",
+      "type": "limit",
+      "status": "executed",
+      "yes_price_dollars": "0.5600",
+      "no_price_dollars": "0.4400",
+      "fill_count_fp": "10.00",
+      "remaining_count_fp": "0.00",
+      "initial_count_fp": "10.00",
+      "created_time": "2026-09-05T00:00:02Z",
+      "last_update_time": "2026-09-05T00:00:03Z"
+    }
+  }
+}
