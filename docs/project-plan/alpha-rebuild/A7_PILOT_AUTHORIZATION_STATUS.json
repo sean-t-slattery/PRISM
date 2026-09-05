@@ -1,0 +1,28 @@
+{
+  "artifact_type": "A7_PILOT_AUTHORIZATION_STATUS",
+  "recorded_at": "2026-09-05T19:50:00Z",
+  "authority": {
+    "user_authorized_pilot_progression": true,
+    "authorization_scope": "The user authorized acquisition of settlement data, independent review, venue evidence, and pilot progression; this record does not infer missing operational risk parameters."
+  },
+  "activation_status": "NOT_ACTIVATED",
+  "required_user_parameters": {
+    "capital_or_loss_limit": "UNSPECIFIED",
+    "permitted_markets": "UNSPECIFIED",
+    "write_boundary": "UNSPECIFIED",
+    "credential_scope_and_environment": "UNSPECIFIED; no production-scoped credential is configured",
+    "emergency_stop_authority_and_contact": "UNSPECIFIED"
+  },
+  "non_user_gates": {
+    "a1_resolution_linkage_and_independent_review": "PENDING",
+    "a2_0_semantic_review": "PENDING",
+    "a2_to_a6_evidence_chain": "PENDING",
+    "production_venue_conformance": "PENDING"
+  },
+  "controls": {
+    "orders_authorized_by_this_record": false,
+    "demo_or_production_write_calls_authorized_by_this_record": false,
+    "automatic_promotion_authorized_by_this_record": false
+  },
+  "next_action": "After all non-user gates are green, request or record the five concrete operational risk parameters before A7 activation."
+}

@@ -329,14 +329,22 @@ class KalshiRestClient:
         return out
 
     def get_market(self, ticker: str) -> Dict[str, Any]:
-        raw = self.list_markets({"tickers": ticker, "limit": 1})
-        markets = raw.get("markets") or []
-        if not markets:
+        clean_ticker = str(ticker).strip()
+        if not clean_ticker:
+            raise KalshiRestError("Market ticker must be non-empty")
+        # Kalshi documents the single-market path as GET /markets/{ticker}.
+        # Use it rather than treating the first list response as authoritative:
+        # it makes the requested contract explicit in the raw acquisition
+        # record and avoids a silent list-filter mismatch.
+        raw = self._request_json(
+            f"/markets/{urllib.parse.quote(clean_ticker, safe='')}", method="GET"
+        )
+        market = raw.get("market")
+        if not isinstance(market, dict):
             raise KalshiRestError(f"Market not found for ticker={ticker}")
-        m = markets[0]
-        if not isinstance(m, dict):
-            raise KalshiRestError(f"Invalid market payload for ticker={ticker}")
-        return m
+        if str(market.get("ticker") or "") != clean_ticker:
+            raise KalshiRestError(f"Market response ticker mismatch for ticker={ticker}")
+        return market
 
     def get_trades(self, *, market_id: str, since: Optional[float] = None, limit: int = 200) -> Dict[str, Any]:
         """Get a market's public trades using current V2 query names.

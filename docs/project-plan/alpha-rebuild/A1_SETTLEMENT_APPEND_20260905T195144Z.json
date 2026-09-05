@@ -1,0 +1,24 @@
+{
+  "artifact_type": "A1_SETTLEMENT_APPEND_POINTER",
+  "recorded_at": "2026-09-05T19:51:45.604858Z",
+  "candidate_pointer_ref": "docs/project-plan/alpha-rebuild/A1_CANDIDATE_CAPTURE.json",
+  "candidate_manifest_sha256": "d40998d96bca24ff26470c5bda2ff504ee9ea81892de2209dcead54d9352ee6a",
+  "settlement_append_manifest": "data/alpha_rebuild/a1_settlement/source=kalshi_public/date=2026-09-05/partition=20260905T195144.882467Z-51b02500/SETTLEMENT_APPEND_MANIFEST.json",
+  "settlement_append_manifest_sha256": "9af1e90d8be2e184140dcebaabd72258a5e0b7577b5033fd4899cc79931e24d8",
+  "source": {
+    "base_url": "https://external-api.kalshi.com/trade-api/v2",
+    "authentication": "DISABLED_PUBLIC_ENDPOINTS_ONLY",
+    "rest_method_allowlist": [
+      "GET"
+    ]
+  },
+  "result": {
+    "markets_requested": 6,
+    "labels_resolved": 0,
+    "labels_unavailable": 6,
+    "request_failures": 0,
+    "credentials_used": false,
+    "order_mutation_calls": 0
+  },
+  "gate_effect": "A1 remains NO_GO. This append confirms that the contracts were still active at collection time; it neither modifies the candidate capture nor certifies a combined A1 cohort or independent review."
+}

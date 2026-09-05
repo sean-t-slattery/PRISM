@@ -35,8 +35,11 @@ class TestKalshiV2ReadOnlyFixtureConformance(unittest.TestCase):
 
     def test_client_read_paths_use_v2_get_contract(self) -> None:
         client = KalshiRestClient(base_url="https://example.invalid/trade-api/v2", max_retries=0, use_auth=False)
-        with mock.patch.object(client, "_request_json", return_value={}) as request_json:
+        with mock.patch.object(
+            client, "_request_json", return_value={"market": {"ticker": "PRISM-FIXTURE-TEST"}}
+        ) as request_json:
             client.list_markets({"status": "open", "limit": 5})
+            client.get_market("PRISM-FIXTURE-TEST")
             client.get_trades(market_id="PRISM-FIXTURE-TEST", since=1788566400, limit=50)
             client.get_orderbook(market_id="PRISM-FIXTURE-TEST")
             client.get_orders({"cursor": "fixture-orders-next", "limit": 50})
@@ -48,6 +51,7 @@ class TestKalshiV2ReadOnlyFixtureConformance(unittest.TestCase):
             request_json.call_args_list,
             [
                 mock.call("/markets", params={"status": "open", "limit": 5}, method="GET"),
+                mock.call("/markets/PRISM-FIXTURE-TEST", method="GET"),
                 mock.call(
                     "/markets/trades",
                     params={"ticker": "PRISM-FIXTURE-TEST", "min_ts": 1788566400, "limit": 50},
