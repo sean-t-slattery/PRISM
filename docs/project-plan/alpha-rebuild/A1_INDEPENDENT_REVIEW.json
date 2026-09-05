@@ -1,0 +1,109 @@
+{
+  "artifact_type": "A1_INDEPENDENT_REVIEW",
+  "reviewed_at": "2026-09-05T19:47:45Z",
+  "review_scope": {
+    "target_commit": "7a5cadc8",
+    "candidate_pointer": "docs/project-plan/alpha-rebuild/A1_CANDIDATE_CAPTURE.json",
+    "manifest": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T190901.152807Z-ab6e1893/AS_OF_VIEW_MANIFEST.json",
+    "manifest_sha256": "d40998d96bca24ff26470c5bda2ff504ee9ea81892de2209dcead54d9352ee6a",
+    "offline_only": true,
+    "venue_authentication_used_by_reviewer": false,
+    "venue_mutations_invoked_by_reviewer": 0,
+    "raw_capture_modified_by_reviewer": false
+  },
+  "verdict": "REVISE",
+  "capture_quality_verdict": "PASS",
+  "a1_exit_verdict": "NO_GO",
+  "promotion_effect": "NO_PROMOTION",
+  "code_lineage": {
+    "manifest_code_revision": "9720add47baf27f133a6f8f59d7c1159da1e855f",
+    "source_tree_clean_at_capture_start": true,
+    "code_revision_is_ancestor_of_target_commit": true,
+    "required_source_files_unchanged_through_target_commit": true,
+    "source_file_hash_failures": []
+  },
+  "integrity": {
+    "artifact_entries": 2358,
+    "artifact_hash_failures": [],
+    "raw_payload_hash_failures": [],
+    "pointer_manifest_hash_matches": true,
+    "reviewed_paths_match_target_commit": true
+  },
+  "read_only_assessment": {
+    "manifest_source_entitlement": "PUBLIC_UNAUTHENTICATED_MARKET_DATA",
+    "manifest_source_authentication": "DISABLED_PUBLIC_ENDPOINTS_ONLY",
+    "recorded_request_methods": [
+      "GET"
+    ],
+    "recorded_request_statuses": [
+      "PASS"
+    ],
+    "request_count": 2354,
+    "request_failures": 0,
+    "recorded_credentials_used": false,
+    "recorded_order_mutation_calls": 0,
+    "verified_transport_rejects_non_get_or_body": true,
+    "verified_order_mutation_methods_fail_closed": true
+  },
+  "recomputed_quality": {
+    "selected_event_ticker": "KXHIGHNY-26SEP05",
+    "market_count": 6,
+    "snapshot_count": 181,
+    "observed_duration_seconds": 1204.820488,
+    "canonical_record_count": 3245,
+    "canonical_event_type_counts": {
+      "book": 1086,
+      "market_lifecycle": 6,
+      "quote": 1086,
+      "trade": 1067
+    },
+    "quote_record_count": 1086,
+    "two_sided_quote_count": 543,
+    "two_sided_quote_fraction": 0.5,
+    "crossed_quote_count": 0,
+    "duplicate_record_ids": 0,
+    "event_contract_violation_count": 0,
+    "raw_hash_failure_count": 0,
+    "request_failure_fraction": 0.0,
+    "quote_record_fraction": 1.0,
+    "seed_gate": "PASS",
+    "a1_exit_gate": "NO_GO",
+    "a1_exit_failures": [
+      "resolution_linkage_incomplete"
+    ]
+  },
+  "resolution_assessment": {
+    "resolved_market_count": 0,
+    "resolved_market_fraction": 0.0,
+    "unresolved_market_count": 6,
+    "review_conclusion": "No provenance-backed labels, sources, or timestamps are present. A1 exit cannot pass."
+  },
+  "tests": [
+    {
+      "command": "python3 scripts/alpha_rebuild/validate_a1_partition.py --manifest data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T190901.152807Z-ab6e1893/AS_OF_VIEW_MANIFEST.json",
+      "result": "PASS",
+      "detail": "2,358 artifact entries; no errors or hash failures; recomputed seed gate PASS and A1 exit NO_GO."
+    },
+    {
+      "command": "python3 -m unittest tests.test_alpha_rebuild_a1_capture",
+      "result": "PASS",
+      "detail": "Ran 7 tests."
+    },
+    {
+      "command": "python3 -m unittest discover -s tests; /tmp/prism-test-venv/bin/python -m unittest discover -s tests",
+      "result": "ENVIRONMENT_INCOMPLETE",
+      "detail": "Each attempt ran 101 tests, but test_kalshi_demo_auth_signing and test_stage4_eval could not import cryptography and numpy."
+    }
+  ],
+  "limits": [
+    "REST quote and book snapshots use client-receipt arrival time because no venue snapshot timestamp is supplied.",
+    "Hash verification proves repository-file integrity, not independent proof of the venue response at capture time.",
+    "No network packet capture was available; the no-auth/no-mutation conclusion relies on verified code lineage and the recorded request log.",
+    "The candidate is a single six-contract weather event and does not establish model validity, alpha, execution readiness, or trading viability."
+  ],
+  "required_revision": [
+    "Append only provenance-backed settlement labels with authoritative source and timestamp plus local arrival time.",
+    "Freeze a new combined manifest and quality report without altering the existing raw partition.",
+    "Rerun offline validation and obtain a fresh independent review of the labelled combined artifact before any A1 exit promotion."
+  ]
+}
