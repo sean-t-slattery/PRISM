@@ -1,0 +1,56 @@
+{
+  "audit_id": "A0_WRITE_SURFACE_STATIC_CALL_GRAPH",
+  "audit_version": "2026-09-05.1",
+  "findings": [],
+  "generated_at": "2026-09-05T02:38:15.503278Z",
+  "limitations": [
+    "Static analysis cannot prove behavior reached through native extensions, dynamically generated code, or external shells not represented as literal Python calls.",
+    "A PASS proves only the configured repository scope and policy; it does not authorize any order, validate venue compatibility, or establish alpha."
+  ],
+  "mutation_definitions": [
+    {
+      "line": 386,
+      "name": "create_order",
+      "path": "src/prism_kalshi_live/connectors/kalshi_rest.py",
+      "retired_stub": true
+    },
+    {
+      "line": 390,
+      "name": "cancel_order",
+      "path": "src/prism_kalshi_live/connectors/kalshi_rest.py",
+      "retired_stub": true
+    },
+    {
+      "line": 394,
+      "name": "decrease_order",
+      "path": "src/prism_kalshi_live/connectors/kalshi_rest.py",
+      "retired_stub": true
+    }
+  ],
+  "policy_path": "docs/project-plan/alpha-rebuild/A0_WRITE_SURFACE_POLICY.json",
+  "policy_sha256": "82de72213944a72b74e48d1de458e344d46097ee42b7ec54061f7b67227d12d9",
+  "relay_edges": [],
+  "repo_revision": "14246344eafd34ae4456f42d4061329fbb3ed4d1",
+  "retired_entrypoints": [
+    "scripts/kalshi/run_demo_corrected_trade_cycle.py",
+    "scripts/kalshi/run_demo_stage_d_program.py",
+    "scripts/kalshi/run_demo_websocket_fill_cycle.py",
+    "scripts/kalshi/run_demo_write_validation.py",
+    "scripts/kalshi/run_prod_bounded_live_cycle.py",
+    "scripts/kalshi/run_restricted_demo_campaign.py",
+    "scripts/kalshi/run_unrestricted_demo_ladder.py"
+  ],
+  "scanned_files": 269,
+  "scope": [
+    "src",
+    "scripts",
+    "tests"
+  ],
+  "summary": {
+    "failure_count": 0,
+    "finding_count": 0,
+    "mutation_definition_count": 3,
+    "relay_edge_count": 0,
+    "status": "PASS"
+  }
+}

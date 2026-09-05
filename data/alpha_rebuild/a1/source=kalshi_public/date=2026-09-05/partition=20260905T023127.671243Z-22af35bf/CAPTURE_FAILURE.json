@@ -1,0 +1,19 @@
+{
+  "artifact_type": "A1_CAPTURE_FAILURE",
+  "schema_version": "prism.a1.dataset_manifest.v1",
+  "cohort_id": "20260905T023127.671243Z-22af35bf",
+  "spec_id": "A1-KALSHI-PUBLIC-TEMP-NYC-HOURLY-SEED-20260905",
+  "recorded_at": "2026-09-05T02:32:23Z",
+  "failure_type": "PAYLOAD_STATUS_SEMANTIC_MISMATCH",
+  "detail": "The request filter status=open returned market payload status=active; the original frozen selector rejected all ten records. No cohort artifacts were produced.",
+  "raw_artifacts": [
+    {
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023127.671243Z-22af35bf/raw/0001_discovery_markets.json",
+      "sha256": "964a20767b83d0b7d6335eb92070e18e8fefcb8573c541d5816f43f8068525c0",
+      "bytes": 24537
+    }
+  ],
+  "credentials_used": false,
+  "order_mutation_calls": 0,
+  "disposition": "RETAINED_FAILED_PARTITION_DO_NOT_USE_AS_COHORT"
+}

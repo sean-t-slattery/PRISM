@@ -1,0 +1,149 @@
+{
+  "cursor": "",
+  "trades": [
+    {
+      "count_fp": "2.32",
+      "created_time": "2026-09-05T02:29:27.807271Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.8500",
+      "taker_book_side": "ask",
+      "taker_outcome_side": "no",
+      "taker_side": "no",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d2fe-ed19-8c7b-4e28-865c566ab3e3",
+      "yes_price_dollars": "0.1500"
+    },
+    {
+      "count_fp": "55.00",
+      "created_time": "2026-09-05T02:29:00.440473Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.8000",
+      "taker_book_side": "ask",
+      "taker_outcome_side": "no",
+      "taker_side": "no",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d2f2-3f01-a5ec-2bda-d576125a9921",
+      "yes_price_dollars": "0.2000"
+    },
+    {
+      "count_fp": "1.00",
+      "created_time": "2026-09-05T02:25:37.089861Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.7700",
+      "taker_book_side": "ask",
+      "taker_outcome_side": "no",
+      "taker_side": "no",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d2e8-5ac1-9571-9eeb-9bd30ad5aabf",
+      "yes_price_dollars": "0.2300"
+    },
+    {
+      "count_fp": "5.00",
+      "created_time": "2026-09-05T02:20:00.573522Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.7600",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d22a-22c1-9589-307e-813cc16affd0",
+      "yes_price_dollars": "0.2400"
+    },
+    {
+      "count_fp": "7.00",
+      "created_time": "2026-09-05T02:15:00.255323Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.7700",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d23c-85c1-8aeb-16fd-7daba9726500",
+      "yes_price_dollars": "0.2300"
+    },
+    {
+      "count_fp": "5.00",
+      "created_time": "2026-09-05T02:10:00.396198Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.7800",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d205-a609-bb29-e429-e0082ae08c3e",
+      "yes_price_dollars": "0.2200"
+    },
+    {
+      "count_fp": "4.31",
+      "created_time": "2026-09-05T02:09:57.561799Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.7800",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d202-0221-9eda-d50f-2fc6ac366d84",
+      "yes_price_dollars": "0.2200"
+    },
+    {
+      "count_fp": "2.00",
+      "created_time": "2026-09-05T02:09:08.002214Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.7900",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d21d-3739-8d34-8df4-e67ca925e819",
+      "yes_price_dollars": "0.2100"
+    },
+    {
+      "count_fp": "8.00",
+      "created_time": "2026-09-05T02:09:07.530667Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.7800",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d21d-10e1-a32e-3018-252172d677c4",
+      "yes_price_dollars": "0.2200"
+    },
+    {
+      "count_fp": "25.00",
+      "created_time": "2026-09-05T02:05:06.851328Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.8100",
+      "taker_book_side": "ask",
+      "taker_outcome_side": "no",
+      "taker_side": "no",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d271-5461-9db0-cc4f-4fd29e8cadb7",
+      "yes_price_dollars": "0.1900"
+    },
+    {
+      "count_fp": "11.00",
+      "created_time": "2026-09-05T02:03:20.406423Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.8600",
+      "taker_book_side": "ask",
+      "taker_outcome_side": "no",
+      "taker_side": "no",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d274-c3c1-84f7-40f2-d200b972e437",
+      "yes_price_dollars": "0.1400"
+    },
+    {
+      "count_fp": "25.00",
+      "created_time": "2026-09-05T02:01:48.184494Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.8400",
+      "taker_book_side": "ask",
+      "taker_outcome_side": "no",
+      "taker_side": "no",
+      "ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+      "trade_id": "0721d27f-0be1-9069-1659-420fece11bce",
+      "yes_price_dollars": "0.1600"
+    }
+  ]
+}

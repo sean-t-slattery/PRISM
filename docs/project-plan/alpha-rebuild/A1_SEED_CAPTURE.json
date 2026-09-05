@@ -1,0 +1,22 @@
+{
+  "artifact_type": "A1_SEED_CAPTURE_POINTER",
+  "recorded_at": "2026-09-05T02:33:26.150425Z",
+  "partition": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8",
+  "manifest": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/AS_OF_VIEW_MANIFEST.json",
+  "manifest_sha256": "be240cee493a2ef1b538f1cb9921abb938df7484cc5fd020736b7a5970599020",
+  "selected_event_ticker": "KXTEMPNYCH-26SEP0423",
+  "market_count": 10,
+  "snapshot_count": 5,
+  "canonical_record_count": 151,
+  "quote_record_count": 50,
+  "request_count": 106,
+  "request_failures": 0,
+  "credentials_used": false,
+  "order_mutation_calls": 0,
+  "seed_gate": "PASS",
+  "a1_exit_gate": "NO_GO",
+  "a1_exit_failures": [
+    "observation_duration_below_a1_exit_minimum",
+    "resolution_linkage_incomplete"
+  ]
+}

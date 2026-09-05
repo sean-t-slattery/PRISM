@@ -1,0 +1,238 @@
+{
+  "artifact_type": "A0_INDEPENDENT_REVIEW",
+  "schema_version": "prism.alpha_rebuild.a0_independent_review.v1",
+  "reviewed_at": "2026-09-05T02:28:28Z",
+  "reviewer": {
+    "role": "independent_a0_evidence_reviewer",
+    "independent": true,
+    "independence_basis": [
+      "The reviewer ran in a separate delegated agent context from the authoring agent.",
+      "The reviewer did not author or amend commit 14246344eafd34ae4456f42d4061329fbb3ed4d1 or its frozen evidence.",
+      "The reviewer used a detached worktree at the frozen commit and wrote only this JSON review and its Markdown companion after adjudication.",
+      "No Kalshi request, credentialed network call, dataset generation, model change, or venue mutation was performed by the reviewer."
+    ],
+    "independence_limit": "This is an independent repository role review within the same delegated project environment, not external third-party assurance."
+  },
+  "frozen_revision": {
+    "commit": "14246344eafd34ae4456f42d4061329fbb3ed4d1",
+    "tree": "914bd77fa749801e57bb432a233918d2631105ee",
+    "commit_time": "2026-09-05T02:22:05+00:00",
+    "subject": "governance: record read-only credential scope exception"
+  },
+  "authority_reviewed": {
+    "source": "direct_user_instruction_in_active_session",
+    "authorized": [
+      "use_existing_read_write_credential_through_application_enforced_read_only_surfaces",
+      "bounded_authenticated_rest_gets",
+      "public_websocket_subscriptions",
+      "private_git_ignored_raw_capture_retention",
+      "controlled_authentication_error_evidence",
+      "independent_a0_review",
+      "a1_public_read_only_data_collection"
+    ],
+    "not_authorized": [
+      "order_creation",
+      "order_amendment",
+      "order_decrease",
+      "order_cancellation",
+      "capital_allocation",
+      "strategy_promotion",
+      "demo_or_production_pilot"
+    ],
+    "maximum_venue_mutations": 0
+  },
+  "review_scope": [
+    "docs/project-plan/alpha-rebuild/A0_CREDENTIAL_SCOPE_EXCEPTION.json",
+    "docs/project-plan/alpha-rebuild/A0_CREDENTIAL_SCOPE_EXCEPTION_VALIDATION.json",
+    "docs/project-plan/alpha-rebuild/A0_KALSHI_V2_RUNTIME_CONFORMANCE.json",
+    "docs/project-plan/alpha-rebuild/A0_KALSHI_V2_PRODUCTION_RUNTIME_CONFORMANCE.json",
+    "docs/project-plan/alpha-rebuild/A0_WRITE_SURFACE_AUDIT.json",
+    "docs/project-plan/alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_CONTRACT.json",
+    "docs/project-plan/alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_VALIDATION.json",
+    "the frozen read-only connector, WebSocket probe, runtime probe, validators, and relevant tests"
+  ],
+  "evidence_integrity": {
+    "all_committed_reference_hashes_match": true,
+    "exception_sha256": "5617e537369ef075dc494b2ed506c1a740568c4aa7163aec3ad66170792d0ba7",
+    "referenced_artifacts": [
+      {
+        "path": "docs/project-plan/alpha-rebuild/A0_KALSHI_V2_RUNTIME_CONFORMANCE.json",
+        "expected_sha256": "4c8a72a3189c7428ac2672f59b13b4b1690aa144e6890ff2d692874057ea1e1b",
+        "actual_sha256": "4c8a72a3189c7428ac2672f59b13b4b1690aa144e6890ff2d692874057ea1e1b",
+        "match": true
+      },
+      {
+        "path": "docs/project-plan/alpha-rebuild/A0_KALSHI_V2_PRODUCTION_RUNTIME_CONFORMANCE.json",
+        "expected_sha256": "d9b809bef661d338ffeed8a4311507ada6601b2cbb7bd39d2633368030266cf2",
+        "actual_sha256": "d9b809bef661d338ffeed8a4311507ada6601b2cbb7bd39d2633368030266cf2",
+        "match": true
+      },
+      {
+        "path": "docs/project-plan/alpha-rebuild/A0_WRITE_SURFACE_AUDIT.json",
+        "expected_sha256": "7a3ac6d5903135f02cf52abd53f984f71a3394fdaae63de2854965825c8a09e7",
+        "actual_sha256": "7a3ac6d5903135f02cf52abd53f984f71a3394fdaae63de2854965825c8a09e7",
+        "match": true
+      },
+      {
+        "path": "docs/project-plan/alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_VALIDATION.json",
+        "expected_sha256": "ec97c0eb8f1c394e74324d33e85aa5eba8dea560a9445fb1aa0fb0135b1ba8e8",
+        "actual_sha256": "ec97c0eb8f1c394e74324d33e85aa5eba8dea560a9445fb1aa0fb0135b1ba8e8",
+        "match": true
+      }
+    ],
+    "additional_hashes": {
+      "idempotency_contract_sha256": "bd8585cc87f8989c9310cc4813a4739c7020bef559e1b50f52041c0f217b4401",
+      "rest_connector_sha256": "0cb6b07ec8d48b071b44eef4050332f4ae8653068c718f60e158a91dffb2fe3a",
+      "runtime_probe_sha256": "76612b0f9ea3cf62225819297adfe509ccf945d4f1efb05ffdf603fbf9f901cb",
+      "current_websocket_probe_sha256": "866c56f842af06d5f3c19faae70d10f98c144182591030eb32f32ce69e0f8b56"
+    },
+    "private_captures": [
+      {
+        "environment": "demo",
+        "manifest_ref": ".openclaw/alpha-rebuild/kalshi-runtime/20260905T014740.116089Z-7ba27035/manifest.json",
+        "manifest_sha256": "a4517b648da0d455f9fa0ac098e732161c84511d172b90d6665e7098aa16d8ca",
+        "manifest_hash_match": true,
+        "capture_count": 14,
+        "raw_file_hash_mismatches": 0,
+        "run_directory_mode": "0700",
+        "all_raw_file_modes": "0600",
+        "git_ignored": true
+      },
+      {
+        "environment": "production",
+        "manifest_ref": ".openclaw/alpha-rebuild/kalshi-runtime-production/20260905T021658.848567Z-e2625148/manifest.json",
+        "manifest_sha256": "48ff6a93449fcb3c4b2ada087b65cca54fc5e949a62a38bfb7bf742eb544b07f",
+        "manifest_hash_match": true,
+        "capture_count": 8,
+        "raw_file_hash_mismatches": 0,
+        "run_directory_mode": "0700",
+        "all_raw_file_modes": "0600",
+        "git_ignored": true
+      }
+    ],
+    "lineage_observation": "The demo WebSocket capture names source hash 31eb6aedc996c4bf47384b15db4bac456ce923b90c36ff0cb43be918350242d6, while the frozen WebSocket source is 866c56f842af06d5f3c19faae70d10f98c144182591030eb32f32ce69e0f8b56. The demo capture remains immutable historical integration evidence, not proof that the frozen source has a successful production WebSocket session. The production runtime artifact does bind to the frozen WebSocket hash and records failure."
+  },
+  "verification_runs": [
+    {
+      "command": "git show -s --format='%H %T %cI %s' 14246344",
+      "exit_code": 0,
+      "result": "14246344eafd34ae4456f42d4061329fbb3ed4d1 914bd77fa749801e57bb432a233918d2631105ee 2026-09-05T02:22:05+00:00 governance: record read-only credential scope exception"
+    },
+    {
+      "command": "sha256sum docs/project-plan/alpha-rebuild/A0_CREDENTIAL_SCOPE_EXCEPTION.json docs/project-plan/alpha-rebuild/A0_KALSHI_V2_RUNTIME_CONFORMANCE.json docs/project-plan/alpha-rebuild/A0_KALSHI_V2_PRODUCTION_RUNTIME_CONFORMANCE.json docs/project-plan/alpha-rebuild/A0_WRITE_SURFACE_AUDIT.json docs/project-plan/alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_CONTRACT.json docs/project-plan/alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_VALIDATION.json src/prism_kalshi_live/connectors/kalshi_rest.py scripts/alpha_rebuild/probe_kalshi_v2_readonly_runtime.py src/prism_kalshi_live/connectors/kalshi_ws_readonly.py",
+      "exit_code": 0,
+      "result": "All values matched evidence_integrity.exception_sha256, referenced_artifacts, and additional_hashes."
+    },
+    {
+      "command": "python3 - (exact inline private-capture verifier reproduced in A0_INDEPENDENT_REVIEW.md)",
+      "exit_code": 0,
+      "result": "demo manifest_sha_match=True capture_count=14 raw_hash_mismatches=0 bad_file_modes=0 run_dir_mode=0700; production manifest_sha_match=True capture_count=8 raw_hash_mismatches=0 bad_file_modes=0 run_dir_mode=0700"
+    },
+    {
+      "command": "env -u KALSHI_KEY_ID -u KALSHI_PRIVATE_KEY_PATH -u KALSHI_DEMO_API_KEY_ID -u KALSHI_DEMO_PRIVATE_KEY_PATH -u KALSHI_BEARER_TOKEN PYTHONDONTWRITEBYTECODE=1 python3 scripts/alpha_rebuild/validate_scope_exception.py --out /tmp/prism-a0-review.wAdCdH/scope-validation.json",
+      "exit_code": 0,
+      "result": "PASS; errors=0; exception SHA-256 matched 5617e537369ef075dc494b2ed506c1a740568c4aa7163aec3ad66170792d0ba7"
+    },
+    {
+      "command": "env -u KALSHI_KEY_ID -u KALSHI_PRIVATE_KEY_PATH -u KALSHI_DEMO_API_KEY_ID -u KALSHI_DEMO_PRIVATE_KEY_PATH -u KALSHI_BEARER_TOKEN PYTHONDONTWRITEBYTECODE=1 python3 scripts/alpha_rebuild/validate_idempotency_contract.py",
+      "exit_code": 0,
+      "result": "PASS; 8 scenarios; errors=0; live_mutation_validation=NOT_RUN_NO_AUTHORITY; promotion_effect=NONE"
+    },
+    {
+      "command": "env -u KALSHI_KEY_ID -u KALSHI_PRIVATE_KEY_PATH -u KALSHI_DEMO_API_KEY_ID -u KALSHI_DEMO_PRIVATE_KEY_PATH -u KALSHI_BEARER_TOKEN PYTHONDONTWRITEBYTECODE=1 python3 scripts/alpha_rebuild/validate_kalshi_v2_readonly_contract.py --check",
+      "exit_code": 0,
+      "result": "PASS; 10 fixtures across 10 endpoints; failures=0"
+    },
+    {
+      "command": "env -u KALSHI_KEY_ID -u KALSHI_PRIVATE_KEY_PATH -u KALSHI_DEMO_API_KEY_ID -u KALSHI_DEMO_PRIVATE_KEY_PATH -u KALSHI_BEARER_TOKEN PYTHONDONTWRITEBYTECODE=1 python3 scripts/alpha_rebuild/audit_write_surface.py --check",
+      "exit_code": 0,
+      "result": "PASS at 14246344eafd34ae4456f42d4061329fbb3ed4d1; 265 Python files scanned; 0 findings; 0 relay edges; 3 mutation definitions, all retired stubs"
+    },
+    {
+      "command": "env -u KALSHI_KEY_ID -u KALSHI_PRIVATE_KEY_PATH -u KALSHI_DEMO_API_KEY_ID -u KALSHI_DEMO_PRIVATE_KEY_PATH -u KALSHI_BEARER_TOKEN PYTHONDONTWRITEBYTECODE=1 python3 -m unittest -v tests/test_alpha_rebuild_scope_exception.py tests/test_alpha_rebuild_write_surface.py tests/test_alpha_rebuild_idempotency.py tests/test_kalshi_runtime_readonly_boundaries.py tests/test_kalshi_v2_readonly_conformance.py tests/test_kalshi_live_connector.py tests/test_kalshi_order_endpoint_paths.py tests/test_prism_execution_bypass_audit.py",
+      "exit_code": 0,
+      "result": "PASS; 27 tests ran; 0 failures; 0 errors"
+    },
+    {
+      "command": "env -u KALSHI_KEY_ID -u KALSHI_PRIVATE_KEY_PATH -u KALSHI_DEMO_API_KEY_ID -u KALSHI_DEMO_PRIVATE_KEY_PATH -u KALSHI_BEARER_TOKEN PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/tmp/prism-alpha-rebuild-deps python3 -m unittest discover -s tests",
+      "exit_code": 0,
+      "result": "PASS; 95 tests ran; 0 failures; 0 errors"
+    }
+  ],
+  "findings": [
+    {
+      "id": "A0R-01",
+      "finding": "The frozen exception is authentic to the recorded user decision and structurally prevents the read/write credential from being relabeled as least-privileged.",
+      "effect": "SUPPORTS_NARROW_EXCEPTION"
+    },
+    {
+      "id": "A0R-02",
+      "finding": "REST rejects every non-GET method and any request body before network construction; connector mutation methods and legacy launchers fail closed; the current static audit and negative tests pass.",
+      "effect": "APPLICATION_READ_ONLY_BOUNDARY_CONFIRMED"
+    },
+    {
+      "id": "A0R-03",
+      "finding": "Demo evidence establishes authenticated read compatibility, bounded pagination, order/fill reconciliation, fee-field parsing, and a historical public orderbook subscription with zero recorded mutations.",
+      "effect": "DEMO_READ_INTEGRATION_EVIDENCE_ACCEPTED"
+    },
+    {
+      "id": "A0R-04",
+      "finding": "Production evidence establishes public REST reachability and payload capture. Protected account endpoints returned HTTP 401 and the production WebSocket check failed, so production account lifecycle and production WebSocket parity remain unproven.",
+      "effect": "LIMIT_A1_TO_PUBLIC_PRODUCTION_REST_UNTIL_NEW_EVIDENCE"
+    },
+    {
+      "id": "A0R-05",
+      "finding": "The credential advertises read and write in demo. This is overprivileged venue-side and cannot pass the least-privilege test; direct user authority creates a waiver only.",
+      "effect": "CREDENTIAL_LEAST_PRIVILEGE_WAIVED_NOT_PASSED"
+    },
+    {
+      "id": "A0R-06",
+      "finding": "Runtime error evidence covers redacted 401 and 404 cases. A mocked 429 retry test passes, but live 429/Retry-After and 5xx behavior remain unproven. These are data-quality/reliability obligations during A1 and blockers to later operational promotion, not blockers to beginning a public read-only foundation.",
+      "effect": "DEFERRED_WITH_FAIL_CLOSED_DATA_QUALITY_REQUIREMENT"
+    },
+    {
+      "id": "A0R-07",
+      "finding": "All eight offline idempotency/recovery scenarios forbid automatic mutation. Live mutation behavior was not run and is neither authorized nor required for A1; it remains mandatory evidence before any future write-path proposal.",
+      "effect": "OFFLINE_CONTRACT_ACCEPTED_LIVE_MUTATION_UNPROVEN"
+    }
+  ],
+  "restrictions": [
+    "A1 may begin only as a production public, read-only data-foundation effort; this review does not declare A1 complete.",
+    "Production public REST clients must set use_auth=False so the read/write demo credential is not sent or relied upon for public collection.",
+    "Until a new successful frozen-source capture exists, production WebSocket conformance must remain unproven and A1 collection must not depend on it.",
+    "Private portfolio, order, fill, position, balance, API-key, and user-channel data are excluded from A1 eligibility under this exception.",
+    "No POST, PUT, PATCH, DELETE, order command, cancellation, amendment, decrease, capital use, strategy promotion, shadow operation, or pilot is authorized.",
+    "429, Retry-After, 5xx, stale-source, gap, and retry exhaustion events must fail closed and be recorded as data-quality events; they cannot be silently treated as complete observations.",
+    "A1 artifacts must satisfy the existing point-in-time contract, including source and arrival timestamps, immutable partitions, checksums, coverage, freshness, completeness, and resolution linkage.",
+    "The write-surface audit and exception validator must remain green at every source change affecting connectors, transports, launchers, credentials, or capture handling.",
+    "A new independent review is required before A6, any private production-account claim, any WebSocket parity claim used operationally, or any mutation proposal."
+  ],
+  "invalidation_triggers": [
+    "USER_REVOKES_EXCEPTION",
+    "ANY_REVIEWED_ARTIFACT_OR_PRIVATE_MANIFEST_HASH_DRIFTS",
+    "CREDENTIAL_SCOPE_OR_DESTINATION_POLICY_CHANGES",
+    "A1_PUBLIC_CLIENT_ENABLES_AUTHENTICATION",
+    "REST_ACCEPTS_ANY_METHOD_OTHER_THAN_GET_OR_ANY_REQUEST_BODY",
+    "WEBSOCKET_SEND_ALLOWLIST_EXPANDS_BEYOND_SUBSCRIBE_OR_CHANNEL_EXPANDS_BEYOND_PUBLIC_ORDERBOOK_DELTA",
+    "CONNECTOR_MUTATION_STUB_OR_RETIRED_LAUNCHER_CHANGES",
+    "PRIVATE_CAPTURE_GIT_IGNORE_OR_MODE_BOUNDARY_FAILS",
+    "A1_USES_PRIVATE_ACCOUNT_STATE_AS_ELIGIBLE_RESEARCH_DATA",
+    "BEFORE_ANY_A6_SHADOW_OPERATION",
+    "BEFORE_ANY_DEMO_OR_PRODUCTION_MUTATION"
+  ],
+  "gate_effect": {
+    "a0_1": "CONFIRMED_COMPLETE",
+    "a0_2": "EXIT_ALLOWED_ONLY_UNDER_RECORDED_EXCEPTION",
+    "credential_least_privilege": "WAIVED_NOT_PASSED",
+    "production_account_lifecycle": "UNPROVEN_AUTHENTICATION_FAILED",
+    "production_websocket": "UNPROVEN_FAILED",
+    "a1_entry": "ALLOWED_PUBLIC_READ_ONLY_DATA_FOUNDATION_ONLY",
+    "a1_exit": "NOT_ASSESSED",
+    "a2_through_a5": "UNCHANGED_SEQUENTIAL_GATES",
+    "a6_through_a8": "BLOCKED",
+    "alpha_claim": "PROHIBITED",
+    "pilot_or_trading_authority": "NONE",
+    "promotion_effect": "NONE"
+  },
+  "verdict": "PASS_WITH_EXCEPTION_FOR_A1_PUBLIC_READ_ONLY_DATA_FOUNDATION_ONLY"
+}

@@ -1,0 +1,1889 @@
+{
+  "a1_exit_gate": "NO_GO",
+  "artifact_type": "A1_DATASET_MANIFEST",
+  "artifacts": [
+    {
+      "bytes": 155949,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/MARKET_EVENT_LEDGER.jsonl",
+      "sha256": "59827899c29eae8896a9461de5765818a6366f61957a16e5ccad1b845cc7e770"
+    },
+    {
+      "bytes": 35335,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/EXECUTABLE_QUOTE_LEDGER.jsonl",
+      "sha256": "347ac684c1e5a4323cafa4697c53c5b80fa7a8281d44d5a5ef9e5429c1b50077"
+    },
+    {
+      "bytes": 3853,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/RESOLUTION_LINKAGE.json",
+      "sha256": "09d0cc05a8a098a78b7329f7b3922fea55658b7b65621585664063434870148c"
+    },
+    {
+      "bytes": 1214,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/DATA_QUALITY_REPORT.json",
+      "sha256": "c65d9028c56a2a514c081f6d0348878aae3b45c28e16ce7a7defe073dab5f91d"
+    },
+    {
+      "bytes": 24536,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0001_discovery_markets.json",
+      "sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a"
+    },
+    {
+      "bytes": 24536,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0002_snapshot_000_markets.json",
+      "sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a"
+    },
+    {
+      "bytes": 1135,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0003_snapshot_000_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0004_snapshot_000_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 932,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0005_snapshot_000_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc"
+    },
+    {
+      "bytes": 433,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0006_snapshot_000_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2"
+    },
+    {
+      "bytes": 937,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0007_snapshot_000_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd"
+    },
+    {
+      "bytes": 1616,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0008_snapshot_000_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86"
+    },
+    {
+      "bytes": 880,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0009_snapshot_000_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0010_snapshot_000_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1239,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0011_snapshot_000_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "sha256": "46fd753376cdef54424c6550fe8d8ad823a03bfd0ab729a1919fb092a149a07c"
+    },
+    {
+      "bytes": 3182,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0012_snapshot_000_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd"
+    },
+    {
+      "bytes": 1141,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0013_snapshot_000_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "sha256": "09642bd42e44797e1a5900a29073aa68f9b8caf0477ad0d8d0e54b0deeb686c4"
+    },
+    {
+      "bytes": 5546,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0014_snapshot_000_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca"
+    },
+    {
+      "bytes": 1445,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0015_snapshot_000_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "sha256": "d0a0493531064eeaf1a29912d4e69dd3c62ad82b0808484980876de6d886dca4"
+    },
+    {
+      "bytes": 4757,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0016_snapshot_000_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1"
+    },
+    {
+      "bytes": 882,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0017_snapshot_000_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0018_snapshot_000_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1089,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0019_snapshot_000_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0020_snapshot_000_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1"
+    },
+    {
+      "bytes": 935,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0021_snapshot_000_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0022_snapshot_000_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a"
+    },
+    {
+      "bytes": 24536,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0023_snapshot_001_markets.json",
+      "sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a"
+    },
+    {
+      "bytes": 1135,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0024_snapshot_001_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0025_snapshot_001_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 932,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0026_snapshot_001_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc"
+    },
+    {
+      "bytes": 433,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0027_snapshot_001_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2"
+    },
+    {
+      "bytes": 937,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0028_snapshot_001_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd"
+    },
+    {
+      "bytes": 1616,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0029_snapshot_001_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86"
+    },
+    {
+      "bytes": 880,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0030_snapshot_001_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0031_snapshot_001_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1239,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0032_snapshot_001_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "sha256": "2bc556eeb8b8a9281269e85603f682ea541aa9d27c62f1a0bb9ba81a5ac11076"
+    },
+    {
+      "bytes": 3182,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0033_snapshot_001_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd"
+    },
+    {
+      "bytes": 1091,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0034_snapshot_001_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "sha256": "ae9cd2b724775e9b1b2f23d2edd9f68aa5b146a184b27707966304a3fcce1fa7"
+    },
+    {
+      "bytes": 5546,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0035_snapshot_001_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca"
+    },
+    {
+      "bytes": 1445,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0036_snapshot_001_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "sha256": "2a7fb6b543637cab0cdd40f538fc69a030c404a050dcd22a0e587c3d6dea5db7"
+    },
+    {
+      "bytes": 4757,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0037_snapshot_001_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1"
+    },
+    {
+      "bytes": 882,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0038_snapshot_001_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0039_snapshot_001_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1089,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0040_snapshot_001_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0041_snapshot_001_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1"
+    },
+    {
+      "bytes": 935,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0042_snapshot_001_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0043_snapshot_001_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a"
+    },
+    {
+      "bytes": 24536,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0044_snapshot_002_markets.json",
+      "sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a"
+    },
+    {
+      "bytes": 1135,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0045_snapshot_002_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0046_snapshot_002_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 932,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0047_snapshot_002_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc"
+    },
+    {
+      "bytes": 433,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0048_snapshot_002_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2"
+    },
+    {
+      "bytes": 937,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0049_snapshot_002_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd"
+    },
+    {
+      "bytes": 1616,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0050_snapshot_002_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86"
+    },
+    {
+      "bytes": 880,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0051_snapshot_002_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0052_snapshot_002_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1239,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0053_snapshot_002_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "sha256": "2bc556eeb8b8a9281269e85603f682ea541aa9d27c62f1a0bb9ba81a5ac11076"
+    },
+    {
+      "bytes": 3182,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0054_snapshot_002_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd"
+    },
+    {
+      "bytes": 1091,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0055_snapshot_002_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "sha256": "ae9cd2b724775e9b1b2f23d2edd9f68aa5b146a184b27707966304a3fcce1fa7"
+    },
+    {
+      "bytes": 5546,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0056_snapshot_002_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca"
+    },
+    {
+      "bytes": 1445,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0057_snapshot_002_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "sha256": "2a7fb6b543637cab0cdd40f538fc69a030c404a050dcd22a0e587c3d6dea5db7"
+    },
+    {
+      "bytes": 4757,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0058_snapshot_002_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1"
+    },
+    {
+      "bytes": 882,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0059_snapshot_002_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0060_snapshot_002_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1089,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0061_snapshot_002_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0062_snapshot_002_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1"
+    },
+    {
+      "bytes": 935,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0063_snapshot_002_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0064_snapshot_002_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a"
+    },
+    {
+      "bytes": 24536,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0065_snapshot_003_markets.json",
+      "sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a"
+    },
+    {
+      "bytes": 1135,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0066_snapshot_003_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0067_snapshot_003_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 932,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0068_snapshot_003_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc"
+    },
+    {
+      "bytes": 433,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0069_snapshot_003_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2"
+    },
+    {
+      "bytes": 937,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0070_snapshot_003_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd"
+    },
+    {
+      "bytes": 1616,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0071_snapshot_003_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86"
+    },
+    {
+      "bytes": 880,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0072_snapshot_003_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0073_snapshot_003_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1239,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0074_snapshot_003_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "sha256": "2bc556eeb8b8a9281269e85603f682ea541aa9d27c62f1a0bb9ba81a5ac11076"
+    },
+    {
+      "bytes": 3182,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0075_snapshot_003_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd"
+    },
+    {
+      "bytes": 1091,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0076_snapshot_003_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "sha256": "ae9cd2b724775e9b1b2f23d2edd9f68aa5b146a184b27707966304a3fcce1fa7"
+    },
+    {
+      "bytes": 5546,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0077_snapshot_003_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca"
+    },
+    {
+      "bytes": 1445,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0078_snapshot_003_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "sha256": "2a7fb6b543637cab0cdd40f538fc69a030c404a050dcd22a0e587c3d6dea5db7"
+    },
+    {
+      "bytes": 4757,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0079_snapshot_003_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1"
+    },
+    {
+      "bytes": 882,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0080_snapshot_003_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0081_snapshot_003_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1089,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0082_snapshot_003_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0083_snapshot_003_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1"
+    },
+    {
+      "bytes": 935,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0084_snapshot_003_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0085_snapshot_003_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a"
+    },
+    {
+      "bytes": 24536,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0086_snapshot_004_markets.json",
+      "sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a"
+    },
+    {
+      "bytes": 1135,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0087_snapshot_004_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0088_snapshot_004_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 932,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0089_snapshot_004_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc"
+    },
+    {
+      "bytes": 433,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0090_snapshot_004_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2"
+    },
+    {
+      "bytes": 937,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0091_snapshot_004_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd"
+    },
+    {
+      "bytes": 1616,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0092_snapshot_004_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86"
+    },
+    {
+      "bytes": 880,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0093_snapshot_004_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0094_snapshot_004_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1239,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0095_snapshot_004_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "sha256": "2bc556eeb8b8a9281269e85603f682ea541aa9d27c62f1a0bb9ba81a5ac11076"
+    },
+    {
+      "bytes": 3182,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0096_snapshot_004_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd"
+    },
+    {
+      "bytes": 1091,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0097_snapshot_004_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "sha256": "ae9cd2b724775e9b1b2f23d2edd9f68aa5b146a184b27707966304a3fcce1fa7"
+    },
+    {
+      "bytes": 5546,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0098_snapshot_004_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca"
+    },
+    {
+      "bytes": 1445,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0099_snapshot_004_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "sha256": "2a7fb6b543637cab0cdd40f538fc69a030c404a050dcd22a0e587c3d6dea5db7"
+    },
+    {
+      "bytes": 4757,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0100_snapshot_004_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1"
+    },
+    {
+      "bytes": 882,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0101_snapshot_004_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428"
+    },
+    {
+      "bytes": 35,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0102_snapshot_004_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36"
+    },
+    {
+      "bytes": 1089,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0103_snapshot_004_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0104_snapshot_004_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1"
+    },
+    {
+      "bytes": 935,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0105_snapshot_004_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149"
+    },
+    {
+      "bytes": 431,
+      "path": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0106_snapshot_004_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a"
+    }
+  ],
+  "as_of_cutoff": "2026-09-05T02:33:26.150425Z",
+  "code_revision": "14246344eafd34ae4456f42d4061329fbb3ed4d1",
+  "cohort_id": "20260905T023254.129269Z-ac9f61a8",
+  "collection_completed_at": "2026-09-05T02:33:26.150425Z",
+  "collection_started_at": "2026-09-05T02:32:54.129249Z",
+  "limitations": [
+    "REST quote and book snapshots lack a venue event timestamp; arrival time is retained as a declared client-receipt surrogate.",
+    "A seed-gate pass proves capture mechanics and lineage only, not cohort adequacy, model validity, alpha, or execution readiness."
+  ],
+  "raw_revision_policy": "WRITE_ONCE_NEW_PARTITION_PER_RUN",
+  "request_log": [
+    {
+      "arrival_ts": "2026-09-05T02:32:54.321298Z",
+      "capture_id": "discovery_markets",
+      "elapsed_ms": 192.222,
+      "ingested_at": "2026-09-05T02:32:54.321924Z",
+      "method": "GET",
+      "payload_bytes": 24536,
+      "payload_sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0001_discovery_markets.json",
+      "request_started_at": "2026-09-05T02:32:54.129716Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:54.441229Z",
+      "capture_id": "snapshot_000_markets",
+      "elapsed_ms": 119.548,
+      "ingested_at": "2026-09-05T02:32:54.441686Z",
+      "method": "GET",
+      "payload_bytes": 24536,
+      "payload_sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0002_snapshot_000_markets.json",
+      "request_started_at": "2026-09-05T02:32:54.322153Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:54.557699Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T70.99_orderbook",
+      "elapsed_ms": 116.091,
+      "ingested_at": "2026-09-05T02:32:54.557947Z",
+      "method": "GET",
+      "payload_bytes": 1135,
+      "payload_sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0003_snapshot_000_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:54.441870Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:54.673944Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T70.99_trades",
+      "elapsed_ms": 116.139,
+      "ingested_at": "2026-09-05T02:32:54.674176Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0004_snapshot_000_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:54.558056Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:54.789816Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T71.99_orderbook",
+      "elapsed_ms": 115.819,
+      "ingested_at": "2026-09-05T02:32:54.790106Z",
+      "method": "GET",
+      "payload_bytes": 932,
+      "payload_sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0005_snapshot_000_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:54.674309Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:54.903414Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T71.99_trades",
+      "elapsed_ms": 113.401,
+      "ingested_at": "2026-09-05T02:32:54.903598Z",
+      "method": "GET",
+      "payload_bytes": 433,
+      "payload_sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0006_snapshot_000_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:54.790209Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.005442Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T72.99_orderbook",
+      "elapsed_ms": 101.992,
+      "ingested_at": "2026-09-05T02:32:55.005665Z",
+      "method": "GET",
+      "payload_bytes": 937,
+      "payload_sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0007_snapshot_000_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:54.903690Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.108968Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T72.99_trades",
+      "elapsed_ms": 103.458,
+      "ingested_at": "2026-09-05T02:32:55.109214Z",
+      "method": "GET",
+      "payload_bytes": 1616,
+      "payload_sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0008_snapshot_000_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:55.005782Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.216915Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T73.99_orderbook",
+      "elapsed_ms": 107.797,
+      "ingested_at": "2026-09-05T02:32:55.217116Z",
+      "method": "GET",
+      "payload_bytes": 880,
+      "payload_sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0009_snapshot_000_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:55.109341Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.316920Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T73.99_trades",
+      "elapsed_ms": 99.904,
+      "ingested_at": "2026-09-05T02:32:55.317080Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0010_snapshot_000_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:55.217189Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.416855Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T74.99_orderbook",
+      "elapsed_ms": 99.929,
+      "ingested_at": "2026-09-05T02:32:55.417077Z",
+      "method": "GET",
+      "payload_bytes": 1239,
+      "payload_sha256": "46fd753376cdef54424c6550fe8d8ad823a03bfd0ab729a1919fb092a149a07c",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0011_snapshot_000_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:55.317162Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.528880Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T74.99_trades",
+      "elapsed_ms": 111.959,
+      "ingested_at": "2026-09-05T02:32:55.529089Z",
+      "method": "GET",
+      "payload_bytes": 3182,
+      "payload_sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0012_snapshot_000_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:55.417144Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.630014Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T75.99_orderbook",
+      "elapsed_ms": 101.617,
+      "ingested_at": "2026-09-05T02:32:55.630802Z",
+      "method": "GET",
+      "payload_bytes": 1141,
+      "payload_sha256": "09642bd42e44797e1a5900a29073aa68f9b8caf0477ad0d8d0e54b0deeb686c4",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0013_snapshot_000_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:55.529203Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.736509Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T75.99_trades",
+      "elapsed_ms": 105.881,
+      "ingested_at": "2026-09-05T02:32:55.736748Z",
+      "method": "GET",
+      "payload_bytes": 5546,
+      "payload_sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0014_snapshot_000_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:55.630880Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.843850Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T76.99_orderbook",
+      "elapsed_ms": 107.184,
+      "ingested_at": "2026-09-05T02:32:55.844046Z",
+      "method": "GET",
+      "payload_bytes": 1445,
+      "payload_sha256": "d0a0493531064eeaf1a29912d4e69dd3c62ad82b0808484980876de6d886dca4",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0015_snapshot_000_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:55.736874Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:55.958004Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T76.99_trades",
+      "elapsed_ms": 114.218,
+      "ingested_at": "2026-09-05T02:32:55.958329Z",
+      "method": "GET",
+      "payload_bytes": 4757,
+      "payload_sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0016_snapshot_000_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:55.844118Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:56.059240Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T77.99_orderbook",
+      "elapsed_ms": 101.004,
+      "ingested_at": "2026-09-05T02:32:56.059440Z",
+      "method": "GET",
+      "payload_bytes": 882,
+      "payload_sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0017_snapshot_000_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:55.958453Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:56.176099Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T77.99_trades",
+      "elapsed_ms": 116.783,
+      "ingested_at": "2026-09-05T02:32:56.176261Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0018_snapshot_000_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:56.059504Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:56.272136Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T78.99_orderbook",
+      "elapsed_ms": 95.954,
+      "ingested_at": "2026-09-05T02:32:56.272326Z",
+      "method": "GET",
+      "payload_bytes": 1089,
+      "payload_sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0019_snapshot_000_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:56.176384Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:56.368843Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T78.99_trades",
+      "elapsed_ms": 96.679,
+      "ingested_at": "2026-09-05T02:32:56.369072Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0020_snapshot_000_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:56.272405Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:56.484622Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T79.99_orderbook",
+      "elapsed_ms": 115.712,
+      "ingested_at": "2026-09-05T02:32:56.484849Z",
+      "method": "GET",
+      "payload_bytes": 935,
+      "payload_sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0021_snapshot_000_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:32:56.369162Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:32:56.591208Z",
+      "capture_id": "snapshot_000_KXTEMPNYCH-26SEP0423-T79.99_trades",
+      "elapsed_ms": 106.473,
+      "ingested_at": "2026-09-05T02:32:56.591389Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0022_snapshot_000_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "request_started_at": "2026-09-05T02:32:56.484929Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:01.780717Z",
+      "capture_id": "snapshot_001_markets",
+      "elapsed_ms": 189.694,
+      "ingested_at": "2026-09-05T02:33:01.781215Z",
+      "method": "GET",
+      "payload_bytes": 24536,
+      "payload_sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0023_snapshot_001_markets.json",
+      "request_started_at": "2026-09-05T02:33:01.591522Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:01.886920Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T70.99_orderbook",
+      "elapsed_ms": 106.32,
+      "ingested_at": "2026-09-05T02:33:01.887621Z",
+      "method": "GET",
+      "payload_bytes": 1135,
+      "payload_sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0024_snapshot_001_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:01.781331Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:01.998880Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T70.99_trades",
+      "elapsed_ms": 111.362,
+      "ingested_at": "2026-09-05T02:33:01.999066Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0025_snapshot_001_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:01.887721Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:02.119694Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T71.99_orderbook",
+      "elapsed_ms": 120.888,
+      "ingested_at": "2026-09-05T02:33:02.120022Z",
+      "method": "GET",
+      "payload_bytes": 932,
+      "payload_sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0026_snapshot_001_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:01.999165Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:02.233480Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T71.99_trades",
+      "elapsed_ms": 113.635,
+      "ingested_at": "2026-09-05T02:33:02.233709Z",
+      "method": "GET",
+      "payload_bytes": 433,
+      "payload_sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0027_snapshot_001_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:02.120148Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:02.336515Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T72.99_orderbook",
+      "elapsed_ms": 102.905,
+      "ingested_at": "2026-09-05T02:33:02.336752Z",
+      "method": "GET",
+      "payload_bytes": 937,
+      "payload_sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0028_snapshot_001_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:02.233863Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:02.439797Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T72.99_trades",
+      "elapsed_ms": 103.303,
+      "ingested_at": "2026-09-05T02:33:02.440108Z",
+      "method": "GET",
+      "payload_bytes": 1616,
+      "payload_sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0029_snapshot_001_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:02.336825Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:02.567740Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T73.99_orderbook",
+      "elapsed_ms": 127.717,
+      "ingested_at": "2026-09-05T02:33:02.567932Z",
+      "method": "GET",
+      "payload_bytes": 880,
+      "payload_sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0030_snapshot_001_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:02.440226Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:02.694815Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T73.99_trades",
+      "elapsed_ms": 127.136,
+      "ingested_at": "2026-09-05T02:33:02.695107Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0031_snapshot_001_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:02.567998Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:02.813336Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T74.99_orderbook",
+      "elapsed_ms": 118.61,
+      "ingested_at": "2026-09-05T02:33:02.813826Z",
+      "method": "GET",
+      "payload_bytes": 1239,
+      "payload_sha256": "2bc556eeb8b8a9281269e85603f682ea541aa9d27c62f1a0bb9ba81a5ac11076",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0032_snapshot_001_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:02.695244Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:02.916844Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T74.99_trades",
+      "elapsed_ms": 103.135,
+      "ingested_at": "2026-09-05T02:33:02.917069Z",
+      "method": "GET",
+      "payload_bytes": 3182,
+      "payload_sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0033_snapshot_001_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:02.813935Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:03.039171Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T75.99_orderbook",
+      "elapsed_ms": 122.339,
+      "ingested_at": "2026-09-05T02:33:03.039477Z",
+      "method": "GET",
+      "payload_bytes": 1091,
+      "payload_sha256": "ae9cd2b724775e9b1b2f23d2edd9f68aa5b146a184b27707966304a3fcce1fa7",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0034_snapshot_001_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:02.917160Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:03.147653Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T75.99_trades",
+      "elapsed_ms": 108.697,
+      "ingested_at": "2026-09-05T02:33:03.148238Z",
+      "method": "GET",
+      "payload_bytes": 5546,
+      "payload_sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0035_snapshot_001_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:03.039568Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:03.246844Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T76.99_orderbook",
+      "elapsed_ms": 99.173,
+      "ingested_at": "2026-09-05T02:33:03.247619Z",
+      "method": "GET",
+      "payload_bytes": 1445,
+      "payload_sha256": "2a7fb6b543637cab0cdd40f538fc69a030c404a050dcd22a0e587c3d6dea5db7",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0036_snapshot_001_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:03.148466Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:03.363936Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T76.99_trades",
+      "elapsed_ms": 116.512,
+      "ingested_at": "2026-09-05T02:33:03.364194Z",
+      "method": "GET",
+      "payload_bytes": 4757,
+      "payload_sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0037_snapshot_001_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:03.247705Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:03.473084Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T77.99_orderbook",
+      "elapsed_ms": 108.998,
+      "ingested_at": "2026-09-05T02:33:03.473277Z",
+      "method": "GET",
+      "payload_bytes": 882,
+      "payload_sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0038_snapshot_001_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:03.364294Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:03.585989Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T77.99_trades",
+      "elapsed_ms": 112.934,
+      "ingested_at": "2026-09-05T02:33:03.586202Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0039_snapshot_001_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:03.473342Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:03.692763Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T78.99_orderbook",
+      "elapsed_ms": 106.575,
+      "ingested_at": "2026-09-05T02:33:03.692958Z",
+      "method": "GET",
+      "payload_bytes": 1089,
+      "payload_sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0040_snapshot_001_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:03.586396Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:03.796775Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T78.99_trades",
+      "elapsed_ms": 103.979,
+      "ingested_at": "2026-09-05T02:33:03.796984Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0041_snapshot_001_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:03.693020Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:03.906089Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T79.99_orderbook",
+      "elapsed_ms": 109.185,
+      "ingested_at": "2026-09-05T02:33:03.906278Z",
+      "method": "GET",
+      "payload_bytes": 935,
+      "payload_sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0042_snapshot_001_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:03.797105Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:04.016471Z",
+      "capture_id": "snapshot_001_KXTEMPNYCH-26SEP0423-T79.99_trades",
+      "elapsed_ms": 110.365,
+      "ingested_at": "2026-09-05T02:33:04.016695Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0043_snapshot_001_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:03.906345Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:09.185812Z",
+      "capture_id": "snapshot_002_markets",
+      "elapsed_ms": 169.441,
+      "ingested_at": "2026-09-05T02:33:09.186319Z",
+      "method": "GET",
+      "payload_bytes": 24536,
+      "payload_sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0044_snapshot_002_markets.json",
+      "request_started_at": "2026-09-05T02:33:09.016878Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:09.279972Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T70.99_orderbook",
+      "elapsed_ms": 93.788,
+      "ingested_at": "2026-09-05T02:33:09.280203Z",
+      "method": "GET",
+      "payload_bytes": 1135,
+      "payload_sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0045_snapshot_002_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:09.186431Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:09.394756Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T70.99_trades",
+      "elapsed_ms": 114.65,
+      "ingested_at": "2026-09-05T02:33:09.394927Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0046_snapshot_002_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:09.280290Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:09.502794Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T71.99_orderbook",
+      "elapsed_ms": 107.981,
+      "ingested_at": "2026-09-05T02:33:09.502976Z",
+      "method": "GET",
+      "payload_bytes": 932,
+      "payload_sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0047_snapshot_002_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:09.395008Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:09.627467Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T71.99_trades",
+      "elapsed_ms": 124.619,
+      "ingested_at": "2026-09-05T02:33:09.627706Z",
+      "method": "GET",
+      "payload_bytes": 433,
+      "payload_sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0048_snapshot_002_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:09.503108Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:09.749051Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T72.99_orderbook",
+      "elapsed_ms": 121.436,
+      "ingested_at": "2026-09-05T02:33:09.749257Z",
+      "method": "GET",
+      "payload_bytes": 937,
+      "payload_sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0049_snapshot_002_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:09.627832Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:09.853102Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T72.99_trades",
+      "elapsed_ms": 103.977,
+      "ingested_at": "2026-09-05T02:33:09.853286Z",
+      "method": "GET",
+      "payload_bytes": 1616,
+      "payload_sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0050_snapshot_002_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:09.749323Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:09.965440Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T73.99_orderbook",
+      "elapsed_ms": 112.361,
+      "ingested_at": "2026-09-05T02:33:09.965762Z",
+      "method": "GET",
+      "payload_bytes": 880,
+      "payload_sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0051_snapshot_002_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:09.853424Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:10.078815Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T73.99_trades",
+      "elapsed_ms": 113.142,
+      "ingested_at": "2026-09-05T02:33:10.078969Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0052_snapshot_002_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:09.965838Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:10.179606Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T74.99_orderbook",
+      "elapsed_ms": 100.797,
+      "ingested_at": "2026-09-05T02:33:10.179829Z",
+      "method": "GET",
+      "payload_bytes": 1239,
+      "payload_sha256": "2bc556eeb8b8a9281269e85603f682ea541aa9d27c62f1a0bb9ba81a5ac11076",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0053_snapshot_002_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:10.079045Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:10.297485Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T74.99_trades",
+      "elapsed_ms": 117.913,
+      "ingested_at": "2026-09-05T02:33:10.297785Z",
+      "method": "GET",
+      "payload_bytes": 3182,
+      "payload_sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0054_snapshot_002_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:10.179890Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:10.406839Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T75.99_orderbook",
+      "elapsed_ms": 109.168,
+      "ingested_at": "2026-09-05T02:33:10.407059Z",
+      "method": "GET",
+      "payload_bytes": 1091,
+      "payload_sha256": "ae9cd2b724775e9b1b2f23d2edd9f68aa5b146a184b27707966304a3fcce1fa7",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0055_snapshot_002_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:10.297908Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:10.526239Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T75.99_trades",
+      "elapsed_ms": 119.495,
+      "ingested_at": "2026-09-05T02:33:10.526611Z",
+      "method": "GET",
+      "payload_bytes": 5546,
+      "payload_sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0056_snapshot_002_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:10.407138Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:10.648339Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T76.99_orderbook",
+      "elapsed_ms": 122.007,
+      "ingested_at": "2026-09-05T02:33:10.648730Z",
+      "method": "GET",
+      "payload_bytes": 1445,
+      "payload_sha256": "2a7fb6b543637cab0cdd40f538fc69a030c404a050dcd22a0e587c3d6dea5db7",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0057_snapshot_002_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:10.526751Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:10.777189Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T76.99_trades",
+      "elapsed_ms": 128.722,
+      "ingested_at": "2026-09-05T02:33:10.777541Z",
+      "method": "GET",
+      "payload_bytes": 4757,
+      "payload_sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0058_snapshot_002_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:10.648841Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:10.886601Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T77.99_orderbook",
+      "elapsed_ms": 110.156,
+      "ingested_at": "2026-09-05T02:33:10.887808Z",
+      "method": "GET",
+      "payload_bytes": 882,
+      "payload_sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0059_snapshot_002_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:10.777678Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:11.013981Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T77.99_trades",
+      "elapsed_ms": 126.281,
+      "ingested_at": "2026-09-05T02:33:11.014180Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0060_snapshot_002_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:10.887916Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:11.142234Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T78.99_orderbook",
+      "elapsed_ms": 128.189,
+      "ingested_at": "2026-09-05T02:33:11.142451Z",
+      "method": "GET",
+      "payload_bytes": 1089,
+      "payload_sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0061_snapshot_002_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:11.014276Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:11.251610Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T78.99_trades",
+      "elapsed_ms": 109.741,
+      "ingested_at": "2026-09-05T02:33:11.252230Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0062_snapshot_002_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:11.142516Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:11.360341Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T79.99_orderbook",
+      "elapsed_ms": 108.822,
+      "ingested_at": "2026-09-05T02:33:11.361211Z",
+      "method": "GET",
+      "payload_bytes": 935,
+      "payload_sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0063_snapshot_002_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:11.252387Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:11.462195Z",
+      "capture_id": "snapshot_002_KXTEMPNYCH-26SEP0423-T79.99_trades",
+      "elapsed_ms": 101.729,
+      "ingested_at": "2026-09-05T02:33:11.462987Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0064_snapshot_002_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:11.361282Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:16.704754Z",
+      "capture_id": "snapshot_003_markets",
+      "elapsed_ms": 202.526,
+      "ingested_at": "2026-09-05T02:33:16.705256Z",
+      "method": "GET",
+      "payload_bytes": 24536,
+      "payload_sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0065_snapshot_003_markets.json",
+      "request_started_at": "2026-09-05T02:33:16.502763Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:16.812116Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T70.99_orderbook",
+      "elapsed_ms": 107.465,
+      "ingested_at": "2026-09-05T02:33:16.812871Z",
+      "method": "GET",
+      "payload_bytes": 1135,
+      "payload_sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0066_snapshot_003_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:16.705426Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:16.917990Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T70.99_trades",
+      "elapsed_ms": 105.248,
+      "ingested_at": "2026-09-05T02:33:16.918178Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0067_snapshot_003_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:16.812947Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.013423Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T71.99_orderbook",
+      "elapsed_ms": 95.405,
+      "ingested_at": "2026-09-05T02:33:17.013625Z",
+      "method": "GET",
+      "payload_bytes": 932,
+      "payload_sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0068_snapshot_003_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:16.918263Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.118404Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T71.99_trades",
+      "elapsed_ms": 104.963,
+      "ingested_at": "2026-09-05T02:33:17.118671Z",
+      "method": "GET",
+      "payload_bytes": 433,
+      "payload_sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0069_snapshot_003_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:17.013723Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.220226Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T72.99_orderbook",
+      "elapsed_ms": 101.719,
+      "ingested_at": "2026-09-05T02:33:17.220472Z",
+      "method": "GET",
+      "payload_bytes": 937,
+      "payload_sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0070_snapshot_003_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:17.118768Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.316839Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T72.99_trades",
+      "elapsed_ms": 96.634,
+      "ingested_at": "2026-09-05T02:33:17.317180Z",
+      "method": "GET",
+      "payload_bytes": 1616,
+      "payload_sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0071_snapshot_003_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:17.220552Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.431556Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T73.99_orderbook",
+      "elapsed_ms": 114.406,
+      "ingested_at": "2026-09-05T02:33:17.431744Z",
+      "method": "GET",
+      "payload_bytes": 880,
+      "payload_sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0072_snapshot_003_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:17.317349Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.547408Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T73.99_trades",
+      "elapsed_ms": 115.849,
+      "ingested_at": "2026-09-05T02:33:17.547658Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0073_snapshot_003_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:17.431823Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.646103Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T74.99_orderbook",
+      "elapsed_ms": 98.627,
+      "ingested_at": "2026-09-05T02:33:17.646347Z",
+      "method": "GET",
+      "payload_bytes": 1239,
+      "payload_sha256": "2bc556eeb8b8a9281269e85603f682ea541aa9d27c62f1a0bb9ba81a5ac11076",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0074_snapshot_003_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:17.547736Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.763302Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T74.99_trades",
+      "elapsed_ms": 117.038,
+      "ingested_at": "2026-09-05T02:33:17.763519Z",
+      "method": "GET",
+      "payload_bytes": 3182,
+      "payload_sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0075_snapshot_003_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:17.646489Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.866464Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T75.99_orderbook",
+      "elapsed_ms": 103.069,
+      "ingested_at": "2026-09-05T02:33:17.866659Z",
+      "method": "GET",
+      "payload_bytes": 1091,
+      "payload_sha256": "ae9cd2b724775e9b1b2f23d2edd9f68aa5b146a184b27707966304a3fcce1fa7",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0076_snapshot_003_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:17.763603Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:17.991074Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T75.99_trades",
+      "elapsed_ms": 124.622,
+      "ingested_at": "2026-09-05T02:33:17.991329Z",
+      "method": "GET",
+      "payload_bytes": 5546,
+      "payload_sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0077_snapshot_003_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:17.866720Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:18.094536Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T76.99_orderbook",
+      "elapsed_ms": 103.345,
+      "ingested_at": "2026-09-05T02:33:18.094749Z",
+      "method": "GET",
+      "payload_bytes": 1445,
+      "payload_sha256": "2a7fb6b543637cab0cdd40f538fc69a030c404a050dcd22a0e587c3d6dea5db7",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0078_snapshot_003_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:17.991418Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:18.199308Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T76.99_trades",
+      "elapsed_ms": 104.813,
+      "ingested_at": "2026-09-05T02:33:18.199616Z",
+      "method": "GET",
+      "payload_bytes": 4757,
+      "payload_sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0079_snapshot_003_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:18.094816Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:18.295902Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T77.99_orderbook",
+      "elapsed_ms": 96.401,
+      "ingested_at": "2026-09-05T02:33:18.296107Z",
+      "method": "GET",
+      "payload_bytes": 882,
+      "payload_sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0080_snapshot_003_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:18.199720Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:18.406192Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T77.99_trades",
+      "elapsed_ms": 110.189,
+      "ingested_at": "2026-09-05T02:33:18.406355Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0081_snapshot_003_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:18.296176Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:18.519147Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T78.99_orderbook",
+      "elapsed_ms": 112.915,
+      "ingested_at": "2026-09-05T02:33:18.519345Z",
+      "method": "GET",
+      "payload_bytes": 1089,
+      "payload_sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0082_snapshot_003_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:18.406433Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:18.627108Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T78.99_trades",
+      "elapsed_ms": 107.897,
+      "ingested_at": "2026-09-05T02:33:18.627304Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0083_snapshot_003_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:18.519421Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:18.735699Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T79.99_orderbook",
+      "elapsed_ms": 108.518,
+      "ingested_at": "2026-09-05T02:33:18.735893Z",
+      "method": "GET",
+      "payload_bytes": 935,
+      "payload_sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0084_snapshot_003_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:18.627389Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:18.840079Z",
+      "capture_id": "snapshot_003_KXTEMPNYCH-26SEP0423-T79.99_trades",
+      "elapsed_ms": 104.293,
+      "ingested_at": "2026-09-05T02:33:18.840251Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0085_snapshot_003_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:18.735970Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.005190Z",
+      "capture_id": "snapshot_004_markets",
+      "elapsed_ms": 165.078,
+      "ingested_at": "2026-09-05T02:33:24.005734Z",
+      "method": "GET",
+      "payload_bytes": 24536,
+      "payload_sha256": "e044f233ea44b27e163caa501fce58afff0acd48ce9204829954aa512053002a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0086_snapshot_004_markets.json",
+      "request_started_at": "2026-09-05T02:33:23.840656Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.116282Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T70.99_orderbook",
+      "elapsed_ms": 110.671,
+      "ingested_at": "2026-09-05T02:33:24.116503Z",
+      "method": "GET",
+      "payload_bytes": 1135,
+      "payload_sha256": "6aa534200caf866a313710645b5a0ed598140166ba9917dd3e5808164938b14a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0087_snapshot_004_KXTEMPNYCH-26SEP0423-T70.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:24.005846Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.215662Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T70.99_trades",
+      "elapsed_ms": 99.395,
+      "ingested_at": "2026-09-05T02:33:24.215944Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0088_snapshot_004_KXTEMPNYCH-26SEP0423-T70.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:24.116566Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.331725Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T71.99_orderbook",
+      "elapsed_ms": 115.969,
+      "ingested_at": "2026-09-05T02:33:24.331983Z",
+      "method": "GET",
+      "payload_bytes": 932,
+      "payload_sha256": "a5149d6ee34a7e549d2d3ecc6cb7407ec7200055e9ac38c224fa2ec4b8a8c3dc",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0089_snapshot_004_KXTEMPNYCH-26SEP0423-T71.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:24.216039Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.441617Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T71.99_trades",
+      "elapsed_ms": 109.837,
+      "ingested_at": "2026-09-05T02:33:24.441893Z",
+      "method": "GET",
+      "payload_bytes": 433,
+      "payload_sha256": "a467768a5239b7e1cf3eb8e8fc2920354ae70c39126b8f422a656cd58affbac2",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0090_snapshot_004_KXTEMPNYCH-26SEP0423-T71.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:24.332074Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.545786Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T72.99_orderbook",
+      "elapsed_ms": 104.266,
+      "ingested_at": "2026-09-05T02:33:24.546234Z",
+      "method": "GET",
+      "payload_bytes": 937,
+      "payload_sha256": "1da21054b002dd7efca6946950b7f079812361401cb46b4bd20e159b9158dadd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0091_snapshot_004_KXTEMPNYCH-26SEP0423-T72.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:24.441986Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.662706Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T72.99_trades",
+      "elapsed_ms": 116.642,
+      "ingested_at": "2026-09-05T02:33:24.662932Z",
+      "method": "GET",
+      "payload_bytes": 1616,
+      "payload_sha256": "cb3aba01de08c400aae680cc8e02ea29e5ac7fba67495b856b40dfcd369f8c86",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0092_snapshot_004_KXTEMPNYCH-26SEP0423-T72.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:24.546305Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.760872Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T73.99_orderbook",
+      "elapsed_ms": 98.062,
+      "ingested_at": "2026-09-05T02:33:24.761087Z",
+      "method": "GET",
+      "payload_bytes": 880,
+      "payload_sha256": "d5e9ee9ede6ccc0013f6bf72b3a4963af5b4beef6e1f35fa51bdf9b337f5319d",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0093_snapshot_004_KXTEMPNYCH-26SEP0423-T73.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:24.663038Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.873198Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T73.99_trades",
+      "elapsed_ms": 112.273,
+      "ingested_at": "2026-09-05T02:33:24.873409Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0094_snapshot_004_KXTEMPNYCH-26SEP0423-T73.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:24.761154Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:24.978358Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T74.99_orderbook",
+      "elapsed_ms": 105.122,
+      "ingested_at": "2026-09-05T02:33:24.978587Z",
+      "method": "GET",
+      "payload_bytes": 1239,
+      "payload_sha256": "2bc556eeb8b8a9281269e85603f682ea541aa9d27c62f1a0bb9ba81a5ac11076",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0095_snapshot_004_KXTEMPNYCH-26SEP0423-T74.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:24.873489Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:25.078264Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T74.99_trades",
+      "elapsed_ms": 99.856,
+      "ingested_at": "2026-09-05T02:33:25.078547Z",
+      "method": "GET",
+      "payload_bytes": 3182,
+      "payload_sha256": "99d59f5ea023c3dd61c1b0ea7c2c116eb3fc07ef10e6cfeb148f3c025a9b90bd",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0096_snapshot_004_KXTEMPNYCH-26SEP0423-T74.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:24.978701Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:25.179676Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T75.99_orderbook",
+      "elapsed_ms": 101.26,
+      "ingested_at": "2026-09-05T02:33:25.179898Z",
+      "method": "GET",
+      "payload_bytes": 1091,
+      "payload_sha256": "ae9cd2b724775e9b1b2f23d2edd9f68aa5b146a184b27707966304a3fcce1fa7",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0097_snapshot_004_KXTEMPNYCH-26SEP0423-T75.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:25.078653Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:25.297934Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T75.99_trades",
+      "elapsed_ms": 118.262,
+      "ingested_at": "2026-09-05T02:33:25.298208Z",
+      "method": "GET",
+      "payload_bytes": 5546,
+      "payload_sha256": "dbddeea09415cf2ce4759380f7b0ebe07dd2179e720303ad3a56eedb2f7cd0ca",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0098_snapshot_004_KXTEMPNYCH-26SEP0423-T75.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:25.179962Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:25.400148Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T76.99_orderbook",
+      "elapsed_ms": 102.631,
+      "ingested_at": "2026-09-05T02:33:25.400945Z",
+      "method": "GET",
+      "payload_bytes": 1445,
+      "payload_sha256": "2a7fb6b543637cab0cdd40f538fc69a030c404a050dcd22a0e587c3d6dea5db7",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0099_snapshot_004_KXTEMPNYCH-26SEP0423-T76.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:25.298339Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:25.517780Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T76.99_trades",
+      "elapsed_ms": 117.021,
+      "ingested_at": "2026-09-05T02:33:25.518019Z",
+      "method": "GET",
+      "payload_bytes": 4757,
+      "payload_sha256": "785406cf4a8caabde354232687316dc708c1b1fd8b6c33a1157030d1f3a4b2c1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0100_snapshot_004_KXTEMPNYCH-26SEP0423-T76.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:25.401043Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:25.618995Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T77.99_orderbook",
+      "elapsed_ms": 101.098,
+      "ingested_at": "2026-09-05T02:33:25.619254Z",
+      "method": "GET",
+      "payload_bytes": 882,
+      "payload_sha256": "8998960ae77b0fbd1cd39f6412efac5173b271630c3054e1b2e15a91cf040428",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0101_snapshot_004_KXTEMPNYCH-26SEP0423-T77.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:25.518169Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:25.731641Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T77.99_trades",
+      "elapsed_ms": 113.07,
+      "ingested_at": "2026-09-05T02:33:25.732381Z",
+      "method": "GET",
+      "payload_bytes": 35,
+      "payload_sha256": "c822994d1f81f16541c4b8019c33a70ef3a2a33fd56beef89132a78598111b36",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0102_snapshot_004_KXTEMPNYCH-26SEP0423-T77.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:25.619343Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:25.832320Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T78.99_orderbook",
+      "elapsed_ms": 100.016,
+      "ingested_at": "2026-09-05T02:33:25.832523Z",
+      "method": "GET",
+      "payload_bytes": 1089,
+      "payload_sha256": "0736eb4057b5fed5c5c144f5dedc429dd7df7a9e8345858b88827a12a3070fe0",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0103_snapshot_004_KXTEMPNYCH-26SEP0423-T78.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:25.732521Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:25.934528Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T78.99_trades",
+      "elapsed_ms": 102.146,
+      "ingested_at": "2026-09-05T02:33:25.934721Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "416740ba1bf6c7dbac743a9379ddd9eebc2faa7e92b92b159108745218903da1",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0104_snapshot_004_KXTEMPNYCH-26SEP0423-T78.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:25.832589Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:26.039348Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T79.99_orderbook",
+      "elapsed_ms": 104.788,
+      "ingested_at": "2026-09-05T02:33:26.039577Z",
+      "method": "GET",
+      "payload_bytes": 935,
+      "payload_sha256": "28f02d5adec1eeded79c857c06be01f13241cd2eadaead417471f20cde2e9149",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0105_snapshot_004_KXTEMPNYCH-26SEP0423-T79.99_orderbook.json",
+      "request_started_at": "2026-09-05T02:33:25.934803Z",
+      "status": "PASS"
+    },
+    {
+      "arrival_ts": "2026-09-05T02:33:26.150061Z",
+      "capture_id": "snapshot_004_KXTEMPNYCH-26SEP0423-T79.99_trades",
+      "elapsed_ms": 110.72,
+      "ingested_at": "2026-09-05T02:33:26.150333Z",
+      "method": "GET",
+      "payload_bytes": 431,
+      "payload_sha256": "5abd4c1ca7e5336c4b709a3544565c0bea059b5570b59aeeabb3f0c58c0af23a",
+      "raw_payload_ref": "data/alpha_rebuild/a1/source=kalshi_public/date=2026-09-05/partition=20260905T023254.129269Z-ac9f61a8/raw/0106_snapshot_004_KXTEMPNYCH-26SEP0423-T79.99_trades.json",
+      "request_started_at": "2026-09-05T02:33:26.039638Z",
+      "status": "PASS"
+    }
+  ],
+  "schema_version": "prism.a1.dataset_manifest.v1",
+  "seed_gate": "PASS",
+  "selected_event_ticker": "KXTEMPNYCH-26SEP0423",
+  "selected_market_tickers": [
+    "KXTEMPNYCH-26SEP0423-T70.99",
+    "KXTEMPNYCH-26SEP0423-T71.99",
+    "KXTEMPNYCH-26SEP0423-T72.99",
+    "KXTEMPNYCH-26SEP0423-T73.99",
+    "KXTEMPNYCH-26SEP0423-T74.99",
+    "KXTEMPNYCH-26SEP0423-T75.99",
+    "KXTEMPNYCH-26SEP0423-T76.99",
+    "KXTEMPNYCH-26SEP0423-T77.99",
+    "KXTEMPNYCH-26SEP0423-T78.99",
+    "KXTEMPNYCH-26SEP0423-T79.99"
+  ],
+  "selection_rule": {
+    "accepted_payload_statuses": [
+      "active",
+      "open"
+    ],
+    "event_rule": "EARLIEST_CLOSE_AFTER_COLLECTION_START",
+    "event_tiebreak": "LEXICOGRAPHIC_EVENT_TICKER",
+    "exclude_provisional": true,
+    "market_rule": "ALL_ELIGIBLE_MARKETS_IN_SELECTED_EVENT_LEXICOGRAPHIC",
+    "market_type": "binary",
+    "maximum_markets": 20,
+    "maximum_seconds_to_close": 7200,
+    "minimum_markets": 3,
+    "minimum_seconds_to_close": 300,
+    "mve_filter": "exclude",
+    "price_or_liquidity_used_for_selection": false,
+    "series_ticker": "KXTEMPNYCH",
+    "status": "open"
+  },
+  "source": {
+    "authentication": "DISABLED_PUBLIC_ENDPOINTS_ONLY",
+    "base_url": "https://external-api.kalshi.com/trade-api/v2",
+    "official_references": [
+      "https://docs.kalshi.com/api-reference/market/get-markets",
+      "https://docs.kalshi.com/api-reference/market/get-market-orderbook",
+      "https://docs.kalshi.com/api-reference/market/get-trades",
+      "https://docs.kalshi.com/getting_started/pagination"
+    ],
+    "venue": "Kalshi"
+  },
+  "source_entitlement": "PUBLIC_UNAUTHENTICATED_MARKET_DATA",
+  "spec_id": "A1-KALSHI-PUBLIC-TEMP-NYC-HOURLY-SEED-20260905",
+  "spec_ref": "docs/project-plan/alpha-rebuild/A1_CAPTURE_SPEC.json",
+  "spec_sha256": "0e9a486b363fde049ae320f178bb0625d6a2b1c6cb4d1cd529f15e9fb09d8392"
+}

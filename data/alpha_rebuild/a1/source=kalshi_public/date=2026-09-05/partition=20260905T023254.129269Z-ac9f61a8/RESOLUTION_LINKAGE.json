@@ -1,0 +1,102 @@
+[
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T70.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T71.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T72.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T73.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T74.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T75.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T76.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T77.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T78.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  },
+  {
+    "event_ticker": "KXTEMPNYCH-26SEP0423",
+    "exclusion_or_ambiguity_reason": "MARKET_NOT_SETTLED_AT_CAPTURE_END",
+    "label_freeze_rule": "AVAILABLE_ONLY_AFTER_FIRST_CAPTURED_SETTLED_PAYLOAD",
+    "market_ticker": "KXTEMPNYCH-26SEP0423-T79.99",
+    "resolution_label": null,
+    "resolution_source": null,
+    "resolution_ts": null,
+    "status_at_capture_end": "active"
+  }
+]

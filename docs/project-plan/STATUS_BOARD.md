@@ -4,6 +4,7 @@ _Last updated: 2026-09-05_
 _Authority: this file is the current operating truth for the alpha rebuild. It supersedes the prior readiness-oriented status-board objective, while preserving its paper-only and explicit-approval boundary._
 _2026-09-05 revision record: repository baseline `fe6a6b52657772f89fdb4e3add5c55b460ded21d`; no model, dataset, or evaluation artifact and no cohort were changed. A2.0/AR-010 were added to make core-concept validity a blocking gate; no alpha or readiness state was promoted._
 _2026-09-05 implementation update: working tree based on `fe6a6b52657772f89fdb4e3add5c55b460ded21d`. A0.1 containment is complete and command-backed. A0.2's offline V2 fixture suite passes; authenticated demo REST, lifecycle reconciliation, dedicated-host parity, a public orderbook WebSocket subscription, one bounded public 404 case, and an eight-scenario fail-closed retry/idempotency contract now pass. A0.2 nevertheless remains a **NO-GO** because the installed key is read+write rather than read-only scoped, production authenticated lifecycle parity is untested, broader authenticated/throttling error coverage is incomplete, and the idempotency contract lacks independent and later authorized venue validation. The A1 legacy-candidate audit and pre-A2 semantic packet are blocking evidence only; no model, eligible dataset, evaluation artifact, cohort, alpha, or readiness state was promoted._
+_2026-09-05 authority and A1 start update: the user explicitly accepted the installed read/write credential for application-enforced read-only research. The venue least-privilege test remains **WAIVED, NOT PASSED**. Commit `14246344eafd34ae4456f42d4061329fbb3ed4d1` freezes the exception and production probe; an independent reviewer returned `PASS_WITH_EXCEPTION_FOR_A1_PUBLIC_READ_ONLY_DATA_FOUNDATION_ONLY`. A1 then captured a pre-registered, unauthenticated production REST seed partition. Its seed-quality gate passes, but A1 exit remains **NO-GO** pending the registered observation duration, complete resolution linkage, and independent review. No strategy, alpha, shadow, write, capital, or pilot state was promoted._
 
 ## 1. Executive state
 
@@ -38,10 +39,10 @@ The current mathematical form is a research hypothesis, not a program premise. B
 |---|---|---|---|
 | Independent predictive alpha | **UNPROVEN** | No result demonstrates incremental, out-of-sample predictive information beyond executable market price | Cannot trade on a model claim |
 | Historical backtest validity | **INSUFFICIENT FOR PROMOTION** | Stage 7 selects from final posterior values, can substitute model probability for entry price, and explicitly lacks time-of-decision, spread, slippage, latency, and fill realism | Historical PnL is hypothesis-generation only |
-| Market and outcome dataset | **PARTIAL** | Resolved labels and some market artifacts exist, but no canonical, complete, timestamped event/quote/trade/resolution store with as-of lineage is established | No causal replay or robust holdout evaluation |
+| Market and outcome dataset | **A1 IN PROGRESS / SEED PASS / EXIT NO-GO** | One canonical public-production seed partition now has immutable raw payloads, event/quote ledgers, arrival times, hashes, and an as-of manifest; its duration is only 32.021176 seconds and all ten resolution labels remain unavailable | May extend the frozen A1 capture only; no modelling, replay, or holdout claim |
 | PRISM live decision | **NOT RESEARCH-LINKED** | The current demo runner can construct a decision artifact, but the audited real demo used zero tape observations, default prior settings, and disabled corrections | Artifact-linked order routing is not model validation |
 | Candidate selection | **HEURISTIC-TAINTED / RETIRED** | Historical legacy runners selected from spread/depth and constructed order side/price/size heuristically; their launchers are now retired and remain separate from alpha evidence | Legacy outcomes cannot validate PRISM |
-| Execution interface | **READ-ONLY / DEMO RUNTIME PARTIAL / A0.2 NO-GO** | Mutation names are fail-closed stubs; fixtures pass, and redacted demo REST/WebSocket plus account reconciliation evidence passes, but the available key has write scope and authenticated production/idempotency/error coverage is absent | May support further read-only conformance work only; must not be relied on for A1 exit or a pilot |
+| Execution interface | **READ-ONLY / A0.2 EXITED FOR A1 UNDER EXCEPTION / OPERATIONAL NO-GO** | Mutation names are fail-closed stubs; demo read evidence and production public REST/401 evidence were independently reviewed. The key remains read+write and production account/WebSocket parity failed, so A1 must use unauthenticated public REST | Supports A1 public data collection only; A6-A8, account compatibility, mutation, and pilot claims remain blocked |
 | State, reconciliation, and fail-closed controls | **PARTIAL / PAPER-MODE PROVEN** | Phase 19 and negative-path controls have meaningful verification evidence; current risk/execution contracts explicitly remain paper-only and non-authorizing | Necessary engineering foundation, not a trading green light |
 | Legacy write-surface containment | **CONTAINED / MUTATIONS RETIRED** | Legacy launchers now exit before setup, connector mutation names are fail-closed stubs, and an AST/call-graph audit replaces the regex-only check | Does not establish current API compatibility, an execution path, or authority to trade |
 | Live or demo trading authorization | **NOT APPROVED** | The alpha proof chain, current API compatibility proof, and an explicit external risk decision are absent | All agents remain read-only/offline unless explicitly reauthorized |
@@ -111,8 +112,8 @@ The epochs are sequential. Work may proceed within an epoch in parallel only whe
 
 | Epoch | Objective | Current state | Entry condition | Exit evidence | Hard stop / demotion condition |
 |---|---|---|---|---|---|
-| A0 — Containment and truth repair | Eliminate ambiguity about what can write, what historical results mean, and what evidence is current | **IN PROGRESS — A0.1 COMPLETE; A0.2 FIXTURE + DEMO RUNTIME PARTIAL / NO-GO** | This board accepted as current truth | Legacy launcher disposition, write-call graph, connector compatibility report, supersession record | Any unbounded/undocumented write path, mutable historical evidence, overprivileged runtime credential, or unresolved production API mismatch |
-| A1 — Point-in-time data foundation | Build a canonical event, book, trade, resolution, and external-signal store | **NOT STARTED** | A0 containment complete | Immutable partitions, schema registry, source timestamps, arrival timestamps, checksums, coverage/freshness/completeness reports | Missing as-of timestamps, untraceable revisions, unresolved clock/source ambiguity, or no resolution linkage |
+| A0 — Containment and truth repair | Eliminate ambiguity about what can write, what historical results mean, and what evidence is current | **COMPLETE FOR A1 PUBLIC READ-ONLY ENTRY UNDER REVIEWED EXCEPTION** | This board accepted as current truth | Legacy launcher disposition, write-call graph, connector compatibility report, scope exception, independent adjudication | Any undocumented write path, mutable evidence, credential use outside the exception, or treating failed production account/WebSocket parity as proven |
+| A1 — Point-in-time data foundation | Build a canonical event, book, trade, resolution, and external-signal store | **IN PROGRESS — CAPTURE SPEC FROZEN; FIRST SEED PARTITION PASSES; EXIT NO-GO** | A0 research-path containment complete under the reviewed exception | Immutable partitions, schema registry, source timestamps, arrival timestamps, checksums, coverage/freshness/completeness reports | Missing as-of timestamps, untraceable revisions, unresolved clock/source ambiguity, or no resolution linkage |
 | A2.0 — Core concept and mathematical validity | Establish PRISM as an empirically identifiable model candidate rather than an assumed source of truth | **NOT STARTED** | A1 data-quality gate passes for a frozen cohort | Model-semantics specification, assumption/rejection ledger, information-mechanism map, outcome-based benchmark design, and independent semantic review | A latent quantity has no observable/estimable meaning; the likelihood treats endogenous flow as independent outcome evidence without support; parameters cannot be identified as-of; or the claimed mechanism has no plausible testable route beyond price |
 | A2 — Research specification and market baseline | Define the exact forecast question and prove a fair market-price benchmark | **NOT STARTED** | A2.0 passed for the proposed model family | Strategy charter, market taxonomy, no-trade baseline, executable-price baseline, pre-registered splits, power plan | A strategy lacks an information source beyond price or cannot state its counterfactual baseline |
 | A3 — Model and calibration research | Establish whether a PRISM-derived model adds calibrated information beyond baseline | **NOT STARTED** | A2 charter frozen | Versioned model bundle, feature/parameter registry, calibration report, ablations, stability and sensitivity reports | No incremental forecast value, poor calibration, feature leakage, or dependence on one narrow regime |
@@ -222,10 +223,10 @@ Agents work by role and evidence contract, not by narrative phase ownership. A s
 
 ### 2026-09-05 execution update
 
-**Code base:** `fe6a6b52657772f89fdb4e3add5c55b460ded21d` plus the uncommitted alpha-rebuild containment change set.
-**Cohort affected:** none. The only assessed legacy candidate is
-`data/remediation/block_b/remediated_resolved_dataset.csv`; it is explicitly
-not an eligible A1 cohort.
+**Code base:** A0 exception frozen at `14246344eafd34ae4456f42d4061329fbb3ed4d1` plus the bounded A0 review and A1 capture change set.
+**Cohort affected:** A1 seed capture `20260905T023254.129269Z-ac9f61a8`
+for event `KXTEMPNYCH-26SEP0423`. The legacy candidate at
+`data/remediation/block_b/remediated_resolved_dataset.csv` remains ineligible.
 
 - **Moved:** A0.1 is complete. The retired entrypoints and connector mutation
   methods now fail closed, and
@@ -251,6 +252,12 @@ not an eligible A1 cohort.
   schemas, counts, timestamps, hashes, and hashed identifiers. The REST client
   now has an explicit no-auth mode for public probes and refuses to send auth
   headers outside official Kalshi V2 hosts.
+- **A0.2 production/error result:**
+  [`A0_KALSHI_V2_PRODUCTION_RUNTIME_CONFORMANCE.json`](alpha-rebuild/A0_KALSHI_V2_PRODUCTION_RUNTIME_CONFORMANCE.json)
+  records production public market/book/trade reads and redacted protected
+  account `401` responses. Production account lifecycle and WebSocket parity
+  failed; no credential or account claim was inferred from the public
+  user-data timestamp response. Zero venue mutations occurred.
 - **A0.2 retry/idempotency result:**
   [`A0_IDEMPOTENCY_AND_RETRY_CONTRACT.json`](alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_CONTRACT.json)
   passes eight offline scenarios for acknowledged, rejected, proven-unsent, and
@@ -260,21 +267,33 @@ not an eligible A1 cohort.
   [`A0_IDEMPOTENCY_AND_RETRY_VALIDATION.json`](alpha-rebuild/A0_IDEMPOTENCY_AND_RETRY_VALIDATION.json).
   This is a fail-closed design contract, not venue
   idempotency evidence.
-- **Did not move:** A0 does not exit. The
-  [`A0_KALSHI_V2_COMPATIBILITY_REPORT.md`](alpha-rebuild/A0_KALSHI_V2_COMPATIBILITY_REPORT.md)
-  and
-  [`A0_KALSHI_V2_RUNTIME_CONFORMANCE_REPORT.md`](alpha-rebuild/A0_KALSHI_V2_RUNTIME_CONFORMANCE_REPORT.md)
-  identify the remaining release failures: the active credential advertises
-  `read` and `write`, no production-scoped read-only credential was available,
-  only the public 404 branch of runtime error taxonomy was exercised, and the
-  retry/idempotency contract lacks independent and later authorized venue
-  validation. The runtime capture is A0 integration evidence, not an A1
-  cohort; no production compatibility, shadow, or pilot readiness is claimed.
+- **Moved narrowly:**
+  [`A0_CREDENTIAL_SCOPE_EXCEPTION.json`](alpha-rebuild/A0_CREDENTIAL_SCOPE_EXCEPTION.json)
+  records direct user authority to use the read/write demo key only through
+  enforced read-only surfaces. Its validator prevents the exception from being
+  relabelled as a least-privilege pass or from enabling a mutation. The
+  independent
+  [`A0_INDEPENDENT_REVIEW.json`](alpha-rebuild/A0_INDEPENDENT_REVIEW.json)
+  returned `PASS_WITH_EXCEPTION_FOR_A1_PUBLIC_READ_ONLY_DATA_FOUNDATION_ONLY`.
+  A0.2 therefore exits only for A1 public REST with `use_auth=False`; A6-A8,
+  private production state, operational WebSocket parity, and every mutation
+  remain blocked.
 - **A1 evidence:**
   [`A1_LEGACY_CANDIDATE_QUALITY_AUDIT.json`](alpha-rebuild/A1_LEGACY_CANDIDATE_QUALITY_AUDIT.json)
   records zero arrival timestamps and zero executable-quote rows for the
   legacy file. It remains historical context, not training, tuning, replay, or
   holdout data.
+- **A1 seed capture:**
+  [`A1_CAPTURE_SPEC.json`](alpha-rebuild/A1_CAPTURE_SPEC.json) froze selection
+  before canonical capture. The retained first attempt documents a payload
+  status-semantic mismatch without becoming a cohort. The subsequent immutable
+  partition and
+  [`A1_SEED_CAPTURE_VALIDATION.json`](alpha-rebuild/A1_SEED_CAPTURE_VALIDATION.json)
+  pass the seed gate with 106 successful GETs, 151 canonical records, 50/50
+  expected quotes, ten markets, zero crossed quotes, duplicates, contract
+  violations, request failures, or raw-hash failures, and no credentials or
+  mutations. A1 exit remains `NO_GO`: 32.021176 seconds is below the frozen
+  900-second minimum and all ten resolution labels remain unavailable.
 - **A2.0 evidence:**
   [`A2_SEMANTIC_GATE_STATUS.json`](alpha-rebuild/A2_SEMANTIC_GATE_STATUS.json)
   returns `BLOCKED_NONINDEPENDENT_REVIEW` with a `REVISE` verdict and no
@@ -287,26 +306,27 @@ not an eligible A1 cohort.
   alpha/evaluation claim because none exists. Private A0 response captures were
   added, but no eligible raw-data partition, fee model, strategy, or evaluation
   result changed; existing legacy demo/live runs remain chronology only.
-- **Verification:** the regenerated AST/call-graph audit, 10-fixture read-only
-  conformance suite, and eight-scenario retry-contract validator all return
-  `PASS`; `PYTHONPATH=/tmp/prism-alpha-rebuild-deps python3 -m unittest
-  discover -s tests` passes 91 tests, and `git diff --check` is clean. Test-only
-  timestamp/lockfile regeneration was restored after the suite.
-- **Next blocker:** provision and approve a read-only-scoped credential, then
-  rerun the same bounded integration against the required authenticated
-  production environment and obtain independent review of the remaining
-  error/idempotency evidence. Only
-  after independent review of that evidence can A0.2 exit and A1 capture an
-  eligible point-in-time cohort.
+- **Verification:** the independent A0 reviewer verified all frozen hashes,
+  four offline validators, 27 targeted tests, and the then-current 95-test full
+  suite. The A1 partition independently revalidates every raw/artifact hash and
+  recomputes the same seed-quality result. The post-A1 static write-surface
+  audit passes across 269 Python files with zero findings/relay edges and all
+  three mutation names still fail-closed; the current full suite passes 101
+  tests and `git diff --check` passes. Test-only timestamp/lockfile changes were
+  restored.
+- **Next blocker:** extend the same pre-registered event capture across at least
+  900 seconds, append only post-settlement labels with source timestamps, freeze
+  the combined manifest/quality report, and obtain independent A1 review. A2.0
+  remains closed until that gate passes.
 
 | ID | Blocker or dependency | Owner role | Current disposition | Release condition |
 |---|---|---|---|---|
 | AR-001 | The historical backtest is not time-causal/execution-faithful | Quant researcher + independent evaluator | **BLOCKING A3–A5** | New chronological walk-forward specification and audited replay replace it for all promotion claims |
-| AR-002 | No canonical point-in-time market/label dataset or as-of manifest | Data steward | **BLOCKING A1 onward** | Complete manifest, quality report, and reproducible event/quote/resolution cohort |
+| AR-002 | No complete canonical point-in-time market/label dataset or as-of manifest | Data steward | **IN PROGRESS — SEED CAPTURE PASSES; DURATION + RESOLUTION BLOCK A1 EXIT** | Complete combined manifest, quality report, and reproducible event/quote/resolution cohort |
 | AR-003 | No demonstrated information source beyond market price | Quant researcher | **BLOCKING ALPHA** | Pre-registered incremental calibration and economic evidence versus price-only baseline |
 | AR-004 | Live decision defaults are not bound to a historical research artifact | Quant researcher + reliability/risk engineer | **BLOCKING A6+** | Frozen model bundle and required artifact linkage, with fail-closed rejection of defaults/missing lineage |
 | AR-005 | Legacy heuristic launchers and bypass-audit blind spots | Reliability/risk engineer | **CONTAINED; ALL WRITES REMAIN BLOCKED BY PROGRAM STATE** | Retired/non-executable launchers, AST/call-graph audit, and fail-closed connector stubs are in place; any future re-enablement requires a new reviewed source change after all gates and explicit user authority |
-| AR-006 | Kalshi current API/order-lifecycle compatibility is unverified | Reliability/risk engineer | **FIXTURE + DEMO REST/WS/RECONCILIATION + PUBLIC 404 + OFFLINE IDEMPOTENCY CONTRACT PASS; LEAST-PRIVILEGE, PRODUCTION AUTH, BROADER ERRORS, AND INDEPENDENT/LIVE REVIEW BLOCKING** | Official V2 fixture suite, separately scoped read-only integration proof, idempotency, and reconciliation tests |
+| AR-006 | Kalshi current API/order-lifecycle compatibility is unverified | Reliability/risk engineer | **A0 RESEARCH EXIT UNDER USER EXCEPTION; LEAST PRIVILEGE WAIVED; PRODUCTION ACCOUNT/WS FAILED; A6+ BLOCKED** | New independently reviewed production account/WebSocket conformance and credential-scope decision before A6 or any later operational claim |
 | AR-007 | Cost, queue, latency, partial-fill, and adverse-selection model absent | Execution scientist | **BLOCKING A4+** | Audited replay spec with stress ranges grounded in captured market data |
 | AR-008 | Pilot authority, data entitlements, credential scope, and capital/risk envelope are external decisions | User | **LOCKED BY DESIGN** | Explicit scoped authorization after A0–A6 evidence review |
 | AR-009 | DOG×PRISM work is not relevant to the current alpha proof and remains stood down | Program director | **DEFERRED** | Explicit reauthorization and an independently justified contribution to the alpha chain |
@@ -351,9 +371,9 @@ Retirement is a successful research outcome. The artifact remains in the hypothe
 These are not interchangeable. Later work must not start merely because it is easier to demonstrate.
 
 1. **A0.1 — COMPLETE (2026-09-05).** The inventory, retired-launcher dispositions, connector fail-closed stubs, and AST/call-graph check are recorded under `docs/project-plan/alpha-rebuild/`. The former regex-only audit is replaced.
-2. **A0.2 — OFFLINE + DEMO RUNTIME PARTIAL / NO-GO.** Synthetic/redacted fixture conformance, authenticated demo REST on shared and recommended hosts, account order/fill/fee reconciliation, pagination, an authenticated public orderbook WebSocket snapshot, a credential-free public 404, and eight fail-closed offline retry/idempotency scenarios pass; zero mutations occurred. A0.2 cannot exit until a read-only-scoped key replaces the current read+write key, authenticated production parity is captured, and broader error plus independent idempotency evidence is reviewed.
-3. **A1.1 — SPECIFICATION COMPLETE; EPOCH NOT STARTED.** The canonical event schema and retention contract are published, but A1 cannot begin until A0.2 clears.
-4. **A1.2 — BASELINE AUDIT COMPLETE; EPOCH NOT STARTED.** The legacy resolved-posterior file fails the quality gate. Build an eligible canonical cohort only after A0.2; do not tune a strategy.
+2. **A0.2 — COMPLETE FOR A1 PUBLIC READ-ONLY ENTRY UNDER EXCEPTION (2026-09-05).** Fixture/demo evidence, production public reads plus protected `401` evidence, the fail-closed exception validator, and independent review pass. Venue least privilege remains waived rather than passed; production account/WebSocket compatibility and all operational/write gates remain blocked.
+3. **A1.1 — IN PROGRESS; FIRST SEED PARTITION PASSES / EXIT NO-GO.** The canonical contract, pre-registered capture spec, immutable raw/event/quote/resolution/as-of artifacts, and offline validator now exist. Extend the event window to 900 seconds and capture settlement before independent review.
+4. **A1.2 — BASELINE AUDIT COMPLETE; CANONICAL CAPTURE IN PROGRESS.** The legacy resolved-posterior file remains ineligible. Only the new A1 public-data partitions may enter the eventual frozen cohort; do not tune a strategy.
 5. **A2.0.1 — PRE-A2 BLOCKING PACKET COMPLETE; EPOCH NOT STARTED.** The semantics/rejection packet shows that the current Beta–Binomial trade-flow interpretation and structural surrogate are candidates to test, not assumptions to preserve. Activate only after A1 passes.
 6. **A2.0.2 — OUTSTANDING INDEPENDENT REVIEW.** The authoring review is explicitly non-independent and returns `REVISE`; an independent reviewer must record a pass, revise, or retire decision after a frozen A1 cohort exists.
 7. **A2.1 — Publish the first research charter.** Select one narrowly defined market class and horizon, state the information mechanism, define price-only/no-trade baselines, declare all costs, and register train/tune/holdout/power rules before modelling.

@@ -1,0 +1,17 @@
+{
+  "cursor": "",
+  "trades": [
+    {
+      "count_fp": "120.00",
+      "created_time": "2026-09-05T02:12:49.479832Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.0100",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXTEMPNYCH-26SEP0423-T71.99",
+      "trade_id": "0721d217-5aa1-8212-f23f-710b00517198",
+      "yes_price_dollars": "0.9900"
+    }
+  ]
+}
