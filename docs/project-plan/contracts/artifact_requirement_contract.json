@@ -1,0 +1,81 @@
+{
+  "schema_version": "prism-artifact-requirement-contract-v1",
+  "status": "paper_mode_contract_artifact",
+  "owner_lane": "PRISM-only",
+  "mode": "paper_mode_only",
+  "non_authorizing": true,
+  "target_contract_class": "artifact_requirements",
+  "source_gate": "docs/project-plan/THEOREM_TO_CONTRACT_GATE.md#5-artifact-requirements",
+  "does_not_authorize": [
+    "credentials",
+    "live_reads",
+    "live_writes",
+    "order_placement",
+    "execution_runner_expansion",
+    "alternate_write_paths",
+    "DOG_or_REST_live_validation"
+  ],
+  "artifact_types_in_lineage_order": [
+    "posterior",
+    "decision",
+    "paper_execution"
+  ],
+  "deterministic_id_algorithm": "sha256(canonical_json({run_id, artifact_type, payload}))[:16]",
+  "artifact_id_prefix": "prismart",
+  "manifest_id_algorithm": "sha256(canonical_json({run_id, artifacts:[{artifact_id, artifact_type, content_sha256}]}))[:16]",
+  "manifest_id_prefix": "prismmanifest",
+  "required_manifest_fields": {
+    "run_id": "non_empty_string",
+    "manifest_id": "deterministic_id",
+    "mode": "paper_mode_only",
+    "non_authorizing": "boolean_true",
+    "live_write_requested": "boolean_false",
+    "order_placement_requested": "boolean_false",
+    "artifacts": "ordered_posterior_decision_paper_execution_chain",
+    "retention": "immutable_append_or_new_artifact_id",
+    "current_truth_update": "status_board_and_verification_matrix_paths",
+    "stale_claim_demotion": "historical_supersession_path_and_review_flag"
+  },
+  "required_artifact_fields": {
+    "artifact_id": "deterministic_id",
+    "artifact_type": "posterior_or_decision_or_paper_execution",
+    "payload": "object",
+    "content_sha256": "sha256_of_canonical_payload",
+    "depends_on": "ordered_parent_artifact_ids"
+  },
+  "required_paths": {
+    "status_board": "docs/project-plan/STATUS_BOARD.md",
+    "verification_matrix": "docs/project-plan/VERIFICATION_MATRIX.md",
+    "historical_supersession": "docs/project-plan/HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md"
+  },
+  "fail_closed_cases": [
+    {
+      "case_id": "nondeterministic_artifact_id",
+      "expected_reason": "nondeterministic_artifact_id"
+    },
+    {
+      "case_id": "content_hash_mismatch",
+      "expected_reason": "content_hash_mismatch"
+    },
+    {
+      "case_id": "broken_lineage",
+      "expected_reason": "broken_lineage"
+    },
+    {
+      "case_id": "mutable_retention",
+      "expected_reason": "invalid_retention"
+    },
+    {
+      "case_id": "missing_current_truth_update",
+      "expected_reason": "missing_current_truth_update"
+    },
+    {
+      "case_id": "missing_stale_claim_demotion",
+      "expected_reason": "missing_stale_claim_demotion"
+    },
+    {
+      "case_id": "live_write_request_rejection",
+      "expected_reason": "live_write_requested"
+    }
+  ]
+}

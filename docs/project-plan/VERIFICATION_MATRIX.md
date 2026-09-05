@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-05-02 (monitoring invariant contract verification added)_
+_Last updated: 2026-09-05 (artifact-requirement contract verification added)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -30,6 +30,7 @@ It is a verification index, **not** a live-authorization packet.
 | Theorem-assumption signal mapping | **PASS** | `theorem_assumption_signal_mapping.json` maps every promoted signal theorem assumption to a named field, required pass value, fail-closed reason, and artifact location. |
 | Execution gating paper-mode contract | **PASS** | `execution_gating_contract.json` exists with a non-authorizing evaluator and negative fixtures proving missing artifact id, missing paper approval, default-off mode, no-trade skip, live-write request rejection, order-placement request rejection, and expired paper approval fail closed. |
 | Risk throttle paper-mode contract | **PASS** | `risk_throttle_contract.json` exists with a non-authorizing evaluator and negative fixtures proving max notional, size, market-count, concentration, drawdown, stale-data safe stop, confidence-to-position limits, and manual-reset requirements fail closed. |
+| Artifact-requirement paper-mode contract | **PASS** | `artifact_requirement_contract.json` and its static evaluator enforce deterministic, hash-checked posterior → decision → paper-execution lineage, immutable retention, current-truth paths, stale-claim review, and live/write rejection. |
 
 ## Verification rows
 
@@ -274,6 +275,17 @@ It is a verification index, **not** a live-authorization packet.
 - **Current status:** **PASS** — verified on 2026-05-02 (`Ran 11 tests in 0.001s`, `OK`).
 - **Boundary / caveat:** this satisfies B6 in paper mode only. It does not authorize live monitoring, live use, order placement, or broader implementation; B7-B8 remain exploratory/missing/blocked.
 
+### 14) Artifact-requirement paper-mode contract
+- **Claim surface:** paper-mode evidence must have deterministic, hash-checked posterior → decision → paper-execution lineage, immutable retention, and explicit status/demotion update metadata before it can enter a future contract bundle.
+- **Command:**
+  ```bash
+  python3 -m unittest -q tests.test_artifact_requirement_contract
+  ```
+- **Expected evidence:** `Ran 10 tests ... OK`; tests cover a valid end-to-end chain plus nondeterministic IDs, hash mismatch, broken lineage, mutable retention, missing current-truth update, missing stale-claim demotion, and live-write rejection.
+- **Pass rule:** unittest exits `0`; `docs/project-plan/contracts/artifact_requirement_contract.json` remains paper-mode-only and non-authorizing, and the evaluator imports no exchange client.
+- **Current status:** **PASS** — verified on 2026-09-05 (`Ran 10 tests in 0.001s`, `OK`).
+- **Boundary / caveat:** this satisfies B7 in paper mode only. It does not authorize live monitoring, live use, order placement, or broader implementation; B8 remains required.
+
 ## Persistence / restart / contention control surface
 The dedicated Phase 19 checklist remains the place to keep this verification surface fresh:
 - `scripts/phase19/run_phase19_state_reconcile.py --reset`
@@ -284,4 +296,4 @@ The dedicated Phase 19 checklist remains the place to keep this verification sur
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact artifact anchors and execution notes.
 
 ## Strongest current conclusion
-The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, the B2 theorem-assumption signal mapping, the B3 execution-gating paper-mode contract, the B4 risk-throttle paper-mode contract, and the B6 monitoring-invariant paper-mode contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.
+The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, the B2 theorem-assumption signal mapping, the B3 execution-gating paper-mode contract, the B4 risk-throttle paper-mode contract, the B6 monitoring-invariant paper-mode contract, and the B7 artifact-requirement contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.

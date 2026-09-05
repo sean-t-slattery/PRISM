@@ -10,6 +10,7 @@ _2026-09-05 A1 retry update: V2's public discovery request succeeded but produce
 _2026-09-05 A1 candidate-capture update: V3 captured `KXHIGHNY-26SEP05` over 1204.820488 seconds: 181 snapshots, six contracts, 2,354 successful unauthenticated GETs, 3,245 canonical records, 1,086 executable quotes, and zero request/hash/contract/duplicate/crossed-quote failures. The independent offline validator recomputed all 2,358 artifacts with the same `PASS` capture-quality result. A1 exit remains **NO-GO** solely because all six resolution labels are unavailable; no model, economic, readiness, or trading state was promoted._
 _2026-09-05 authorization and venue-evidence update: the user authorized settlement-data acquisition, an independent A1 evaluator, fresh venue evidence, and pilot progression. A fresh strict GET/subscribe-only demo conformance run again passes lifecycle reconciliation and WebSocket subscription, but confirms the active key remains read+write and that no production credential is configured; A0 operational exit remains **NO-GO**. The new A7 authorization record deliberately records this authority without inventing a capital/loss limit, permitted markets, write boundary, credential environment, or emergency-stop authority. No order or write call was authorized or made._
 _2026-09-05 settlement and independent-review update: an independent evaluator rehashed all 2,358 candidate artifacts and verified code lineage, returning **PASS** for capture quality and **REVISE / A1 EXIT NO-GO** overall. A fresh six-contract public `GET /markets/{ticker}` settlement append then passed transport and retained six still-active, unlabelled responses with zero credentials or mutations. A1 remains label-pending; no model, economic, readiness, or pilot state was promoted._
+_2026-09-05 B7 paper-contract update: the PRISM-only artifact-requirement contract now deterministically links posterior, decision, and paper-execution payloads through checked hashes and append-only retention; it also requires current-truth and stale-claim-demotion metadata. Its static negative tests pass. This is supporting paper-mode governance only: no A1/A2/alpha/readiness/pilot state changed, and B8 remains the final paper-contract backlog item._
 
 ## 1. Executive state
 
@@ -469,6 +470,7 @@ The following are retained as prerequisites and must remain green, but are delib
 - Phase 19 persistence, reconciliation, adversarial, restart, and contention evidence.
 - Router/schema isolation, secret handling, and fail-closed behavior.
 - Paper-mode signal eligibility, theorem-assumption mapping, execution-gating, risk-throttle, and monitoring-invariant contracts.
+- Paper-mode artifact-requirement contract: deterministic posterior → decision → paper-execution lineage, payload hashes, immutable retention, and current-truth/demotion metadata.
 - `docs/project-plan/VERIFICATION_MATRIX.md` for exact existing control verification.
 - `docs/project-plan/PERSISTENCE_CONTENTION_CHECKLIST.md` for state-hardening command lineage.
 - `docs/project-plan/HISTORICAL_PACKET_SUPERSESSION_2026-04-28.md` for chronology and demoted stale packets.
