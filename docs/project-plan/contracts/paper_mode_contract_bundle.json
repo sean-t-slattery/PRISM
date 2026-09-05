@@ -1,0 +1,34 @@
+{
+  "schema_version": "prism-paper-mode-contract-bundle-v1",
+  "status": "paper_mode_bundle_contract",
+  "owner_lane": "PRISM-only",
+  "mode": "paper_mode_only",
+  "non_authorizing": true,
+  "target_contract_class": "all_theorem_to_contract_gates",
+  "runner": "scripts/run_paper_mode_contract_bundle.py",
+  "required_absent_environment_variables": [
+    "KALSHI_PRIVATE_KEY_PATH",
+    "KALSHI_KEY_ID",
+    "KALSHI_KEY_SECRET",
+    "KALSHI_BEARER_TOKEN"
+  ],
+  "required_checks": [
+    "signal_eligibility",
+    "theorem_assumption_mapping",
+    "execution_gating",
+    "risk_throttles",
+    "monitoring_invariants",
+    "artifact_requirements"
+  ],
+  "does_not_authorize": [
+    "credentials",
+    "live_reads",
+    "live_writes",
+    "order_placement",
+    "execution_runner_expansion",
+    "alternate_write_paths",
+    "DOG_or_REST_live_validation"
+  ],
+  "pass_rule": "All required checks return their expected paper-mode success status, cross-contract lineage is coherent, and every listed credential variable is absent or empty.",
+  "failure_rule": "Any check failure, lineage mismatch, non-paper/non-authorizing result, or present credential variable emits a BLOCKED bundle artifact and exits nonzero."
+}

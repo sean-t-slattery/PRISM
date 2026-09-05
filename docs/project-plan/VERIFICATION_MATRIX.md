@@ -1,6 +1,6 @@
 # PRISM / PRISM-KALSHI Verification Matrix
 
-_Last updated: 2026-09-05 (artifact-requirement contract verification added)_
+_Last updated: 2026-09-05 (credential-free paper-mode contract bundle verification added)_
 
 This file maps current readiness-relevant claims to exact commands, expected artifacts, pass criteria, and honest current status.
 It is a verification index, **not** a live-authorization packet.
@@ -31,6 +31,7 @@ It is a verification index, **not** a live-authorization packet.
 | Execution gating paper-mode contract | **PASS** | `execution_gating_contract.json` exists with a non-authorizing evaluator and negative fixtures proving missing artifact id, missing paper approval, default-off mode, no-trade skip, live-write request rejection, order-placement request rejection, and expired paper approval fail closed. |
 | Risk throttle paper-mode contract | **PASS** | `risk_throttle_contract.json` exists with a non-authorizing evaluator and negative fixtures proving max notional, size, market-count, concentration, drawdown, stale-data safe stop, confidence-to-position limits, and manual-reset requirements fail closed. |
 | Artifact-requirement paper-mode contract | **PASS** | `artifact_requirement_contract.json` and its static evaluator enforce deterministic, hash-checked posterior → decision → paper-execution lineage, immutable retention, current-truth paths, stale-claim review, and live/write rejection. |
+| Credential-free paper-mode contract bundle | **PASS** | The bundle runner emits one PASS artifact only when all B1–B7 checks agree and all listed Kalshi credential variables are absent; present credentials fail closed. |
 
 ## Verification rows
 
@@ -286,6 +287,23 @@ It is a verification index, **not** a live-authorization packet.
 - **Current status:** **PASS** — verified on 2026-09-05 (`Ran 10 tests in 0.001s`, `OK`).
 - **Boundary / caveat:** this satisfies B7 in paper mode only. It does not authorize live monitoring, live use, order placement, or broader implementation; B8 remains required.
 
+### 15) Credential-free paper-mode contract bundle
+- **Claim surface:** all B1–B7 paper-mode contracts can be evaluated together on one deterministic in-memory fixture while listed Kalshi credential variables are absent.
+- **Command:**
+  ```bash
+  OUT="$(mktemp -d)"
+  env -u KALSHI_PRIVATE_KEY_PATH \
+      -u KALSHI_KEY_ID \
+      -u KALSHI_KEY_SECRET \
+      -u KALSHI_BEARER_TOKEN \
+      python3 scripts/run_paper_mode_contract_bundle.py \
+      --out "$OUT/paper_mode_contract_bundle.json"
+  ```
+- **Expected evidence:** a JSON artifact with `status: PASS`, six successful checks (signal eligibility, theorem mapping, execution gating, risk throttles, monitoring invariants, and artifact requirements), no credential variables present, and valid cross-contract lineage.
+- **Pass rule:** command exits `0`; `docs/project-plan/contracts/paper_mode_contract_bundle.json` remains paper-mode-only and non-authorizing. The same command exits nonzero and writes a `BLOCKED` artifact if any listed credential variable is present.
+- **Current status:** **PASS** — verified on 2026-09-05; the runner wrote a PASS artifact with all six checks successful.
+- **Boundary / caveat:** this satisfies B8 only as fixture-based control integration. It does not create an execution runner, validate a model, start A2, authorize a venue call, or permit order placement.
+
 ## Persistence / restart / contention control surface
 The dedicated Phase 19 checklist remains the place to keep this verification surface fresh:
 - `scripts/phase19/run_phase19_state_reconcile.py --reset`
@@ -296,4 +314,4 @@ The dedicated Phase 19 checklist remains the place to keep this verification sur
 See [`PERSISTENCE_CONTENTION_CHECKLIST.md`](./PERSISTENCE_CONTENTION_CHECKLIST.md) for the exact artifact anchors and execution notes.
 
 ## Strongest current conclusion
-The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, the B2 theorem-assumption signal mapping, the B3 execution-gating paper-mode contract, the B4 risk-throttle paper-mode contract, the B6 monitoring-invariant paper-mode contract, and the B7 artifact-requirement contract. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or justify broad pipeline expansion without satisfying the remaining theorem-to-contract backlog.
+The repo now has a compact current verification surface backed by command outputs for the formerly disputed areas: Phase 19 state-hardening, authenticated production read-only provenance, write-path authority narrowness, DOG×PRISM paper/mock result ingestion, the B1 signal eligibility paper-mode contract, the B2 theorem-assumption signal mapping, the B3 execution-gating paper-mode contract, the B4 risk-throttle paper-mode contract, the B6 monitoring-invariant paper-mode contract, the B7 artifact-requirement contract, and the B8 credential-free bundle. That materially improves honesty and reproducibility, but it still does **not** authorize live trading, validate current REST for PRISM live use, revive DOG collaboration, or replace the labelled-A1 evidence required before any alpha-rebuild progression.

@@ -43,7 +43,8 @@ def wasserstein_distance_beta(alpha: float, beta: float, p_true: float, n_grid: 
         raise ValueError("n_grid must be > 10")
     grid = np.linspace(0.0, 1.0, n_grid)
     pdf = beta_pdf(grid, alpha, beta)
-    dist = np.trapz(np.abs(grid - p_true) * pdf, grid)
+    integrator = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
+    dist = integrator(np.abs(grid - p_true) * pdf, grid)
     return float(dist)
 
 

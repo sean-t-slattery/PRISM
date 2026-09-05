@@ -36,7 +36,8 @@ def _beta_pdf_grid(alpha: float, beta: float, p_grid: np.ndarray) -> np.ndarray:
     log_pdf = (alpha - 1.0) * np.log(p_grid) + (beta - 1.0) * np.log(1.0 - p_grid) - log_beta
     log_pdf = log_pdf - np.max(log_pdf)
     pdf = np.exp(log_pdf)
-    norm = np.trapz(pdf, p_grid)
+    integrator = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
+    norm = integrator(pdf, p_grid)
     if norm <= 0.0:
         return np.full_like(p_grid, 1.0 / len(p_grid))
     return pdf / norm

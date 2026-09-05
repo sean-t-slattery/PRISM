@@ -536,6 +536,7 @@ class FlatPriorSimulationRunner:
             "training_days": training_days,
             "incoming_days": incoming_end - incoming_start,
             "ml_prior": ml_diag,
+            "synthetic": self.cfg.get("synthetic", {}),
             "mp4_name": vis_cfg.get("out_mp4_name", "capopm_v2.mp4"),
         }
         with open(Path(self.sim_cfg.out_dir, "manifest.json"), "w", encoding="utf-8") as f:
